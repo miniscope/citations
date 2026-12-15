@@ -1,7 +1,7 @@
 doi: 10.7554/elife.94167
 openalex_id: W4391130870
 pmid: null
-pmcid: null
+pmcid: PMC11136495
 title: Pan-cortical 2-photon mesoscopic imaging and neurobehavioral alignment in awake,
   behaving mice
 authors:
@@ -29,7 +29,7 @@ bibtex_raw: ' @article{Vickers_2024, title={Pan-cortical 2-photon mesoscopic ima
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending

@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Park_2020, title={Initial conditioning and re-conditionin
   volume={525}, ISSN={0006-291X}, url={http://dx.doi.org/10.1016/j.bbrc.2020.02.077},
   DOI={10.1016/j.bbrc.2020.02.077}, number={2}, journal={Biochemical and Biophysical
   Research Communications}, publisher={Elsevier BV}, author={Park, Sewon and Choi,
-  Sukwoo}, year={2020}, month=apr, pages={292–297} }
+  Sukwoo}, year={2020}, month=Apr, pages={292–297} }
 
   '
 bibtex_source: crossref

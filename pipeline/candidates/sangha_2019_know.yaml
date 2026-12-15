@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Sangha_2020, title={Know safety, no fear}, volume={108}, 
   url={http://dx.doi.org/10.1016/j.neubiorev.2019.11.006}, DOI={10.1016/j.neubiorev.2019.11.006},
   journal={Neuroscience &amp; Biobehavioral Reviews}, publisher={Elsevier BV}, author={Sangha,
   Susan and Diehl, Maria M. and Bergstrom, Hadley C. and Drew, Michael R.}, year={2020},
-  month=jan, pages={218–230} }
+  month=Jan, pages={218–230} }
 
   '
 bibtex_source: crossref

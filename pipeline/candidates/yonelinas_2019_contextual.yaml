@@ -28,7 +28,7 @@ bibtex_raw: ' @article{Yonelinas_2019, title={A contextual binding theory of epi
   DOI={10.1038/s41583-019-0150-4}, number={6}, journal={Nature Reviews Neuroscience},
   publisher={Springer Science and Business Media LLC}, author={Yonelinas, Andrew P.
   and Ranganath, Charan and Ekstrom, Arne D. and Wiltgen, Brian J.}, year={2019},
-  month=mar, pages={364–375} }
+  month=Mar, pages={364–375} }
 
   '
 bibtex_source: crossref

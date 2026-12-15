@@ -28,7 +28,7 @@ bibtex_raw: ' @article{Leake_2022, title={Contextual and temporal regulation of 
   memory consolidation in the basolateral amygdala complex}, url={http://dx.doi.org/10.1101/2022.12.03.518947},
   DOI={10.1101/2022.12.03.518947}, publisher={openRxiv}, author={Leake, Jessica and
   Cardona, Luisa Saavedra and Westbrook, R. Frederick and Holmes, Nathan M.}, year={2022},
-  month=dec }
+  month=Dec }
 
   '
 bibtex_source: crossref

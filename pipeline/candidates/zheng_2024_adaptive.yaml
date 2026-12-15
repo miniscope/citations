@@ -61,3 +61,21 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019101+00:00'
+abstract: The field-of-view (FOV), depth of field, and resolution of conventional
+  microscopes are constrained by each other; therefore, a zoom function is required.
+  Traditional zoom methods lose real-time performance and have limited information
+  throughput, severely limiting their application, especially in three-dimensional
+  dynamic imaging and large-amount or large-size sample scanning. Here, an adaptive
+  multiscale (AMS) imaging mechanism combining the benefits of liquid lenses and multiscale
+  imaging techniques is proposed to realize the functions of fast zooming, wide working
+  distance (WD) range and large FOV on a self-developed AMS microscope. The design
+  principles were revealed. Moreover, a nonuniform-distortion-correction algorithm
+  and a composite patching algorithm were designed to improve image quality. The continuous
+  tunable magnification range of the AMS microscope is from 9× to 18×, with the corresponding
+  FOV diameters and resolution ranging from 2.31 to 0.98 mm and from 161 to 287 line-pairs/mm,
+  respectively. The extended WD range is 0.8 mm and the zoom response time is 38 ms.
+  Experiments demonstrated the advantages of the proposed microscope in pathological
+  sample scanning, thick-sample imaging, microfluidic process monitoring, and the
+  observation of living microorganisms. The proposed microscope is the first step
+  towards zoom multiscale imaging technology and is expected to be applied in life
+  sciences, medical diagnosis, and industrial detection.

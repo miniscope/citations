@@ -36,7 +36,7 @@ bibtex_raw: ' @article{Pennington_2019, title={ezTrack: An open-source video ana
   number={1}, journal={Scientific Reports}, publisher={Springer Science and Business
   Media LLC}, author={Pennington, Zachary T. and Dong, Zhe and Feng, Yu and Vetere,
   Lauren M. and Page-Harley, Lucia and Shuman, Tristan and Cai, Denise J.}, year={2019},
-  month=dec }
+  month=Dec }
 
   '
 bibtex_source: crossref
@@ -57,3 +57,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317712+00:00'
+abstract: Tracking animal behavior by video is one of the most common tasks in the
+  life sciences. Although commercial software exists for executing this task, they
+  often present enormous cost to the researcher and can entail purchasing hardware
+  that is expensive and lacks adaptability. Additionally, the underlying code is often
+  proprietary. Alternatively, available open-source options frequently require model
+  training and can be challenging for those inexperienced with programming. Here we
+  present an open-source and platform independent set of behavior analysis pipelines
+  using interactive Python that researchers with no prior programming experience can
+  use. Two modules are described. One module can be used for the positional analysis
+  of an individual animal, amenable to a wide range of behavioral tasks. A second
+  module is described for the analysis of freezing behavior. For both modules, a range
+  of interactive plots and visualizations are available to confirm that chosen parameters
+  produce the anticipated results. Moreover, batch processing tools for the fast analysis
+  of multiple videos is provided, and frame-by-frame output makes alignment with biological
+  recording data simple. Lastly, options for cropping video frames to mitigate the
+  influence of fiberoptic/electrophysiology cables, analyzing specified portions of
+  time, and defining regions of interest, are readily implemented.

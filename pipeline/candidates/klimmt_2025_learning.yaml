@@ -38,7 +38,7 @@ bibtex_raw: ' @article{Klimmt_2025, title={Learning reorganizes dendritic and st
   axonal initial segment inhibitory synapses in CA1 pyramidal neurons}, url={http://dx.doi.org/10.1101/2025.03.04.641429},
   DOI={10.1101/2025.03.04.641429}, publisher={openRxiv}, author={Klimmt, H. and Kappel,
   D. and Ulivi, A.F. and Argunsah, A.Ö. and Murthy, B. and Somatakis, S. and Huettl,
-  R.E. and Remy, S. and Attardo, A.}, year={2025}, month=mar }
+  R.E. and Remy, S. and Attardo, A.}, year={2025}, month=Mar }
 
   '
 bibtex_source: crossref

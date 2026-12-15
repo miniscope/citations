@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Friedrich_2021, title={Online analysis of microendoscopic
   calcium imaging data streams}, volume={17}, ISSN={1553-7358}, url={http://dx.doi.org/10.1371/journal.pcbi.1008565},
   DOI={10.1371/journal.pcbi.1008565}, number={1}, journal={PLOS Computational Biology},
   publisher={Public Library of Science (PLoS)}, author={Friedrich, Johannes and Giovannucci,
-  Andrea and Pnevmatikakis, Eftychios A.}, editor={Bush, Daniel}, year={2021}, month=jan,
+  Andrea and Pnevmatikakis, Eftychios A.}, editor={Bush, Daniel}, year={2021}, month=Jan,
   pages={e1008565} }
 
   '
@@ -47,3 +47,23 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320039+00:00'
+abstract: In vivo calcium imaging through microendoscopic lenses enables imaging of
+  neuronal populations deep within the brains of freely moving animals. Previously,
+  a constrained matrix factorization approach (CNMF-E) has been suggested to extract
+  single-neuronal activity from microendoscopic data. However, this approach relies
+  on offline batch processing of the entire video data and is demanding both in terms
+  of computing and memory requirements. These drawbacks prevent its applicability
+  to the analysis of large datasets and closed-loop experimental settings. Here we
+  address both issues by introducing two different online algorithms for extracting
+  neuronal activity from streaming microendoscopic data. Our first algorithm, OnACID-E,
+  presents an online adaptation of the CNMF-E algorithm, which dramatically reduces
+  its memory and computation requirements. Our second algorithm proposes a convolution-based
+  background model for microendoscopic data that enables even faster (real time) processing.
+  Our approach is modular and can be combined with existing online motion artifact
+  correction and activity deconvolution methods to provide a highly scalable pipeline
+  for microendoscopic data analysis. We apply our algorithms on four previously published
+  typical experimental datasets and show that they yield similar high-quality results
+  as the popular offline approach, but outperform it with regard to computing time
+  and memory requirements. They can be used instead of CNMF-E to process pre-recorded
+  data with boosted speeds and dramatically reduced memory requirements. Further,
+  they newly enable online analysis of live-streaming data even on a laptop.

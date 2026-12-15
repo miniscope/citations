@@ -50,8 +50,8 @@ bibtex_raw: ' @article{Zheng_2024, title={A small population of stress-responsiv
   DOI={10.1016/j.neuron.2024.09.012}, number={23}, journal={Neuron}, publisher={Elsevier
   BV}, author={Zheng, Zhiwei and Liu, Yiqin and Mu, Ruiqi and Guo, Xiaonan and Feng,
   Yirong and Guo, Chen and Yang, Liang and Qiu, Wenxi and Zhang, Qi and Yang, Wei
-  and Dong, Zhaoqi and Qiu, Shuang and Dong, Yiyan and Cui, Yihui}, year={2024}, month=dec,
-  pages={3924-3939.e5} }
+  and Dong, Zhaoqi and Qiu, Shuang and Dong, Yiyan and Cui, Yihui}, year={2024}, month=Dec,
+  pages={3924–3939.e5} }
 
   '
 bibtex_source: crossref

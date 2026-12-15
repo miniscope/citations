@@ -20,7 +20,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Shen_2018, title={How to see a memory}, volume={553}, ISSN={1476-4687},
   url={http://dx.doi.org/10.1038/d41586-018-00107-4}, DOI={10.1038/d41586-018-00107-4},
   number={7687}, journal={Nature}, publisher={Springer Science and Business Media
-  LLC}, author={Shen, Helen}, year={2018}, month=jan, pages={146–148} }
+  LLC}, author={Shen, Helen}, year={2018}, month=Jan, pages={146–148} }
 
   '
 bibtex_source: crossref

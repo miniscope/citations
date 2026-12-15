@@ -32,7 +32,7 @@ bibtex_raw: ' @article{Zhang_2025, title={High-Speed Neural Imaging with Multipl
   Miniature Two-Photon Microscopy (M-MINI2P)}, url={http://dx.doi.org/10.1101/2025.03.04.641573},
   DOI={10.1101/2025.03.04.641573}, publisher={openRxiv}, author={Zhang, Zixiao and
   Liu, Shing-Jiuan and Mattison, Ben and Muir, Jessie and Kim, Christina K. and Yang,
-  Weijian}, year={2025}, month=mar }
+  Weijian}, year={2025}, month=Mar }
 
   '
 bibtex_source: crossref

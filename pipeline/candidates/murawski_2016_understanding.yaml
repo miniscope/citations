@@ -1,7 +1,7 @@
 doi: 10.1016/j.neulet.2016.11.046
 openalex_id: W2952590280
 pmid: null
-pmcid: null
+pmcid: PMC6836723
 title: 'Understanding the contributions of visual stimuli to contextual fear conditioning:
   A proof-of-concept study using LCD screens'
 authors:
@@ -24,13 +24,13 @@ bibtex_raw: ' @article{Murawski_2017, title={Understanding the contributions of 
   stimuli to contextual fear conditioning: A proof-of-concept study using LCD screens},
   volume={637}, ISSN={0304-3940}, url={http://dx.doi.org/10.1016/j.neulet.2016.11.046},
   DOI={10.1016/j.neulet.2016.11.046}, journal={Neuroscience Letters}, publisher={Elsevier
-  BV}, author={Murawski, Nathen J. and Asok, Arun}, year={2017}, month=jan, pages={80–84}
+  BV}, author={Murawski, Nathen J. and Asok, Arun}, year={2017}, month=Jan, pages={80–84}
   }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending

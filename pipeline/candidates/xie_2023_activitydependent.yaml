@@ -52,3 +52,12 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321192+00:00'
+abstract: Understanding the memory substrates underlying substance abuse requires
+  the permanent tagging and manipulation of drug-recruited neural ensembles. Here,
+  we present a protocol for activity-dependent labeling and chemogenetic manipulation
+  of fentanyl-activated striatal ensembles using the ArcTRAP approach. We outline
+  the necessary steps to breed ArcTRAP mice, prepare drugs and reagents, conduct behavioral
+  training, and perform tagging and manipulation. This approach can be adapted to
+  investigate drug-recruited ensembles in other brain regions, providing a versatile
+  tool for exploring the neural mechanisms underlying addiction. For complete details
+  on the use and execution of this protocol, please refer to Wang et al.1.

@@ -45,7 +45,7 @@ bibtex_raw: ' @article{Hadzibegovic_2025, title={Early intrinsic excitability pl
   Media LLC}, author={Hadzibegovic, Senka and Zhu, Liangying and Ginger, Melanie and
   Gueidão Costa, Maria and Alvarez Menendez, Paula and De Sa, Rafaël and Le Corf,
   Katy and Le Feuvre, Yves and Nicole, Olivier and Bontempi, Bruno and Frick, Andreas},
-  year={2025}, month=dec }
+  year={2025}, month=Dec }
 
   '
 bibtex_source: crossref
@@ -66,3 +66,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321519+00:00'
+abstract: Neocortical memory engrams are thought to mature via strengthened interconnectivity,
+  yet synaptic plasticity alone cannot explain the dynamic vividness of enduring memories.
+  Neuronal intrinsic excitability (IE) plasticity has been touted as an early priming
+  mechanism that renders engram neurons susceptible to ongoing plastic processes and
+  later encoding events. Here, we reveal that learning-induced IE plasticity of nascent
+  anterior cingulate cortex (ACC) engram neurons is a permissive mechanism for the
+  formation and specificity of remote memories. Using c-fos-dependent genetic/viral
+  targeting in mice, we found that contextual fear learning triggered a time-limited
+  increase in ACC engram IE during the early phase of memory formation. Remarkably,
+  chemogenetically hyperpolarizing these neurons within-but not outside-the IE plasticity
+  window strengthened consolidated memories, enhanced their context-precision, and
+  prevented interference-induced engram reallocation. Thus, IE plasticity in nascent
+  ACC engram neurons acts as an essential tagging mechanism that determines the fate
+  and dynamic content of remote memories.

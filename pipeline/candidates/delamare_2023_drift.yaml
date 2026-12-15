@@ -1,7 +1,7 @@
 doi: 10.7554/elife.88053
 openalex_id: W4379875761
 pmid: null
-pmcid: null
+pmcid: PMC11076042
 title: Drift of neural ensembles driven by slow fluctuations of intrinsic excitability
 authors:
 - first: Geoffroy
@@ -32,7 +32,7 @@ bibtex_raw: ' @article{Delamare_2024, title={Drift of neural ensembles driven by
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending

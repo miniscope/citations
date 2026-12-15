@@ -30,7 +30,7 @@ bibtex_raw: ' @article{van_der_Veldt_2020, title={Conjunctive spatial and idioth
   codes are topographically organized in the GABAergic cells of the lateral septum},
   url={http://dx.doi.org/10.1101/2020.11.03.366849}, DOI={10.1101/2020.11.03.366849},
   publisher={openRxiv}, author={van der Veldt, Suzanne and Etter, Guillaume and Mosser,
-  Coralie-Anne and Manseau, Frédéric and Williams, Sylvain}, year={2020}, month=nov
+  Coralie-Anne and Manseau, Frédéric and Williams, Sylvain}, year={2020}, month=Nov
   }
 
   '
@@ -52,3 +52,24 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.324837+00:00'
+abstract: The hippocampal spatial code’s relevance for downstream neuronal populations
+  – particularly its major subcortical output the lateral septum (LS) - is still poorly
+  understood. Here, using calcium imaging combined with unbiased analytical methods,
+  we functionally characterized and compared the spatial tuning of LS GABAergic cells
+  to those of dorsal CA3 and CA1 cells. We identified a significant number of LS cells
+  that are modulated by place, speed, acceleration, and direction, as well as conjunctions
+  of these properties, directly comparable to hippocampal CA1 and CA3 spatially modulated
+  cells. Interestingly, Bayesian decoding of position based on LS spatial cells reflected
+  the animal’s location as accurately as decoding using the activity of hippocampal
+  pyramidal cells. A portion of LS cells showed stable spatial codes over the course
+  of multiple days, potentially reflecting long-term episodic memory. The distributions
+  of cells exhibiting these properties formed gradients along the anterior-posterior
+  and dorsal-ventral axes of the LS, directly reflecting the topographical organization
+  of hippocampal inputs to the LS. Finally, we show using trans-synaptic tracing that
+  LS neurons receiving CA3 and CA1 excitatory input send projections to the hypothalamus
+  and medial septum, regions that are not targeted directly by principal cells of
+  the dorsal hippocampus. Together, our findings demonstrate that the LS accurately
+  and robustly represents spatial, directional as well as self-motion information
+  and is uniquely positioned to relay this information from the hippocampus to its
+  downstream regions, thus occupying a key position within a distributed spatial memory
+  network.

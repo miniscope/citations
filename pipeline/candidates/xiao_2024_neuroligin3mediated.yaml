@@ -29,7 +29,7 @@ bibtex_raw: ' @article{Xiao_2024, title={Neuroligin-3-Mediated Synapse Formation
   ISSN={1422-0067}, url={http://dx.doi.org/10.3390/ijms25020711}, DOI={10.3390/ijms25020711},
   number={2}, journal={International Journal of Molecular Sciences}, publisher={MDPI
   AG}, author={Xiao, Huajuan and Xu, Yang and Cui, Shan and Wang, Jin-Hui}, year={2024},
-  month=jan, pages={711} }
+  month=Jan, pages={711} }
 
   '
 bibtex_source: crossref
@@ -50,3 +50,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322613+00:00'
+abstract: Memory traces are believed to be broadly allocated in cerebral cortices
+  and the hippocampus. Mutual synapse innervations among these brain areas are presumably
+  formed in associative memory. In the present study, we have used neuronal tracing
+  by pAAV-carried fluorescent proteins and neuroligin-3 mRNA knockdown by shRNAs to
+  examine the role of neuroligin-3-mediated synapse formation in the interconnection
+  between primary associative memory cells in the sensory cortices and secondary associative
+  memory cells in the hippocampus during the acquisition and memory of associated
+  signals. Our studies show that mutual synapse innervations between the barrel cortex
+  and the hippocampal CA3 region emerge and are upregulated after the memories of
+  associated whisker and odor signals come into view. These synapse interconnections
+  are downregulated by a knockdown of neuroligin-3-mediated synapse linkages. New
+  synapse interconnections and the strengthening of these interconnections appear
+  to endorse the belief in an interaction between the hippocampus and sensory cortices
+  for memory consolidation.

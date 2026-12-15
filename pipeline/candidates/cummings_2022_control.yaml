@@ -31,7 +31,7 @@ bibtex_raw: ' @article{Cummings_2022, title={Control of fear by discrete prefron
   url={http://dx.doi.org/10.1016/j.neuron.2022.07.004}, DOI={10.1016/j.neuron.2022.07.004},
   number={18}, journal={Neuron}, publisher={Elsevier BV}, author={Cummings, Kirstie
   A. and Bayshtok, Sabina and Dong, Tri N. and Kenny, Paul J. and Clem, Roger L.},
-  year={2022}, month=sep, pages={3036-3052.e5} }
+  year={2022}, month=sep, pages={3036–3052.e5} }
 
   '
 bibtex_source: crossref

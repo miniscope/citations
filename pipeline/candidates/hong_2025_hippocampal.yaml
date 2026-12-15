@@ -49,7 +49,7 @@ bibtex_raw: ' @article{Hong_2025, title={Hippocampal Lesions in Male Rats Produc
   Nancy S. and Lee, J. Quinn and Bonifacio, Charithe J. T. and Gibb, Mason J. and
   Kent, Megan and Nixon, Abigail and Panjwani, Maleeha and Robinson, Danika and Rusnak,
   Valeria and Trudel, Tyler and Vos, Jessica and McDonald, Robert J.}, year={2025},
-  month=jan }
+  month=Jan }
 
   '
 bibtex_source: crossref
@@ -70,3 +70,22 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326266+00:00'
+abstract: Evidence suggests that hippocampal (HPC) disruption following learning produces
+  retrograde amnesia on a range of tasks. Many of these tasks do not require HPC function
+  in the anterograde direction suggesting that, in the intact brain, the HPC is actively
+  involved during all forms of learning. However, prior work has also demonstrated
+  double dissociations of HPC and amygdala function, which is inconsistent with this
+  view. Here, we aim to understand this discrepancy by assessing the effects of neurotoxic
+  lesions of the HPC on anterograde and retrograde amnesia for conditioned place preference
+  (CPP). This task is dependent on a network centered on the basolateral amygdala
+  and not the HPC. The results show that extensive HPC damage had no impact on the
+  acquisition or expression of CPP. One explanation for this result is that the task
+  requires multiple, distributed training sessions for conditioning to emerge, and
+  it has been proposed that this parameter may eliminate the need for HPC to support
+  memory. To test this, we completed experiments to probe place learning in the Morris
+  water task, which is thought to always require HPC function, but implemented an
+  over-training procedure before HPC damage. We found that rats were severely impaired
+  suggesting that this task parameter does not always allow non-HPC networks to support
+  learning. Finally, an experiment was designed to test whether memories acquired
+  by distinct memory networks on the same days, within hours of one another, would
+  be linked in HPC. The results showed that they remained independent of one another.

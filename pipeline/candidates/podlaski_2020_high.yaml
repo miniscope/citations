@@ -26,7 +26,7 @@ bibtex_raw: ' @article{Podlaski_2020, title={High capacity and dynamic accessibi
   in associative memory networks with context-dependent neuronal and synaptic gating},
   url={http://dx.doi.org/10.1101/2020.01.08.898528}, DOI={10.1101/2020.01.08.898528},
   publisher={openRxiv}, author={Podlaski, William F. and Agnes, Everton J. and Vogels,
-  Tim P.}, year={2020}, month=jan }
+  Tim P.}, year={2020}, month=Jan }
 
   '
 bibtex_source: crossref

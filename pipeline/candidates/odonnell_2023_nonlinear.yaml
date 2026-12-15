@@ -20,7 +20,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{O_Donnell_2023, title={Nonlinear slow-timescale mechanisms
   in synaptic plasticity}, volume={82}, ISSN={0959-4388}, url={http://dx.doi.org/10.1016/j.conb.2023.102778},
   DOI={10.1016/j.conb.2023.102778}, journal={Current Opinion in Neurobiology}, publisher={Elsevier
-  BV}, author={O’Donnell, Cian}, year={2023}, month=oct, pages={102778} }
+  BV}, author={O’Donnell, Cian}, year={2023}, month=Oct, pages={102778} }
 
   '
 bibtex_source: crossref

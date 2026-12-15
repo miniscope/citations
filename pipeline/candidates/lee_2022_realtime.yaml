@@ -34,10 +34,10 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Lee_2022, title={Real-time visualization of mRNA synthesis
   during memory formation in live mice}, volume={119}, ISSN={1091-6490}, url={http://dx.doi.org/10.1073/pnas.2117076119},
   DOI={10.1073/pnas.2117076119}, number={27}, journal={Proceedings of the National
-  Academy of Sciences}, publisher={Proceedings of the National Academy of Sciences},
-  author={Lee, Byung Hun and Shim, Jae Youn and Moon, Hyungseok C. and Kim, Dong Wook
-  and Kim, Jiwon and Yook, Jang Soo and Kim, Jinhyun and Park, Hye Yoon}, year={2022},
-  month=jul }
+  Academy of Sciences}, publisher={National Academy of Sciences}, author={Lee, Byung
+  Hun and Shim, Jae Youn and Moon, Hyungseok C. and Kim, Dong Wook and Kim, Jiwon
+  and Yook, Jang Soo and Kim, Jinhyun and Park, Hye Yoon}, year={2022}, month=jul
+  }
 
   '
 bibtex_source: crossref
@@ -58,3 +58,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320669+00:00'
+abstract: Memories are thought to be encoded in populations of neurons called memory
+  trace or engram cells. However, little is known about the dynamics of these cells
+  because of the difficulty in real-time monitoring of them over long periods of time
+  in vivo. To overcome this limitation, we present a genetically encoded RNA indicator
+  (GERI) mouse for intravital chronic imaging of endogenous Arc messenger RNA (mRNA)-a
+  popular marker for memory trace cells. We used our GERI to identify Arc-positive
+  neurons in real time without the delay associated with reporter protein expression
+  in conventional approaches. We found that the Arc-positive neuronal populations
+  rapidly turned over within 2 d in the hippocampal CA1 region, whereas ∼4% of neurons
+  in the retrosplenial cortex consistently expressed Arc following contextual fear
+  conditioning and repeated memory retrievals. Dual imaging of GERI and a calcium
+  indicator in CA1 of mice navigating a virtual reality environment revealed that
+  only the population of neurons expressing Arc during both encoding and retrieval
+  exhibited relatively high calcium activity in a context-specific manner. This in
+  vivo RNA-imaging approach opens the possibility of unraveling the dynamics of the
+  neuronal population underlying various learning and memory processes.

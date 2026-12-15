@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Engeln_2024, title={Remission from addiction: erasing the
   circuits or making new ones?}, volume={26}, ISSN={1471-0048}, url={http://dx.doi.org/10.1038/s41583-024-00886-y},
   DOI={10.1038/s41583-024-00886-y}, number={2}, journal={Nature Reviews Neuroscience},
   publisher={Springer Science and Business Media LLC}, author={Engeln, Michel and
-  Ahmed, Serge H.}, year={2024}, month=dec, pages={115–130} }
+  Ahmed, Serge H.}, year={2024}, month=Dec, pages={115–130} }
 
   '
 bibtex_source: crossref

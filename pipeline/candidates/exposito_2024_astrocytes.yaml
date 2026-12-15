@@ -23,10 +23,10 @@ seed_paper_doi: 10.1038/s41593-019-0559-0
 discovered_date: '2026-04-10'
 batch_id: backlog_2026-04-10
 bibtex_raw: " @article{Exp_sito_2024, title={Astrocytes tune neuronal excitability\
-  \ through the Ca\n                  2+\n                  -activated K\n       \
-  \           +\n                  current sIAHP}, url={http://dx.doi.org/10.1101/2024.01.24.576973},\
+  \ through the Ca\n                  <sup>2+</sup>\n                  -activated\
+  \ K\n                  <sup>+</sup>\n                  current sIAHP}, url={http://dx.doi.org/10.1101/2024.01.24.576973},\
   \ DOI={10.1101/2024.01.24.576973}, publisher={openRxiv}, author={Expósito, Sara\
-  \ and Alberquilla, Samuel and Martín, Eduardo D.}, year={2024}, month=jan }\n"
+  \ and Alberquilla, Samuel and Martín, Eduardo D.}, year={2024}, month=Jan }\n"
 bibtex_source: crossref
 fulltext:
   source: unpaywall

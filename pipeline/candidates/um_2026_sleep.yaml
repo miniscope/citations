@@ -40,7 +40,7 @@ bibtex_raw: ' @article{Um_2026, title={Sleep neural code perpetuates the evolvin
   DOI={10.64898/2026.03.03.709197}, publisher={openRxiv}, author={Um, Seung Min and
   Okubo-Suzuki, Reiko and Nomoto, Masanori and Hanafy, Mahmoud Khaled and Emi, Murayama
   and Yamada-Nomoto, Kaori and Asai, Hirotaka and Choko, Kiriko and Suzuki, Akinobu
-  and Inokuchi, Kaoru}, year={2026}, month=mar }
+  and Inokuchi, Kaoru}, year={2026}, month=Mar }
 
   '
 bibtex_source: crossref
@@ -61,3 +61,24 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326694+00:00'
+abstract: Negativity bias is the distorted cognitive processing of how self-experiences
+  are negatively perceived through rumination and overgeneralization. Despite proposed
+  theories of higher-order emotional representation and the involvement of default
+  mode networks, the biological mechanisms underlying how negative emotional bias
+  is persistently generated remain unknown. Here, we show that under negative emotional
+  state, sleep orchestrates neural dynamics to shape persistent negativity bias. A
+  negative emotional state, induced by repeated social defeat stress (SoD), generates
+  negativity bias in both memory–recall and novel experiences such as fear conditioning.
+  Longitudinal Ca 2+ imaging of the hippocampus across days revealed that in emotional
+  states, negative schema-like representations that encode the semantic aspect of
+  negativity across experiences are generated. These negative schema-like representations
+  are continuously processed along with dynamic co-reactivations of distinct emotional
+  experiences during sleep. Closed-loop optogenetic silencing of stress experience-tagged
+  cellular ensembles during sleep, but not during awake, prevents negativity bias
+  in future memory–recall and novel experiences. Finally, sleep-active, but not sleep-nonactive,
+  SoD cells predict and decode emotional behaviours during learned and novel situations.
+  Together, these results reveal the biological emergence of semantic-like representations
+  of emotional experiences and sleep causally coordinate neuronal dynamics to persistently
+  shape negativity in future conscious states. These findings offer a new perspective
+  on how higher-order emotional processing during sleep may determine our emotional
+  interpretation of past and future experiences.

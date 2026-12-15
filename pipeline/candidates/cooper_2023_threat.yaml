@@ -31,7 +31,7 @@ bibtex_raw: ' @article{Cooper_2023, title={Threat learning by proxy: Semantic st
   cortex}, url={http://dx.doi.org/10.31234/osf.io/c7zyh}, DOI={10.31234/osf.io/c7zyh},
   publisher={Center for Open Science}, author={Cooper, Samuel Emerson and Hennings,
   Augustin C. and Bibb, Sophia and Lewis-Peacock, Jarrod and Dunsmoor, Joseph E.},
-  year={2023}, month=oct }
+  year={2023}, month=Oct }
 
   '
 bibtex_source: crossref

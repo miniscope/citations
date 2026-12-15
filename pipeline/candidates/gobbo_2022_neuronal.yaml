@@ -33,10 +33,10 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Gobbo_2022, title={Neuronal signature of spatial decision-making
   during navigation by freely moving rats by using calcium imaging}, volume={119},
   ISSN={1091-6490}, url={http://dx.doi.org/10.1073/pnas.2212152119}, DOI={10.1073/pnas.2212152119},
-  number={44}, journal={Proceedings of the National Academy of Sciences}, publisher={Proceedings
-  of the National Academy of Sciences}, author={Gobbo, Francesco and Mitchell-Heggs,
-  Rufus and Tse, Dorothy and Al Omrani, Meera and Spooner, Patrick A. and Schultz,
-  Simon R. and Morris, Richard G. M.}, year={2022}, month=oct }
+  number={44}, journal={Proceedings of the National Academy of Sciences}, publisher={National
+  Academy of Sciences}, author={Gobbo, Francesco and Mitchell-Heggs, Rufus and Tse,
+  Dorothy and Al Omrani, Meera and Spooner, Patrick A. and Schultz, Simon R. and Morris,
+  Richard G. M.}, year={2022}, month=Oct }
 
   '
 bibtex_source: crossref
@@ -57,3 +57,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320369+00:00'
+abstract: A challenge in spatial memory is understanding how place cell firing contributes
+  to decision-making in navigation. A spatial recency task was created in which freely
+  moving rats first became familiar with a spatial context over several days and thereafter
+  were required to encode and then selectively recall one of three specific locations
+  within it that was chosen to be rewarded that day. Calcium imaging was used to record
+  from more than 1,000 cells in area CA1 of the hippocampus of five rats during the
+  exploration, sample, and choice phases of the daily task. The key finding was that
+  neural activity in the startbox rose steadily in the short period prior to entry
+  to the arena and that this selective population cell firing was predictive of the
+  daily changing goal on correct trials but not on trials in which the animals made
+  errors. Single-cell and population activity measures converged on the idea that
+  prospective coding of neural activity can be involved in navigational decision-making.

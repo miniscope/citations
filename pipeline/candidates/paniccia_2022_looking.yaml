@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Paniccia_2022, title={Looking to the stars for answers: S
   url={http://dx.doi.org/10.1016/j.csbj.2022.07.052}, DOI={10.1016/j.csbj.2022.07.052},
   journal={Computational and Structural Biotechnology Journal}, publisher={American
   Association for the Advancement of Science (AAAS)}, author={Paniccia, Jacqueline
-  E. and Otis, James M. and Scofield, Michael D.}, year={2022}, pages={4146–4156}
+  E. and Otis, James M. and Scofield, Michael D.}, year={2022}, month=Jan, pages={4146–4156}
   }
 
   '
@@ -49,3 +49,24 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321838+00:00'
+abstract: Astrocytes are critical components of neural circuits positioned in close
+  proximity to the synapse, allowing them to rapidly sense and respond to neuronal
+  activity. One repeatedly observed biomarker of astroglial activation is an increase
+  in intracellular Ca2+ levels. These astroglial Ca2+ signals are often observed spreading
+  throughout various cellular compartments from perisynaptic astroglial processes,
+  to major astrocytic branches and on to the soma or cell body. Here we review recent
+  evidence demonstrating that astrocytic Ca2+ events are remarkably heterogeneous
+  in both form and function, propagate through the astroglial syncytia, and are directly
+  linked to the ability of astroglia to influence local neuronal activity. As many
+  of the cellular functions of astroglia can be linked to intracellular Ca2+ signaling,
+  and the diversity and heterogeneity of these events becomes more apparent, there
+  is an increasing need for novel experimental strategies designed to better understand
+  the how these signals evolve in parallel with neuronal activity. Here we review
+  the recent advances that enable the characterization of both subcellular and population-wide
+  astrocytic Ca2+ dynamics. Additionally, we also outline the experimental design
+  required for simultaneous in vivo Ca2+ imaging in the context of neuronal or astroglial
+  manipulation, highlighting new experimental strategies made possible by recent advances
+  in viral vector, imaging, and quantification technologies. Through combined usage
+  of these reagents and methodologies, we provide a conceptual framework to study
+  how astrocytes functionally integrate into neural circuits and to what extent they
+  influence and direct the synaptic activity underlying behavioral responses.

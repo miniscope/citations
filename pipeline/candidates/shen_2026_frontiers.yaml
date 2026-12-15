@@ -99,7 +99,7 @@ bibtex_raw: ' @article{Shen_2026, title={Frontiers and trends in advanced scient
   Feng and Bao, Yifan and Song, Bai and Su, Haisheng and Wang, Huan and Wang, Xiang
   and Wang, Yajun and An, Pan and Wang, Yuxi and Yang, Sen and Yao, Wenqing and Zhou,
   Yu and Cheng, Qian and Huan, Qing and Ren, Bin and Wang, Yong and Xue, Xianghui
-  and Fu, Xuefeng and Wu, Kai}, year={2026}, month=mar, pages={100006} }
+  and Fu, Xuefeng and Wu, Kai}, year={2026}, month=Mar, pages={100006} }
 
   '
 bibtex_source: crossref
@@ -120,3 +120,25 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326663+00:00'
+abstract: 'Advanced scientific instruments are state-of-the-art tools to advance modern
+  science and technology. Driven by urgent demands of frontier research, instrumentation
+  is rapidly evolving toward high-resolution, high-sensitivity, multimodality, miniaturization,
+  and adaptability to create extreme conditions and operate under extreme environments.
+  This review surveys recent technological advances along these directions and representative
+  techniques: i) Scanning probe microscopy, X-ray absorption spectroscopy and time-of-flight
+  mass spectrometry for multidimensional high-resolution measurements; ii) Tip-enhanced
+  Raman spectroscopy, single-photon counting detector and prompt gamma neutron activation
+  analysis for high-sensitivity detection; iii) Correlative light and electron microscopy
+  and ultrasound biomodulation device for multimodal characterization; iv) Miniaturized
+  optical microscopy and micro-electro-mechanical system calorimeters for miniaturized
+  instrumentation; v) Cryogenic refrigeration, laser-produced plasma extreme-ultraviolet
+  sources, soft-landing ion techniques for extreme physical conditions; vi) X-ray
+  photoelectron spectroscopy, transmission electron microscopy, and laser spectrometers
+  adapted for extreme environments. Recently, artificial intelligence emerges as a
+  key driver for streamlined design, autonomous control, closed-loop optimization,
+  and intelligent data analysis system for various types of scientific instruments.
+  Given the rapid development of advanced scientific instruments, both the establishment
+  of the Division of Scientific Tools in funding agencies like National Natural Science
+  Foundation of China and the launch of this journal, Advanced Scientific Instruments,
+  become inevitably timely and important for further explorations and advancements
+  of cutting-edge instrumental technologies worldwide.'

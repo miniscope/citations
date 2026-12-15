@@ -1,7 +1,7 @@
 doi: 10.1016/j.neuron.2025.11.007
 openalex_id: W7116739514
 pmid: null
-pmcid: null
+pmcid: PMC7619121
 title: 'Neural population activity for memory: Properties, computations, and codes'
 authors:
 - first: David
@@ -25,12 +25,12 @@ bibtex_raw: ' @article{Dupret_2026, title={Neural population activity for memory
   Properties, computations, and codes}, volume={114}, ISSN={0896-6273}, url={http://dx.doi.org/10.1016/j.neuron.2025.11.007},
   DOI={10.1016/j.neuron.2025.11.007}, number={3}, journal={Neuron}, publisher={Elsevier
   BV}, author={Dupret, David and Fusi, Stefano and Panzeri, Stefano}, year={2026},
-  month=feb, pages={390–407} }
+  month=Feb, pages={390–407} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -46,3 +46,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326591+00:00'
+abstract: The brain's memory function involves patterns of neural population spiking
+  activity, shaped by experience and recurring over time. These neural population
+  patterns are typically studied with respect to the three stages of acquisition,
+  retention, and retrieval. Despite intensive investigation, the relationship between
+  the features of population activity and the properties, computations, and codes
+  for memory remains elusive. In this perspective, we synthesize recent advances in
+  the study of memory from the viewpoint of brain network physiology, aiming for a
+  comprehensive mapping between the properties and computations of memory and the
+  features of population-activity codes. We propose that brain memory circuits implement
+  trade-offs between conflicting demands on population codes. We anticipate that an
+  important challenge for both discovery and translational neuroscience of memory
+  is to study these trade-offs, delineating a safe zone in the population-activity
+  space where neuronal circuits operate efficiently.

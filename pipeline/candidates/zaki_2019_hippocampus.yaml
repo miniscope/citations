@@ -39,7 +39,7 @@ bibtex_raw: ' @article{Zaki_2019, title={Hippocampus and amygdala fear memory en
   DOI={10.1101/2019.12.19.882795}, publisher={openRxiv}, author={Zaki, Yosif and Mau,
   William and Cincotta, Christine and Doucette, Emily and Grella, Stephanie L. and
   Merfeld, Emily and Murawski, Nathen J. and Shpokayte, Monika and Ramirez, Steve},
-  year={2019}, month=dec }
+  year={2019}, month=Dec }
 
   '
 bibtex_source: crossref

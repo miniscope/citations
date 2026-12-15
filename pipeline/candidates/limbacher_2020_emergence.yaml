@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Limbacher_2020, title={Emergence of Stable Synaptic Clust
   on Dendrites Through Synaptic Rewiring}, volume={14}, ISSN={1662-5188}, url={http://dx.doi.org/10.3389/fncom.2020.00057},
   DOI={10.3389/fncom.2020.00057}, journal={Frontiers in Computational Neuroscience},
   publisher={Frontiers Media SA}, author={Limbacher, Thomas and Legenstein, Robert},
-  year={2020}, month=aug }
+  year={2020}, month=Aug }
 
   '
 bibtex_source: crossref
@@ -44,3 +44,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320252+00:00'
+abstract: 'The connectivity structure of neuronal networks in cortex is highly dynamic.
+  This ongoing cortical rewiring is assumed to serve important functions for learning
+  and memory. We analyze in this article a model for the self-organization of synaptic
+  inputs onto dendritic branches of pyramidal cells. The model combines a generic
+  stochastic rewiring principle with a simple synaptic plasticity rule that depends
+  on local dendritic activity. In computer simulations, we find that this synaptic
+  rewiring model leads to synaptic clustering, that is, temporally correlated inputs
+  become locally clustered on dendritic branches. This empirical finding is backed
+  up by a theoretical analysis which shows that rewiring in our model favors network
+  configurations with synaptic clustering. We propose that synaptic clustering plays
+  an important role in the organization of computation and memory in cortical circuits:
+  we find that synaptic clustering through the proposed rewiring mechanism can serve
+  as a mechanism to protect memories from subsequent modifications on a medium time
+  scale. Rewiring of synaptic connections onto specific dendritic branches may thus
+  counteract the general problem of catastrophic forgetting in neural networks.'

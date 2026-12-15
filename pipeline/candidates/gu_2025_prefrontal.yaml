@@ -28,7 +28,7 @@ bibtex_raw: ' @article{Gu_2025, title={Prefrontal encoding of an internal model 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

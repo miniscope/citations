@@ -33,7 +33,7 @@ bibtex_raw: ' @article{Noble_2019, title={Vagus nerve stimulation promotes gener
   url={http://dx.doi.org/10.1016/j.brs.2018.09.013}, DOI={10.1016/j.brs.2018.09.013},
   number={1}, journal={Brain Stimulation}, publisher={Elsevier BV}, author={Noble,
   Lindsey J. and Meruva, Venkat B. and Hays, Seth A. and Rennaker, Robert L. and Kilgard,
-  Michael P. and McIntyre, Christa K.}, year={2019}, month=jan, pages={9–18} }
+  Michael P. and McIntyre, Christa K.}, year={2019}, month=Jan, pages={9–18} }
 
   '
 bibtex_source: crossref

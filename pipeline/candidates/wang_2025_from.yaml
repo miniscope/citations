@@ -31,7 +31,7 @@ bibtex_raw: ' @article{Wang_2025, title={From microelectrode arrays to all-optic
   of in vitro neural circuits}, volume={17}, ISSN={1663-3563}, url={http://dx.doi.org/10.3389/fnsyn.2025.1732955},
   DOI={10.3389/fnsyn.2025.1732955}, journal={Frontiers in Synaptic Neuroscience},
   publisher={Frontiers Media SA}, author={Wang, Song and Gordon, Sarah and French,
-  Chris and Unnithan, Ranjith R. and Sun, Dechuan}, year={2025}, month=dec }
+  Chris and Unnithan, Ranjith R. and Sun, Dechuan}, year={2025}, month=Dec }
 
   '
 bibtex_source: crossref
@@ -52,3 +52,21 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322091+00:00'
+abstract: Understanding how synaptic interactions lead to circuit dynamics for neural
+  computation requires experimental tools that can both observe and perturb neuronal
+  activity across spatial and temporal scales. Microelectrode arrays (MEAs) provide
+  scalable access to population spiking activity, yet they lack the spatial resolution
+  and molecular specificity to precisely dissect synaptic mechanisms. In contrast,
+  recent advances in optogenetic actuators, genetically encoded calcium and voltage
+  indicators, and patterned photostimulation have transformed in vitro research, enabling
+  all-optical interrogation of synaptic plasticity, functional connectivity, and emergent
+  network dynamics. Further progress in transparent MEAs and hybrid optical-electrical
+  systems has bridged the divide between electrophysiology and optical control, allowing
+  simultaneous, bidirectional interaction with biological neural networks (BNNs) and
+  real-time feedback modulation of activity patterns. Together, these multimodal in
+  vitro platforms provide unprecedented experimental access to how local interactions
+  shape global network behavior. Beyond technical integration, they establish a foundation
+  for studying biological computation, linking mechanistic understanding of synaptic
+  processes with their computational outcomes. This mini-review summarizes the progression
+  from conventional MEA-based electrophysiology, through all-optical interrogation,
+  to integrated multimodal frameworks that unite the strengths of both modalities.

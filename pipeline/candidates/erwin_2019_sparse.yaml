@@ -32,7 +32,7 @@ bibtex_raw: ' @article{Erwin_2019, title={A sparse, spatially biased subtype of 
   granule cell is preferentially recruited in hippocampal-associated behaviors}, url={http://dx.doi.org/10.1101/804393},
   DOI={10.1101/804393}, publisher={openRxiv}, author={Erwin, Sarah R. and Sun, Weinan
   and Copeland, Monique and Lindo, Sarah and Spruston, Nelson and Cembrowski, Mark
-  S.}, year={2019}, month=oct }
+  S.}, year={2019}, month=Oct }
 
   '
 bibtex_source: crossref

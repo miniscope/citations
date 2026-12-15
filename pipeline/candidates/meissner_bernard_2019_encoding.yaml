@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Meissner_Bernard_2019, title={Encoding of Odor Fear Memor
   in the Mouse Olfactory Cortex}, volume={29}, ISSN={0960-9822}, url={http://dx.doi.org/10.1016/j.cub.2018.12.003},
   DOI={10.1016/j.cub.2018.12.003}, number={3}, journal={Current Biology}, publisher={Elsevier
   BV}, author={Meissner-Bernard, Claire and Dembitskaya, Yulia and Venance, Laurent
-  and Fleischmann, Alexander}, year={2019}, month=feb, pages={367-380.e4} }
+  and Fleischmann, Alexander}, year={2019}, month=Feb, pages={367–380.e4} }
 
   '
 bibtex_source: crossref

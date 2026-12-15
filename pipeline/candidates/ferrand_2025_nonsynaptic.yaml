@@ -28,7 +28,7 @@ bibtex_raw: ' @article{Ferrand_2025, title={Non-synaptic plasticity enables memo
   DOI={10.1371/journal.pone.0313331}, number={3}, journal={PLOS ONE}, publisher={Public
   Library of Science (PLoS)}, author={Ferrand, Romain and Baronig, Maximilian and
   Unger, Florian and Legenstein, Robert}, editor={Cymbalyuk, Gennady S.}, year={2025},
-  month=mar, pages={e0313331} }
+  month=Mar, pages={e0313331} }
 
   '
 bibtex_source: crossref
@@ -49,3 +49,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322659+00:00'
+abstract: Synaptic plasticity is essential for memory formation and learning in the
+  brain. In addition, recent results indicate that non-synaptic plasticity processes
+  such as the regulation of neural membrane properties contribute to memory formation,
+  its functional role in memory and learning has however remained elusive. Here, we
+  propose that non-synaptic and synaptic plasticity are both essential components
+  to enable memory-dependent processing in neuronal networks. While the former acts
+  on a fast timescale for rapid information storage, the latter shapes network processing
+  on a slower timescale to harness this memory as a functional component. We analyse
+  this concept in a network model where pyramidal neurons regulate their apical trunk
+  excitability in a Hebbian manner. We find that local synaptic plasticity rules can
+  be derived for this model and show that the interplay between this synaptic plasticity
+  and the non-synaptic trunk plasticity enables the model to successfully accommodate
+  memory-dependent processing capabilities in a number of tasks, ranging from simple
+  memory tests to question answering.

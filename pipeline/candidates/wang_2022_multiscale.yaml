@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Wang_2022, title={Multiscale imaging informs translationa
   mouse modeling of neurological disease}, volume={110}, ISSN={0896-6273}, url={http://dx.doi.org/10.1016/j.neuron.2022.09.006},
   DOI={10.1016/j.neuron.2022.09.006}, number={22}, journal={Neuron}, publisher={Elsevier
   BV}, author={Wang, Yundi and LeDue, Jeffrey M. and Murphy, Timothy H.}, year={2022},
-  month=nov, pages={3688–3710} }
+  month=Nov, pages={3688–3710} }
 
   '
 bibtex_source: crossref

@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Zheng_2025, title={Bioinspired photoresponsive soft robot
   lens}, volume={10}, ISSN={2470-9476}, url={http://dx.doi.org/10.1126/scirobotics.adw8905},
   DOI={10.1126/scirobotics.adw8905}, number={107}, journal={Science Robotics}, publisher={American
   Association for the Advancement of Science (AAAS)}, author={Zheng, Corey and Jia,
-  Shu}, year={2025}, month=oct }
+  Shu}, year={2025}, month=Oct }
 
   '
 bibtex_source: crossref
@@ -44,3 +44,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019427+00:00'
+abstract: Vision is a critical sensory function for humans, animals, and engineered
+  systems, enabling environmental perception essential for imaging and autonomous
+  operation. Although bioinspired, tunable optical systems have advanced adaptability
+  and performance, challenges remain in achieving biocompatibility, robust yet flexible
+  construction, and specialized multifunctionality. Here, we present a photoresponsive
+  hydrogel soft lens (PHySL) that combines optical tunability, an all-solid configuration,
+  and high resolution. PHySL leverages a dynamic hydrogel actuator that autonomously
+  harnesses optical energy, enabling substantial focal tuning through all-optical
+  control. Beyond mimicking biological vision, the system achieves advanced functionalities,
+  including focus control, wavefront engineering, and optical steering by responding
+  to spatiotemporal light stimuli. PHySL highlights the potential of optically powered
+  soft robotics applied in soft vision systems, autonomous soft robots, adaptive medical
+  devices, and next-generation wearable systems.

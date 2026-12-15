@@ -26,7 +26,7 @@ bibtex_raw: ' @article{Miry_2021, title={The Quest for the Hippocampal Memory En
   From Theories to Experimental Evidence}, volume={14}, ISSN={1662-5153}, url={http://dx.doi.org/10.3389/fnbeh.2020.632019},
   DOI={10.3389/fnbeh.2020.632019}, journal={Frontiers in Behavioral Neuroscience},
   publisher={Frontiers Media SA}, author={Miry, Omid and Li, Jie and Chen, Lu}, year={2021},
-  month=jan }
+  month=Jan }
 
   '
 bibtex_source: crossref
@@ -47,3 +47,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320142+00:00'
+abstract: 'More than a century after Richard Semon''s theoretical proposal of the
+  memory engram, technological advancements have finally enabled experimental access
+  to engram cells and their functional contents. In this review, we summarize theories
+  and their experimental support regarding hippocampal memory engram formation and
+  function. Specifically, we discuss recent advances in the engram field which help
+  to reconcile two main theories for how the hippocampus supports memory formation:
+  The Memory Indexing and Cognitive Map theories. We also highlight the latest evidence
+  for engram allocation mechanisms through which memories can be linked or separately
+  encoded. Finally, we identify unanswered questions for future investigations, through
+  which a more comprehensive understanding of memory formation and retrieval may be
+  achieved.'

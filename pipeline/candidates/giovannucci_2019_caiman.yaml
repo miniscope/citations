@@ -1,7 +1,7 @@
 doi: 10.7554/elife.38173
 openalex_id: W2805271873
 pmid: null
-pmcid: null
+pmcid: PMC6342523
 title: CaImAn an open source tool for scalable calcium imaging data analysis
 authors:
 - first: Andrea
@@ -49,13 +49,13 @@ bibtex_raw: ' @article{Giovannucci_2019, title={CaImAn an open source tool for s
   Ltd}, author={Giovannucci, Andrea and Friedrich, Johannes and Gunn, Pat and Kalfon,
   Jérémie and Brown, Brandon L and Koay, Sue Ann and Taxidis, Jiannis and Najafi,
   Farzaneh and Gauthier, Jeffrey L and Zhou, Pengcheng and Khakh, Baljit S and Tank,
-  David W and Chklovskii, Dmitri B and Pnevmatikakis, Eftychios A}, year={2019}, month=jan
+  David W and Chklovskii, Dmitri B and Pnevmatikakis, Eftychios A}, year={2019}, month=Jan
   }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -71,3 +71,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317504+00:00'
+abstract: Advances in fluorescence microscopy enable monitoring larger brain areas
+  in-vivo with finer time resolution. The resulting data rates require reproducible
+  analysis pipelines that are reliable, fully automated, and scalable to datasets
+  generated over the course of months. We present CaImAn, an open-source library for
+  calcium imaging data analysis. CaImAn provides automatic and scalable methods to
+  address problems common to pre-processing, including motion correction, neural activity
+  identification, and registration across different sessions of data collection. It
+  does this while requiring minimal user intervention, with good scalability on computers
+  ranging from laptops to high-performance computing clusters. CaImAn is suitable
+  for two-photon and one-photon imaging, and also enables real-time analysis on streaming
+  data. To benchmark the performance of CaImAn we collected and combined a corpus
+  of manual annotations from multiple labelers on nine mouse two-photon datasets.
+  We demonstrate that CaImAn achieves near-human performance in detecting locations
+  of active neurons.

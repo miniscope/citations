@@ -26,7 +26,7 @@ bibtex_raw: ' @article{Kredlow_2018, title={Memory creation and modification: En
   the treatment of psychological disorders.}, volume={73}, ISSN={0003-066X}, url={http://dx.doi.org/10.1037/amp0000185},
   DOI={10.1037/amp0000185}, number={3}, journal={American Psychologist}, publisher={American
   Psychological Association (APA)}, author={Kredlow, M. Alexandra and Eichenbaum,
-  Howard and Otto, Michael W.}, year={2018}, month=apr, pages={269–285} }
+  Howard and Otto, Michael W.}, year={2018}, month=Apr, pages={269–285} }
 
   '
 bibtex_source: crossref
@@ -47,3 +47,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320466+00:00'
+abstract: Modification of the ongoing influence of maladaptive cognitive, emotional,
+  and behavioral patterns is a fundamental feature of many psychological treatments.
+  Accordingly, a clear understanding of the nature of memory adaptation and accommodation
+  to therapeutic learning becomes an important issue for (1) understanding the impact
+  of clinical interventions, and (2) considering innovations in treatment strategies.
+  In this article, we consider advances in the conceptualization of memory processes
+  and memory modification research relative to clinical treatment. We review basic
+  research on the formation of memories, the way in which new learning is integrated
+  within memory structures, and strategies to influence the nature and degree to which
+  new learning is integrated. We then discuss cognitive/behavioral and pharmacological
+  strategies for influencing memory formation in relation to disorder prevention or
+  treatment. Our goal is to foster awareness of current strategies for enhancing therapeutic
+  learning and to encourage research on potential new avenues for memory enhancement
+  in service of the treatment of mental health disorders. (PsycINFO Database Record

@@ -35,7 +35,7 @@ bibtex_raw: ' @article{Chen_2020, title={Miniature Fluorescence Microscopy for I
   DOI={10.1007/s12264-020-00561-z}, number={10}, journal={Neuroscience Bulletin},
   publisher={Springer Science and Business Media LLC}, author={Chen, Shiyuan and Wang,
   Zichen and Zhang, Dong and Wang, Aiming and Chen, Liangyi and Cheng, Heping and
-  Wu, Runlong}, year={2020}, month=aug, pages={1182–1190} }
+  Wu, Runlong}, year={2020}, month=Aug, pages={1182–1190} }
 
   '
 bibtex_source: crossref

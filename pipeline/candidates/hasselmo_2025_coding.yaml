@@ -44,7 +44,7 @@ bibtex_raw: ' @inbook{Hasselmo_2025, title={Coding of Space and Time for Memory 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending
@@ -60,3 +60,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326425+00:00'
+abstract: Physiological recordings in brain structures implicated in episodic memory
+  reveal activity of neurons that code spatial location and time intervals, relevant
+  to modelling of episodic memories as spatiotemporal trajectories. Neurons also disambiguate
+  overlapping spatiotemporal trajectories, and change firing rate and rhythmicity
+  based on running speed and head direction. These data support a model of episodic
+  memory as a trajectory that includes speed and direction, in contrast to Tulving’s
+  definition of episodic memory as a series of snapshots. Recent data also shows neural
+  coding of environmental boundaries in egocentric coordinates, supporting a model
+  of neural coding of transformations between egocentric input and memory mediated
+  by neurons coding allocentric location. Egocentric input can be used both for coding
+  the location along spatiotemporal trajectories and for retrieving specific viewpoints
+  of the environment. The chapter will also include a brief discussion of the importance
+  of mathematical models to move beyond verbal definitions.

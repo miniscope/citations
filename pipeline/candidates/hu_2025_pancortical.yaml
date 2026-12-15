@@ -52,7 +52,7 @@ bibtex_raw: ' @article{Hu_2025, title={Pan-cortical cellular imaging in freely b
   Daniel A. and Oladepo, Ibrahim and Hossain, Ridwan and Fausner, Skylar and Saxena,
   Kapil and Ko, Eunsong and Peters, Ryan and Feldkamp, Michael and Konda, Pavan C.
   and Pathak, Vinayak and Horstmeyer, Roarke and Kodandaramaiah, Suhasa B.}, year={2025},
-  month=oct }
+  month=Oct }
 
   '
 bibtex_source: crossref
@@ -73,3 +73,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326507+00:00'
+abstract: Understanding how circuits in the brain simultaneously coordinate their
+  activity to mediate complex ethologically relevant behaviors requires recording
+  neural activities from distributed populations of neurons in freely behaving animals.
+  Current miniaturized imaging microscopes are typically limited to imaging a relatively
+  small field of view (FOV), precluding the measurement of neural activities across
+  multiple brain regions. Here, we present a miniaturized micro-camera array microscope
+  (mini-MCAM) that consists of four fluorescence imaging micro-cameras, each capable
+  of capturing neural activity across a 4.5 millimeter × 2.55 millimeter FOV. Cumulatively,
+  the mini-MCAM images over a 30-square millimeter area of sparsely expressed GCaMP6s
+  neurons that were distributed throughout the dorsal cortex, in regions including
+  the primary and secondary motor, somatosensory, visual, retrosplenial, and association
+  cortices across both hemispheres. We demonstrate cortex-wide cellular resolution
+  in vivo calcium (Ca2+) imaging using the mini-MCAM in both head-fixed and freely
+  behaving mice.

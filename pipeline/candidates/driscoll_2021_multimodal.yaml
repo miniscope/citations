@@ -48,7 +48,7 @@ bibtex_raw: ' @article{Driscoll_2021, title={Multimodal in vivo recording using 
   and Rosch, Richard E. and Murphy, Brendan B. and Ashourvan, Arian and Vishnubhotla,
   Ramya and Dickens, Olivia O. and Johnson, A. T. Charlie and Davis, Kathryn A. and
   Litt, Brian and Bassett, Danielle S. and Takano, Hajime and Vitale, Flavia}, year={2021},
-  month=jan }
+  month=Jan }
 
   '
 bibtex_source: crossref
@@ -69,3 +69,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.373837+00:00'
+abstract: Neurological disorders such as epilepsy arise from disrupted brain networks.
+  Our capacity to treat these disorders is limited by our inability to map these networks
+  at sufficient temporal and spatial scales to target interventions. Current best
+  techniques either sample broad areas at low temporal resolution (e.g. calcium imaging)
+  or record from discrete regions at high temporal resolution (e.g. electrophysiology).
+  This limitation hampers our ability to understand and intervene in aberrations of
+  network dynamics. Here we present a technique to map the onset and spatiotemporal
+  spread of acute epileptic seizures in vivo by simultaneously recording high bandwidth
+  microelectrocorticography and calcium fluorescence using transparent graphene microelectrode
+  arrays. We integrate dynamic data features from both modalities using non-negative
+  matrix factorization to identify sequential spatiotemporal patterns of seizure onset
+  and evolution, revealing how the temporal progression of ictal electrophysiology
+  is linked to the spatial evolution of the recruited seizure core. This integrated
+  analysis of multimodal data reveals otherwise hidden state transitions in the spatial
+  and temporal progression of acute seizures. The techniques demonstrated here may
+  enable future targeted therapeutic interventions and novel spatially embedded models
+  of local circuit dynamics during seizure onset and evolution.

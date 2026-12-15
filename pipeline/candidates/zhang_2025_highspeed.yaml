@@ -34,7 +34,7 @@ bibtex_raw: ' @article{Zhang_2025, title={High-speed neural imaging with multipl
   DOI={10.1016/j.crmeth.2025.101221}, number={12}, journal={Cell Reports Methods},
   publisher={Elsevier BV}, author={Zhang, Zixiao and Liu, Shing-Jiuan and Mattison,
   Ben and Muir, Jessie and Spurr, Noah and Kim, Christina K. and Yang, Weijian}, year={2025},
-  month=dec, pages={101221} }
+  month=Dec, pages={101221} }
 
   '
 bibtex_source: crossref
@@ -55,3 +55,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019154+00:00'
+abstract: Head-mounted miniaturized two-photon microscopes enable cellular-resolution
+  recording of neural activity deep in the mouse brain during unrestrained behavior.
+  Two-photon microscopy, however, is traditionally limited in frame rate by the necessity
+  of scanning the excitation beam over a large field-of-view (FOV). Here, we present
+  two types of multiplexed miniaturized two-photon microscopes (M-MINI2Ps) that preserve
+  spatial resolution while increasing frame rate by simultaneously imaging two FOVs
+  and demixing them temporally or computationally. We demonstrate large-scale (500
+  × 500 μm2 FOV) multiplane calcium imaging in visual and prefrontal cortices of freely
+  moving mice during spontaneous exploration, social behavior, and auditory stimulus.
+  The increased speed of M-MINI2Ps also enables two-photon voltage imaging at 400
+  Hz over a 380 × 150 μm2 FOV in freely moving mice. With compact footprints and compatibility
+  with the open-source MINI2P, M-MINI2Ps enable high-speed recording of rapid neural
+  dynamics and large-volume population activity in freely moving mice, providing a
+  powerful tool for systems neuroscience.

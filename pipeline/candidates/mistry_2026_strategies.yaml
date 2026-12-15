@@ -26,7 +26,7 @@ bibtex_raw: ' @article{Mistry_2026, title={Strategies used by two memories to sh
   space in a small molluscan neural network}, volume={29}, ISSN={2589-0042}, url={http://dx.doi.org/10.1016/j.isci.2026.115355},
   DOI={10.1016/j.isci.2026.115355}, number={4}, journal={iScience}, publisher={Elsevier
   BV}, author={Mistry, Viral K. and Hill, Evan S. and Frost, William N.}, year={2026},
-  month=apr, pages={115355} }
+  month=Apr, pages={115355} }
 
   '
 bibtex_source: crossref
@@ -47,3 +47,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326716+00:00'
+abstract: 'Distinct memories are often encoded into the same network space without
+  destructive interference. In this study, we explored how this can be possible in
+  Tritonia diomedea''s dorsal/ventral escape swim network during two distinct forms
+  of non-associative learning: sensitization and habituation. Sensitization and habituation
+  altered non-identical parameters of the escape behavior, suggesting independent
+  encoding sites. Activity imaging with voltage-sensitive dyes found that while both
+  memories only alter neuronal participation in the dorsal phase, sensitization is
+  phase-specific while habituation is phase-general when altering burst intensity.
+  Intracellular recordings found that sensitization elevates intrinsic excitability
+  in neurons from both phases, while habituation only reduces excitability in ventral
+  phase neurons. Phase-specific mechanisms appear to be involved-ventral phase neurons
+  through spike frequency adaptation, while dorsal phase neurons through resting membrane
+  potential. These results show highly specific network storage sites for distinct
+  non-associative memories, a potential strategy for maintaining different memories
+  without destructive interference.'

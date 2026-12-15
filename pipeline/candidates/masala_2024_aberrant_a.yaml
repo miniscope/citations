@@ -1,7 +1,7 @@
 doi: 10.7554/elife.93804
 openalex_id: W4390707937
 pmid: null
-pmcid: null
+pmcid: PMC11265795
 title: Aberrant hippocampal Ca2+ microwaves following synapsin-dependent adeno-associated
   viral expression of Ca2+ indicators
 authors:
@@ -52,7 +52,7 @@ bibtex_raw: ' @article{Masala_2024, title={Aberrant hippocampal Ca2+ microwaves 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending

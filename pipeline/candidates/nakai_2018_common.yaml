@@ -51,3 +51,25 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319857+00:00'
+abstract: In vivo optical imaging is a powerful tool for revealing brain structure
+  and function at both the circuit and cellular levels. Here, we provide a systematic
+  review of findings obtained from in vivo imaging studies of mouse models of neurodevelopmental
+  disorders, including the monogenic disorders fragile X syndrome, Rett syndrome,
+  and Angelman syndrome, which are caused by genetic abnormalities of FMR1, MECP2,
+  and UBE3A, as well as disorders caused by copy number variations (15q11-13 duplication
+  and 22q11.2 deletion) and BTBR mice as an inbred strain model of autism spectrum
+  disorder (ASD). Most studies visualize the structural and functional responsiveness
+  of cerebral cortical neurons to sensory stimuli and the developmental and experience-dependent
+  changes in these responses as a model of brain functions affected by these disorders.
+  The optical imaging techniques include two-photon microscopy of fluorescently labeled
+  dendritic spines or neurons loaded with fluorescent calcium indicators and macroscopic
+  imaging of cortical activity using calcium indicators, voltage-sensitive dyes or
+  intrinsic optical signals. Studies have revealed alterations in the density, stability,
+  and turnover of dendritic spines, aberrant cortical sensory responses, impaired
+  inhibitory function, and concomitant failure of circuit maturation as common causes
+  for neurological deficits. Mechanistic hypotheses derived from in vivo imaging also
+  provide new directions for therapeutic interventions. For instance, it was recently
+  demonstrated that early postnatal administration of a selective serotonin reuptake
+  inhibitor (SSRI) restores impaired cortical inhibitory function and ameliorates
+  the aberrant social behaviors in a mouse model of ASD. We discuss the potential
+  use of SSRIs for treating ASDs in light of these findings.

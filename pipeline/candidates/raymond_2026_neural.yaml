@@ -31,7 +31,7 @@ bibtex_raw: ' @article{Raymond_2026, title={Neural coding in gustatory cortex re
   url={http://dx.doi.org/10.3389/fnsys.2026.1765204}, DOI={10.3389/fnsys.2026.1765204},
   journal={Frontiers in Systems Neuroscience}, publisher={Frontiers Media SA}, author={Raymond,
   Martin A. and Chapman, Ian F. and Staszko, Stephanie M. and Fletcher, Max L. and
-  Boughter, John D.}, year={2026}, month=mar }
+  Boughter, John D.}, year={2026}, month=Mar }
 
   '
 bibtex_source: crossref
@@ -52,3 +52,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326731+00:00'
+abstract: Taste-responsive neurons in the gustatory cortex (GC) have been shown to
+  encode multiple properties of stimuli, including whether they are palatable or not.
+  Previous studies have suggested that a form of taste-involved learning, conditioned
+  taste aversion (CTA), may alter the cortical representation of taste stimuli in
+  a number of ways. We used miniscopes to image taste responses from a large population
+  of neurons in the gustatory cortex of mice before and after CTA to NaCl, comparing
+  taste responses in control and conditioned mice. Following conditioning, no significant
+  effects on the number of responsive cells, or the magnitude of response to either
+  NaCl or other taste stimuli were found. However, population-level analyses showed
+  that in mice receiving a CTA, the representation of NaCl diverged from other appetitive
+  stimuli in neural space and moved closer to that of aversive Quinine. We also tracked
+  the extinction of the CTA in a subset of animals and showed that as NaCl became
+  less aversive, the neural pattern reverted to match the behavior. These data suggest
+  that the predominant function of the taste representation in GC is palatability;
+  the neuronal response pattern to stimuli at the population level reflects the decision
+  of the animal to consume or not consume the stimulus, regardless of quality or chemical
+  identity.

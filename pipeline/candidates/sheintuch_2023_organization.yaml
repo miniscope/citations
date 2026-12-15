@@ -31,7 +31,7 @@ bibtex_raw: ' @article{Sheintuch_2023, title={Organization of hippocampal CA3 in
   url={http://dx.doi.org/10.1016/j.celrep.2023.112119}, DOI={10.1016/j.celrep.2023.112119},
   number={2}, journal={Cell Reports}, publisher={Elsevier BV}, author={Sheintuch,
   Liron and Geva, Nitzan and Deitch, Daniel and Rubin, Alon and Ziv, Yaniv}, year={2023},
-  month=feb, pages={112119} }
+  month=Feb, pages={112119} }
 
   '
 bibtex_source: crossref
@@ -52,3 +52,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319089+00:00'
+abstract: Hippocampal subfield CA3 is thought to stably store memories in assemblies
+  of recurrently connected cells functioning as a collective. However, the collective
+  hippocampal coding properties that are unique to CA3 and how such properties facilitate
+  the stability or precision of the neural code remain unclear. Here, we performed
+  large-scale Ca2+ imaging in hippocampal CA1 and CA3 of freely behaving mice that
+  repeatedly explored the same, initially novel environments over weeks. CA3 place
+  cells have more precise and more stable tuning and show a higher statistical dependence
+  with their peers compared with CA1 place cells, uncovering a cell assembly organization
+  in CA3. Surprisingly, although tuning precision and long-term stability are correlated,
+  cells with stronger peer dependence exhibit higher stability but not higher precision.
+  Overall, our results expose the three-way relationship between tuning precision,
+  long-term stability, and peer dependence, suggesting that a cell assembly organization
+  underlies long-term storage of information in the hippocampus.

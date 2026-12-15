@@ -46,7 +46,7 @@ bibtex_raw: ' @article{Gao_2019, title={Coactivations of barrel and piriform cor
   DOI={10.1016/j.brainres.2019.146333}, journal={Brain Research}, publisher={Elsevier
   BV}, author={Gao, Zilong and Wu, Ruixiang and Chen, Changfeng and Wen, Bo and Liu,
   Yahui and Lu, Wei and Chen, Na and Feng, Jing and Fan, Ruichen and Wang, Dangui
-  and Cui, Shan and Wang, Jin-Hui}, year={2019}, month=oct, pages={146333} }
+  and Cui, Shan and Wang, Jin-Hui}, year={2019}, month=Oct, pages={146333} }
 
   '
 bibtex_source: crossref

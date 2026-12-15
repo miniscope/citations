@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Schreiner_2023, title={Agency effects on the binding of e
   elements in episodic memory}, volume={77}, ISSN={1747-0226}, url={http://dx.doi.org/10.1177/17470218231203951},
   DOI={10.1177/17470218231203951}, number={6}, journal={Quarterly Journal of Experimental
   Psychology}, publisher={SAGE Publications}, author={Schreiner, Marcel R and Bröder,
-  Arndt and Meiser, Thorsten}, year={2023}, month=oct, pages={1201–1220} }
+  Arndt and Meiser, Thorsten}, year={2023}, month=Oct, pages={1201–1220} }
 
   '
 bibtex_source: crossref
@@ -46,3 +46,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322589+00:00'
+abstract: Representing events in episodic memory in a coherent manner requires that
+  their constituent elements are bound together. So far, only few moderators of these
+  binding processes have been identified. Here we investigate whether the presence
+  of an agentic element in an event facilitates binding. The results from six experiments
+  provided no evidence for a facilitating effect of agency on the binding of event
+  elements. In addition, binding effects were only found when event elements were
+  presented simultaneously, but not when they were presented sequentially pairwise,
+  contrary to previous findings. The results suggest that the presence of an agentic
+  element in an event does not, or only to a very limited extent, contribute to the
+  formation of coherent memory representations and that additional processes may be
+  required when binding event elements across temporarily divided encoding episodes.
+  These findings add to a growing body of research regarding moderators and processes
+  relevant for the binding of event elements in episodic memory. Explanations of these
+  findings and directions for future research are discussed.

@@ -22,7 +22,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{WANG_2019, title={Research progress and prospect of neural
   activity-dependent tools}, volume={49}, ISSN={1674-7232}, url={http://dx.doi.org/10.1360/n052018-00292},
   DOI={10.1360/n052018-00292}, number={3}, journal={SCIENTIA SINICA Vitae}, publisher={Science
-  China Press., Co. Ltd.}, author={WANG, JiHua and HU, HaiLan}, year={2019}, month=mar,
+  China Press., Co. Ltd.}, author={WANG, JiHua and HU, HaiLan}, year={2019}, month=Mar,
   pages={202–219} }
 
   '
@@ -44,3 +44,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.325216+00:00'
+abstract: 'Despite existing in large numbers with great heterogeneity, neurons form
+  activity clusters in response to specific stimulus inputs. These activity clusters,
+  also called engrams, are functional units that encode information at the cell and
+  circuitry levels. Cell activation generally induces elevated CREB level, IEG expression
+  and Ca2+ influx, from which a variety of activity-dependent tools have been developed.
+  These tools are widely used in memory engram and neural ensemble research. In this
+  article, we review the principles and applications of these activity-dependent tools,
+  including LacZ-Daun02 inactivation system, CREB overexpression system, TetTag, TRAP,
+  CANE, two synthetic activity-regulated promoters: E-SARE and RAM, and two calcium-
+  and light- gated tools: Cal-light and FLARE. We also discuss the future development
+  of activity-dependent tools.'

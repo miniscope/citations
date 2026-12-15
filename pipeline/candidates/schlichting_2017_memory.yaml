@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Schlichting_2017, title={Memory allocation and integratio
   in rodents and humans}, volume={17}, ISSN={2352-1546}, url={http://dx.doi.org/10.1016/j.cobeha.2017.07.013},
   DOI={10.1016/j.cobeha.2017.07.013}, journal={Current Opinion in Behavioral Sciences},
   publisher={Elsevier BV}, author={Schlichting, Margaret L and Frankland, Paul W},
-  year={2017}, month=oct, pages={90–98} }
+  year={2017}, month=Oct, pages={90–98} }
 
   '
 bibtex_source: crossref

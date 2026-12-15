@@ -34,7 +34,7 @@ bibtex_raw: ' @article{Dunsmoor_2018, title={Event segmentation protects emotion
   number={4}, journal={Nature Human Behaviour}, publisher={Springer Science and Business
   Media LLC}, author={Dunsmoor, Joseph E. and Kroes, Marijn C. W. and Moscatelli,
   Caroline M. and Evans, Michael D. and Davachi, Lila and Phelps, Elizabeth A.}, year={2018},
-  month=mar, pages={291–299} }
+  month=Mar, pages={291–299} }
 
   '
 bibtex_source: crossref

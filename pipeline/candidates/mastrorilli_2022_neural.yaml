@@ -29,10 +29,10 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Mastrorilli_2022, title={The neural substrate of spatial memory
   stabilization depends on the distribution of the training sessions}, volume={119},
   ISSN={1091-6490}, url={http://dx.doi.org/10.1073/pnas.2120717119}, DOI={10.1073/pnas.2120717119},
-  number={14}, journal={Proceedings of the National Academy of Sciences}, publisher={Proceedings
-  of the National Academy of Sciences}, author={Mastrorilli, Valentina and Centofante,
-  Eleonora and Antonelli, Federica and Rinaldi, Arianna and Mele, Andrea}, year={2022},
-  month=mar }
+  number={14}, journal={Proceedings of the National Academy of Sciences}, publisher={National
+  Academy of Sciences}, author={Mastrorilli, Valentina and Centofante, Eleonora and
+  Antonelli, Federica and Rinaldi, Arianna and Mele, Andrea}, year={2022}, month=Mar
+  }
 
   '
 bibtex_source: crossref
@@ -53,3 +53,11 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321092+00:00'
+abstract: SignificanceDistributed training has long been known to lead to more robust
+  memory formation as compared to massed training. Using the water maze, a well-established
+  task for assessing memory in laboratory rodents, we found that distributed and massed
+  training differentially engage the dorsolateral and dorsomedial striatum, and optogenetic
+  priming of dorsolateral striatum can artificially increase the robustness of massed
+  training to the level of distributed training. Overall, our findings demonstrate
+  that spatial memory consolidation engages different neural substrates depending
+  on the training regimen, identifying a therapeutic avenue for memory enhancement.

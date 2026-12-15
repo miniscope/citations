@@ -58,7 +58,7 @@ bibtex_raw: ' @article{Htet_2026, title={HEXIM1/P–TEFb complex controls RNA po
   Wu, Yiyang and Powers, Brian E. and Campbell, Clorissa D. and Rameshwar, Aishwarya
   and Ahmed, Mohamed R. and Hohman, Timothy J. and Wang, Yanling and Schneider, Julie
   A. and Bennett, David A. and Menon, Vilas and De Jager, Philip L. and Kaas, Garrett
-  A. and Colbran, Roger J. and Greer, Celeste B.}, year={2026}, month=apr, pages={111325}
+  A. and Colbran, Roger J. and Greer, Celeste B.}, year={2026}, month=Apr, pages={111325}
   }
 
   '
@@ -80,3 +80,22 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326687+00:00'
+abstract: Cognitive processes require de novo gene transcription in neurons. Memory
+  requires the rapid and robust transcription of a class of genes called immediate
+  early genes (IEGs). IEG transcription is facilitated by the formation of a poised
+  basal state, in which RNA polymerase II (RNAP2) initiates transcription, but remains
+  paused downstream of the promoter. Upon neuronal depolarization, the paused RNAP2
+  is released to complete the synthesis of mRNA transcripts, a process stimulated
+  by positive transcription elongation factor b (P-TEFb). In many cell types, P-TEFb
+  is sequestered into a large inactive complex containing Hexamethylene bisacetamide
+  inducible 1 (HEXIM1), but the impact of this interaction on neuronal gene transcription
+  is not yet fully understood. In this study, we found that neuronal expression levels
+  of HEXIM1 mRNA are highly correlated with impaired cognition in Alzheimer's disease.
+  It is also induced in the hippocampus during memory formation, and following depolarization
+  in neurons. The role of HEXIM1 in neuronal gene transcription was then explored
+  in murine neuronal cultures where we found that calcium frees P-TEFb from the HEXIM1
+  inhibitory complex. Modulation of P-TEFb by inhibiting the activity of the CDK9
+  subunit of this complex significantly impacts IEG induction, particularly during
+  repeated depolarization. Our findings indicate that HEXIM1 in complex with P-TEFb
+  plays an important role in establishing and resetting the poised RNAP2 state, enabling
+  efficient activation of genes necessary for synaptic plasticity.

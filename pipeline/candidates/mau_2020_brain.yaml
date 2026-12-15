@@ -1,7 +1,7 @@
 doi: 10.7554/elife.63550
 openalex_id: W3116228701
 pmid: null
-pmcid: null
+pmcid: PMC7771967
 title: 'The brain in motion: How ensemble fluidity drives memory-updating and flexibility'
 authors:
 - first: William
@@ -25,12 +25,12 @@ bibtex_raw: ' @article{Mau_2020, title={The brain in motion: How ensemble fluidi
   drives memory-updating and flexibility}, volume={9}, ISSN={2050-084X}, url={http://dx.doi.org/10.7554/elife.63550},
   DOI={10.7554/elife.63550}, journal={eLife}, publisher={eLife Sciences Publications,
   Ltd}, author={Mau, William and Hasselmo, Michael E and Cai, Denise J}, year={2020},
-  month=dec }
+  month=Dec }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -46,3 +46,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.373338+00:00'
+abstract: While memories are often thought of as flashbacks to a previous experience,
+  they do not simply conserve veridical representations of the past but must continually
+  integrate new information to ensure survival in dynamic environments. Therefore,
+  'drift' in neural firing patterns, typically construed as disruptive 'instability'
+  or an undesirable consequence of noise, may actually be useful for updating memories.
+  In our view, continual modifications in memory representations reconcile classical
+  theories of stable memory traces with neural drift. Here we review how memory representations
+  are updated through dynamic recruitment of neuronal ensembles on the basis of excitability
+  and functional connectivity at the time of learning. Overall, we emphasize the importance
+  of considering memories not as static entities, but instead as flexible network
+  states that reactivate and evolve across time and experience.

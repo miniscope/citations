@@ -1,7 +1,7 @@
 doi: 10.1523/jneurosci.1204-23.2023
 openalex_id: W4386766499
 pmid: null
-pmcid: null
+pmcid: PMC10621765
 title: Progressive Excitability Changes in the Medial Entorhinal Cortex in the 3xTg
   Mouse Model of Alzheimer's Disease Pathology
 authors:
@@ -52,7 +52,7 @@ bibtex_raw: ' @article{Chen_2023, title={Progressive Excitability Changes in the
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -68,3 +68,33 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374228+00:00'
+abstract: Alzheimer's disease (AD) is a chronic neurodegenerative disorder characterized
+  by memory loss and progressive cognitive impairments. In mouse models of AD pathology,
+  studies have found neuronal and synaptic deficits in hippocampus, but less is known
+  about changes in medial entorhinal cortex (MEC), which is the primary spatial input
+  to the hippocampus and an early site of AD pathology. Here, we measured neuronal
+  intrinsic excitability and synaptic activity in MEC layer II (MECII) stellate cells,
+  MECII pyramidal cells, and MEC layer III (MECIII) excitatory neurons at 3 and 10
+  months of age in the 3xTg mouse model of AD pathology, using male and female mice.
+  At 3 months of age, before the onset of memory impairments, we found early hyperexcitability
+  in intrinsic properties of MECII stellate and pyramidal cells, but this was balanced
+  by a relative reduction in synaptic excitation (E) compared with inhibition (I;
+  E/I ratio), suggesting intact homeostatic mechanisms regulating MECII activity.
+  Conversely, MECIII neurons had reduced intrinsic excitability at this early time
+  point with no change in synaptic E/I ratio. By 10 months of age, after the onset
+  of memory deficits, neuronal excitability of MECII pyramidal cells and MECIII excitatory
+  neurons was largely normalized in 3xTg mice. However, MECII stellate cells remained
+  hyperexcitable, and this was further exacerbated by an increased synaptic E/I ratio.
+  This observed combination of increased intrinsic and synaptic hyperexcitability
+  suggests a breakdown in homeostatic mechanisms specifically in MECII stellate cells
+  at this postsymptomatic time point, which may contribute to the emergence of memory
+  deficits in AD.SIGNIFICANCE STATEMENT AD causes cognitive deficits, but the specific
+  neural circuits that are damaged to drive changes in memory remain unknown. Using
+  a mouse model of AD pathology that expresses both amyloid and tau transgenes, we
+  found that neurons in the MEC have altered excitability. Before the onset of memory
+  impairments, neurons in layer 2 of MEC had increased intrinsic excitability, but
+  this was balanced by reduced inputs onto the cell. However, after the onset of memory
+  impairments, stellate cells in MEC became further hyperexcitable, with increased
+  excitability exacerbated by increased synaptic inputs. Thus, it appears that MEC
+  stellate cells are uniquely disrupted during the progression of memory deficits
+  and may contribute to cognitive deficits in AD.

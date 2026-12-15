@@ -45,7 +45,7 @@ bibtex_raw: ' @article{Shoob_2023, title={Deep brain stimulation of thalamic nuc
   Science and Business Media LLC}, author={Shoob, Shiri and Buchbinder, Nadav and
   Shinikamin, Ortal and Gold, Or and Baeloha, Halit and Langberg, Tomer and Zarhin,
   Daniel and Shapira, Ilana and Braun, Gabriella and Habib, Naomi and Slutsky, Inna},
-  year={2023}, month=nov }
+  year={2023}, month=Nov }
 
   '
 bibtex_source: crossref
@@ -66,3 +66,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320409+00:00'
+abstract: The mechanisms that confer cognitive resilience to Alzheimer's Disease (AD)
+  are not fully understood. Here, we describe a neural circuit mechanism underlying
+  this resilience in a familial AD mouse model. In the prodromal disease stage, interictal
+  epileptiform spikes (IESs) emerge during anesthesia in the CA1 and mPFC regions,
+  leading to working memory disruptions. These IESs are driven by inputs from the
+  thalamic nucleus reuniens (nRE). Indeed, tonic deep brain stimulation of the nRE
+  (tDBS-nRE) effectively suppresses IESs and restores firing rate homeostasis under
+  anesthesia, preventing further impairments in nRE-CA1 synaptic facilitation and
+  working memory. Notably, applying tDBS-nRE during the prodromal phase in young APP/PS1
+  mice mitigates age-dependent memory decline. The IES rate during anesthesia in young
+  APP/PS1 mice correlates with later working memory impairments. These findings highlight
+  the nRE as a central hub of functional resilience and underscore the clinical promise
+  of DBS in conferring resilience to AD pathology by restoring circuit-level homeostasis.

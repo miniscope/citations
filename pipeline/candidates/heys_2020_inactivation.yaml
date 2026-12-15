@@ -50,3 +50,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319037+00:00'
+abstract: The entorhinal-hippocampal circuit can encode features of elapsed time,
+  but nearly all previous research focused on neural encoding of "implicit time."
+  Recent research has revealed encoding of "explicit time" in the medial entorhinal
+  cortex (MEC) as mice are actively engaged in an interval timing task. However, it
+  is unclear whether the MEC is required for temporal perception and/or learning during
+  such explicit timing tasks. We therefore optogenetically inactivated the MEC as
+  mice learned an interval timing "door stop" task that engaged mice in immobile interval
+  timing behavior and locomotion-dependent navigation behavior. We find that the MEC
+  is critically involved in learning of interval timing but not necessary for estimating
+  temporal duration after learning. Together with our previous research, these results
+  suggest that activity of a subcircuit in the MEC that encodes elapsed time during
+  immobility is necessary for learning interval timing behaviors.

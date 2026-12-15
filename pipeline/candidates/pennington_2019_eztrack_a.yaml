@@ -34,7 +34,7 @@ bibtex_raw: ' @article{Pennington_2019, title={ezTrack: An open-source video ana
   pipeline for the investigation of animal behavior}, url={http://dx.doi.org/10.1101/592592},
   DOI={10.1101/592592}, publisher={openRxiv}, author={Pennington, Zachary T. and Dong,
   Zhe and Bowler, Regina and Feng, Yu and Vetere, Lauren M and Shuman, Tristan and
-  Cai, Denise J.}, year={2019}, month=mar }
+  Cai, Denise J.}, year={2019}, month=Mar }
 
   '
 bibtex_source: crossref

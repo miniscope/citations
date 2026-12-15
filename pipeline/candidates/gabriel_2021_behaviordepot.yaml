@@ -50,7 +50,7 @@ bibtex_raw: ' @article{Gabriel_2021, title={BehaviorDEPOT: a tool for automated 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

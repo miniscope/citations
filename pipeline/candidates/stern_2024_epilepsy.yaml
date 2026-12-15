@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Stern_2024, title={Epilepsy insights revealed by intravit
   functional optical imaging}, volume={15}, ISSN={1664-2295}, url={http://dx.doi.org/10.3389/fneur.2024.1465232},
   DOI={10.3389/fneur.2024.1465232}, journal={Frontiers in Neurology}, publisher={Frontiers
   Media SA}, author={Stern, Matthew A. and Dingledine, Raymond and Gross, Robert E.
-  and Berglund, Ken}, year={2024}, month=aug }
+  and Berglund, Ken}, year={2024}, month=Aug }
 
   '
 bibtex_source: crossref
@@ -48,3 +48,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.375093+00:00'
+abstract: Despite an abundance of pharmacologic and surgical epilepsy treatments,
+  there remain millions of patients suffering from poorly controlled seizures. One
+  approach to closing this treatment gap may be found through a deeper mechanistic
+  understanding of the network alterations that underly this aberrant activity. Functional
+  optical imaging in vertebrate models provides powerful advantages to this end, enabling
+  the spatiotemporal acquisition of individual neuron activity patterns across multiple
+  seizures. This coupled with the advent of genetically encoded indicators, be them
+  for specific ions, neurotransmitters or voltage, grants researchers unparalleled
+  access to the intact nervous system. Here, we will review how in vivo functional
+  optical imaging in various vertebrate seizure models has advanced our knowledge
+  of seizure dynamics, principally seizure initiation, propagation and termination.

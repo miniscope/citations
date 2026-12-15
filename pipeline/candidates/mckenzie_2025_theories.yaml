@@ -24,7 +24,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @inbook{McKenzie_2025, title={Theories of Hippocampal Function}, ISBN={9780197691212},
   url={http://dx.doi.org/10.1093/med/9780190065324.003.0014}, DOI={10.1093/med/9780190065324.003.0014},
   booktitle={The Hippocampus Book}, publisher={Oxford University PressNew York}, author={McKenzie,
-  Sam and Gobbo, Francesco and Morris, Richard G. M.}, year={2025}, month=jan, pages={649–722}
+  Sam and Gobbo, Francesco and Morris, Richard G. M.}, year={2025}, month=Jan, pages={649–722}
   }
 
   '
@@ -46,3 +46,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326294+00:00'
+abstract: This chapter outlines theories of hippocampal function from the perspective
+  of their computational role, algorithms and neurobiological implementation. It begins
+  with two foundational theories focusing on spatial representations and navigation,
+  and on declarative memory, together with the varied lines of evidence held to support
+  these very distinct perspectives. It discusses other theories that sought to unify
+  these different approaches, culminating in the contemporary view that the hippocampal
+  formation plays a vital role in the encoding of new episodic memory traces and the
+  binding of events to spatial contexts. It examines current interest in engrams using
+  state of the art opto- and chemogenetic technology, and ends with a discussion of
+  the role of the hippocampus in systems consolidation and the creation of schemas
+  in cortex for the assimilation of new knowledge.

@@ -58,7 +58,7 @@ bibtex_raw: ' @article{Feng_2025, title={Distinct changes to hippocampal and med
   and Page-Harley, Lucia and Page-Harley, Veronica and Schnipper, Julia and Lamsifer,
   Sophia I. and Pennington, Zachary T. and Vetere, Lauren M. and Philipsberg, Paul
   A. and Soler, Ivan and Jurkowski, Albert and Rosado, Christin J. and Khan, Nadia
-  N. and Cai, Denise J. and Shuman, Tristan}, year={2025}, month=feb, pages={115131}
+  N. and Cai, Denise J. and Shuman, Tristan}, year={2025}, month=Feb, pages={115131}
   }
 
   '
@@ -80,3 +80,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374439+00:00'
+abstract: Temporal lobe epilepsy (TLE) causes pervasive and progressive memory impairments,
+  yet the specific circuit changes that drive these deficits remain unclear. To investigate
+  how hippocampal-entorhinal dysfunction contributes to progressive memory deficits
+  in epilepsy, we performed simultaneous in vivo electrophysiology in the hippocampus
+  (HPC) and medial entorhinal cortex (MEC) of control and epileptic mice 3 or 8 weeks
+  after pilocarpine-induced status epilepticus (Pilo-SE). We found that HPC synchronization
+  deficits (including reduced theta power, coherence, and altered interneuron spike
+  timing) emerged within 3 weeks of Pilo-SE, aligning with early-onset, relatively
+  subtle memory deficits. In contrast, abnormal synchronization within the MEC and
+  between HPC and MEC emerged later, by 8 weeks after Pilo-SE, when spatial memory
+  impairment was more severe. Furthermore, a distinct subpopulation of MEC layer 3
+  excitatory neurons (active at theta troughs) was specifically impaired in epileptic
+  mice. Together, these findings suggest that hippocampal-entorhinal circuit dysfunction
+  accumulates and shifts as cognitive impairment progresses in TLE.

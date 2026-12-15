@@ -60,3 +60,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322651+00:00'
+abstract: 'Background: Susceptibility to chronic stress has been associated with depression,
+  a mood disorder that highly implicates the hippocampus. Hippocampal contribution
+  to stress susceptibility has been supported by findings in mice following chronic
+  social defeat stress (CSDS). However, little is known about the role of hippocampal
+  activity in determining the development of stress susceptibility. Methods: We used
+  the UCLA Miniscope to longitudinally measure the activity of dorsal CA1 hippocampal
+  neurons during CSDS. In addition to examining the representation of social information
+  by these neurons, we compared social memory in mice that were either susceptible
+  or resilient to CSDS. Results: We observed more stable dorsal CA1 correlates of
+  social interaction and social memory in CSDS-resilient mice. Such changes were absent
+  in CSDS-susceptible mice and accompanied by greater social memory impairments. Conclusions:
+  CSDS susceptibility may be supported by hippocampal social cognitive processes,
+  as reflected in diminished hippocampal representations of social information and
+  greater impairment in social memory in suspectible compared with resilient mice.'

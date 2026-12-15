@@ -48,3 +48,21 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.373512+00:00'
+abstract: In the brain, there is a vast diversity of different structures, circuitries,
+  cell types, and cellular genetic expression profiles. While this large diversity
+  can often occlude a clear understanding of how the brain works, careful analyses
+  of analogous studies performed across different brain areas can hint at commonalities
+  in neuronal organization. This in turn can yield a fundamental understanding of
+  necessary circuitry components that are crucial for how information is processed
+  across the brain. In this review, we outline recent in vivo and in vitro studies
+  that have been performed in different cortical areas to characterize the vasoactive
+  intestinal polypeptide (VIP)- and/or calretinin (CR)-expressing cells that specialize
+  in inhibiting GABAergic interneurons. In doing so, we make the case that, across
+  cortical structures, interneuron-specific cells commonly specialize in the synaptic
+  disinhibition of excitatory neurons, which can ungate the integration and plasticity
+  of external inputs onto excitatory neurons. In line with this, activation of interneuron-
+  specific cells enhances animal performance across a variety of behavioral tasks
+  that involve learning, memory formation, and sensory discrimination, and may represent
+  a key target for therapeutic interventions under different pathological conditions.
+  As such, interneuron-specific cells across different cortical structures are an
+  essential network component for information processing and normal brain function.

@@ -48,7 +48,7 @@ bibtex_raw: ' @article{Xue_2023, title={Multi-region calcium imaging in freely b
   journal={National Science Review}, publisher={Oxford University Press (OUP)}, author={Xue,
   Feng and Li, Fei and Zhang, Ke-ming and Ding, Lufeng and Wang, Yang and Zhao, Xingtao
   and Xu, Fang and Zhang, Danke and Sun, Mingzhai and Lau, Pak-Ming and Zhu, Qingyuan
-  and Zhou, Pengcheng and Bi, Guo-Qiang}, year={2023}, month=nov }
+  and Zhou, Pengcheng and Bi, Guo-Qiang}, year={2023}, month=Nov }
 
   '
 bibtex_source: crossref
@@ -69,3 +69,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320943+00:00'
+abstract: To investigate the circuit-level neural mechanisms of behavior, simultaneous
+  imaging of neuronal activity in multiple cortical and subcortical regions is highly
+  desired. Miniature head-mounted microscopes offer the capability of calcium imaging
+  in freely behaving animals. However, implanting multiple microscopes on a mouse
+  brain remains challenging due to space constraints and the cumbersome weight of
+  the equipment. Here, we present TINIscope, a Tightly Integrated Neuronal Imaging
+  microscope optimized for electronic and opto-mechanical design. With its compact
+  and lightweight design of 0.43 g, TINIscope enables unprecedented simultaneous imaging
+  of behavior-relevant activity in up to four brain regions in mice. Proof-of-concept
+  experiments with TINIscope recorded over 1000 neurons in four hippocampal subregions
+  and revealed concurrent activity patterns spanning across these regions. Moreover,
+  we explored potential multi-modal experimental designs by integrating additional
+  modules for optogenetics, electrical stimulation or local field potential recordings.
+  Overall, TINIscope represents a timely and indispensable tool for studying the brain-wide
+  interregional coordination that underlies unrestrained behaviors.

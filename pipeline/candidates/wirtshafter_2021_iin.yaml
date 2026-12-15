@@ -20,11 +20,11 @@ source: openalex_cites
 seed_paper_doi: 10.1038/s41593-019-0559-0
 discovered_date: '2026-04-10'
 batch_id: backlog_2026-04-10
-bibtex_raw: " @article{Wirtshafter_2021, title={In Vivo\n                  Multi-Day\
-  \ Calcium Imaging of CA1 Hippocampus in Freely Moving Rats Reveals a High Preponderance\
-  \ of Place Cells with Consistent Place Fields}, url={http://dx.doi.org/10.1101/2021.08.17.456533},\
+bibtex_raw: " @article{Wirtshafter_2021, title={<i>In Vivo</i>\n                 \
+  \ Multi-Day Calcium Imaging of CA1 Hippocampus in Freely Moving Rats Reveals a High\
+  \ Preponderance of Place Cells with Consistent Place Fields}, url={http://dx.doi.org/10.1101/2021.08.17.456533},\
   \ DOI={10.1101/2021.08.17.456533}, publisher={openRxiv}, author={Wirtshafter, Hannah\
-  \ S and Disterhoft, John F}, year={2021}, month=aug }\n"
+  \ S and Disterhoft, John F}, year={2021}, month=Aug }\n"
 bibtex_source: crossref
 fulltext:
   source: unpaywall
@@ -43,3 +43,31 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.375642+00:00'
+abstract: Calcium imaging using GCaMP indicators and miniature microscopes has been
+  used to image cellular populations during long timescales and in different task
+  phases, as well as to determine neuronal circuit topology and organization. Because
+  the hippocampus (HPC) is essential for tasks of memory, spatial navigation, and
+  learning, calcium imaging of large populations of HPC neurons can provide new insight
+  on cell changes over time during these tasks. All reported HPC in vivo calcium imaging
+  experiments have been done in mouse. However, rats have many behavioral and physiological
+  experimental advantages over mice. In this paper, we present the first (to our knowledge)
+  in vivo calcium imaging from CA1 hippocampus in freely moving male rats. Using the
+  UCLA Miniscope, we demonstrate that, in rat, hundreds of cells can be visualized
+  and held across weeks. We show that calcium events in these cells are highly correlated
+  with periods of movement, with few calcium events occurring during periods without
+  movement. We additionally show that an extremely large percent of cells recorded
+  during a navigational task are place cells (77.3±5.0%, surpassing the percent seen
+  during mouse calcium imaging), and that these cells enable accurate decoding of
+  animal position and can be held over days with consistent place fields in a consistent
+  spatial map. A detailed protocol is included, and implications of these advancements
+  on in vivo imaging and place field literature are discussed. Significance statement
+  In vivo calcium imaging in freely moving animals allows the visualization of cellular
+  activity across days. In this paper, we present the first in vivo Ca2+ recording
+  from CA1 hippocampus in freely moving rats. We demonstrate that hundreds of cells
+  can be visualized and held across weeks, and that calcium activity corresponds to
+  periods of movement. We show that a high percentage (77.3±5.0%) of imaged cells
+  are place cells, and that these place cells enable accurate decoding and can be
+  held stably over days with little change in field location. Because the hippocampus
+  is essential for many tasks involving memory, navigation, and learning, imaging
+  of large populations of HPC neurons can shed new insight on cellular activity changes
+  and organization.

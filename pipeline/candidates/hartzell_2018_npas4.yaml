@@ -1,7 +1,7 @@
 doi: 10.7554/elife.35927
 openalex_id: W2883406232
 pmid: null
-pmcid: null
+pmcid: PMC6105310
 title: NPAS4 recruits CCK basket cell synapses and enhances cannabinoid-sensitive
   inhibition in the mouse hippocampus
 authors:
@@ -40,7 +40,7 @@ bibtex_raw: ' @article{Hartzell_2018, title={NPAS4 recruits CCK basket cell syna
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -56,3 +56,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319754+00:00'
+abstract: Experience-dependent expression of immediate-early gene transcription factors
+  (IEG-TFs) can transiently change the transcriptome of active neurons and initiate
+  persistent changes in cellular function. However, the impact of IEG-TFs on circuit
+  connectivity and function is poorly understood. We investigate the specificity with
+  which the IEG-TF NPAS4 governs experience-dependent changes in inhibitory synaptic
+  input onto CA1 pyramidal neurons (PNs). We show that novel sensory experience selectively
+  enhances somatic inhibition mediated by cholecystokinin-expressing basket cells
+  (CCKBCs) in an NPAS4-dependent manner. NPAS4 specifically increases the number of
+  synapses made onto PNs by individual CCKBCs without altering synaptic properties.
+  Additionally, we find that sensory experience-driven NPAS4 expression enhances depolarization-induced
+  suppression of inhibition (DSI), a short-term form of cannabinoid-mediated plasticity
+  expressed at CCKBC synapses. Our results indicate that CCKBC inputs are a major
+  target of the NPAS4-dependent transcriptional program in PNs and that NPAS4 is an
+  important regulator of plasticity mediated by endogenous cannabinoids.

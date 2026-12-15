@@ -24,7 +24,7 @@ bibtex_raw: ' @article{Wirt_2017, title={Integrating Spatial Working Memory and 
   Memory: Interactions between the Medial Prefrontal Cortex and Hippocampus}, volume={7},
   ISSN={2076-3425}, url={http://dx.doi.org/10.3390/brainsci7040043}, DOI={10.3390/brainsci7040043},
   number={4}, journal={Brain Sciences}, publisher={MDPI AG}, author={Wirt, Ryan and
-  Hyman, James}, year={2017}, month=apr, pages={43} }
+  Hyman, James}, year={2017}, month=Apr, pages={43} }
 
   '
 bibtex_source: crossref
@@ -45,3 +45,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318247+00:00'
+abstract: In recent years, two separate research streams have focused on information
+  sharing between the medial prefrontal cortex (mPFC) and hippocampus (HC). Research
+  into spatial working memory has shown that successful execution of many types of
+  behaviors requires synchronous activity in the theta range between the mPFC and
+  HC, whereas studies of memory consolidation have shown that shifts in area dependency
+  may be temporally modulated. While the nature of information that is being communicated
+  is still unclear, spatial working memory and remote memory recall is reliant on
+  interactions between these two areas. This review will present recent evidence that
+  shows that these two processes are not as separate as they first appeared. We will
+  also present a novel conceptualization of the nature of the medial prefrontal representation
+  and how this might help explain this area's role in spatial working memory and remote
+  memory recall.

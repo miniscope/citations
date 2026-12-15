@@ -20,7 +20,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Eichenbaum_2017, title={On the Integration of Space, Time,
   and Memory}, volume={95}, ISSN={0896-6273}, url={http://dx.doi.org/10.1016/j.neuron.2017.06.036},
   DOI={10.1016/j.neuron.2017.06.036}, number={5}, journal={Neuron}, publisher={Elsevier
-  BV}, author={Eichenbaum, Howard}, year={2017}, month=aug, pages={1007–1018} }
+  BV}, author={Eichenbaum, Howard}, year={2017}, month=Aug, pages={1007–1018} }
 
   '
 bibtex_source: crossref

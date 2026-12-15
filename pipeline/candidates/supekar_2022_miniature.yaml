@@ -1,7 +1,7 @@
 doi: 10.1364/boe.449533
 openalex_id: W4220882506
 pmid: null
-pmcid: null
+pmcid: PMC9045919
 title: Miniature structured illumination microscope for in vivo 3D imaging of brain
   structures with optical sectioning
 authors:
@@ -49,12 +49,12 @@ bibtex_raw: ' @article{Supekar_2022, title={Miniature structured illumination mi
   author={Supekar, Omkar D. and Sias, Andrew and Hansen, Sean R. and Martinez, Gabriel
   and Peet, Graham C. and Peng, Xiaoyu and Bright, Victor M. and Hughes, Ethan G.
   and Restrepo, Diego and Shepherd, Douglas P. and Welle, Cristin G. and Gopinath,
-  Juliet T. and Gibson, Emily A.}, year={2022}, month=mar, pages={2530} }
+  Juliet T. and Gibson, Emily A.}, year={2022}, month=Mar, pages={2530} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -70,3 +70,12 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.373774+00:00'
+abstract: We present a high-resolution miniature, light-weight fluorescence microscope
+  with electrowetting lens and onboard CMOS for high resolution volumetric imaging
+  and structured illumination for rejection of out-of-focus and scattered light. The
+  miniature microscope (SIMscope3D) delivers structured light using a coherent fiber
+  bundle to obtain optical sectioning with an axial resolution of 18 µm. Volumetric
+  imaging of eGFP labeled cells in fixed mouse brain tissue at depths up to 260 µm
+  is demonstrated. The functionality of SIMscope3D to provide background free 3D imaging
+  is shown by recording time series of microglia dynamics in awake mice at depths
+  up to 120 µm in the brain.

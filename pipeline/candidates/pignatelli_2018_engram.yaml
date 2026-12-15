@@ -34,7 +34,7 @@ bibtex_raw: ' @article{Pignatelli_2019, title={Engram Cell Excitability State De
   DOI={10.1016/j.neuron.2018.11.029}, number={2}, journal={Neuron}, publisher={Elsevier
   BV}, author={Pignatelli, Michele and Ryan, Tomás J. and Roy, Dheeraj S. and Lovett,
   Chanel and Smith, Lillian M. and Muralidhar, Shruti and Tonegawa, Susumu}, year={2019},
-  month=jan, pages={274-284.e5} }
+  month=Jan, pages={274–284.e5} }
 
   '
 bibtex_source: crossref

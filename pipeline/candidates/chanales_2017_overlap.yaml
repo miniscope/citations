@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Chanales_2017, title={Overlap among Spatial Memories Trig
   Repulsion of Hippocampal Representations}, volume={27}, ISSN={0960-9822}, url={http://dx.doi.org/10.1016/j.cub.2017.06.057},
   DOI={10.1016/j.cub.2017.06.057}, number={15}, journal={Current Biology}, publisher={Elsevier
   BV}, author={Chanales, Avi J.H. and Oza, Ashima and Favila, Serra E. and Kuhl, Brice
-  A.}, year={2017}, month=aug, pages={2307-2317.e5} }
+  A.}, year={2017}, month=Aug, pages={2307–2317.e5} }
 
   '
 bibtex_source: crossref

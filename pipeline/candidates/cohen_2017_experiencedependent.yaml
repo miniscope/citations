@@ -1,7 +1,7 @@
 doi: 10.7554/elife.23040
 openalex_id: W2737337224
 pmid: null
-pmcid: null
+pmcid: PMC5526666
 title: Experience-dependent shaping of hippocampal CA1 intracellular activity in novel
   and familiar environments
 authors:
@@ -31,7 +31,7 @@ bibtex_raw: ' @article{Cohen_2017, title={Experience-dependent shaping of hippoc
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -47,3 +47,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317865+00:00'
+abstract: The hippocampus is critical for producing stable representations of familiar
+  spaces. How these representations arise is poorly understood, largely because changes
+  to hippocampal inputs have not been measured during spatial learning. Here, using
+  intracellular recording, we monitored inputs and plasticity-inducing complex spikes
+  (CSs) in CA1 neurons while mice explored novel and familiar virtual environments.
+  Inputs driving place field spiking increased in amplitude - often suddenly - during
+  novel environment exploration. However, these increases were not sustained in familiar
+  environments. Rather, the spatial tuning of inputs became increasingly similar across
+  repeated traversals of the environment with experience - both within fields and
+  throughout the whole environment. In novel environments, CSs were not necessary
+  for place field formation. Our findings support a model in which initial inhomogeneities
+  in inputs are amplified to produce robust place field activity, then plasticity
+  refines this representation into one with less strongly modulated, but more stable,
+  inputs for long-term storage.

@@ -41,7 +41,7 @@ bibtex_raw: ' @article{Zhang_2024, title={A Systematically Optimized Miniaturize
   DOI={10.1101/2024.02.19.581043}, publisher={openRxiv}, author={Zhang, Yuanlong and
   Yuan, Lekang and Wu, Jiamin and Nöbauer, Tobias and Zhang, Rujin and Xiao, Guihua
   and Wang, Mingrui and Xie, Hao and Dai, Qionghai and Vaziri, Alipasha}, year={2024},
-  month=feb }
+  month=Feb }
 
   '
 bibtex_source: crossref

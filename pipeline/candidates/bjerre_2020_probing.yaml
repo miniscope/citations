@@ -22,7 +22,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Bjerre_2020, title={Probing Cortical Activity During Head-Fixed
   Behavior}, volume={13}, ISSN={1662-5099}, url={http://dx.doi.org/10.3389/fnmol.2020.00030},
   DOI={10.3389/fnmol.2020.00030}, journal={Frontiers in Molecular Neuroscience}, publisher={Frontiers
-  Media SA}, author={Bjerre, Ann-Sofie and Palmer, Lucy M.}, year={2020}, month=feb
+  Media SA}, author={Bjerre, Ann-Sofie and Palmer, Lucy M.}, year={2020}, month=Feb
   }
 
   '
@@ -44,3 +44,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321651+00:00'
+abstract: The cortex is crucial for many behaviors, ranging from sensory-based behaviors
+  to working memory and social behaviors. To gain an in-depth understanding of the
+  contribution to these behaviors, cellular and sub-cellular recordings from both
+  individual and populations of cortical neurons are vital. However, techniques allowing
+  such recordings, such as two-photon imaging and whole-cell electrophysiology, require
+  absolute stability of the head, a requirement not often fulfilled in freely moving
+  animals. Here, we review and compare behavioral paradigms that have been developed
+  and adapted for the head-fixed preparation, which together offer the needed stability
+  for live recordings of neural activity in behaving animals. We also review how the
+  head-fixed preparation has been used to explore the function of primary sensory
+  cortices, posterior parietal cortex (PPC) and anterior lateral motor (ALM) cortex
+  in sensory-based behavioral tasks, while also discussing the considerations of performing
+  such recordings. Overall, this review highlights the head-fixed preparation as allowing
+  in-depth investigation into the neural activity underlying behaviors by providing
+  highly controllable settings for precise stimuli presentation which can be combined
+  with behavioral paradigms ranging from simple sensory detection tasks to complex,
+  cross-modal, memory-guided decision-making tasks.

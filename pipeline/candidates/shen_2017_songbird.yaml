@@ -33,11 +33,11 @@ seed_paper_doi: 10.1038/nature17955
 discovered_date: '2026-04-10'
 batch_id: backlog_2026-04-10
 bibtex_raw: " @article{Shen_2017, title={Songbird organotypic culture as an\n    \
-  \              in vitro\n                  model for interrogating sparse sequencing\
-  \ networks}, url={http://dx.doi.org/10.1101/164228}, DOI={10.1101/164228}, publisher={openRxiv},\
-  \ author={Shen, Jun and Blute, Todd A. and Liberti, William A. and Yen, William\
-  \ and Liberti, Derek C. and Kotten, Darrell N. and Cruz-Martín, Alberto and Gardner,\
-  \ Timothy J.}, year={2017}, month=jul }\n"
+  \              <i>in vitro</i>\n                  model for interrogating sparse\
+  \ sequencing networks}, url={http://dx.doi.org/10.1101/164228}, DOI={10.1101/164228},\
+  \ publisher={openRxiv}, author={Shen, Jun and Blute, Todd A. and Liberti, William\
+  \ A. and Yen, William and Liberti, Derek C. and Kotten, Darrell N. and Cruz-Martín,\
+  \ Alberto and Gardner, Timothy J.}, year={2017}, month=jul }\n"
 bibtex_source: crossref
 fulltext:
   source: unpaywall
@@ -56,3 +56,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.324744+00:00'
+abstract: Sparse sequences of neuronal activity are fundamental features of neural
+  circuit computation; however, the underlying homeostatic mechanisms remain poorly
+  understood. To approach these questions, we have developed a method for cellular-resolution
+  imaging in organotypic cultures of the adult zebra finch brain, including portions
+  of the intact song circuit. These in vitro networks can survive for weeks, and display
+  mature neuron morphologies. Neurons within the organotypic slices exhibit a diversity
+  of spontaneous and pharmacologically induced activity that can be easily monitored
+  using the genetically encoded calcium indicator GCaMP6. In this study, we primarily
+  focus on the classic song sequence generator HVC and the surrounding areas. We describe
+  proof of concept experiments including physiological, optical, and pharmacological
+  manipulation of these exposed networks. This method may allow the cellular rules
+  underlying sparse, stereotyped neural sequencing to be examined with new degrees
+  of experimental control. Highlights Organotypic brain slices from adult zebra finch
+  (Taeniopygia guttata), expressing the calcium indicator GCaMP6, can be cultured
+  and maintained for at least several weeks and display spontaneous and evoked calcium
+  transients.

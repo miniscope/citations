@@ -24,7 +24,7 @@ bibtex_raw: ' @article{Herszage_2018, title={Modulation of Learning and Memory: 
   Shared Framework for Interference and Generalization}, volume={392}, ISSN={0306-4522},
   url={http://dx.doi.org/10.1016/j.neuroscience.2018.08.006}, DOI={10.1016/j.neuroscience.2018.08.006},
   journal={Neuroscience}, publisher={Elsevier BV}, author={Herszage, Jasmine and Censor,
-  Nitzan}, year={2018}, month=nov, pages={270–280} }
+  Nitzan}, year={2018}, month=Nov, pages={270–280} }
 
   '
 bibtex_source: crossref

@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Dudok_2021, title={Toward Understanding the Diverse Roles
   Perisomatic Interneurons in Epilepsy}, volume={22}, ISSN={1535-7511}, url={http://dx.doi.org/10.1177/15357597211053687},
   DOI={10.1177/15357597211053687}, number={1}, journal={Epilepsy Currents}, publisher={SAGE
   Publications}, author={Dudok, Barna and Klein, Peter M. and Soltesz, Ivan}, year={2021},
-  month=oct, pages={54–60} }
+  month=Oct, pages={54–60} }
 
   '
 bibtex_source: crossref
@@ -46,3 +46,13 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.373858+00:00'
+abstract: Epileptic seizures are associated with excessive neuronal spiking. Perisomatic
+  γ-aminobutyric acid (GABA)ergic interneurons specifically innervate the subcellular
+  domains of postsynaptic excitatory cells that are critical for spike generation.
+  With a revolution in transcriptomics-based cell taxonomy driving the development
+  of novel transgenic mouse lines, selectively monitoring and modulating previously
+  elusive interneuron types is becoming increasingly feasible. Emerging evidence suggests
+  that the three types of hippocampal perisomatic interneurons, axo-axonic cells,
+  along with parvalbumin- and cholecystokinin-expressing basket cells, each follow
+  unique activity patterns in vivo, suggesting distinctive roles in regulating epileptic
+  networks.

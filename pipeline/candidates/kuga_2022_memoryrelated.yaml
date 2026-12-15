@@ -24,7 +24,7 @@ bibtex_raw: ' @article{Kuga_2025, title={Memory-related neurophysiological mecha
   in the hippocampus underlying stress susceptibility}, volume={211}, ISSN={0168-0102},
   url={http://dx.doi.org/10.1016/j.neures.2022.07.010}, DOI={10.1016/j.neures.2022.07.010},
   journal={Neuroscience Research}, publisher={Elsevier BV}, author={Kuga, Nahoko and
-  Sasaki, Takuya}, year={2025}, month=feb, pages={3–9} }
+  Sasaki, Takuya}, year={2025}, month=Feb, pages={3–9} }
 
   '
 bibtex_source: crossref
@@ -45,3 +45,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321804+00:00'
+abstract: Stress-induced psychiatric symptoms, such as increased anxiety, decreased
+  sociality, and depression, differ considerably across individuals. The cognitive
+  model of depression proposes that biased negative memory is a crucial determinant
+  in the development of mental stress-induced disorders. Accumulating evidence from
+  both clinical and animal studies has demonstrated that such biased memory processing
+  could be triggered by the hippocampus, a region well known to be involved in declarative
+  memories. This review mainly describes how memory-related neurophysiological mechanisms
+  in the hippocampus and their interactions with other related brain regions are involved
+  in the regulation of stress susceptibility and discusses potential interventions
+  to prevent and treat stress-related psychiatric symptoms. Further neurophysiological
+  insights based on memory mechanisms are expected to devise personalized prevention
+  and therapy to confer stress resilience.

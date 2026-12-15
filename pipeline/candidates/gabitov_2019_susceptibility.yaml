@@ -45,7 +45,7 @@ bibtex_raw: ' @article{Gabitov_2019, title={Susceptibility of consolidated proce
   Ella and Boutin, Arnaud and Pinsard, Basile and Censor, Nitzan and Fogel, Stuart
   M. and Albouy, Geneviève and King, Bradley R. and Carrier, Julie and Cohen, Leonardo
   G. and Karni, Avi and Doyon, Julien}, editor={Ramanathan, Dhakshin}, year={2019},
-  month=jan, pages={e0210876} }
+  month=Jan, pages={e0210876} }
 
   '
 bibtex_source: crossref
@@ -66,3 +66,30 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321822+00:00'
+abstract: Reconsolidation theory posits that upon retrieval, consolidated memories
+  are destabilized and need to be restabilized in order to persist. It has been suggested
+  that experience with a competitive task immediately after memory retrieval may interrupt
+  these restabilization processes leading to memory loss. Indeed, using a motor sequence
+  learning paradigm, we have recently shown that, in humans, interference training
+  immediately after active task-based retrieval of the consolidated motor sequence
+  knowledge may negatively affect its performance levels. Assessing changes in tapping
+  pattern before and after interference training, we also demonstrated that this performance
+  deficit more likely indicates a genuine memory loss rather than an initial failure
+  of memory retrieval. Here, applying a similar approach, we tested the necessity
+  of the hypothetical retrieval-induced destabilization of motor memory to allow its
+  impairment. The impact of memory retrieval on performance of a new motor sequence
+  knowledge acquired during the interference training was also evaluated. Similar
+  to the immediate post-retrieval interference, interference training alone without
+  the preceding active task-based memory retrieval was also associated with impairment
+  of the pre-established motor sequence memory. Performance levels of the sequence
+  trained during the interference training, on the other hand, were impaired only
+  if this training was given immediately after memory retrieval. Noteworthy, an 8-hour
+  interval between memory retrieval and interference allowed to express intact performance
+  levels for both sequences. The current results suggest that susceptibility of the
+  consolidated motor memory to behavioral interference is independent of its active
+  task-based retrieval. Differential effects of memory retrieval on performance levels
+  of the new motor sequence encoded during the interference training further suggests
+  that memory retrieval may influence the way new information is stored by facilitating
+  its integration within the retrieved memory trace. Thus, impairment of the pre-established
+  motor memory may reflect interference from a competing memory trace rather than
+  involve interruption of reconsolidation.

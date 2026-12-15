@@ -44,3 +44,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374731+00:00'
+abstract: An epilepsy diagnosis reduces a patient's quality of life tremendously,
+  and it is a fate shared by over 50 million people worldwide. Temporal lobe epilepsy
+  (TLE) is largely considered a nongenetic or acquired form of epilepsy that develops
+  in consequence of neuronal trauma by injury, malformations, inflammation, or a prolonged
+  (febrile) seizure. Although extensive research has been conducted to understand
+  the process of epileptogenesis, a therapeutic approach to stop its manifestation
+  or to reliably cure the disease has yet to be developed. In this review, we briefly
+  summarize the current literature predominately based on data from excitotoxic rodent
+  models on the cellular events proposed to drive epileptogenesis and thoroughly discuss
+  the major molecular pathways involved, with a focus on neurogenesis-related processes
+  and transcription factors. Furthermore, recent investigations emphasized the role
+  of the genetic background for the acquisition of epilepsy, including variants of
+  neurodevelopmental genes. Mutations in associated transcription factors may have
+  the potential to innately increase the vulnerability of the hippocampus to develop
+  epilepsy following an injury-an emerging perspective on the epileptogenic process
+  in acquired forms of epilepsy.

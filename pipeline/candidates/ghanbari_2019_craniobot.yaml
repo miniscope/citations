@@ -36,7 +36,7 @@ bibtex_raw: ' @article{Ghanbari_2019, title={Craniobot: A computer numerical con
   DOI={10.1038/s41598-018-37073-w}, number={1}, journal={Scientific Reports}, publisher={Springer
   Science and Business Media LLC}, author={Ghanbari, Leila and Rynes, Mathew L. and
   Hu, Jia and Schulman, Daniel S. and Johnson, Gregory W. and Laroque, Michael and
-  Shull, Gabriella M. and Kodandaramaiah, Suhasa B.}, year={2019}, month=jan }
+  Shull, Gabriella M. and Kodandaramaiah, Suhasa B.}, year={2019}, month=Jan }
 
   '
 bibtex_source: crossref
@@ -57,3 +57,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319834+00:00'
+abstract: Over the last few decades, a plethora of tools has been developed for neuroscientists
+  to interface with the brain. Implementing these tools requires precisely removing
+  sections of the skull to access the brain. These delicate cranial microsurgical
+  procedures need to be performed on the sub-millimeter thick bone without damaging
+  the underlying tissue and therefore, require significant training. Automating some
+  of these procedures would not only enable more precise microsurgical operations,
+  but also facilitate widespread use of advanced neurotechnologies. Here, we introduce
+  the "Craniobot", a cranial microsurgery platform that combines automated skull surface
+  profiling with a computer numerical controlled (CNC) milling machine to perform
+  a variety of cranial microsurgical procedures on mice. The Craniobot utilizes a
+  low-force contact sensor to profile the skull surface and uses this information
+  to perform precise milling operations within minutes. We have used the Craniobot
+  to perform intact skull thinning and open small to large craniotomies over the dorsal
+  cortex.

@@ -34,12 +34,12 @@ seed_paper_doi: 10.1038/nature17955
 discovered_date: '2026-04-10'
 batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Koolschijn_2026, title={Noradrenaline causes a spread of association
-  in the hippocampal cognitive map}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-026-70659-x},
-  DOI={10.1038/s41467-026-70659-x}, journal={Nature Communications}, publisher={Springer
+  in the hippocampal cognitive map}, volume={17}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-026-70659-x},
+  DOI={10.1038/s41467-026-70659-x}, number={1}, journal={Nature Communications}, publisher={Springer
   Science and Business Media LLC}, author={Koolschijn, Renée S. and Parthasarathy,
   Prakriti and Browning, Michael and Przygodda, Xenia and Capitão, Liliana P. and
   Clarke, William T. and Vogels, Tim P. and O’Reilly, Jill X. and Barron, Helen C.},
-  year={2026}, month=mar }
+  year={2026}, month=Mar }
 
   '
 bibtex_source: crossref
@@ -60,3 +60,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326723+00:00'
+abstract: The mammalian brain organises knowledge about entities in the world and
+  relationships between them using cognitive maps. When forming a cognitive map, there
+  is a necessary trade-off between extending the map to make novel inferences, and
+  storing a veridical copy of past experience. However, the neural mechanisms that
+  control this trade-off remain unknown. Using a cross-scale approach that combines
+  a pharmacological intervention in humans with neural network modelling, we show
+  that the neuromodulator noradrenaline elicits a significant 'spread of association'
+  across hippocampal cognitive maps. This neural spread of association can be explained
+  by changes in synaptic plasticity that predict overgeneralisation in behaviour.
+  Thus, elevated noradrenaline during learning increases the 'smoothing kernel' for
+  plasticity across the cognitive map, allowing disparate memories to become linked
+  and distorted.

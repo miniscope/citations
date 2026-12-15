@@ -28,7 +28,7 @@ bibtex_raw: ' @article{Pu_2022, title={Event boundaries shape temporal organizat
   of memory by resetting temporal context}, volume={13}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-022-28216-9},
   DOI={10.1038/s41467-022-28216-9}, number={1}, journal={Nature Communications}, publisher={Springer
   Science and Business Media LLC}, author={Pu, Yi and Kong, Xiang-Zhen and Ranganath,
-  Charan and Melloni, Lucia}, year={2022}, month=feb }
+  Charan and Melloni, Lucia}, year={2022}, month=Feb }
 
   '
 bibtex_source: crossref
@@ -49,3 +49,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318500+00:00'
+abstract: 'In memory, our continuous experiences are broken up into discrete events.
+  Boundaries between events are known to influence the temporal organization of memory.
+  However, how and through which mechanism event boundaries shape temporal order memory
+  (TOM) remains unknown. Across four experiments, we show that event boundaries exert
+  a dual role: improving TOM for items within an event and impairing TOM for items
+  across events. Decreasing event length in a list enhances TOM, but only for items
+  at earlier local event positions, an effect we term the local primacy effect. A
+  computational model, in which items are associated to a temporal context signal
+  that drifts over time but resets at boundaries captures all behavioural results.
+  Our findings provide a unified algorithmic mechanism for understanding how and why
+  event boundaries affect TOM, reconciling a long-standing paradox of why both contextual
+  similarity and dissimilarity promote TOM.'

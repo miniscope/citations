@@ -26,7 +26,7 @@ bibtex_raw: ' @article{Sehgal_2023, title={Synaptic and intrinsic plasticity wit
   overlapping lateral amygdala ensembles following fear conditioning}, volume={17},
   ISSN={1662-5102}, url={http://dx.doi.org/10.3389/fncel.2023.1221176}, DOI={10.3389/fncel.2023.1221176},
   journal={Frontiers in Cellular Neuroscience}, publisher={Frontiers Media SA}, author={Sehgal,
-  Megha and Ehlers, Vanessa E. and Moyer, James R.}, year={2023}, month=oct }
+  Megha and Ehlers, Vanessa E. and Moyer, James R.}, year={2023}, month=Oct }
 
   '
 bibtex_source: crossref
@@ -47,3 +47,26 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321176+00:00'
+abstract: 'Introduction: New learning results in modulation of intrinsic plasticity
+  in the underlying brain regions. Such changes in intrinsic plasticity can influence
+  allocation and encoding of future memories such that new memories encoded during
+  the period of enhanced excitability are linked to the original memory. The temporal
+  window during which the two memories interact depends upon the time course of intrinsic
+  plasticity following new learning. Methods: Using the well-characterized lateral
+  amygdala-dependent auditory fear conditioning as a behavioral paradigm, we investigated
+  the time course of changes in intrinsic excitability within lateral amygdala neurons.
+  Results: We found transient changes in the intrinsic excitability of amygdala neurons.
+  Neuronal excitability was increased immediately following fear conditioning and
+  persisted for up to 4 days post-learning but was back to naïve levels 10 days following
+  fear conditioning. We also determined the relationship between learning-induced
+  intrinsic and synaptic plasticity. Synaptic plasticity following fear conditioning
+  was evident for up to 24 h but not 4 days later. Importantly, we demonstrated that
+  the enhanced neuronal intrinsic excitability was evident in many of the same neurons
+  that had undergone synaptic plasticity immediately following fear conditioning.
+  Interestingly, such a correlation between synaptic and intrinsic plasticity following
+  fear conditioning was no longer present 24 h post-learning. Discussion: These data
+  demonstrate that intrinsic and synaptic changes following fear conditioning are
+  transient and co-localized to the same neurons. Since intrinsic plasticity following
+  fear conditioning is an important determinant for the allocation and consolidation
+  of future amygdala-dependent memories, these findings establish a time course during
+  which fear memories may influence each other.'

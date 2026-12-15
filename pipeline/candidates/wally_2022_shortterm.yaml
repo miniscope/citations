@@ -30,7 +30,7 @@ bibtex_raw: ' @article{Wally_2022, title={A short-term memory trace persists for
   DOI={10.1038/s42003-022-04167-1}, number={1}, journal={Communications Biology},
   publisher={Springer Science and Business Media LLC}, author={Wally, Maha E. and
   Nomoto, Masanori and Abdou, Kareem and Murayama, Emi and Inokuchi, Kaoru}, year={2022},
-  month=nov }
+  month=Nov }
 
   '
 bibtex_source: crossref
@@ -51,3 +51,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320869+00:00'
+abstract: Active recall of short-term memory (STM) is known to last for a few hours,
+  but whether STM has long-term functions is unknown. Here we show that STM can be
+  optogenetically retrieved at a time point during which natural recall is not possible,
+  uncovering the long-term existence of an STM engram. Moreover, re-training within
+  3 days led to natural long-term recall, indicating facilitated consolidation. Inhibiting
+  offline CA1 activity during non-rapid eye movement (NREM) sleep, N-methyl-D-aspartate
+  receptor (NMDAR) activity, or protein synthesis after first exposure to the STM-forming
+  event impaired the future re-exposure-facilitated consolidation, which highlights
+  a role of protein synthesis, NMDAR and NREM sleep in the long-term storage of an
+  STM trace. These results provide evidence that STM is not completely lost within
+  hours and demonstrates a possible two-step STM consolidation, first long-term storage
+  as a behaviorally inactive engram, then transformation into an active state by recurrence
+  within 3 days.

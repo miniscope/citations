@@ -32,12 +32,12 @@ bibtex_raw: ' @article{Gobbo_2025, title={Distinct spatial distribution of poten
   dendritic spines in encoding- and recall-activated hippocampal neurons}, url={http://dx.doi.org/10.1101/2025.11.19.689242},
   DOI={10.1101/2025.11.19.689242}, publisher={openRxiv}, author={Gobbo, Francesco
   and Jacob, Ajesh and Pinto, Bruno and Mainardi, Marco and Cancedda, Laura and Cattaneo,
-  Antonino}, year={2025}, month=nov }
+  Antonino}, year={2025}, month=Nov }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

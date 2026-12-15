@@ -22,7 +22,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Wang_2018, title={Associative memory cells and their working
   principle in the brain}, volume={7}, ISSN={2046-1402}, url={http://dx.doi.org/10.12688/f1000research.13665.1},
   DOI={10.12688/f1000research.13665.1}, journal={F1000Research}, publisher={F1000
-  Research Ltd}, author={Wang, Jin-Hui and Cui, Shan}, year={2018}, month=jan, pages={108}
+  Research Ltd}, author={Wang, Jin-Hui and Cui, Shan}, year={2018}, month=Jan, pages={108}
   }
 
   '
@@ -44,3 +44,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319067+00:00'
+abstract: The acquisition, integration and storage of exogenous associated signals
+  are termed as associative learning and memory. The consequences and processes of
+  associative thinking and logical reasoning based on these stored exogenous signals
+  can be memorized as endogenous signals, which are essential for decision making,
+  intention, and planning. Associative memory cells recruited in these primary and
+  secondary associative memories are presumably the foundation for the brain to fulfill
+  cognition events and emotional reactions in life, though the plasticity of synaptic
+  connectivity and neuronal activity has been believed to be involved in learning
+  and memory. Current reports indicate that associative memory cells are recruited
+  by their mutual synapse innervations among co-activated brain regions to fulfill
+  the integration, storage and retrieval of associated signals. The activation of
+  these associative memory cells initiates information recall in the mind, and the
+  successful activation of their downstream neurons endorses memory presentations
+  through behaviors and emotion reactions. In this review, we aim to draw a comprehensive
+  diagram for associative memory cells, working principle and modulation, as well
+  as propose their roles in cognition, emotion and behaviors.

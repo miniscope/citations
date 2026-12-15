@@ -24,7 +24,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Clewett_2019, title={Transcending time in the brain: How event
   memories are constructed from experience}, volume={29}, ISSN={1098-1063}, url={http://dx.doi.org/10.1002/hipo.23074},
   DOI={10.1002/hipo.23074}, number={3}, journal={Hippocampus}, publisher={Wiley},
-  author={Clewett, David and DuBrow, Sarah and Davachi, Lila}, year={2019}, month=feb,
+  author={Clewett, David and DuBrow, Sarah and Davachi, Lila}, year={2019}, month=Feb,
   pages={162–183} }
 
   '
@@ -46,3 +46,22 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317688+00:00'
+abstract: Our daily lives unfold continuously, yet when we reflect on the past, we
+  remember those experiences as distinct and cohesive events. To understand this phenomenon,
+  early investigations focused on how and when individuals perceive natural breakpoints,
+  or boundaries, in ongoing experience. More recent research has examined how these
+  boundaries modulate brain mechanisms that support long-term episodic memory. This
+  work has revealed that a complex interplay between hippocampus and prefrontal cortex
+  promotes the integration and separation of sequential information to help organize
+  our experiences into mnemonic events. Here, we discuss how both temporal stability
+  and change in one's thoughts, goals, and surroundings may provide scaffolding for
+  these neural processes to link and separate memories across time. When learning
+  novel or familiar sequences of information, dynamic hippocampal processes may work
+  both independently from and in concert with other brain regions to bind sequential
+  representations together in memory. The formation and storage of discrete episodic
+  memories may occur both proactively as an experience unfolds. They may also occur
+  retroactively, either during a context shift or when reactivation mechanisms bring
+  the past into the present to allow integration. We also describe conditions and
+  factors that shape the construction and integration of event memories across different
+  timescales. Together these findings shed new light on how the brain transcends time
+  to transform everyday experiences into meaningful memory representations.

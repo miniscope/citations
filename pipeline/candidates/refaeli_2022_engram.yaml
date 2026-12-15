@@ -30,7 +30,7 @@ bibtex_raw: ' @article{Refaeli_2022, title={Engram Stability and Maturation Duri
   Systems Consolidation Underlies Remote Memory}, url={http://dx.doi.org/10.1101/2022.07.31.502182},
   DOI={10.1101/2022.07.31.502182}, publisher={openRxiv}, author={Refaeli, Ron and
   Kreisel, Tirzah and Groysman, Maya and Adamsky, Adar and Goshen, Inbal}, year={2022},
-  month=aug }
+  month=Aug }
 
   '
 bibtex_source: crossref

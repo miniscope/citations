@@ -33,10 +33,10 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Urgolites_2020, title={Spiking activity in the human hippocampus
   prior to encoding predicts subsequent memory}, volume={117}, ISSN={1091-6490}, url={http://dx.doi.org/10.1073/pnas.2001338117},
   DOI={10.1073/pnas.2001338117}, number={24}, journal={Proceedings of the National
-  Academy of Sciences}, publisher={Proceedings of the National Academy of Sciences},
-  author={Urgolites, Zhisen J. and Wixted, John T. and Goldinger, Stephen D. and Papesh,
-  Megan H. and Treiman, David M. and Squire, Larry R. and Steinmetz, Peter N.}, year={2020},
-  month=jun, pages={13767–13770} }
+  Academy of Sciences}, publisher={National Academy of Sciences}, author={Urgolites,
+  Zhisen J. and Wixted, John T. and Goldinger, Stephen D. and Papesh, Megan H. and
+  Treiman, David M. and Squire, Larry R. and Steinmetz, Peter N.}, year={2020}, month=jun,
+  pages={13767–13770} }
 
   '
 bibtex_source: crossref
@@ -57,3 +57,24 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320190+00:00'
+abstract: Encoding activity in the medial temporal lobe, presumably evoked by the
+  presentation of stimuli (postonset activity), is known to predict subsequent memory.
+  However, several independent lines of research suggest that preonset activity also
+  affects subsequent memory. We investigated the role of preonset and postonset single-unit
+  and multiunit activity recorded from epilepsy patients as they completed a continuous
+  recognition task. In this task, words were presented in a continuous series and
+  eventually began to repeat. For each word, the patient's task was to decide whether
+  it was novel or repeated. We found that preonset spiking activity in the hippocampus
+  (when the word was novel) predicted subsequent memory (when the word was later repeated).
+  Postonset activity during encoding also predicted subsequent memory, but was simply
+  a continuation of preonset activity. The predictive effect of preonset spiking activity
+  was much stronger in the hippocampus than in three other brain regions (amygdala,
+  anterior cingulate, and prefrontal cortex). In addition, preonset and postonset
+  activity around the encoding of novel words did not predict memory performance for
+  novel words (i.e., correctly classifying the word as novel), and preonset and postonset
+  activity around the time of retrieval did not predict memory performance for repeated
+  words (i.e., correctly classifying the word as repeated). Thus, the only predictive
+  effect was between preonset activity (along with its postonset continuation) at
+  the time of encoding and subsequent memory. Taken together, these findings indicate
+  that preonset hippocampal activity does not reflect general arousal/attention but
+  instead reflects what we term "attention to encoding."

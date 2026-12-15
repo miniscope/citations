@@ -29,7 +29,7 @@ bibtex_raw: ' @article{Gerasimov_2024, title={Dynamic changes in the hippocampal
   imaging}, volume={17}, ISSN={1756-6606}, url={http://dx.doi.org/10.1186/s13041-024-01168-5},
   DOI={10.1186/s13041-024-01168-5}, number={1}, journal={Molecular Brain}, publisher={Springer
   Science and Business Media LLC}, author={Gerasimov, Evgenii and Pchitskaya, Ekaterina
-  and Vlasova, Olga and Bezprozvanny, Ilya}, year={2024}, month=dec }
+  and Vlasova, Olga and Bezprozvanny, Ilya}, year={2024}, month=Dec }
 
   '
 bibtex_source: crossref
@@ -50,3 +50,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321271+00:00'
+abstract: Coordinated activity of neuronal ensembles is a basis for information processing
+  in the brain. Recent development of miniscope imaging technology enabled recordings
+  of neuronal circuits activity in vivo in freely behaving animals. Acute stress is
+  believed to affect various hippocampal functions, especially memory. In the current
+  study, we utilized miniscope imaging to investigate the hippocampal neuronal circuits
+  properties in a mouse as function of time and immediately in response to an acute
+  stress, induced by passive restraint, 3 h and 10 days after. Comprehensive quantitative
+  analysis of network activity changes at the neuronal ensembles level revealed highly
+  stable neuronal activity parameters, which exhibited a rapid and robust shift in
+  response to acute stress stimulation. This shift was accompanied by the restructuring
+  of the pairwise-correlated neuronal pairs. Remarkably, we discovered that ensembles
+  activity characteristics returned to the initial state following recovery period,
+  demonstrating hippocampal homeostatic stability at the neuronal circuits level.
+  Obtained results provide an evidence about hippocampal neuronal ensembles activity
+  in response to acute stress over time.

@@ -33,7 +33,7 @@ bibtex_raw: ' @article{Lu_2018, title={MIN1PIPE: A Miniscope 1-photon-based Calc
   Imaging Signal Extraction Pipeline}, url={http://dx.doi.org/10.1101/311548}, DOI={10.1101/311548},
   publisher={openRxiv}, author={Lu, Jinghao and Li, Chunyuan and Singh-Alvarado, Jonnathan
   and Zhou, Zhe Charles and Fröhlich, Flavio and Mooney, Richard and Wang, Fan}, year={2018},
-  month=apr }
+  month=Apr }
 
   '
 bibtex_source: crossref

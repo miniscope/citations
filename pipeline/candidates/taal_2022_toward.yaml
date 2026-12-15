@@ -33,7 +33,7 @@ bibtex_raw: ' @article{Taal_2022, title={Toward implantable devices for angle-se
   DOI={10.1038/s41377-022-00708-9}, number={1}, journal={Light: Science &amp; Applications},
   publisher={Springer Science and Business Media LLC}, author={Taal, Adriaan J. and
   Lee, Changhyuk and Choi, Jaebin and Hellenkamp, Björn and Shepard, Kenneth L.},
-  year={2022}, month=jan }
+  year={2022}, month=Jan }
 
   '
 bibtex_source: crossref
@@ -54,3 +54,26 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374092+00:00'
+abstract: Implantable image sensors have the potential to revolutionize neuroscience.
+  Due to their small form factor requirements; however, conventional filters and optics
+  cannot be implemented. These limitations obstruct high-resolution imaging of large
+  neural densities. Recent advances in angle-sensitive image sensors and single-photon
+  avalanche diodes have provided a path toward ultrathin lens-less fluorescence imaging,
+  enabling plenoptic sensing by extending sensing capabilities to include photon arrival
+  time and incident angle, thereby providing the opportunity for separability of fluorescence
+  point sources within the context of light-field microscopy (LFM). However, the addition
+  of spectral sensitivity to angle-sensitive LFM reduces imager resolution because
+  each wavelength requires a separate pixel subset. Here, we present a 1024-pixel,
+  50 µm thick implantable shank-based neural imager with color-filter-grating-based
+  angle-sensitive pixels. This angular-spectral sensitive front end combines a metal-insulator-metal
+  (MIM) Fabry-Perot color filter and diffractive optics to produce the measurement
+  of orthogonal light-field information from two distinct colors within a single photodetector.
+  The result is the ability to add independent color sensing to LFM while doubling
+  the effective pixel density. The implantable imager combines angular-spectral and
+  temporal information to demix and localize multispectral fluorescent targets. In
+  this initial prototype, this is demonstrated with 45 μm diameter fluorescently labeled
+  beads in scattering medium. Fluorescent lifetime imaging is exploited to further
+  aid source separation, in addition to detecting pH through lifetime changes in fluorescent
+  dyes. While these initial fluorescent targets are considerably brighter than fluorescently
+  labeled neurons, further improvements will allow the application of these techniques
+  to in-vivo multifluorescent structural and functional neural imaging.

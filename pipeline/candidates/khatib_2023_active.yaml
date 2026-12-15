@@ -33,7 +33,7 @@ bibtex_raw: ' @article{Khatib_2023, title={Active experience, not time, determin
   url={http://dx.doi.org/10.1016/j.neuron.2023.05.014}, DOI={10.1016/j.neuron.2023.05.014},
   number={15}, journal={Neuron}, publisher={Elsevier BV}, author={Khatib, Dorgham
   and Ratzon, Aviv and Sellevoll, Mariell and Barak, Omri and Morris, Genela and Derdikman,
-  Dori}, year={2023}, month=aug, pages={2348-2356.e4} }
+  Dori}, year={2023}, month=Aug, pages={2348–2356.e4} }
 
   '
 bibtex_source: crossref

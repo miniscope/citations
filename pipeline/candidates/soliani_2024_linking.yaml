@@ -31,7 +31,7 @@ bibtex_raw: ' @article{Soliani_2024, title={Linking new information to a short-l
   url={http://dx.doi.org/10.1016/j.isci.2024.111320}, DOI={10.1016/j.isci.2024.111320},
   number={12}, journal={iScience}, publisher={Elsevier BV}, author={Soliani, Andressa
   Gabriela and Baptista, Jessica Santos and Muratori, Beatriz Gangale and Correa,
-  Lucia Armelin and Cerutti, Suzete Maria}, year={2024}, month=dec, pages={111320}
+  Lucia Armelin and Cerutti, Suzete Maria}, year={2024}, month=Dec, pages={111320}
   }
 
   '
@@ -53,3 +53,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326187+00:00'
+abstract: Novelty often influences the retention of nearby weak and transient memory
+  traces, yet its precise role in shaping long-term memory storage remains elusive.
+  Here, we demonstrate that a short-lasting memory is stabilized into a long-lasting
+  one when new information is linked to the weak mnemonic trace in rats, resulting
+  in the formation of long-term memories that are recalled together. An increased
+  overlap between neuronal ensembles and de novo protein synthesis in the dorsal CA1
+  region of the hippocampus (dCA1) mediates this process. This intricate interconnectedness
+  relies on both temporal and contextual relations between experiences, enhancing
+  the adaptive value of memory consolidation. Finally, this phenomenon is negatively
+  affected by aging, which is associated with reduced ensemble size after novelty
+  exposure and diminished overlap between ensembles in aged dCA1. These findings provide
+  valuable insights into the selectivity and malleability of memory consolidation
+  and its decline during aging.

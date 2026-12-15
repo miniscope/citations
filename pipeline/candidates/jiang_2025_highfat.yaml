@@ -41,7 +41,7 @@ bibtex_raw: ' @article{Jiang_2025, title={High-fat diet disrupts a septal contro
   DOI={10.1038/s41467-025-68010-x}, number={1}, journal={Nature Communications}, publisher={Springer
   Science and Business Media LLC}, author={Jiang, Shaolei and Lai, Shishi and Jing,
   Haiyang and Wu, Xiaocong and Li, Fengling and Chen, Bo and Bao, Jin and Wang, Liping
-  and Chen, Gaowei and Zhu, Yingjie}, year={2025}, month=dec }
+  and Chen, Gaowei and Zhu, Yingjie}, year={2025}, month=Dec }
 
   '
 bibtex_source: crossref
@@ -62,3 +62,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326605+00:00'
+abstract: The global epidemic of diet-induced obesity poses a significant health challenge.
+  Among brain regions regulating energy homeostasis, the lateral septum has emerged
+  as a critical brake on feeding behavior to prevent overeating. However, the neural
+  adaptations within the septal area under high-fat diet (HFD) and consequent contributions
+  to obesity remain unknown. Utilizing high-throughput single-nucleus RNA sequencing,
+  slice electrophysiology and in vivo calcium imaging, we identified HFD-induced alterations
+  in the transcriptional profiles and neural activity within the septal area of male
+  mice. The HFD suppresses septal neuronal activity by downregulating hyperpolarization-activated
+  cyclic nucleotide-gated channel 1 (Hcn1), and weakens inhibitory control over downstream
+  targets through reduced expression of glutamate decarboxylase 2 (Gad2). Overexpression
+  of Hcn1 and Gad2 enhances septal neuronal activity, restores GABA levels, and prevents
+  HFD-driven overeating and obesity. These findings illustrate how diet disrupts the
+  brain's feeding suppression system, leading to overeating and obesity.

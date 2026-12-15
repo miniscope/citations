@@ -36,7 +36,7 @@ bibtex_raw: ' @article{Coda_2025, title={Cell-type- and locus-specific epigeneti
   DOI={10.1038/s41588-025-02368-y}, number={11}, journal={Nature Genetics}, publisher={Springer
   Science and Business Media LLC}, author={Coda, Davide M. and Watt, Lisa and Glauser,
   Liliane and Batiuk, Mykhailo Y. and Burns, Allison M. and Stahl, Cora L. and Wong,
-  Lok Y. and Gräff, Johannes}, year={2025}, month=oct, pages={2661–2668} }
+  Lok Y. and Gräff, Johannes}, year={2025}, month=Oct, pages={2661–2668} }
 
   '
 bibtex_source: crossref
@@ -57,3 +57,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321421+00:00'
+abstract: Epigenetic mechanisms have long been proposed to act as molecular mnemonics1-3,
+  but whether the epigenetic makeup of a single genomic site can guide learnt behaviors
+  remains unknown. Here we combined CRISPR-based epigenetic editing tools4,5 with
+  c-Fos-driven engram technologies6,7 to address this question in memory-bearing neuronal
+  ensembles. Focusing on the promoter of Arc, which encodes a master regulator of
+  synaptic plasticity8, we found that its locus-specific and temporally controlled
+  epigenetic editing is necessary and sufficient to regulate memory expression. Such
+  effects occurred irrespective of the memory phase-during the initially labile period
+  after learning and for fully consolidated memories-and were reversible within subject,
+  testifying to their inherent plasticity. These findings provide a proof-of-principle
+  that site-specific epigenetic dynamics are causally implicated in memory expression.

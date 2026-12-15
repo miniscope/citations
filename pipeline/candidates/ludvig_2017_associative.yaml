@@ -26,7 +26,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Ludvig_2017, title={Associative Learning from Replayed Experience},
   url={http://dx.doi.org/10.1101/100800}, DOI={10.1101/100800}, publisher={openRxiv},
   author={Ludvig, Elliot A. and Mirian, Mahdieh S. and Kehoe, E. James and Sutton,
-  Richard S.}, year={2017}, month=jan }
+  Richard S.}, year={2017}, month=Jan }
 
   '
 bibtex_source: crossref
@@ -47,3 +47,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.323185+00:00'
+abstract: We develop an extension of the Rescorla-Wagner model of associative learning.
+  In addition to learning from the current trial, the new model supposes that animals
+  store and replay previous trials, learning from the replayed trials using the same
+  learning rule. This simple idea provides a unified explanation for diverse phenomena
+  that have proved challenging to earlier associative models, including spontaneous
+  recovery, latent inhibition, retrospective revaluation, and trial spacing effects.
+  For example, spontaneous recovery is explained by supposing that the animal replays
+  its previous trials during the interval between extinction and test. These include
+  earlier acquisition trials as well as recent extinction trials, and thus there is
+  a gradual re-acquisition of the conditioned response. We present simulation results
+  for the simplest version of this replay idea, where the trial memory is assumed
+  empty at the beginning of an experiment, all experienced trials are stored and none
+  removed, and sampling from the memory is performed at random. Even this minimal
+  replay model is able to explain the challenging phenomena, illustrating the explanatory
+  power of an associative model enhanced by learning from remembered as well as real
+  experiences.

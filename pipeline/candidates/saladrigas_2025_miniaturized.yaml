@@ -1,7 +1,7 @@
 doi: 10.1364/boe.576516
 openalex_id: W4415687008
 pmid: null
-pmcid: null
+pmcid: PMC12795426
 title: Miniaturized widefield microscope for high speed in vivo voltage imaging
 authors:
 - first: Catherine A.
@@ -50,12 +50,12 @@ bibtex_raw: ' @article{Saladrigas_2025, title={Miniaturized widefield microscope
   Alec and Zohrabi, Mo and Miscles, Eduardo J. and Futia, Gregory L. and Baker, Larry
   V. and Zhang, Ye and Kymissis, Ioannis and Bright, Victor M. and Welle, Cristin
   G. and Restrepo, Diego and Gopinath, Juliet T. and Gibson, Emily A.}, year={2025},
-  month=dec, pages={1} }
+  month=Dec, pages={1} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -71,3 +71,13 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374753+00:00'
+abstract: Functional imaging in freely moving animals with genetically encoded voltage
+  indicators (GEVIs) will open new capabilities for neuroscientists to study the behavioral
+  relevance of neural activity with high spatial and temporal precision. However,
+  miniaturization of an imaging system with sufficient collection efficiency to resolve
+  the small changes in fluorescence yield from voltage spikes, as well as the development
+  of efficient image sensors that are sufficiently fast to capture them, has proven
+  challenging. We present a miniaturized microscope designed for voltage imaging,
+  with a numerical aperture of 0.6, a 250 µm field of view, and a 1.3-1.6 mm working
+  distance that weighs 16.4 g. We show it is capable of imaging in vivo voltage spikes
+  from Voltron2 with a spike peak-to-noise ratio >3 at a framerate of 530 Hz.

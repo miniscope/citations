@@ -49,3 +49,7 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.323078+00:00'
+abstract: We present a fluorescence microscope design that enables imaging of thousands
+  of cortical neurons in freely-moving mice. The design eliminates traditional illumination
+  optics, allowing for head-mounted microscopes with both a lower weight (1.4 gram)
+  and a larger field-of-view (~4 mm diameter) than previously possible.

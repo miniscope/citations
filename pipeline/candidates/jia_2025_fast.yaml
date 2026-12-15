@@ -29,7 +29,7 @@ bibtex_raw: ' @article{Jia_2025, title={Fast excitatory modulations paradoxicall
   and unstable limit cycles}, volume={199}, ISSN={0960-0779}, url={http://dx.doi.org/10.1016/j.chaos.2025.116752},
   DOI={10.1016/j.chaos.2025.116752}, journal={Chaos, Solitons &amp; Fractals}, publisher={Elsevier
   BV}, author={Jia, Yanbing and Gu, Huaguang and Wang, Xianjun and Li, Yuye}, year={2025},
-  month=oct, pages={116752} }
+  month=Oct, pages={116752} }
 
   '
 bibtex_source: crossref

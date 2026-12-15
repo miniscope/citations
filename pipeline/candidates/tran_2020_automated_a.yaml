@@ -32,7 +32,7 @@ bibtex_raw: ' @article{Tran_2020, title={Automated curation of CNMF-E-extracted 
   spatial footprints and calcium traces using open-source AutoML tools}, url={http://dx.doi.org/10.1101/2020.03.13.991216},
   DOI={10.1101/2020.03.13.991216}, publisher={openRxiv}, author={Tran, LM and Mocle,
   AJ and Ramsaran, AI and Jacob, AD and Frankland, PW and Josselyn, SA}, year={2020},
-  month=mar }
+  month=Mar }
 
   '
 bibtex_source: crossref

@@ -35,11 +35,11 @@ seed_paper_doi: 10.1038/nature17955
 discovered_date: '2026-04-10'
 batch_id: backlog_2026-04-10
 bibtex_raw: " @article{Chen_2022, title={DeCalciOn: A hardware system for real-time\
-  \ decoding of\n                  in-vivo\n                  calcium imaging data},\
-  \ url={http://dx.doi.org/10.1101/2022.01.31.478424}, DOI={10.1101/2022.01.31.478424},\
+  \ decoding of\n                  <i>in-vivo</i>\n                  calcium imaging\
+  \ data}, url={http://dx.doi.org/10.1101/2022.01.31.478424}, DOI={10.1101/2022.01.31.478424},\
   \ publisher={openRxiv}, author={Chen, Zhe and Blair, Garrett J. and Guo, Changliang\
   \ and Zhou, Jim and Izquierdo, Alicia and Golshani, Peyman and Cong, Jason and Aharoni,\
-  \ Daniel and Blair, Hugh T.}, year={2022}, month=feb }\n"
+  \ Daniel and Blair, Hugh T.}, year={2022}, month=Feb }\n"
 bibtex_source: crossref
 fulltext:
   source: unpaywall

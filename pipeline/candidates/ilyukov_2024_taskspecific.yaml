@@ -40,7 +40,7 @@ bibtex_raw: ' @article{Ilyukov_2024, title={Task-specific approach in customized
   Journal Special Topics}, publisher={Springer Science and Business Media LLC}, author={Ilyukov,
   Egor and Myagkov, Dmitry and Tuktarov, Dmitry and Popov, Sergey and Inozemtsev,
   Timofey and Blokhina, Inna and Terskov, Andrey and Adushkina, Viktoria and Zlatogorskaya,
-  Daria}, year={2024}, month=feb, pages={671–675} }
+  Daria}, year={2024}, month=Feb, pages={671–675} }
 
   '
 bibtex_source: crossref

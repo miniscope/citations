@@ -35,7 +35,7 @@ bibtex_raw: ' @article{Corches_2019, title={Differential fear conditioning gener
   url={http://dx.doi.org/10.1016/j.bbr.2018.11.042}, DOI={10.1016/j.bbr.2018.11.042},
   journal={Behavioural Brain Research}, publisher={Elsevier BV}, author={Corches,
   Alex and Hiroto, Alex and Bailey, Tyler W. and Speigel, John H. and Pastore, Justin
-  and Mayford, Mark and Korzus, Edward}, year={2019}, month=mar, pages={169–184} }
+  and Mayford, Mark and Korzus, Edward}, year={2019}, month=Mar, pages={169–184} }
 
   '
 bibtex_source: crossref

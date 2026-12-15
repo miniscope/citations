@@ -1,7 +1,7 @@
 doi: 10.1523/jneurosci.0171-22.2023
 openalex_id: W4362636677
 pmid: null
-pmcid: null
+pmcid: PMC7614507
 title: Microscale Neuronal Activity Collectively Drives Chaotic and Inflexible Dynamics
   at the Macroscale in Seizures
 authors:
@@ -38,12 +38,12 @@ bibtex_raw: ' @article{Burrows_2023, title={Microscale Neuronal Activity Collect
   number={18}, journal={The Journal of Neuroscience}, publisher={Society for Neuroscience},
   author={Burrows, Dominic R. W. and Diana, Giovanni and Pimpel, Birgit and Moeller,
   Friederike and Richardson, Mark P. and Bassett, Dani S. and Meyer, Martin P. and
-  Rosch, Richard E.}, year={2023}, month=apr, pages={3259–3283} }
+  Rosch, Richard E.}, year={2023}, month=Apr, pages={3259–3283} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -59,3 +59,36 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374218+00:00'
+abstract: Neuronal activity propagates through the network during seizures, engaging
+  brain dynamics at multiple scales. Such propagating events can be described through
+  the avalanches framework, which can relate spatiotemporal activity at the microscale
+  with global network properties. Interestingly, propagating avalanches in healthy
+  networks are indicative of critical dynamics, where the network is organized to
+  a phase transition, which optimizes certain computational properties. Some have
+  hypothesized that the pathologic brain dynamics of epileptic seizures are an emergent
+  property of microscale neuronal networks collectively driving the brain away from
+  criticality. Demonstrating this would provide a unifying mechanism linking microscale
+  spatiotemporal activity with emergent brain dysfunction during seizures. Here, we
+  investigated the effect of drug-induced seizures on critical avalanche dynamics,
+  using in vivo whole-brain two-photon imaging of GCaMP6s larval zebrafish (males
+  and females) at single neuron resolution. We demonstrate that single neuron activity
+  across the whole brain exhibits a loss of critical statistics during seizures, suggesting
+  that microscale activity collectively drives macroscale dynamics away from criticality.
+  We also construct spiking network models at the scale of the larval zebrafish brain,
+  to demonstrate that only densely connected networks can drive brain-wide seizure
+  dynamics away from criticality. Importantly, such dense networks also disrupt the
+  optimal computational capacities of critical networks, leading to chaotic dynamics,
+  impaired network response properties and sticky states, thus helping to explain
+  functional impairments during seizures. This study bridges the gap between microscale
+  neuronal activity and emergent macroscale dynamics and cognitive dysfunction during
+  seizures. SIGNIFICANCE STATEMENT Epileptic seizures are debilitating and impair
+  normal brain function. It is unclear how the coordinated behavior of neurons collectively
+  impairs brain function during seizures. To investigate this we perform fluorescence
+  microscopy in larval zebrafish, which allows for the recording of whole-brain activity
+  at single-neuron resolution. Using techniques from physics, we show that neuronal
+  activity during seizures drives the brain away from criticality, a regime that enables
+  both high and low activity states, into an inflexible regime that drives high activity
+  states. Importantly, this change is caused by more connections in the network, which
+  we show disrupts the ability of the brain to respond appropriately to its environment.
+  Therefore, we identify key neuronal network mechanisms driving seizures and concurrent
+  cognitive dysfunction.

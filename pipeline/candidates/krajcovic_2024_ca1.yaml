@@ -30,7 +30,7 @@ bibtex_raw: ' @article{Krajcovic_2024, title={CA1 ensemble plasticity is coupled
   context change and modulated by task familiarity}, url={http://dx.doi.org/10.1101/2024.08.19.608588},
   DOI={10.1101/2024.08.19.608588}, publisher={openRxiv}, author={Krajcovic, Branislav
   and Cernotova, Daniela and Stuchlik, Ales and Kubik, Stepan and Svoboda, Jan}, year={2024},
-  month=aug }
+  month=Aug }
 
   '
 bibtex_source: crossref

@@ -1,7 +1,7 @@
 doi: 10.7554/elife.92543
 openalex_id: W4389347882
 pmid: null
-pmcid: null
+pmcid: PMC11219043
 title: Systemic pharmacological suppression of neural activity reverses learning impairment
   in a mouse model of Fragile X syndrome
 authors:
@@ -36,7 +36,7 @@ bibtex_raw: ' @article{Shakhawat_2024, title={Systemic pharmacological suppressi
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending

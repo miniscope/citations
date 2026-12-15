@@ -31,7 +31,7 @@ bibtex_raw: ' @article{Wu_2024, title={Mesoscopic calcium imaging in a head-unre
   url={http://dx.doi.org/10.1038/s41467-024-45417-6}, DOI={10.1038/s41467-024-45417-6},
   number={1}, journal={Nature Communications}, publisher={Springer Science and Business
   Media LLC}, author={Wu, Jimin and Chen, Yuzhi and Veeraraghavan, Ashok and Seidemann,
-  Eyal and Robinson, Jacob T.}, year={2024}, month=feb }
+  Eyal and Robinson, Jacob T.}, year={2024}, month=Feb }
 
   '
 bibtex_source: crossref
@@ -52,3 +52,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374239+00:00'
+abstract: Mesoscopic calcium imaging enables studies of cell-type specific neural
+  activity over large areas. A growing body of literature suggests that neural activity
+  can be different when animals are free to move compared to when they are restrained.
+  Unfortunately, existing systems for imaging calcium dynamics over large areas in
+  non-human primates (NHPs) are table-top devices that require restraint of the animal's
+  head. Here, we demonstrate an imaging device capable of imaging mesoscale calcium
+  activity in a head-unrestrained male non-human primate. We successfully miniaturize
+  our system by replacing lenses with an optical mask and computational algorithms.
+  The resulting lensless microscope can fit comfortably on an NHP, allowing its head
+  to move freely while imaging. We are able to measure orientation columns maps over
+  a 20 mm2 field-of-view in a head-unrestrained macaque. Our work establishes mesoscopic
+  imaging using a lensless microscope as a powerful approach for studying neural activity
+  under more naturalistic conditions.

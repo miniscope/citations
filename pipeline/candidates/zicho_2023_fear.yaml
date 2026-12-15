@@ -60,3 +60,21 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320693+00:00'
+abstract: Fear-related memory traces are encoded by sparse populations of hippocampal
+  principal neurons that are recruited based on their inhibitory-excitatory balance
+  during memory formation. Later, the reactivation of the same principal neurons can
+  recall the memory. The details of this mechanism are still unclear. Here, we investigated
+  whether disinhibition could play a major role in this process. Using optogenetic
+  behavioral experiments, we found that when fear was associated with the inhibition
+  of mouse hippocampal somatostatin positive interneurons, the re-inhibition of the
+  same interneurons could recall fear memory. Pontine nucleus incertus neurons selectively
+  inhibit hippocampal somatostatin cells. We also found that when fear was associated
+  with the activity of these incertus neurons or fibers, the reactivation of the same
+  incertus neurons or fibers could also recall fear memory. These incertus neurons
+  showed correlated activity with hippocampal principal neurons during memory recall
+  and were strongly innervated by memory-related neocortical centers, from which the
+  inputs could also control hippocampal disinhibition in vivo. Nonselective inhibition
+  of these mouse hippocampal somatostatin or incertus neurons impaired memory recall.
+  Our data suggest a novel disinhibition-based memory mechanism in the hippocampus
+  that is supported by local somatostatin interneurons and their pontine brainstem
+  inputs.

@@ -38,7 +38,7 @@ bibtex_raw: ' @article{Manley_2024, title={Simultaneous, cortex-wide dynamics of
   DOI={10.1016/j.neuron.2024.02.011}, number={10}, journal={Neuron}, publisher={Elsevier
   BV}, author={Manley, Jason and Lu, Sihao and Barber, Kevin and Demas, Jeffrey and
   Kim, Hyewon and Meyer, David and Traub, Francisca Martínez and Vaziri, Alipasha},
-  year={2024}, month=may, pages={1694-1709.e5} }
+  year={2024}, month=may, pages={1694–1709.e5} }
 
   '
 bibtex_source: crossref

@@ -36,7 +36,7 @@ bibtex_raw: ' @article{Greene_2022, title={EDoF-Miniscope: pupil engineering for
   depth-of-field imaging in a fluorescence miniscope}, url={http://dx.doi.org/10.1101/2022.08.05.502947},
   DOI={10.1101/2022.08.05.502947}, publisher={openRxiv}, author={Greene, Joseph and
   Xue, Yujia and Alido, Jeffrey and Matlock, Alex and Hu, Guorong and Kiliç, Kivilcim
-  and Davison, Ian and Tian, Lei}, year={2022}, month=aug }
+  and Davison, Ian and Tian, Lei}, year={2022}, month=Aug }
 
   '
 bibtex_source: crossref

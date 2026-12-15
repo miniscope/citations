@@ -1,7 +1,7 @@
 doi: 10.1117/1.nph.11.s1.s11508
 openalex_id: W4392122151
 pmid: null
-pmcid: null
+pmcid: PMC10885521
 title: Recent advances in light patterned optogenetic photostimulation in freely moving
   mice
 authors:
@@ -23,15 +23,16 @@ seed_paper_doi: 10.1126/sciadv.adg3918
 discovered_date: '2026-04-10'
 batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Lorca_C_mara_2024, title={Recent advances in light patterned
-  optogenetic photostimulation in freely moving mice}, volume={11}, ISSN={2329-423X},
+  optogenetic photostimulation in freely moving mice}, volume={11}, ISSN={2329-4248},
   url={http://dx.doi.org/10.1117/1.nph.11.s1.s11508}, DOI={10.1117/1.nph.11.s1.s11508},
   number={S1}, journal={Neurophotonics}, publisher={SPIE-Intl Soc Optical Eng}, author={Lorca-Cámara,
-  Antonio and Blot, François G. C. and Accanto, Nicolò}, year={2024}, month=feb }
+  Antonio and Blot, François G. C. and Accanto, Nicolò}, year={2024}, month=Feb, pages={1–12}
+  }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -47,3 +48,11 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019276+00:00'
+abstract: Optogenetics opened the door to a new era of neuroscience. New optical developments
+  are under way to enable high-resolution neuronal activity imaging and selective
+  photostimulation of neuronal ensembles in freely moving animals. These advancements
+  could allow researchers to interrogate, with cellular precision, functionally relevant
+  neuronal circuits in the framework of naturalistic brain activity. We provide an
+  overview of the current state-of-the-art of imaging and photostimulation in freely
+  moving rodents and present a road map for future optical and engineering developments
+  toward miniaturized microscopes that could reach beyond the currently existing systems.

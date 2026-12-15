@@ -47,3 +47,23 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321899+00:00'
+abstract: Experienced events consist of several elements which need to be bound together
+  in memory to represent the event in a coherent manner. Given such bindings, the
+  retrieval of one event element should be related to the successful retrieval of
+  another element of the same event, thus leading to a stochastic dependency of the
+  retrieval of event elements. The way in which bindings are structured is not yet
+  clearly established and only few moderators of the binding of event elements have
+  been identified. We present results from three experiments aiming to distinguish
+  between an integrated binding structure, in which event elements are bound into
+  a unitary representation, and a hierarchical binding structure, in which event elements
+  are preferentially bound to specific types of elements. Experiments 2 and 3 were
+  additionally designed to identify animacy, an entity's property of being alive,
+  as a potential moderator of the binding of event elements. We also offer a new approach
+  for modelling dependencies of the retrieval of event elements which mitigates some
+  limitations of previous approaches. Consistent with previous literature, we found
+  dependencies of the retrieval of event elements if all of an event's constituent
+  associations were shown. We found mixed evidence for integrated or hierarchical
+  binding structures but found dependency of the retrieval of event elements to be
+  sensitive to the presence of animacy in an event. The results suggest that binding
+  structures may vary depending on moderators such as animacy or event structure awareness.
+  Theoretical implications and directions for future research are discussed.

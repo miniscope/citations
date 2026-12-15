@@ -46,3 +46,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317776+00:00'
+abstract: When exploring new environments animals form spatial memories that are updated
+  with experience and retrieved upon re-exposure to the same environment. The hippocampus
+  is thought to support these memory processes, but how this is achieved by different
+  subnetworks such as CA1 and CA3 remains unclear. To understand how hippocampal spatial
+  representations emerge and evolve during familiarization, we performed 2-photon
+  calcium imaging in mice running in new virtual environments and compared the trial-to-trial
+  dynamics of place cells in CA1 and CA3 over days. We find that place fields in CA1
+  emerge rapidly but tend to shift backwards from trial-to-trial and remap upon re-exposure
+  to the environment a day later. In contrast, place fields in CA3 emerge gradually
+  but show more stable trial-to-trial and day-to-day dynamics. These results reflect
+  different roles in CA1 and CA3 in spatial memory processing during familiarization
+  to new environments and constrain the potential mechanisms that support them.

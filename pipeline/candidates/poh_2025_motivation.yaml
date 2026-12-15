@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Poh_2026, title={Motivation as Neural Context for Adaptiv
   Learning and Memory Formation}, volume={77}, ISSN={1545-2085}, url={http://dx.doi.org/10.1146/annurev-psych-032525-031744},
   DOI={10.1146/annurev-psych-032525-031744}, number={1}, journal={Annual Review of
   Psychology}, publisher={Annual Reviews}, author={Poh, Jia-Hou and Adcock, R. Alison},
-  year={2026}, month=jan, pages={49–80} }
+  year={2026}, month=Jan, pages={49–80} }
 
   '
 bibtex_source: crossref
@@ -44,3 +44,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326470+00:00'
+abstract: Our memories shape our perception of the world and guide adaptive behavior.
+  Rather than being a veridical record of experiences, memory is selective. An accumulating
+  body of work suggests that motivational states, emerging from the interplay between
+  internal and external demands, play a critical role in determining what information
+  is encoded in memory and how. Central to the regulation of motivational states are
+  dopaminergic and noradrenergic neuromodulatory systems that can coordinate brain
+  activity to determine how information is propagated, shaping memory outcomes. In
+  this review, we propose that motivational states supported by the dopaminergic ventral
+  tegmental area would facilitate the formation of flexible associative memory, while
+  the noradrenergic locus coeruleus would facilitate unitized goal-relevant memory.
+  By considering how neuromodulatory systems can support different neural contexts,
+  we aim to explain how motivation enables an adaptive memory system, and in bridging
+  motivation and memory, we aim to offer a framework for insights applicable to education
+  and clinical practice.

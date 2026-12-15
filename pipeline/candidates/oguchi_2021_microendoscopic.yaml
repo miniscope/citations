@@ -38,7 +38,7 @@ bibtex_raw: ' @article{Oguchi_2021, title={Microendoscopic calcium imaging of th
   DOI={10.1038/s41598-021-96532-z}, number={1}, journal={Scientific Reports}, publisher={Springer
   Science and Business Media LLC}, author={Oguchi, Mineki and Jiasen, Jiang and Yoshioka,
   Toshihide W. and Tanaka, Yasuhiro R. and Inoue, Kenichi and Takada, Masahiko and
-  Kikusui, Takefumi and Nomoto, Kensaku and Sakagami, Masamichi}, year={2021}, month=aug
+  Kikusui, Takefumi and Nomoto, Kensaku and Sakagami, Masamichi}, year={2021}, month=Aug
   }
 
   '
@@ -60,3 +60,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321790+00:00'
+abstract: In vivo calcium imaging with genetically encoded indicators has recently
+  been applied to macaque brains to monitor neural activities from a large population
+  of cells simultaneously. Microendoscopic calcium imaging combined with implantable
+  gradient index lenses captures neural activities from deep brain areas with a compact
+  and convenient setup; however, this has been limited to rodents and marmosets. Here,
+  we developed miniature fluorescent microscopy to image neural activities from the
+  primary visual cortex of behaving macaques. We found tens of clear fluorescent signals
+  from three of the six brain hemispheres. A subset of these neurons showed clear
+  retinotopy and orientation tuning. Moreover, we successfully decoded the stimulus
+  orientation and tracked the cells across days. These results indicate that microendoscopic
+  calcium imaging is feasible and reasonable for investigating neural circuits in
+  the macaque brain by monitoring fluorescent signals from a large number of neurons.

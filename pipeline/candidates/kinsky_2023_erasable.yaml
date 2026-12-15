@@ -33,7 +33,7 @@ bibtex_raw: ' @article{Kinsky_2023, title={Erasable Hippocampal Neural Signature
   Predict Memory Discrimination}, url={http://dx.doi.org/10.1101/2023.02.02.526824},
   DOI={10.1101/2023.02.02.526824}, publisher={openRxiv}, author={Kinsky, Nathaniel
   R. and Orlin, Daniel J. and Ruesch, Evan A. and Kim, Brian and Coello, Siria and
-  Diba, Kamran and Ramirez, Steve}, year={2023}, month=feb }
+  Diba, Kamran and Ramirez, Steve}, year={2023}, month=Feb }
 
   '
 bibtex_source: crossref

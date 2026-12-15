@@ -36,7 +36,7 @@ bibtex_raw: ' @article{Heiser_2025, title={Brain-wide microstrokes affect the st
   DOI={10.1038/s41467-025-58688-4}, number={1}, journal={Nature Communications}, publisher={Springer
   Science and Business Media LLC}, author={Heiser, Hendrik and Kiessler, Filippo and
   Roggenbach, Adrian and Ibanez, Victor and Wieckhorst, Martin and Helmchen, Fritjof
-  and Gjorgjieva, Julijana and Wahl, Anna-Sophia}, year={2025}, month=apr }
+  and Gjorgjieva, Julijana and Wahl, Anna-Sophia}, year={2025}, month=Apr }
 
   '
 bibtex_source: crossref
@@ -57,3 +57,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374000+00:00'
+abstract: Cognitive deficits affect over 70% of stroke survivors, yet the mechanisms
+  by which multiple small ischemic events contribute to cognitive decline remain poorly
+  understood. In this study, we employed chronic two-photon calcium imaging to longitudinally
+  track the fate of individual neurons in the hippocampus of mice navigating a virtual
+  reality environment, both before and after inducing brain-wide microstrokes. Our
+  findings reveal that, under normal conditions, hippocampal neurons exhibit varying
+  degrees of stability in their spatial memory coding. However, microstrokes disrupted
+  this functional network architecture, leading to cognitive impairments. Notably,
+  the preservation of stable coding place cells, along with the stability, precision,
+  and persistence of the hippocampal network, was strongly predictive of cognitive
+  outcomes. Mice with more synchronously active place cells near important locations
+  demonstrated recovery from cognitive impairment. This study uncovers critical cellular
+  responses and network alterations following brain injury, providing a foundation
+  for novel therapeutic strategies preventing cognitive decline.

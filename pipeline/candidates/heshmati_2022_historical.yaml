@@ -1,7 +1,7 @@
 doi: 10.1097/aln.0000000000004148
 openalex_id: W4220904358
 pmid: null
-pmcid: null
+pmcid: PMC9467375
 title: Historical and Modern Evidence for the Role of Reward Circuitry in Emergence
 authors:
 - first: Mitra
@@ -23,12 +23,12 @@ bibtex_raw: ' @article{Heshmati_2022, title={Historical and Modern Evidence for 
   Role of Reward Circuitry in Emergence}, volume={136}, ISSN={1528-1175}, url={http://dx.doi.org/10.1097/aln.0000000000004148},
   DOI={10.1097/aln.0000000000004148}, number={6}, journal={Anesthesiology}, publisher={Ovid
   Technologies (Wolters Kluwer Health)}, author={Heshmati, Mitra and Bruchas, Michael
-  R.}, year={2022}, month=mar, pages={997–1014} }
+  R.}, year={2022}, month=Mar, pages={997–1014} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -44,3 +44,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321061+00:00'
+abstract: Increasing evidence supports a role for brain reward circuitry in modulating
+  arousal along with emergence from anesthesia. Emergence remains an important frontier
+  for investigation, since no drug exists in clinical practice to initiate rapid and
+  smooth emergence. This review discusses clinical and preclinical evidence indicating
+  a role for two brain regions classically considered integral components of the mesolimbic
+  brain reward circuitry, the ventral tegmental area and the nucleus accumbens, in
+  emergence from propofol and volatile anesthesia. Then there is a description of
+  modern systems neuroscience approaches to neural circuit investigations that will
+  help span the large gap between preclinical and clinical investigation with the
+  shared aim of developing therapies to promote rapid emergence without agitation
+  or delirium. This article proposes that neuroscientists include models of whole-brain
+  network activity in future studies to inform the translational value of preclinical
+  investigations and foster productive dialogues with clinician anesthesiologists.

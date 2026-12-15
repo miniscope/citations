@@ -41,10 +41,10 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Zhai_2026, title={DUET: Motion-robust dual-color miniature
   two-photon                     microscope with low-crosstalk in freely behaving
   mice}, volume={1}, ISSN={2097-5813}, url={http://dx.doi.org/10.3724/pxlife.2026-0002},
-  DOI={10.3724/pxlife.2026-0002}, number={1}, journal={PhotoniX Life}, publisher={China
+  DOI={10.3724/pxlife.2026-0002}, number={0}, journal={PhotoniX Life}, publisher={China
   Science Publishing & Media Ltd.}, author={Zhai, Muyue and Yang, Bingyi and Han,
   Jiaying and He, Cong and Hu, Yanhui and Wu, Dakun and Fu, Qiang and Zhu, Hua and
-  Wu, Runlong and Cheng, Heping and Wang, Aimin}, year={2026}, month=jan, pages={4}
+  Wu, Runlong and Cheng, Heping and Wang, Aimin}, year={2026}, month=Jan, pages={4}
   }
 
   '
@@ -66,3 +66,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326767+00:00'
+abstract: We present dual-fiber excitation and temporal multiplexing (DUET), a dual-color
+  miniaturized two-photon microscope (mTPM) integrating dual-fiber laser delivery
+  and pixel-level temporal multiplexing. Two hollow-core photonic bandgap fibers with
+  exceptional bend tolerance independently deliver 920 nm and 1,030 nm femtosecond
+  pulses for fluorescence excitation, ensuring motion-robust imaging in freely moving
+  mice. A custom 0.276°-wedged dichroic mirror corrects beam-pointing mismatch from
+  dual-fiber delivery. Pixel-wise temporal gating eliminates excitation and emission
+  crosstalk without sacrificing frame rate. During tail suspension tests, a paradigm
+  inducing extreme motion, DUET achieves stable dual-color imaging of GCaMP6f- and
+  tdTomato-expressing neurons at 8.4 Hz with negligible crosstalk. This enables continuous
+  resolution of calcium dynamics from 123 excitatory and 10 inhibitory neurons throughout
+  natural behavior. DUET establishes a motion-robust, high-fidelity dual-color mTPM
+  for monitoring cell-type-specific neural interactions in vivo.

@@ -29,7 +29,7 @@ bibtex_raw: ' @article{Wang_2025, title={Maximized field-of-view deep-brain calc
   imaging through gradient-index lenses}, url={http://dx.doi.org/10.7554/elife.108991},
   DOI={10.7554/elife.108991}, publisher={eLife Sciences Publications, Ltd}, author={Wang,
   Chenmao and Cheng, Zongyue and Li, Yuting and Lin, Jianian and Cui, Meng}, year={2025},
-  month=dec }
+  month=Dec }
 
   '
 bibtex_source: crossref

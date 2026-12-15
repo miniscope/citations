@@ -52,7 +52,7 @@ bibtex_raw: ' @article{Zhou_2017, title={The interhemispheric CA1 circuit govern
   Science and Business Media LLC}, author={Zhou, Heng and Xiong, Gui-Jing and Jing,
   Liang and Song, Ning-Ning and Pu, De-Lin and Tang, Xun and He, Xiao-Bing and Xu,
   Fu-Qiang and Huang, Jing-Fei and Li, Ling-Jiang and Richter-Levin, Gal and Mao,
-  Rong-Rong and Zhou, Qi-Xin and Ding, Yu-Qiang and Xu, Lin}, year={2017}, month=dec
+  Rong-Rong and Zhou, Qi-Xin and Ding, Yu-Qiang and Xu, Lin}, year={2017}, month=Dec
   }
 
   '
@@ -74,3 +74,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320063+00:00'
+abstract: Encoding specificity theory predicts most effective recall by the original
+  conditions at encoding, while generalization endows recall flexibly under circumstances
+  which deviate from the originals. The CA1 regions have been implicated in memory
+  and generalization but whether and which locally separated mechanisms are involved
+  is not clear. We report here that fear memory is quickly formed, but generalization
+  develops gradually over 24 h. Generalization but not fear memory is impaired by
+  inhibiting ipsilateral (ips) or contralateral (con) CA1, and by optogenetic silencing
+  of the ipsCA1 projections onto conCA1. By contrast, in vivo fEPSP recordings reveal
+  that ipsCA1-conCA1 synaptic efficacy is increased with delay over 24 h when generalization
+  is formed but it is unchanged if generalization is disrupted. Direct excitation
+  of ipsCA1-conCA1 synapses using chemogenetic hM3Dq facilitates generalization formation.
+  Thus, rapid generalization is an active process dependent on bilateral CA1 regions,
+  and encoded by gradual synaptic learning in ipsCA1-conCA1 circuit.

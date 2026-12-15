@@ -29,7 +29,7 @@ bibtex_raw: ' @article{Zhang_2022, title={RNA N6-Methyladenosine Modifications a
   Its Roles in Alzheimer’s Disease}, volume={16}, ISSN={1662-5102}, url={http://dx.doi.org/10.3389/fncel.2022.820378},
   DOI={10.3389/fncel.2022.820378}, journal={Frontiers in Cellular Neuroscience}, publisher={Frontiers
   Media SA}, author={Zhang, Runjiao and Zhang, Yizhou and Guo, Fangzhen and Li, Sha
-  and Cui, Huixian}, year={2022}, month=mar }
+  and Cui, Huixian}, year={2022}, month=Mar }
 
   '
 bibtex_source: crossref
@@ -50,3 +50,13 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320774+00:00'
+abstract: The importance of epitranscriptomics in regulating gene expression has received
+  widespread attention. Recently, RNA methylation modifications, particularly N6-methyladenosine
+  (m6A), have received marked attention. m6A, the most common and abundant type of
+  eukaryotic methylation modification in RNAs, is a dynamic reversible modification
+  that regulates nuclear splicing, stability, translation, and subcellular localization
+  of RNAs. These processes are involved in the occurrence and development of many
+  diseases. An increasing number of studies have focused on the role of m6A modification
+  in Alzheimer's disease, which is the most common neurodegenerative disease. This
+  review focuses on the general features, mechanisms, and functions of m6A methylation
+  modification and its role in Alzheimer's disease.

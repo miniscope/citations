@@ -1,7 +1,7 @@
 doi: 10.1117/1.nph.10.1.015009
 openalex_id: W4360855000
 pmid: null
-pmcid: null
+pmcid: PMC10037343
 title: 'Imaging the brain in action: a motorized optical rotary joint for wide field
   fibroscopy in freely moving animals'
 authors:
@@ -26,15 +26,15 @@ discovered_date: '2026-04-10'
 batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Jost_Mousseau_2023, title={Imaging the brain in action: a motorized
   optical rotary joint for wide field fibroscopy in freely moving animals}, volume={10},
-  ISSN={2329-423X}, url={http://dx.doi.org/10.1117/1.nph.10.1.015009}, DOI={10.1117/1.nph.10.1.015009},
+  ISSN={2329-4248}, url={http://dx.doi.org/10.1117/1.nph.10.1.015009}, DOI={10.1117/1.nph.10.1.015009},
   number={01}, journal={Neurophotonics}, publisher={SPIE-Intl Soc Optical Eng}, author={Jost-Mousseau,
   Timothé and Chalabi, Max and Shulz, Daniel E. and Férézou, Isabelle}, year={2023},
-  month=mar }
+  month=Mar, pages={1–25} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -50,3 +50,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.375034+00:00'
+abstract: 'Significance: The study of neuronal processes governing behavior in awake
+  behaving mice is constantly boosted by the development of technological strategies,
+  such as miniaturized microscopes and closed-loop virtual reality systems. However,
+  the former limits the quality of recorded signals due to constrains in size and
+  weight and the latter suffers from the restriction of the movement repertoire of
+  the animal, therefore, hardly reproducing the complexity of natural multisensory
+  scenes. Aim: Another strategy that takes advantage of both approaches consists of
+  the use of a fiber-bundle interface to carry optical signals from a moving animal
+  to a conventional imaging system. However, as the bundle is usually fixed below
+  the optics, its torsion resulting from rotations of the animal inevitably constrains
+  the behavior over long recordings. Our aim was to overcome this major limitation
+  of fibroscopic imaging. Approach: We developed a motorized optical rotary joint
+  controlled by an inertial measurement unit at the animal''s head. Results: We show
+  its principle of operation, demonstrate its efficacy in a locomotion task, and propose
+  several modes of operation for a wide range of experimental designs. Conclusions:
+  Combined with an optical rotary joint, fibroscopic approaches represent an outstanding
+  tool to link neuronal activity with behavior in mice at the millisecond timescale.'

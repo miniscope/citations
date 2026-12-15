@@ -24,7 +24,7 @@ bibtex_raw: ' @article{Varga_2021, title={Delta-modulated cortical alpha oscilla
   support new knowledge generation through memory integration}, volume={244}, ISSN={1053-8119},
   url={http://dx.doi.org/10.1016/j.neuroimage.2021.118600}, DOI={10.1016/j.neuroimage.2021.118600},
   journal={NeuroImage}, publisher={Elsevier BV}, author={Varga, Nicole L. and Manns,
-  Joseph R.}, year={2021}, month=dec, pages={118600} }
+  Joseph R.}, year={2021}, month=Dec, pages={118600} }
 
   '
 bibtex_source: crossref
@@ -45,3 +45,25 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320617+00:00'
+abstract: The ability to generate new knowledge depends on integration of separate
+  information. For example, in one episode an individual may learn that apple seeds
+  are called pips. In a separate episode, the individual may then learn that pips
+  contain cyanide. Integration of the related facts in memory may then support derivation
+  of the new knowledge that apple seeds contain cyanide. Past studies show that adults
+  form relational memories that represent the commonalities among discrete events,
+  and that such integrated representation supports the ability to infer new knowledge.
+  Although these integrated representations are thought to result from linking separate
+  memories to the same neuronal ensemble, the neural mechanisms that underlie formation
+  of such linkages are not well understood. Here we examined whether self-derivation
+  of new, integrated knowledge was supported by oscillatory coherence, a means of
+  linking discrete neuronal ensembles. Cortical alpha coherence was greater when adults
+  encoded new facts that could be integrated with existing knowledge, relative to
+  encoding unrelated facts, particularly in participants who showed better performance
+  on the subsequent test of knowledge generation via fact integration. In high performers,
+  posterior alpha amplitude was also modulated by delta phase, a form of cross-frequency
+  coupling previously implicated in coordinating information stored widely throughout
+  the cortex. Examination of the timing and topography of these respective signatures
+  suggested that these oscillatory dynamics work in concert to encode and represent
+  new knowledge with respect to prior knowledge that is reactivated, thus revealing
+  fundamental mechanisms through which related memories are linked into integrated
+  knowledge structures.

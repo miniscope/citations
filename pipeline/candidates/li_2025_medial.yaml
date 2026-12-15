@@ -41,7 +41,7 @@ bibtex_raw: ' @article{Li_2025, title={Medial septum-dependent encoding of conte
   DOI={10.1016/j.celrep.2025.116338}, number={10}, journal={Cell Reports}, publisher={Elsevier
   BV}, author={Li, Rui and Wang, Xin-Wei and Zhang, Hanci and Tian, Cuiping and Xia,
   Kuilin and Zhang, Hanqing and Stevens, Raymond C. and Jiang, Wan-Chen and Wu, Dong
-  Chuan and Zhou, Ning}, year={2025}, month=oct, pages={116338} }
+  Chuan and Zhou, Ning}, year={2025}, month=Oct, pages={116338} }
 
   '
 bibtex_source: crossref
@@ -62,3 +62,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322053+00:00'
+abstract: The brain's ability to adapt to changing environments relies on encoding
+  associations between stimuli and response strategies. Hippocampal splitter cells,
+  which exhibit context-dependent firing patterns, are thought to contribute to this
+  process, but whether they encode non-spatial contextual information and the neural
+  circuits supporting such representations remains unclear. Using in vivo calcium
+  imaging, we record dorsal hippocampal activity in mice performing a conditional
+  discrimination task. Splitter cells encode both contextual input and response information
+  in a dissociable manner, with their numbers and task-specific representations increasing
+  during learning. Selective inhibition of the medial septum (MS) pathway or parvalbumin-expressing
+  neurons in the MS reduces behavioral accuracy and decreases splitter cell numbers.
+  MS inactivation specifically disrupts contextual representation without affecting
+  response-related encoding. These findings demonstrate that splitter cells rely on
+  distinct circuits to encode different components of the associative structure, with
+  the MS critically supporting contextual inputs required for flexible behavior.

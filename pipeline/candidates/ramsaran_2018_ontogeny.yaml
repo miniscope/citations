@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Ramsaran_2019, title={The ontogeny of memory persistence 
   specificity}, volume={36}, ISSN={1878-9293}, url={http://dx.doi.org/10.1016/j.dcn.2018.09.002},
   DOI={10.1016/j.dcn.2018.09.002}, journal={Developmental Cognitive Neuroscience},
   publisher={Elsevier BV}, author={Ramsaran, Adam I. and Schlichting, Margaret L.
-  and Frankland, Paul W.}, year={2019}, month=apr, pages={100591} }
+  and Frankland, Paul W.}, year={2019}, month=Apr, pages={100591} }
 
   '
 bibtex_source: crossref
@@ -46,3 +46,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318533+00:00'
+abstract: Interest in the ontogeny of memory blossomed in the twentieth century following
+  the initial observations that memories from infancy and early childhood are rapidly
+  forgotten. The intense exploration of infantile amnesia in subsequent years has
+  led to a thorough characterization of its psychological determinants, although the
+  neurobiology of memory persistence has long remained elusive. By contrast, other
+  phenomena in the ontogeny of memory like infantile generalization have received
+  relatively less attention. Despite strong evidence for reduced memory specificity
+  during ontogeny, infantile generalization is poorly understood from psychological
+  and neurobiological perspectives. In this review, we examine the ontogeny of memory
+  persistence and specificity in humans and nonhuman animals at the levels of behavior
+  and the brain. To this end, we first describe the behavioral phenotypes associated
+  with each phenomenon. Looking into the brain, we then discuss neurobiological mechanisms
+  in the hippocampus that contribute to the ontogeny of memory. Hippocampal neurogenesis
+  and critical period mechanisms have recently been discovered to underlie amnesia
+  during early development, and at the same time, we speculate that similar processes
+  may contribute to the early bias towards memory generalization.

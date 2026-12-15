@@ -33,7 +33,7 @@ bibtex_raw: ' @article{Cheng_2024, title={Egocentric processing of items in spin
   url={http://dx.doi.org/10.1016/j.neuron.2023.11.018}, DOI={10.1016/j.neuron.2023.11.018},
   number={4}, journal={Neuron}, publisher={Elsevier BV}, author={Cheng, Ning and Dong,
   Qiqi and Zhang, Zhen and Wang, Li and Chen, Xiaojing and Wang, Cheng}, year={2024},
-  month=feb, pages={646-660.e8} }
+  month=Feb, pages={646–660.e8} }
 
   '
 bibtex_source: crossref

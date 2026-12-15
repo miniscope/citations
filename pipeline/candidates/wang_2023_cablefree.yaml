@@ -1,7 +1,7 @@
 doi: 10.1117/1.jbo.28.2.026503
 openalex_id: W4319879867
 pmid: null
-pmcid: null
+pmcid: PMC9917720
 title: Cable-free brain imaging for multiple free-moving animals with miniature wireless
   microscopes
 authors:
@@ -33,16 +33,16 @@ seed_paper_doi: 10.1038/s41593-019-0559-0
 discovered_date: '2026-04-10'
 batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Wang_2023, title={Cable-free brain imaging for multiple free-moving
-  animals with miniature wireless microscopes}, volume={28}, ISSN={1083-3668}, url={http://dx.doi.org/10.1117/1.jbo.28.2.026503},
+  animals with miniature wireless microscopes}, volume={28}, ISSN={1560-2281}, url={http://dx.doi.org/10.1117/1.jbo.28.2.026503},
   DOI={10.1117/1.jbo.28.2.026503}, number={02}, journal={Journal of Biomedical Optics},
   publisher={SPIE-Intl Soc Optical Eng}, author={Wang, Yangzhen and Ma, Zhongtian
   and Li, Wenzhao and Su, Feng and Wang, Chong and Xiong, Wei and Li, Changhui and
-  Zhang, Chen}, year={2023}, month=feb }
+  Zhang, Chen}, year={2023}, month=Feb, pages={1–11} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -58,3 +58,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374798+00:00'
+abstract: 'Significance: Although several miniature microscope systems have been developed
+  to allow researchers to image brain neuron activities of free moving rodents, they
+  generally require a long cable connecting to the miniature microscope. It not only
+  limits the behavior of the animal, but also makes it challenging to study multiple
+  animals simultaneously. Aim: The aim of this work is to develop a fully wireless
+  miniature microscope that would break constraints from the connecting cables so
+  that the animals could move completely freely, allowing neuroscience researchers
+  to study more of animals'' behaviors simultaneously, such as social behavior. Approach:
+  We present a wireless mini-microscope (wScope) that enables simultaneously real-time
+  brain imaging preview from multiple free-moving animals. The wScope has a mass of
+  2.7 g and a maximum frame rate of 25 Hz at 750 μ m × 450 μ m field of view with
+  1.8 - μ m resolution. Results: The performance of the wScope is validated via real-time
+  imaging of the cerebral blood flow and the activity of neurons in the primary visual
+  cortex (V1) of different mice. Conclusions: The wScope provides a powerful tool
+  for brain imaging of multiple free moving animals in their much larger spaces and
+  more naturalistic environments.'

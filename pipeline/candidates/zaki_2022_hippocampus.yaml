@@ -42,7 +42,7 @@ bibtex_raw: ' @article{Zaki_2022, title={Hippocampus and amygdala fear memory en
   publisher={Springer Science and Business Media LLC}, author={Zaki, Yosif and Mau,
   William and Cincotta, Christine and Monasterio, Amy and Odom, Emma and Doucette,
   Emily and Grella, Stephanie L. and Merfeld, Emily and Shpokayte, Monika and Ramirez,
-  Steve}, year={2022}, month=aug, pages={1992–2001} }
+  Steve}, year={2022}, month=Aug, pages={1992–2001} }
 
   '
 bibtex_source: crossref

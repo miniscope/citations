@@ -21,11 +21,11 @@ source: openalex_cites
 seed_paper_doi: 10.1038/nature17955
 discovered_date: '2026-04-10'
 batch_id: backlog_2026-04-10
-bibtex_raw: ' @article{Cho_2017, title={Brain-wide maps of Fos expression during fear
-  learning and recall}, volume={24}, ISSN={1549-5485}, url={http://dx.doi.org/10.1101/lm.044446.116},
+bibtex_raw: ' @article{Cho_2017, title={Brain-wide maps of <i>Fos</i> expression during
+  fear learning and recall}, volume={24}, ISSN={1549-5485}, url={http://dx.doi.org/10.1101/lm.044446.116},
   DOI={10.1101/lm.044446.116}, number={4}, journal={Learning &amp; Memory}, publisher={Cold
   Spring Harbor Laboratory}, author={Cho, Jin-Hyung and Rendall, Sam D. and Gray,
-  Jesse M.}, year={2017}, month=mar, pages={169–181} }
+  Jesse M.}, year={2017}, month=Mar, pages={169–181} }
 
   '
 bibtex_source: crossref
@@ -46,3 +46,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.323144+00:00'
+abstract: Fos induction during learning labels neuronal ensembles in the hippocampus
+  that encode a specific physical environment, revealing a memory trace. In the cortex
+  and other regions, the extent to which Fos induction during learning reveals specific
+  sensory representations is unknown. Here we generate high-quality brain-wide maps
+  of Fos mRNA expression during auditory fear conditioning and recall in the setting
+  of the home cage. These maps reveal a brain-wide pattern of Fos induction that is
+  remarkably similar among fear conditioning, shock-only, tone-only, and fear recall
+  conditions, casting doubt on the idea that Fos reveals auditory-specific sensory
+  representations. Indeed, novel auditory tones lead to as much gene induction in
+  visual as in auditory cortex, while familiar (nonconditioned) tones do not appreciably
+  induce Fos anywhere in the brain. Fos expression levels do not correlate with physical
+  activity, suggesting that they are not determined by behavioral activity-driven
+  alterations in sensory experience. In the thalamus, Fos is induced more prominently
+  in limbic than in sensory relay nuclei, suggesting that Fos may be most sensitive
+  to emotional state. Thus, our data suggest that Fos expression during simple associative
+  learning labels ensembles activated generally by arousal rather than specifically
+  by a particular sensory cue.

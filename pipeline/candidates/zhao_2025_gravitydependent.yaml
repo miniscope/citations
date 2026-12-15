@@ -31,7 +31,7 @@ bibtex_raw: ' @article{Zhao_2025, title={Gravity-dependent choice of frame of re
   in the posterior parietal cortex}, volume={35}, ISSN={0960-9822}, url={http://dx.doi.org/10.1016/j.cub.2025.08.048},
   DOI={10.1016/j.cub.2025.08.048}, number={20}, journal={Current Biology}, publisher={Elsevier
   BV}, author={Zhao, Junyu and An, Baishun and Cheng, Ning and Dong, Qiqi and Wang,
-  Cheng and Chen, Xiaojing}, year={2025}, month=oct, pages={4882-4897.e6} }
+  Cheng and Chen, Xiaojing}, year={2025}, month=Oct, pages={4882–4897.e6} }
 
   '
 bibtex_source: crossref

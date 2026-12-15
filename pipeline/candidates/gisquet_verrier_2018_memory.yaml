@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Gisquet_Verrier_2018, title={Memory integration: An alter
   to the consolidation/reconsolidation hypothesis}, volume={171}, ISSN={0301-0082},
   url={http://dx.doi.org/10.1016/j.pneurobio.2018.10.002}, DOI={10.1016/j.pneurobio.2018.10.002},
   journal={Progress in Neurobiology}, publisher={Elsevier BV}, author={Gisquet-Verrier,
-  Pascale and Riccio, David C.}, year={2018}, month=dec, pages={15–31} }
+  Pascale and Riccio, David C.}, year={2018}, month=Dec, pages={15–31} }
 
   '
 bibtex_source: crossref

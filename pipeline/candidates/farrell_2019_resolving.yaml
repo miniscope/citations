@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Farrell_2019, title={Resolving the Micro-Macro Disconnect
   Address Core Features of Seizure Networks}, volume={101}, ISSN={0896-6273}, url={http://dx.doi.org/10.1016/j.neuron.2019.01.043},
   DOI={10.1016/j.neuron.2019.01.043}, number={6}, journal={Neuron}, publisher={Elsevier
   BV}, author={Farrell, Jordan S. and Nguyen, Quynh-Anh and Soltesz, Ivan}, year={2019},
-  month=mar, pages={1016–1028} }
+  month=Mar, pages={1016–1028} }
 
   '
 bibtex_source: crossref

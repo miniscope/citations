@@ -51,3 +51,13 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318891+00:00'
+abstract: Memory is composed of various phases including cellular consolidation, systems
+  consolidation, reconsolidation, and extinction. In the last few years it has been
+  shown that simple association memories can be encoded by a subset of the neuronal
+  population called engram cells. Activity of these cells is necessary and sufficient
+  for the recall of association memory. However, it is unclear which molecular mechanisms
+  allow cellular engrams to encode the diverse phases of memory. Further research
+  is needed to examine the possibility that it is the synapses between engram cells
+  (the synaptic engram) that constitute the memory. In this review we summarize recent
+  findings on cellular engrams with a focus on different phases of memory, and discuss
+  the distinct molecular mechanism required for cellular and synaptic engrams.

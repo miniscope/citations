@@ -27,7 +27,7 @@ bibtex_raw: ' @inbook{Golshani_2024, title={What Rodent Models Teach Us about th
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending
@@ -43,3 +43,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374468+00:00'
+abstract: Autism is strongly associated with epilepsy, but the mechanisms that drive
+  this association are poorly understood. Are autism-related behaviors and epilepsy
+  different manifestations of pathological excitability or altered synaptic transmission
+  induced by the same genetic changes in different brain structures? Or do early-life
+  seizures themselves drive activity-dependent changes in circuits and induce or exacerbate
+  deficits in social interaction? This chapter will review work done in the last 10
+  years in mouse models of Dravet syndrome, CACNA1a deficiency, several potassium
+  channelopathies, and the CNTNAP2 knockout model of cortical dysplasia focal epilepsy
+  syndrome to dissect mechanisms that drive the epilepsy and autism-relevant behaviors.
+  It will also review the evidence for the causal role of epilepsy in autism. To conclude,
+  it will discuss new directions for research in the coming decade, driven by the
+  development of new technologies.

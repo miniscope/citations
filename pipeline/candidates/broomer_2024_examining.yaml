@@ -50,3 +50,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019508+00:00'
+abstract: 'In humans experiencing substance use disorder (SUD), abstinence from drug
+  use is often motivated by a desire to avoid some undesirable consequence of further
+  use: health effects, legal ramifications, etc. This process can be experimentally
+  modeled in rodents by training and subsequently punishing an operant response in
+  a context-induced reinstatement procedure. Understanding the biobehavioral mechanisms
+  underlying punishment learning is critical to understanding both abstinence and
+  relapse in individuals with SUD. To date, most investigations into the neural mechanisms
+  of context-induced reinstatement following punishment have utilized discrete loss-of-function
+  manipulations that do not capture ongoing changes in neural circuitry related to
+  punishment-induced behavior change. Here, we describe a two-pronged approach to
+  analyzing the biobehavioral mechanisms of punishment learning using miniature fluorescence
+  microscopes and deep learning algorithms. We review recent advancements in both
+  techniques and consider a target neural circuit.'

@@ -47,7 +47,7 @@ bibtex_raw: ' @article{Wang_2024, title={Liquid lens based holographic camera fo
   publisher={Springer Science and Business Media LLC}, author={Wang, Di and Li, Zhao-Song
   and Zheng, Yi and Zhao, You-Ran and Liu, Chao and Xu, Jin-Bo and Zheng, Yi-Wei and
   Huang, Qian and Chang, Chen-Liang and Zhang, Da-Wei and Zhuang, Song-Lin and Wang,
-  Qiong-Hua}, year={2024}, month=feb }
+  Qiong-Hua}, year={2024}, month=Feb }
 
   '
 bibtex_source: crossref
@@ -68,3 +68,21 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019004+00:00'
+abstract: With the development of artificial intelligence, neural network provides
+  unique opportunities for holography, such as high fidelity and dynamic calculation.
+  How to obtain real 3D scene and generate high fidelity hologram in real time is
+  an urgent problem. Here, we propose a liquid lens based holographic camera for real
+  3D scene hologram acquisition using an end-to-end physical model-driven network
+  (EEPMD-Net). As the core component of the liquid camera, the first 10 mm large aperture
+  electrowetting-based liquid lens is proposed by using specially fabricated solution.
+  The design of the liquid camera ensures that the multi-layers of the real 3D scene
+  can be obtained quickly and with great imaging performance. The EEPMD-Net takes
+  the information of real 3D scene as the input, and uses two new structures of encoder
+  and decoder networks to realize low-noise phase generation. By comparing the intensity
+  information between the reconstructed image after depth fusion and the target scene,
+  the composite loss function is constructed for phase optimization, and the high-fidelity
+  training of hologram with true depth of the 3D scene is realized for the first time.
+  The holographic camera achieves the high-fidelity and fast generation of the hologram
+  of the real 3D scene, and the reconstructed experiment proves that the holographic
+  image has the advantage of low noise. The proposed holographic camera is unique
+  and can be used in 3D display, measurement, encryption and other fields.

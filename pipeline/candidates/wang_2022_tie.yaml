@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Wang_2022, title={The tie that binds: temporal coding and
   emotion}, volume={26}, ISSN={1364-6613}, url={http://dx.doi.org/10.1016/j.tics.2022.09.005},
   DOI={10.1016/j.tics.2022.09.005}, number={12}, journal={Trends in Cognitive Sciences},
   publisher={Elsevier BV}, author={Wang, Jingyi and Tambini, Arielle and Lapate, Regina
-  C.}, year={2022}, month=dec, pages={1103–1118} }
+  C.}, year={2022}, month=Dec, pages={1103–1118} }
 
   '
 bibtex_source: crossref
@@ -46,3 +46,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318899+00:00'
+abstract: Emotions are temporally dynamic, but the persistence of emotions outside
+  of their appropriate temporal context is detrimental to health and well-being. Yet,
+  precisely how temporal coding and emotional processing interact remains unclear.
+  Recently unveiled temporal context representations in the hippocampus, entorhinal
+  cortex (EC), and prefrontal cortex (PFC) support memory for what happened when.
+  Here, we discuss how these neural temporal representations may interact with densely
+  interconnected amygdala circuitry to shape emotional functioning. We propose a neuroanatomically
+  informed framework suggesting that high-fidelity temporal representations linked
+  to dynamic experiences promote emotion regulation and adaptive emotional memories.
+  Then, we discuss how newly-identified synaptic and molecular features of amygdala-hippocampal
+  projections suggest that intense, amygdala-dependent emotional responses may distort
+  temporal-coding mechanisms. We conclude by identifying key avenues for future research.

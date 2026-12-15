@@ -35,7 +35,7 @@ bibtex_raw: ' @article{Maas_2022, title={Versatile and automated workflow for th
   repair}, url={http://dx.doi.org/10.1101/2022.10.14.512256}, DOI={10.1101/2022.10.14.512256},
   publisher={openRxiv}, author={Maas, Dorien A. and Manot-Saillet, Blandine and Bun,
   Philippe and Habermacher, Chloé and Poilbout, Corinne and Rusconi, Filippo and Angulo,
-  Maria Cecilia}, year={2022}, month=oct }
+  Maria Cecilia}, year={2022}, month=Oct }
 
   '
 bibtex_source: crossref

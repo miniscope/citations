@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Kumar_2020, title={Clustered Loss of Dendritic Spines Cha
   Encoding of Related Memory}, url={http://dx.doi.org/10.1101/2020.12.17.423264},
   DOI={10.1101/2020.12.17.423264}, publisher={openRxiv}, author={Kumar, Suraj and
   Kumar, Meenakshi Prabod and Kaushik, Yagika and Jayaprakash, Balaji}, year={2020},
-  month=dec }
+  month=Dec }
 
   '
 bibtex_source: crossref
@@ -48,3 +48,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.324559+00:00'
+abstract: Generation of new spines is often thought of as a correlate of memory and
+  loss of spines is considered representing memory loss. Contrary to common belief,
+  we observe that spine loss has functional value in distinctly encoding related life
+  events rather than causing memory loss. Using spatial autocorrelation of dendritic
+  morphology obtained from in vivo longitudinal imaging, we show that clustered loss,
+  rather than gain, of new spines characterizes the formation of related memory. This
+  spatially selective dendritic spine loss occurs closer to new spines formed during
+  the acquisition of initial memory. Thus, enabling the dendrites to store multiple
+  memories and their inter relationship. Remarkably, we find acquisition of related
+  memory in the absence of NMDAR activation increases the fraction of such correlated
+  spine loss.
