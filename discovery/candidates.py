@@ -8,7 +8,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 from bib_utils import generate_key, load_bib_entries, normalize_title
 
+import requests
+
 from discovery.analysis import get_existing_pipeline_dois, save_citation
+from discovery.wiki_pages import fetch_wiki_dois, normalize_doi
 from discovery.config import load_discovery_config
 from discovery.openalex import find_citing_works, resolve_doi_to_openalex
 
@@ -83,16 +86,16 @@ def deduplicate_candidates(
     4. DOI against seed papers themselves (seed_dois)
     5. Title+year for candidates without DOIs
     """
-    existing_dois = existing_dois or set()
-    pipeline_dois = pipeline_dois or set()
-    seed_dois = seed_dois or set()
+    existing_dois = {normalize_doi(d) for d in existing_dois or ()}
+    pipeline_dois = {normalize_doi(d) for d in pipeline_dois or ()}
+    seed_dois = {normalize_doi(d) for d in seed_dois or ()}
 
     seen_dois = set()
     seen_title_years = set()
     unique = []
 
     for candidate in candidates:
-        doi = candidate.get("doi")
+        doi = normalize_doi(candidate.get("doi")) or None
         title = candidate.get("title", "")
         year = candidate.get("publication_year")
 
@@ -123,7 +126,7 @@ def deduplicate_candidates(
     return unique
 
 
-def generate_candidates(config_path=None, pipeline_root=None, from_date=None):
+def generate_candidates(config_path=None, pipeline_root=None, from_date=None, wiki_dois=None):
     """Generate candidate YAML files from all configured sources.
 
     Args:
@@ -131,6 +134,7 @@ def generate_candidates(config_path=None, pipeline_root=None, from_date=None):
         pipeline_root: Path to pipeline/ directory (or None for default).
         from_date: Optional date string (YYYY-MM-DD) to only find papers
                    published after this date. Used for weekly discovery.
+        wiki_dois: DOIs that already have wiki pages; None fetches them.
 
     Returns:
         List of Path objects for created YAML files.
@@ -154,6 +158,17 @@ def generate_candidates(config_path=None, pipeline_root=None, from_date=None):
         for e in existing_entries.values()
         if e.get("doi")
     }
+
+    # Papers that already have a wiki page (added there by curators or
+    # imports, not through the bib) are not candidates either.
+    if wiki_dois is None:
+        try:
+            wiki_dois = set(fetch_wiki_dois())
+            print(f"  {len(wiki_dois)} DOIs already have wiki pages")
+        except (requests.RequestException, KeyError, ValueError) as e:
+            print(f"  Warning: could not read wiki DOIs ({e}); approval will check again")
+            wiki_dois = set()
+    existing_dois |= {normalize_doi(d) for d in wiki_dois}
 
     pipeline_dois = get_existing_pipeline_dois(pipeline_root)
     seed_dois = {s["doi"] for s in config["seed_papers"]}

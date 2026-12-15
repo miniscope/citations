@@ -134,6 +134,16 @@ class TestFormatKeywords:
 
 
 class TestApproveCitations:
+    def test_skips_doi_already_on_wiki(self, pipeline_dirs, approved_citation, bib_file):
+        save_citation(pipeline_dirs["approved"] / "test.yaml", approved_citation)
+        stats = approve_citations(
+            pipeline_root=pipeline_dirs["candidates"].parent,
+            bib_path=bib_file,
+            wiki_dois={approved_citation["doi"].upper(): "Publication/x"},
+        )
+        assert stats == {"added": 0, "skipped": 1}
+        assert bib_file.read_text() == ""
+
     def test_appends_to_bib(self, pipeline_dirs, approved_citation, bib_file):
         save_citation(pipeline_dirs["approved"] / "test.yaml", approved_citation)
 

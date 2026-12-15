@@ -9,12 +9,14 @@ import sys
 from pathlib import Path
 
 import bibtexparser
+import requests
 from bibtexparser.bwriter import BibTexWriter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 from bib_utils import generate_key, load_bib_entries, make_parser
 
+from discovery.wiki_pages import fetch_wiki_dois, normalize_doi
 from discovery.analysis import list_citations, load_citation
 
 
@@ -89,8 +91,11 @@ def apply_bibtex_overrides(bibtex_str, overrides):
     return bibtexparser.dumps(db, writer=writer)
 
 
-def approve_citations(pipeline_root=None, bib_path=None):
+def approve_citations(pipeline_root=None, bib_path=None, wiki_dois=None):
     """Process all approved citation YAML files into references.bib.
+
+    A paper whose DOI already has a wiki page (wiki_dois, {doi: title}) is
+    skipped: adding it to the bib would make the sync create a second page.
 
     Returns:
         Dict with 'added' and 'skipped' counts.
@@ -113,6 +118,8 @@ def approve_citations(pipeline_root=None, bib_path=None):
         if e.get("doi")
     }
 
+    wiki_dois = {normalize_doi(d): t for d, t in (wiki_dois or {}).items()}
+
     approved_files = list_citations("approved", pipeline_root)
     stats = {"added": 0, "skipped": 0}
 
@@ -128,6 +135,11 @@ def approve_citations(pipeline_root=None, bib_path=None):
         doi = data.get("doi", "")
         if doi and doi.strip().lower() in existing_dois:
             print(f"  Skipping {filepath.name}: DOI already in references.bib")
+            stats["skipped"] += 1
+            continue
+
+        if doi and normalize_doi(doi) in wiki_dois:
+            print(f"  Skipping {filepath.name}: already on the wiki as {wiki_dois[normalize_doi(doi)]}")
             stats["skipped"] += 1
             continue
 
@@ -179,7 +191,19 @@ def approve_citations(pipeline_root=None, bib_path=None):
 
 
 def main():
-    stats = approve_citations()
+    import argparse
+    ap = argparse.ArgumentParser(description="Add approved citations to references.bib")
+    ap.add_argument("--skip-wiki-check", action="store_true",
+                    help="do not check the wiki for existing pages (risks duplicate pages)")
+    args = ap.parse_args()
+    wiki_dois = {}
+    if not args.skip_wiki_check:
+        try:
+            wiki_dois = fetch_wiki_dois()
+        except (requests.RequestException, KeyError, ValueError) as e:
+            raise SystemExit(f"Could not read wiki DOIs ({e}). Retry, or pass --skip-wiki-check.")
+        print(f"{len(wiki_dois)} DOIs already have wiki pages")
+    stats = approve_citations(wiki_dois=wiki_dois)
     print(f"\nDone: {stats['added']} added, {stats['skipped']} skipped")
 
 
