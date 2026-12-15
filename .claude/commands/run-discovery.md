@@ -1,14 +1,31 @@
+---
+description: Find and triage new citation candidates (generate, pre-fetch, analyze with cheap sub-agents)
+argument-hint: "[--backlog | --since YYYY-MM-DD | --since-last-run | --continue]"
+model: sonnet
+---
+
 Orchestrate the citation discovery pipeline. Mode: $ARGUMENTS
 
-If $ARGUMENTS is empty or "--backlog", run in backlog mode (all citations).
-If $ARGUMENTS is "--since YYYY-MM-DD", run in weekly mode since that date.
-If $ARGUMENTS is "--since-last-run", use the date from discovery_config.yaml.
-If $ARGUMENTS is "--continue", skip candidate generation and pre-fetch, resume analyzing existing candidates.
+- Empty or `--backlog`: all citations of the seed papers.
+- `--since YYYY-MM-DD`: weekly mode since that date.
+- `--since-last-run`: use `last_discovery_run` from discovery_config.yaml.
+- `--continue`: skip phases 1–2 and resume analyzing the existing candidates.
+
+Run every command from the repository root. Your job is bookkeeping: you
+dispatch the analysis and never judge papers yourself.
+
+## Models
+
+| Step | Model | Why |
+|---|---|---|
+| This orchestrator | Sonnet (set above) | shell bookkeeping and dispatch |
+| First-pass analysis | `citation-analyzer` agent, Haiku | yes/no triage with quotes; most papers are clear-cut |
+| Second opinion | `citation-analyzer` with `model: sonnet` | only for the borderline calls listed in phase 4c |
+| Approval | a human | reviewed/ → approved/ stays a person's decision |
 
 ## Phase 1: Generate candidates
 
 ```bash
-cd /home/daharoni/dev/citations
 .venv/bin/python -m discovery.generate_candidates $ARGUMENTS
 ```
 
@@ -18,8 +35,8 @@ cd /home/daharoni/dev/citations
 .venv/bin/python -m discovery.fulltext --stage candidates
 ```
 
-This creates companion .bib and .txt files alongside each candidate YAML.
-Sub-agents will read these local files instead of making network calls.
+This writes companion `.bib` and `.txt` files next to each candidate YAML, so
+sub-agents need no network access.
 
 ## Phase 3: Check candidate count
 
@@ -27,89 +44,81 @@ Sub-agents will read these local files instead of making network calls.
 ls pipeline/candidates/*.yaml 2>/dev/null | wc -l
 ```
 
-If zero: report "No new candidates found" and stop.
-If more than 200 (backlog): tell the user how many and confirm before proceeding.
+If zero, report "No new candidates found" and stop. If more than 200, tell the
+user how many there are and confirm before you go on.
 
-## Phase 4: Process candidates in batches of 5
+## Phase 4: Analyze in batches of 10
 
-For each batch:
-
-### 4a. Move candidates with companion files to in-progress
+### 4a. Move the next 10 candidates (with companions) to in-progress
 
 ```bash
-for f in $(ls pipeline/candidates/*.yaml | head -5); do
+mkdir -p pipeline/in-progress
+for f in $(ls pipeline/candidates/*.yaml | head -10); do
   base=$(basename "$f" .yaml)
   mv "$f" pipeline/in-progress/
-  [ -f "pipeline/candidates/$base.txt" ] && mv "pipeline/candidates/$base.txt" pipeline/in-progress/
-  [ -f "pipeline/candidates/$base.bib" ] && mv "pipeline/candidates/$base.bib" pipeline/in-progress/
+  for ext in txt bib; do
+    [ -f "pipeline/candidates/$base.$ext" ] && mv "pipeline/candidates/$base.$ext" pipeline/in-progress/
+  done
 done
 ```
 
-### 4b. Dispatch 5 sub-agents in parallel
+### 4b. Dispatch one `citation-analyzer` agent per file, all in one message
 
-For each YAML file in pipeline/in-progress/, spawn a background Agent with this prompt:
+Use `subagent_type: citation-analyzer`, `run_in_background: true` and this prompt:
 
 ```
-Analyze one citation candidate in /home/daharoni/dev/citations.
-
-Process: pipeline/in-progress/{filename}
-
-## Scope
-A paper is related if it: uses the tools for research, extends/builds upon them,
-introduces a tool in the family, develops software for the tools' data, or reviews them.
-ONLY reject if it cites seed papers purely for scientific context with NO tool connection.
-Do NOT reject papers from the tool developers' lab.
-
-## Steps
-1. Read the YAML, companion .txt file (pre-fetched full text), and .bib file
-   (pre-fetched BibTeX). Also read discovery_config.yaml (for tool aliases used
-   in full-text matching) and vocabulary.yaml (controlled vocab for the fields
-   you'll emit).
-2. Check if DOI exists in references.bib -- if duplicate, reject.
-3. Store .bib contents in bibtex_raw, set bibtex_source: "crossref".
-4. Search the .txt full text for tool mentions. Tools: UCLA Miniscope v4, MiniLFOV,
-   MiniXL, Minian, UCLA 2P Miniscope, Miniscope DAQ (check all aliases in config).
-5. Set under analysis: related_to_project (true/false), confidence (0-1),
-   paper_type (science|methods|software|tool_paper|review|opinion|protocol|unrelated),
-   suggested_project (canonical project name from vocabulary.yaml/projects),
-   suggested_keywords (YAML list, each entry must match a vocabulary.yaml/keywords
-   value -- if a tag is missing from the vocab, propose it in
-   vocabulary.yaml/pending_suggestions instead of emitting free-text),
-   reasoning, evidence (direct quotes only).
-6. If related → move YAML to pipeline/reviewed/. If not → pipeline/rejected/.
-7. Print: RESULT: {filename} | related={t/f} | type={type} | confidence={0.XX}
+Analyze pipeline/in-progress/{filename}. Use --model haiku.
 ```
 
-Launch all 5 agents in a single message using run_in_background: true.
+Each agent records its verdict with `discovery.record`, which moves the file
+to `reviewed/` or `rejected/`, and replies with one `RESULT:` line.
 
-### 4c. After batch completes, check results and continue
+### 4c. Second opinion on borderline calls
+
+When the batch finishes, collect its RESULT lines. Re-dispatch a file to
+`citation-analyzer` with `model: sonnet` and the prompt
+`Analyze pipeline/{stage}/{filename}. Use --model sonnet. A first pass by a smaller model recorded: {RESULT line}. Decide independently.`
+when any of these holds:
+
+- confidence is between 0.4 and 0.8;
+- related=true with fulltext=no;
+- type is tool_paper, methods, software or analysis_pipeline (these shape the
+  wiki's project pages, so they are worth a closer look).
+
+The Sonnet verdict replaces the first one, and the first is kept in `analysis.history`.
+
+### 4d. Progress, then repeat
 
 ```bash
-echo "Candidates: $(ls pipeline/candidates/*.yaml 2>/dev/null | wc -l)"
-echo "Reviewed: $(ls pipeline/reviewed/*.yaml 2>/dev/null | wc -l)"
-echo "Rejected: $(ls pipeline/rejected/*.yaml 2>/dev/null | wc -l)"
+echo "candidates $(ls pipeline/candidates/*.yaml 2>/dev/null | wc -l)  reviewed $(ls pipeline/reviewed/*.yaml 2>/dev/null | wc -l)  rejected $(ls pipeline/rejected/*.yaml 2>/dev/null | wc -l)"
 ```
 
-If more candidates remain, repeat from 4a.
+Repeat from 4a while candidates remain. Every 10 batches, commit the moved
+pipeline files on a branch, so a crash loses little work.
 
-## Phase 5: Handle stuck files
+## Phase 5: Stuck files
 
 ```bash
 ls pipeline/in-progress/*.yaml 2>/dev/null
 ```
 
-If any files stuck in in-progress, move back to candidates and retry.
+Move any leftovers, with their companions, back to `pipeline/candidates/` and
+run them through phase 4 once more. If one fails twice, list it in the report
+and leave it in candidates.
 
-## Phase 6: Summary report
+## Phase 6: Check and report
+
+```bash
+.venv/bin/pytest -q tests/test_wiki_sync.py -k pipeline_yaml
+```
 
 ```
 === Discovery Run Complete ===
-Candidates processed: N
-Related to project (reviewed): N
-Not related (rejected): N
-Remaining: N
+Processed: N (Haiku N, Sonnet second opinions N, verdicts changed by Sonnet N)
+Related (reviewed): N    Unrelated (rejected): N    Remaining: N
+Proposed keywords not in vocabulary: (list with counts, from analysis.proposed_keywords)
 ```
 
 ## Phase 7: Update last run date
 
-If weekly/--since mode, update `last_discovery_run` in discovery_config.yaml.
+In weekly or `--since` mode, update `last_discovery_run` in discovery_config.yaml.

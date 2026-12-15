@@ -27,7 +27,7 @@ def approved_citation(sample_candidate_data, sample_bibtex):
     data["bibtex_source"] = "crossref"
     data["analysis"] = {
         "status": "completed",
-        "uses_tool": True,
+        "related_to_project": True,
         "confidence": 0.9,
         "tools_identified": [
             {"tool": "UCLA Miniscope v4", "confidence": 0.9, "section": "methods"}

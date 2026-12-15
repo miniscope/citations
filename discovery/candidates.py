@@ -51,7 +51,7 @@ def build_candidate(parsed_work, source, seed_paper_doi, batch_id):
         "fulltext": {"source": None, "pdf_local_path": None},
         "analysis": {
             "status": "pending",
-            "uses_tool": None,
+            "related_to_project": None,
             "confidence": None,
             "tools_identified": [],
             "evidence": [],

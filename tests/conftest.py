@@ -115,7 +115,7 @@ def sample_candidate_data(sample_openalex_work):
         "fulltext": {"source": None, "pdf_local_path": None},
         "analysis": {
             "status": "pending",
-            "uses_tool": None,
+            "related_to_project": None,
             "confidence": None,
             "tools_identified": [],
             "evidence": [],
