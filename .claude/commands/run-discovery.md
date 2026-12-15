@@ -78,12 +78,15 @@ to `reviewed/` or `rejected/`, and replies with one `RESULT:` line.
 When the batch finishes, collect its RESULT lines. Re-dispatch a file to
 `citation-analyzer` with `model: sonnet` and the prompt
 `Analyze pipeline/{stage}/{filename}. Use --model sonnet. A first pass by a smaller model recorded: {RESULT line}. Decide independently.`
-when any of these holds:
+when the RESULT line has no `needs_human` (those go to the curator anyway, and
+a second model sees the same title) and any of these holds:
 
 - confidence is between 0.4 and 0.8;
 - related=true with fulltext=no;
 - type is tool_paper, methods, software or analysis_pipeline (these shape the
   wiki's project pages, so they are worth a closer look).
+
+In the December 2026 pilot this was 1 paper in 50.
 
 The Sonnet verdict replaces the first one, and the first is kept in `analysis.history`.
 

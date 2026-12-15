@@ -1,0 +1,141 @@
+doi: 10.7554/elife.88439.3
+openalex_id: W4391756466
+pmid: null
+pmcid: null
+title: Correlated signatures of social behavior in cerebellum and anterior cingulate
+  cortex
+authors:
+- first: Sung Won
+  last: Hur
+- first: Karen
+  last: Safaryan
+- first: Long
+  last: Yang
+- first: Hugh T.
+  last: Blair
+- first: Sotiris C.
+  last: Masmanidis
+- first: Paul J.
+  last: Mathews
+- first: Daniel
+  last: Aharoni
+- first: Peyman
+  last: Golshani
+journal: eLife
+publication_year: 2024
+publication_date: '2024-02-12'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.88439.3
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Hur_2024, title={Correlated signatures of social behavior in
+  cerebellum and anterior cingulate cortex}, volume={12}, ISSN={2050-084X}, url={http://dx.doi.org/10.7554/elife.88439.3},
+  DOI={10.7554/elife.88439.3}, journal={eLife}, publisher={eLife Sciences Publications,
+  Ltd}, author={Hur, Sung Won and Safaryan, Karen and Yang, Long and Blair, Hugh T
+  and Masmanidis, Sotiris C and Mathews, Paul J and Aharoni, Daniel and Golshani,
+  Peyman}, year={2024}, month=Feb }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.7
+  paper_type: tool_paper
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Electrophysiology
+  - Open-Source
+  proposed_keywords: []
+  tools_identified:
+  - E-Scope
+  evidence:
+  - We developed the E-Scope, an electrophysiology-integrated miniature microscope,
+    to synchronously measure extracellular electrical activity in the cerebellum along
+    with calcium imaging of the ACC.
+  - a valuable open-source tool for simultaneous, multimodal recordings in freely
+    behaving mice
+  reasoning: Introduces the E-Scope, a single-coax-cable miniature microscope combining
+    calcium imaging with electrophysiology, an open-source tool; Aharoni (UCLA Miniscope
+    developer) is a coauthor, so it is almost certainly a Miniscope-lineage modification.
+    Full text is a bot-check page, so the base scope and version are unconfirmed and
+    the project is left blank.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-15T04:33:58+00:00'
+  history:
+  - status: done
+    related_to_project: true
+    confidence: 0.7
+    paper_type: tool_paper
+    suggested_project: null
+    suggested_keywords:
+    - Calcium Imaging
+    - Electrophysiology
+    - Freely-Behaving
+    - Social Behavior
+    - Multi-Region
+    - Open-Source
+    proposed_keywords: []
+    tools_identified:
+    - E-Scope (electrophysiology-integrated miniature microscope
+    - coax-cable Miniscope lineage)
+    evidence:
+    - We developed the E-Scope, an electrophysiology-integrated miniature microscope,
+      to synchronously measure extracellular electrical activity in the cerebellum
+      along with calcium imaging of the ACC.
+    - This single coaxial cable device combined these data streams to provide a powerful
+      tool to monitor the activity of distant brain regions in freely behaving animals.
+    - a valuable open-source tool for simultaneous, multimodal recordings in freely
+      behaving mice
+    reasoning: The paper introduces the E-Scope, a miniature microscope that combines
+      calcium imaging with electrophysiology over a single coaxial cable, which is
+      a modification of the UCLA Miniscope design. Aharoni (a UCLA Miniscope developer)
+      is a coauthor. The full-text .txt is a bot-check page, so the base scope, version,
+      and supplier are unconfirmed from Methods; project is left blank and confidence
+      is lowered for curator review.
+    fulltext_used: false
+    evidence_basis: abstract
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-15T04:33:05+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374306+00:00'
+- stage: reviewed
+  timestamp: '2026-12-15T04:33:05+00:00'
+- stage: reviewed
+  timestamp: '2026-12-15T04:33:58+00:00'
+abstract: The cerebellum has been implicated in the regulation of social behavior.
+  Its influence is thought to arise from communication, via the thalamus, to forebrain
+  regions integral in the expression of social interactions, including the anterior
+  cingulate cortex (ACC). However, the signals encoded or the nature of the communication
+  between the cerebellum and these brain regions is poorly understood. Here, we describe
+  an approach that overcomes technical challenges in exploring the coordination of
+  distant brain regions at high temporal and spatial resolution during social behavior.
+  We developed the E-Scope, an electrophysiology-integrated miniature microscope,
+  to synchronously measure extracellular electrical activity in the cerebellum along
+  with calcium imaging of the ACC. This single coaxial cable device combined these
+  data streams to provide a powerful tool to monitor the activity of distant brain
+  regions in freely behaving animals. During social behavior, we recorded the spike
+  timing of multiple single units in cerebellar right Crus I (RCrus I) Purkinje cells
+  (PCs) or dentate nucleus (DN) neurons while synchronously imaging calcium transients
+  in contralateral ACC neurons. We found that during social interactions a significant
+  subpopulation of cerebellar PCs were robustly inhibited, while most modulated neurons
+  in the DN were activated, and their activity was correlated with positively modulated
+  ACC neurons. These distinctions largely disappeared when only non-social epochs
+  were analyzed suggesting that cerebellar-cortical interactions were behaviorally
+  specific. Our work provides new insights into the complexity of cerebellar activation
+  and co-modulation of the ACC during social behavior and a valuable open-source tool
+  for simultaneous, multimodal recordings in freely behaving mice.

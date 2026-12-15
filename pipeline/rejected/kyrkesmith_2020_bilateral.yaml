@@ -1,0 +1,89 @@
+doi: 10.1002/hipo.23297
+openalex_id: W3116513663
+pmid: null
+pmcid: null
+title: Bilateral histone deacetylase 1 and 2 activity and enrichment at unique genes
+  following induction of long‐term potentiation in vivo
+authors:
+- first: Madeleine
+  last: Kyrke‐Smith
+- first: Barbara
+  last: Logan
+- first: Wickliffe C.
+  last: Abraham
+- first: Joanna M.
+  last: Williams
+journal: Hippocampus
+publication_year: 2020
+publication_date: '2020-12-30'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kyrke_Smith_2020, title={Bilateral histone deacetylase 1 and
+  2 activity and enrichment at unique genes following induction of long‐term potentiation
+  in vivo}, volume={31}, ISSN={1098-1063}, url={http://dx.doi.org/10.1002/hipo.23297},
+  DOI={10.1002/hipo.23297}, number={4}, journal={Hippocampus}, publisher={Wiley},
+  author={Kyrke‐Smith, Madeleine and Logan, Barbara and Abraham, Wickliffe C. and
+  Williams, Joanna M.}, year={2020}, month=Dec, pages={389–407} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we examined HDAC1 and HDAC2 activity over a 24 hr period following unilateral
+    LTP induction in the dentate gyrus of freely moving rats
+  - chromatin immunoprecipitation assays showed that both HDAC1 and HDAC2 were enriched
+    at distinct sets of genes within each hemispheres
+  reasoning: Abstract-only judgment (no full text available). The paper studies HDAC1/2
+    activity and LTP induced electrophysiologically in the dentate gyrus of freely
+    moving rats, with ChIP assays and pharmacology; there is no calcium imaging or
+    miniscope use. It most likely cites Cai et al. 2016 for memory/plasticity context
+    only.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: opus
+  analyzed_at: '2026-12-15T04:31:10+00:00'
+  label_note: run by Opus via a misconfigured batch; recorded as haiku, corrected
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321225+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T04:31:10+00:00'
+abstract: Long-term potentiation (LTP) is a synaptic plasticity mechanism critical
+  to long-term memory. LTP induced in vivo is characterized by altered transcriptional
+  activity, including a period of upregulation of gene expression which is followed
+  by a later dominant downregulation. This temporal shift to downregulated gene expression
+  is predicted to be partly mediated by epigenetic inhibitors of gene expression,
+  such as histone deacetylases (HDACs). Further, pharmacological inhibitors of HDAC
+  activity have previously been shown to enhance LTP persistence in vitro. To explore
+  the contribution of HDACs to the persistence of LTP in vivo, we examined HDAC1 and
+  HDAC2 activity over a 24 hr period following unilateral LTP induction in the dentate
+  gyrus of freely moving rats. Surprisingly, we found significant changes in HDAC1
+  and HDAC2 activity in both the stimulated as well as the unstimulated hemispheres,
+  with the largest increase in activity occurring bilaterally, 20 min after LTP stimulation.
+  During this time point of heightened activity, chromatin immunoprecipitation assays
+  showed that both HDAC1 and HDAC2 were enriched at distinct sets of genes within
+  each hemispheres. Further, the HDAC inhibitor Trichostatin A enhanced an intermediate
+  phase of LTP lasting days, which has not previously been associated with altered
+  transcription. The inhibitor had no effect on the persistence of LTP lasting weeks.
+  Together, these data suggest that HDAC activity early after the induction of LTP
+  may negatively regulate plasticity-related gene expression that is involved in the
+  initial stabilization of LTP, but not its long-term maintenance.

@@ -239,6 +239,8 @@ The wiki must have the schema installed via [SchemaSync](https://github.com/labk
 
 The `discovery/` package crawls the citation graph of the seed papers in `discovery_config.yaml` and has LLM sub-agents triage each candidate paper. Each paper is a YAML file under `pipeline/` that moves from `candidates/` to `reviewed/` or `rejected/`, and approved papers go into `references.bib`. See [discovery/README.md](discovery/README.md).
 
+To approve or reject the papers the agents found, run `.venv/bin/python -m discovery.review`. It opens a local page that shows one paper at a time, with links, the agent's verdict and its quotes checked against the full text, and vocabulary pickers for project, paper type and keywords. Keys: A approve, R reject, S skip. Your decision is stored next to the agent's verdict in the paper's YAML. Afterwards, commit the pipeline changes and run `.venv/bin/python -m discovery.approve` to add approved papers to `references.bib`.
+
 ## Contributing
 
 To add a Miniscope-related publication:

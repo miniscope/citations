@@ -1,0 +1,68 @@
+doi: 10.7554/elife.88053
+openalex_id: W4379875761
+pmid: null
+pmcid: PMC11076042
+title: Drift of neural ensembles driven by slow fluctuations of intrinsic excitability
+authors:
+- first: Geoffroy
+  last: Delamare
+- first: Yosif
+  last: Zaki
+- first: Denise J.
+  last: Cai
+- first: Claudia
+  last: Clopath
+journal: eLife
+publication_year: 2023
+publication_date: '2023-06-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.88053
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Delamare_2024, title={Drift of neural ensembles driven by slow
+  fluctuations of intrinsic excitability}, volume={12}, ISSN={2050-084X}, url={http://dx.doi.org/10.7554/elife.88053},
+  DOI={10.7554/elife.88053}, journal={eLife}, publisher={eLife Sciences Publications,
+  Ltd}, author={Delamare, Geoffroy and Zaki, Yosif and Cai, Denise J and Clopath,
+  Claudia}, year={2024}, month=may }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, we propose a rate-based plastic recurrent neural network with slow fluctuations
+    of intrinsic excitability.
+  - so that neurons having high excitability are preferentially allocated to memory
+    ensembles ( Cai et al., 2016 ; Rashid et al., 2016 ; Silva et al., 2009 )
+  reasoning: Purely computational study (rate-based recurrent network model of representational
+    drift); no experimental imaging is performed and the full text contains no mention
+    of Miniscope, UCLA, Inscopix, open-source scopes or Minian. Cai et al. 2016 is
+    cited only for scientific context on excitability-based memory allocation, despite
+    Denise Cai being a co-author. The 2022 bioRxiv item delamare_2022_intrinsic appears
+    to be an earlier preprint of this line of work.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: opus
+  analyzed_at: '2026-12-15T04:31:21+00:00'
+  label_note: run by Opus via a misconfigured batch; recorded as haiku, corrected
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321160+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T04:31:21+00:00'

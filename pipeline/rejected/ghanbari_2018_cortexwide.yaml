@@ -1,0 +1,92 @@
+doi: 10.1101/387142
+openalex_id: W2887747812
+pmid: null
+pmcid: null
+title: Cortex-wide neural interfacing via transparent polymer skulls
+authors:
+- first: Leila
+  last: Ghanbari
+- first: Russell E.
+  last: Carter
+- first: Matthew
+  last: Rynes
+- first: Judith
+  last: Dominguez
+- first: Gang
+  last: Chen
+- first: Anant
+  last: Naik
+- first: Jia
+  last: Hu
+- first: Md Abdul Kader
+  last: Sagar
+- first: Lenora
+  last: Haltom
+- first: Nahom
+  last: Mossazghi
+- first: Madelyn M.
+  last: Gray
+- first: Sarah L.
+  last: West
+- first: Kevin W.
+  last: Eliceiri
+- first: Timothy J.
+  last: Ebner
+- first: Suhasa B.
+  last: Kodandaramaiah
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2018
+publication_date: '2018-08-07'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2018/08/17/387142.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Ghanbari_2018, title={Cortex-wide neural interfacing via transparent
+  polymer skulls}, url={http://dx.doi.org/10.1101/387142}, DOI={10.1101/387142}, publisher={openRxiv},
+  author={Ghanbari, Leila and Carter, Russell E. and Rynes, Matthew L. and Dominguez,
+  Judith and Chen, Gang and Naik, Anant and Hu, Jia and Kader Sagar, Md Abdul and
+  Haltom, Lenora and Mossazghi, Nahom and Gray, Madelyn M. and West, Sarah L. and
+  Eliceiri, Kevin W. and Ebner, Timothy J. and Kodandaramaiah, Suhasa B.}, year={2018},
+  month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'After normalization, the time series were ﬁltered (2-pole Butterworth low-pass
+    ﬁlter: 0.3 Hz)63.'
+  - The 3D-printed frame can be modiﬁed to incorporate mounting fea- tures to precisely
+    attach miniaturized microscopes42
+  reasoning: bioRxiv preprint of the See-Shells transparent polymer skull paper, published
+    as Ghanbari et al. 2019 Nature Communications (10.1038/s41467-019-09488-0, also
+    a candidate as ghanbari_2019_cortexwide), so the preprint rule applies. The work
+    uses widefield mesoscopic and two-photon imaging. Cai et al. 2016 is cited only
+    for a low-pass filtering step, and the only miniscope mention is a future-direction
+    remark citing Ghosh et al. 2011 (Inscopix lineage).
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: opus
+  analyzed_at: '2026-12-15T04:31:20+00:00'
+  label_note: run by Opus via a misconfigured batch; recorded as haiku, corrected
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.323262+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T04:31:20+00:00'

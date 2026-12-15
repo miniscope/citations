@@ -1,0 +1,89 @@
+doi: 10.1117/1.nph.10.1.015009
+openalex_id: W4360855000
+pmid: null
+pmcid: PMC10037343
+title: 'Imaging the brain in action: a motorized optical rotary joint for wide field
+  fibroscopy in freely moving animals'
+authors:
+- first: Timothé
+  last: Jost-Mousseau
+- first: Max
+  last: Chalabi
+- first: Daniel E.
+  last: Shulz
+- first: Isabelle
+  last: Férézou
+journal: Neurophotonics
+publication_year: 2023
+publication_date: '2023-03-24'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.spiedigitallibrary.org/journals/neurophotonics/volume-10/issue-1/015009/Imaging-the-brain-in-action--a-motorized-optical-rotary/10.1117/1.NPh.10.1.015009.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Jost_Mousseau_2023, title={Imaging the brain in action: a motorized
+  optical rotary joint for wide field fibroscopy in freely moving animals}, volume={10},
+  ISSN={2329-4248}, url={http://dx.doi.org/10.1117/1.nph.10.1.015009}, DOI={10.1117/1.nph.10.1.015009},
+  number={01}, journal={Neurophotonics}, publisher={SPIE-Intl Soc Optical Eng}, author={Jost-Mousseau,
+  Timothé and Chalabi, Max and Shulz, Daniel E. and Férézou, Isabelle}, year={2023},
+  month=Mar, pages={1–25} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Although such technologies are emerging for one-photon endoscopy, allowing either
+    onboard data acquisition 52 , 53 or radiofrequency data transmission, 45 , 54
+    , 55 they are relatively cumbersome for mice due to the necessary integrated battery
+  - In its principle, this active optical commutator is adaptable to any type of fibroscopic
+    approach, but here we have implemented and validated it for VSD imaging of a large
+    field
+  reasoning: The paper develops a motorized optical rotary joint for fiber-bundle
+    (fibroscopic) VSD imaging with a conventional imaging system, not a head-mounted
+    miniscope. The seed paper (Shuman et al. 2020) is cited only in the Discussion
+    as background on wireless one-photon endoscopy with onboard acquisition, alongside
+    Barbera's wireless miniScope and FinchScope. No UCLA Miniscope is used, modified,
+    or reviewed in depth.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: opus
+  analyzed_at: '2026-12-15T04:31:16+00:00'
+  label_note: run by Opus via a misconfigured batch; recorded as haiku, corrected
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375034+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T04:31:16+00:00'
+abstract: 'Significance: The study of neuronal processes governing behavior in awake
+  behaving mice is constantly boosted by the development of technological strategies,
+  such as miniaturized microscopes and closed-loop virtual reality systems. However,
+  the former limits the quality of recorded signals due to constrains in size and
+  weight and the latter suffers from the restriction of the movement repertoire of
+  the animal, therefore, hardly reproducing the complexity of natural multisensory
+  scenes. Aim: Another strategy that takes advantage of both approaches consists of
+  the use of a fiber-bundle interface to carry optical signals from a moving animal
+  to a conventional imaging system. However, as the bundle is usually fixed below
+  the optics, its torsion resulting from rotations of the animal inevitably constrains
+  the behavior over long recordings. Our aim was to overcome this major limitation
+  of fibroscopic imaging. Approach: We developed a motorized optical rotary joint
+  controlled by an inertial measurement unit at the animal''s head. Results: We show
+  its principle of operation, demonstrate its efficacy in a locomotion task, and propose
+  several modes of operation for a wide range of experimental designs. Conclusions:
+  Combined with an optical rotary joint, fibroscopic approaches represent an outstanding
+  tool to link neuronal activity with behavior in mice at the millisecond timescale.'

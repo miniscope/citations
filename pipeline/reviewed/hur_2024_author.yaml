@@ -1,0 +1,75 @@
+doi: 10.7554/elife.88439.2.sa4
+openalex_id: W4396628287
+pmid: null
+pmcid: null
+title: 'Author Response: Correlated signatures of social behavior in cerebellum and
+  anterior cingulate cortex'
+authors:
+- first: Sung Won
+  last: Hur
+- first: Karen
+  last: Safaryan
+- first: Long
+  last: Yang
+- first: Hugh T.
+  last: Blair
+- first: Sotiris C.
+  last: Masmanidis
+- first: Paul J.
+  last: Mathews
+- first: Daniel
+  last: Aharoni
+- first: Peyman
+  last: Golshani
+journal: null
+publication_year: 2024
+publication_date: '2024-01-10'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/88439/v2/88439-v2.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @misc{Hur_2024, title={Author Response: Correlated signatures of social
+  behavior in cerebellum and anterior cingulate cortex}, url={http://dx.doi.org/10.7554/elife.88439.2.sa4},
+  DOI={10.7554/elife.88439.2.sa4}, publisher={eLife Sciences Publications, Ltd}, author={Hur,
+  Sung Won and Safaryan, Karen and Yang, Long and Blair, Hugh T and Masmanidis, Sotiris
+  C and Mathews, Paul J and Aharoni, Daniel and Golshani, Peyman}, editor={Bathellier,
+  Brice and Colgin, Laura L}, year={2024}, month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.3
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'Author Response: Correlated signatures of social behavior in cerebellum and anterior
+    cingulate cortex'
+  reasoning: 'Only the title is available: the companion .txt is a bot-check page,
+    and the YAML has no abstract. The title is an eLife author response to the Hur
+    et al. 2024 social-behavior paper, which does not name a miniscope, and the metadata
+    does not show which imaging tool was used. Coauthor Aharoni suggests the parent
+    study may use UCLA Miniscopes, so the curator should check the parent paper''s
+    Methods before deciding.'
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-15T04:33:05+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.376190+00:00'
+- stage: reviewed
+  timestamp: '2026-12-15T04:33:05+00:00'
