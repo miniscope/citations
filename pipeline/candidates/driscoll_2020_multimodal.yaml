@@ -40,7 +40,7 @@ source: openalex_cites
 seed_paper_doi: 10.1038/s41593-019-0559-0
 discovered_date: '2026-04-10'
 batch_id: backlog_2026-04-10
-bibtex_raw: " @article{Driscoll_2020, title={Multimodal\n                  in vivo\n\
+bibtex_raw: " @article{Driscoll_2020, title={Multimodal\n                  <i>in vivo</i>\n\
   \                  recording using transparent graphene microelectrodes illuminates\
   \ spatiotemporal seizure dynamics at the microscale}, url={http://dx.doi.org/10.1101/2020.06.04.134189},\
   \ DOI={10.1101/2020.06.04.134189}, publisher={openRxiv}, author={Driscoll, Nicolette\

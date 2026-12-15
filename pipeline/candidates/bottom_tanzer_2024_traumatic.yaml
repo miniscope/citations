@@ -56,7 +56,7 @@ bibtex_raw: ' @article{Bottom_Tanzer_2024, title={Traumatic brain injury disrupt
   Mary and Bolaños, Luis and Murphy, Timothy and Quiñones, Sadi and Heiney, Shane
   and Shtrahman, Matthew and Whalen, Michael and Oren, Rachel and Higley, Michael
   J and Cardin, Jessica A and Noubary, Farzad and Armbruster, Moritz and Dulla, Chris},
-  year={2024}, month=jan }
+  year={2024}, month=Jan }
 
   '
 bibtex_source: crossref
@@ -77,3 +77,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374360+00:00'
+abstract: Traumatic brain injury (TBI) is the leading cause of death in young people
+  and can cause cognitive and motor dysfunction and disruptions in functional connectivity
+  between brain regions. In human TBI patients and rodent models of TBI, functional
+  connectivity is decreased after injury. Recovery of connectivity after TBI is associated
+  with improved cognition and memory, suggesting an important link between connectivity
+  and functional outcome. We examined widespread alterations in functional connectivity
+  following TBI using simultaneous widefield mesoscale GCaMP7c calcium imaging and
+  electrocorticography (ECoG) in mice injured using the controlled cortical impact
+  (CCI) model of TBI. Combining CCI with widefield cortical imaging provides us with
+  unprecedented access to characterize network connectivity changes throughout the
+  entire injured cortex over time. Our data demonstrate that CCI profoundly disrupts
+  functional connectivity immediately after injury, followed by partial recovery over
+  3 weeks. Examining discrete periods of locomotion and stillness reveals that CCI
+  alters functional connectivity and reduces theta power only during periods of behavioral
+  stillness. Together, these findings demonstrate that TBI causes dynamic, behavioral
+  state-dependent changes in functional connectivity and ECoG activity across the
+  cortex.

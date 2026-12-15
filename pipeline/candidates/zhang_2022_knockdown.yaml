@@ -43,7 +43,7 @@ bibtex_raw: ' @article{Zhang_2022, title={Knockdown of METTL16 disrupts learning
   DOI={10.1038/s41420-022-01220-0}, number={1}, journal={Cell Death Discovery}, publisher={Springer
   Science and Business Media LLC}, author={Zhang, Runjiao and Zhang, Yizhou and Guo,
   Fangzhen and Huang, Guannan and Zhao, Yan and Chen, Bingyu and Wang, Chang and Cui,
-  Chengran and Shi, Yichun and Li, Sha and Cui, Huixian}, year={2022}, month=oct }
+  Chengran and Shi, Yichun and Li, Sha and Cui, Huixian}, year={2022}, month=Oct }
 
   '
 bibtex_source: crossref
@@ -64,3 +64,13 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320393+00:00'
+abstract: N6-methyladenosine (m6A) is abundant in the mammalian brain and is considered
+  to have a wide range of effects on learning and memory. Here, we found that the
+  upregulated methyltransferase-like protein 16 (METTL16) in the hippocampal tissues
+  of Morris water maze (MWM)-trained mice contributed to improved memory formation
+  and hippocampal synaptic plasticity. Mechanismly, METTL16 promoted the expression
+  of methionine adenosyltransferase 2A (MAT2A) by the m6A methylation of the MAT2A
+  mRNA-3'UTR-end to increase its stability, and this involved in improving hippocampal
+  global m6A levels, plasticity of dendritic spine, learning and memory. This study
+  provides a new perspective to explore the regulatory mechanisms of m6A for learning
+  and memory.

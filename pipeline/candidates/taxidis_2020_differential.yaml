@@ -38,7 +38,7 @@ bibtex_raw: ' @article{Taxidis_2020, title={Differential Emergence and Stability
   DOI={10.1016/j.neuron.2020.08.028}, number={5}, journal={Neuron}, publisher={Elsevier
   BV}, author={Taxidis, Jiannis and Pnevmatikakis, Eftychios A. and Dorian, Conor
   C. and Mylavarapu, Apoorva L. and Arora, Jagmeet S. and Samadian, Kian D. and Hoffberg,
-  Emily A. and Golshani, Peyman}, year={2020}, month=dec, pages={984-998.e9} }
+  Emily A. and Golshani, Peyman}, year={2020}, month=Dec, pages={984–998.e9} }
 
   '
 bibtex_source: crossref

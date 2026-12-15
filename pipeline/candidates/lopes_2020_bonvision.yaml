@@ -45,7 +45,7 @@ bibtex_raw: ' @article{Lopes_2020, title={BonVision – an open-source software 
   Farrell, Karolina and Horrocks, Edward A. B. and Lee, Chi-Yu and Morimoto, Mai M.
   and Muzzu, Tomaso and Papanikolaou, Amalia and Rodrigues, Fabio R. and Wheatcroft,
   Thomas and Zucca, Stefano and Solomon, Samuel G. and Saleem, Aman B.}, year={2020},
-  month=mar }
+  month=Mar }
 
   '
 bibtex_source: crossref

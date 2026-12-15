@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Schmidt_Hieber_2017, title={Synaptic integrative mechanis
   for spatial cognition}, volume={20}, ISSN={1546-1726}, url={http://dx.doi.org/10.1038/nn.4652},
   DOI={10.1038/nn.4652}, number={11}, journal={Nature Neuroscience}, publisher={Springer
   Science and Business Media LLC}, author={Schmidt-Hieber, Christoph and Nolan, Matthew
-  F}, year={2017}, month=nov, pages={1483–1492} }
+  F}, year={2017}, month=Nov, pages={1483–1492} }
 
   '
 bibtex_source: crossref

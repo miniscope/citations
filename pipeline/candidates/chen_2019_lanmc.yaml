@@ -25,7 +25,7 @@ bibtex_raw: ' @inproceedings{Chen_2019, series={FPGA ’19}, title={LANMC: LSTM-
   Non-Rigid Motion Correction on FPGA for Calcium Image Stabilization}, url={http://dx.doi.org/10.1145/3289602.3293919},
   DOI={10.1145/3289602.3293919}, booktitle={Proceedings of the 2019 ACM/SIGDA International
   Symposium on Field-Programmable Gate Arrays}, publisher={ACM}, author={Chen, Zhe
-  and Blair, Hugh T. and Cong, Jason}, year={2019}, month=feb, pages={104–109}, collection={FPGA
+  and Blair, Hugh T. and Cong, Jason}, year={2019}, month=Feb, pages={104–109}, collection={FPGA
   ’19} }
 
   '
@@ -47,3 +47,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322134+00:00'
+abstract: Calcium imaging is an emerging technique for visualizing and recording neural
+  population activity at large scale in vivo. Non-rigid motion correction is a critical
+  step in the calcium image analysis pipeline due to non-uniform deformations of the
+  brain tissue during the data collection. However, existing non-rigid motion correction
+  algorithms are costly in computation time and energy, and it is hard to implement
+  such algorithm in real time on an embedded device. In this paper, we propose LANMC,
+  an LSTM-assisted non-rigid motion correction method for real-time calcium image
+  stabilization. This method reduces the computational cost by using the LSTM inference
+  to predict the non-rigid motion. Based on this method, we demonstrate a non-rigid
+  motion correction implementation for real-time calcium image stabilization on FPGA.
+  Experimental results show that the non-rigid motion correction can be accomplished
+  within 80 µs on the Ultra96 under 300 MHz frequency, and the latency outperforms
+  that on a 12-thread CPU by 82x.

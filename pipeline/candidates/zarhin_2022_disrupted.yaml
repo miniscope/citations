@@ -68,7 +68,7 @@ bibtex_raw: ' @article{Zarhin_2022, title={Disrupted neural correlates of anesth
   and Scharf, Oded and Heim, Leore R. and Buchbinder, Nadav and Shinikamin, Ortal
   and Shapira, Ilana and Styr, Boaz and Braun, Gabriella and Harel, Michal and Sheinin,
   Anton and Geva, Nitzan and Sela, Yaniv and Saito, Takashi and Saido, Takaomi and
-  Geiger, Tamar and Nir, Yuval and Ziv, Yaniv and Slutsky, Inna}, year={2022}, month=jan,
+  Geiger, Tamar and Nir, Yuval and Ziv, Yaniv and Slutsky, Inna}, year={2022}, month=Jan,
   pages={110268} }
 
   '
@@ -90,3 +90,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319252+00:00'
+abstract: Dysregulated homeostasis of neural activity has been hypothesized to drive
+  Alzheimer's disease (AD) pathogenesis. AD begins with a decades-long presymptomatic
+  phase, but whether homeostatic mechanisms already begin failing during this silent
+  phase is unknown. We show that before the onset of memory decline and sleep disturbances,
+  familial AD (fAD) model mice display no deficits in CA1 mean firing rate (MFR) during
+  active wakefulness. However, homeostatic down-regulation of CA1 MFR is disrupted
+  during non-rapid eye movement (NREM) sleep and general anesthesia in fAD mouse models.
+  The resultant hyperexcitability is attenuated by the mitochondrial dihydroorotate
+  dehydrogenase (DHODH) enzyme inhibitor, which tunes MFR toward lower set-point values.
+  Ex vivo fAD mutations impair downward MFR homeostasis, resulting in pathological
+  MFR set points in response to anesthetic drug and inhibition blockade. Thus, firing
+  rate dyshomeostasis of hippocampal circuits is masked during active wakefulness
+  but surfaces during low-arousal brain states, representing an early failure of the
+  silent disease stage.

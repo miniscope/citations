@@ -20,8 +20,8 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Shen_2016, title={To master memory, researchers pursue its
   roots}, volume={113}, ISSN={1091-6490}, url={http://dx.doi.org/10.1073/pnas.1615096113},
   DOI={10.1073/pnas.1615096113}, number={41}, journal={Proceedings of the National
-  Academy of Sciences}, publisher={Proceedings of the National Academy of Sciences},
-  author={Shen, Helen H.}, year={2016}, month=oct, pages={11376–11379} }
+  Academy of Sciences}, publisher={National Academy of Sciences}, author={Shen, Helen
+  H.}, year={2016}, month=Oct, pages={11376–11379} }
 
   '
 bibtex_source: crossref
@@ -42,3 +42,5 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322982+00:00'
+abstract: To master memory, researchers pursue its roots Novel approaches have reinvigorated
+  the search for the elusive memory engram-and energized attempts to control it.

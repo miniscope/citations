@@ -34,7 +34,7 @@ bibtex_raw: ' @article{Mosser_2020, title={The McGill-Mouse-Marmoset Platform: A
   Approach for High-throughput Imaging of Neuronal Dynamics During Behavior}, url={http://dx.doi.org/10.1101/2020.02.06.937573},
   DOI={10.1101/2020.02.06.937573}, publisher={openRxiv}, author={Mosser, Coralie-Anne
   and Haqqee, Zeeshan and Nieto-Posadas, Andres and Murai, Keith and Stifani, Stefano
-  and Williams, Sylvain and Brandon, Mark P.}, year={2020}, month=feb }
+  and Williams, Sylvain and Brandon, Mark P.}, year={2020}, month=Feb }
 
   '
 bibtex_source: crossref

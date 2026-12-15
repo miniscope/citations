@@ -31,7 +31,7 @@ bibtex_raw: ' @article{Fernandez_2022, title={Encoding and the Medial Temporal L
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

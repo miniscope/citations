@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Gostolupce_2022, title={Understanding Associative Learnin
   Through Higher-Order Conditioning}, volume={16}, ISSN={1662-5153}, url={http://dx.doi.org/10.3389/fnbeh.2022.845616},
   DOI={10.3389/fnbeh.2022.845616}, journal={Frontiers in Behavioral Neuroscience},
   publisher={Frontiers Media SA}, author={Gostolupce, Dilara and Lay, Belinda P. P.
-  and Maes, Etienne J. P. and Iordanova, Mihaela D.}, year={2022}, month=apr }
+  and Maes, Etienne J. P. and Iordanova, Mihaela D.}, year={2022}, month=Apr }
 
   '
 bibtex_source: crossref
@@ -48,3 +48,13 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319353+00:00'
+abstract: Associative learning is often considered to require the physical presence
+  of stimuli in the environment in order for them to be linked. This, however, is
+  not a necessary condition for learning. Indeed, associative relationships can form
+  between events that are never directly paired. That is, associative learning can
+  occur by integrating information across different phases of training. Higher-order
+  conditioning provides evidence for such learning through two deceptively similar
+  designs - sensory preconditioning and second-order conditioning. In this review,
+  we detail the procedures and factors that influence learning in these designs, describe
+  the associative relationships that can be acquired, and argue for the importance
+  of this knowledge in studying brain function.

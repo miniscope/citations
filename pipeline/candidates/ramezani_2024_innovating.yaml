@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Ramezani_2024, title={Innovating beyond electrophysiology
   multimodal neural interfaces}, volume={2}, ISSN={2948-1201}, url={http://dx.doi.org/10.1038/s44287-024-00121-x},
   DOI={10.1038/s44287-024-00121-x}, number={1}, journal={Nature Reviews Electrical
   Engineering}, publisher={Springer Science and Business Media LLC}, author={Ramezani,
-  Mehrdad and Ren, Yundong and Cubukcu, Ertugrul and Kuzum, Duygu}, year={2024}, month=dec,
+  Mehrdad and Ren, Yundong and Cubukcu, Ertugrul and Kuzum, Duygu}, year={2024}, month=Dec,
   pages={42–57} }
 
   '

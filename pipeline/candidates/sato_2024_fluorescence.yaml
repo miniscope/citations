@@ -48,3 +48,26 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.376239+00:00'
+abstract: The development of genetically-encoded fluorescent probes for the detection
+  of intracellular calcium ions and various neurotransmitters has progressed significantly
+  in recent years, and there is a growing need for techniques that rapidly and efficiently
+  image these signals in the living brain for pharmacological studies of the central
+  nervous system. In this article, we discuss one-photon fluorescence microscopy techniques
+  used for brain activity imaging, particularly wide-field imaging and head-mounted
+  miniaturized microscopy, and introduce their basic principles, recent advances,
+  and applications in pharmacological research. Wide-field calcium imaging is suitable
+  for mesoscopic observation of cortical activity during behavioral tasks in head-fixed
+  awake mice, while head-mounted miniaturized microscopes can be attached to the animal's
+  head to image brain activity associated with naturalistic behaviors such as social
+  behavior and sleep. One-photon microscopy allows for the development of a simple
+  and cost-effective imaging system using an affordable excitation light source such
+  as a light-emitting diode. Its excitation light illuminates the entire field of
+  view simultaneously, making it easy to perform high-speed imaging using a high-sensitivity
+  camera. In contrast, the short wavelength of the excitation light limits the field
+  of observation to areas on or near the brain surface due to its strong light scattering.
+  Moreover, the out-of-focus fluorescence makes it difficult to obtain images with
+  a high signal-to-noise ratio and spatial resolution. The use of one-photon microscopy
+  in brain activity imaging has been limited compared to two-photon microscopy, but
+  its advantages have recently been revisited. Therefore, this technique is expected
+  to become a useful method for pharmacologists to visualize the activity of the living
+  brain.

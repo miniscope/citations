@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Bickle_2022, title={New research tools suggest a “level
   dispute}, volume={13}, ISSN={1664-1078}, url={http://dx.doi.org/10.3389/fpsyg.2022.990316},
   DOI={10.3389/fpsyg.2022.990316}, journal={Frontiers in Psychology}, publisher={Frontiers
   Media SA}, author={Bickle, John and De Sousa, André F. and Silva, Alcino J.}, year={2022},
-  month=aug }
+  month=Aug }
 
   '
 bibtex_source: crossref
@@ -48,3 +48,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.323070+00:00'
+abstract: A kind of "ruthless reductionism" characterized the experimental practices
+  of the first two decades of molecular and cellular cognition (MCC). More recently,
+  new research tools have expanded experimental practices in this field, enabling
+  researchers to image and manipulate individual molecular mechanisms in behaving
+  organisms with an unprecedented temporal, sub-cellular, cellular, and even circuit-wide
+  specificity. These tools dramatically expand the range and reach of experiments
+  in MCC, and in doing so they may help us transcend the worn-out and counterproductive
+  debates about "reductionism" and "emergence" that divide neuroscientists and philosophers
+  alike. We describe examples of these new tools and illustrate their practical power
+  by presenting an exemplary recent case of MCC research using them. From these tools
+  and results, we provide an initial sketch of a new image of the behaving organism
+  in its full causal-interactive complexity, with its molecules, cells, and circuits
+  combined within the single system that it is. This new image stands in opposition
+  to the traditional "levels" image of the behaving organism, and even the initial
+  sketch we provide of it here offers hope for avoiding the dreary metaphysical debates
+  about "emergence" and "downward causation," and even the reduction vs. anti-reduction
+  dispute, all dependent upon the familiar "levels" image.

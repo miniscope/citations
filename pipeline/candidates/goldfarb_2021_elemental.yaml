@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Goldfarb_2021, title={Elemental and configural threat lea
   bias extinction generalization}, volume={180}, ISSN={1074-7427}, url={http://dx.doi.org/10.1016/j.nlm.2021.107405},
   DOI={10.1016/j.nlm.2021.107405}, journal={Neurobiology of Learning and Memory},
   publisher={Elsevier BV}, author={Goldfarb, Elizabeth V. and Blow, Tahj and Dunsmoor,
-  Joseph E. and Phelps, Elizabeth A.}, year={2021}, month=apr, pages={107405} }
+  Joseph E. and Phelps, Elizabeth A.}, year={2021}, month=Apr, pages={107405} }
 
   '
 bibtex_source: crossref

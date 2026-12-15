@@ -62,3 +62,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.376301+00:00'
+abstract: Advances in fluorescence imaging technology have been crucial to the progress
+  of neuroscience. Whether it was specific expression of indicator proteins, detection
+  of neurotransmitters, or miniaturization of fluorescence microscopes, fluorescence
+  imaging has improved upon electrophysiology, the gold standard for monitoring brain
+  activity, and enabled novel methods to sense activity in the brain. Hence, we developed
+  a lightweight and compact implantable CMOS-based lensless Ca2+ imaging device for
+  freely moving transgenic G-CaMP mouse experiments. However, without a lens system,
+  determination of regions of interest (ROI) has proven challenging. Localization
+  of fluorescence activity and separation of signal from noise are difficult. In this
+  study, we report an ROI selection method using a series of adaptive binarizations
+  with a gaussian method and morphological image processing. The parameters for each
+  operation such as the kernel size, sigma and footprint size were optimized. We then
+  validated the utility of the algorithm with simulated data and freely moving nociception
+  experiments using the lensless devices. The device was implanted in the dorsal raphe
+  nucleus to observe pain-related brain activity following a formalin test to stimulate
+  pain. We observed significant increases in fluorescence activity after formalin
+  injection compared to the control group when using the ROI determination algorithm.

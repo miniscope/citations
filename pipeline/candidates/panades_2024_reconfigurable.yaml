@@ -36,7 +36,7 @@ bibtex_raw: ' @article{Panad_s_2024, title={Reconfigurable Integrated Thermo-Opt
   DOI={10.1021/acsphotonics.4c01290}, number={11}, journal={ACS Photonics}, publisher={American
   Chemical Society (ACS)}, author={Panadés, Josep M. and Rutz, Nadja and Robert, Hadrien
   M. L. and Steffen, Raphael T. and García-Guirado, Jose and Tessier, Gilles and Quidant,
-  Romain and Berto, Pascal}, year={2024}, month=oct, pages={4804–4811} }
+  Romain and Berto, Pascal}, year={2024}, month=Oct, pages={4804–4811} }
 
   '
 bibtex_source: crossref
@@ -57,3 +57,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019316+00:00'
+abstract: As miniaturization becomes a growing trend in optical systems, the ability
+  to precisely manipulate wavefronts within micrometric pupils becomes crucial. Extensive
+  efforts to develop integrated micro-optics primarily led to tunable microlenses.
+  Among these approaches, SmartLenses, which use predesigned microheaters to locally
+  change the refractive index in a transparent thermo-optical material, allow to produce
+  tunable micro-optics with free-form shape. However, the shape and sign of the generated
+  wavefront profile are fixed, predetermined by the geometry of the resistor, which
+  severely limits its use, e.g., for aberration correction. Here, we report a precise
+  reconfigurability of the generated wavefront through dynamic shaping of the temperature
+  distribution, enabled by an independent control of concentric resistors. As a proof
+  of principle, we demonstrate a bimodal SmartLens that simultaneously acts as a converging/diverging
+  lens and a positive/negative spherical aberration corrector. Through independent
+  control of Zernike modes, this approach paves the way for compact, broadband, transparent
+  and polarization-insensitive wavefront shapers, with a broad range of potential
+  applications, from endoscopy to information technology.

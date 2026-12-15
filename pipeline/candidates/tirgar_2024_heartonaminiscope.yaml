@@ -40,7 +40,7 @@ bibtex_raw: ' @article{Tirgar_2024, title={Heart‐on‐a‐Miniscope: A Miniatu
   journal={Small}, publisher={Wiley}, author={Tirgar, Pouria and Vikstrom, Abigail
   and Sepúlveda, José Miguel Romero and Srivastava, Luv Kishore and Amini, Ali and
   Tabata, Tomoka and Higo, Shuichiro and Bub, Gil and Ehrlicher, Allen}, year={2024},
-  month=dec }
+  month=Dec }
 
   '
 bibtex_source: crossref
@@ -61,3 +61,21 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319634+00:00'
+abstract: Cardiovascular toxicity remains a primary concern in drug development, accounting
+  for a significant portion of post-market drug withdrawals due to adverse reactions
+  such as arrhythmias. Traditional preclinical models, predominantly based on animal
+  cells, often fail to replicate human cardiac physiology accurately, complicating
+  the prediction of drug-induced effects. Although human-induced pluripotent stem
+  cell-derived cardiomyocytes (hiPSC-CMs) provide a more genetically relevant system,
+  their use in 2D, static cultures does not sufficiently mimic the dynamic, 3D environment
+  of the human heart. 3D cardiac organoids made from human iPSC-CMs can potentially
+  bridge this gap. However, most traditional electrophysiology assays, developed for
+  single cells or 2D monolayers, are not readily adaptable to 3D organoids. This study
+  uses optical calcium analysis of human organoids combined with miniaturized fluorescence
+  microscopy (miniscope) and heart-on-a-chip technology. This simple, inexpensive,
+  and efficient platform provides robust on-chip calcium imaging of human cardiac
+  organoids. The versatility of the system is demonstrated through cardiotoxicity
+  assay of drugs known to impact cardiac electrophysiology, including dofetilide,
+  quinidine, and thapsigargin. The platform promises to advance drug testing by providing
+  a more reliable and physiologically relevant assessment of cardiovascular toxicity,
+  potentially reducing drug-related adverse effects in clinical settings.

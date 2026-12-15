@@ -1,7 +1,7 @@
 doi: 10.1364/oe.27.017620
 openalex_id: W2949806942
 pmid: null
-pmcid: null
+pmcid: PMC6825597
 title: 'BSSE: An open-source image processing tool for miniaturized microscopy'
 authors:
 - first: Jeonghwan
@@ -35,7 +35,7 @@ bibtex_raw: ' @article{Son_2019, title={BSSE: An open-source image processing to
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -51,3 +51,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322511+00:00'
+abstract: Single-photon-excitation-based miniaturized microscope, or miniscope, has
+  recently emerged as a powerful tool for imaging neural ensemble activities in freely
+  moving animals. In the meanwhile, this highly flexible and implantable technology
+  promises great potential for studying a broad range of cells, tissues and organs.
+  To date, however, applications have been largely limited by the properties of the
+  imaging modality. It is therefore highly desirable for a method generally applicable
+  for processing miniscopy images, enabling and extending the applications to diverse
+  anatomical and functional traits, spanning various cell types in the brain and other
+  organs. We report an image processing approach, termed BSSE, for background suppression
+  and signal enhancement for miniscope image processing. The BSSE method provides
+  a simple, automatic solution to the intrinsic challenges of overlapping signals,
+  high background and artifacts in miniscopy images. We validated the method by imaging
+  synthetic structures and various biological samples of brain, tumor, and kidney
+  tissues. The work represents a generally applicable tool for miniscopy technology,
+  suggesting broader applications of the miniaturized, implantable and flexible technology
+  for biomedical research.

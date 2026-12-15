@@ -58,3 +58,25 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.324236+00:00'
+abstract: Episodic memories are temporally segmented around event boundaries that
+  tend to coincide with moments of environmental change. During these times, the state
+  of the brain should change rapidly, or reset, to ensure that the information encountered
+  before and after an event boundary is encoded in different neuronal populations.
+  Norepinephrine (NE) is thought to facilitate this network reorganization. However,
+  it is unknown whether event boundaries drive NE release in the hippocampus and,
+  if so, how NE release relates to changes in hippocampal firing patterns. The advent
+  of the new GRABNE sensor now allows for the measurement of NE binding with sub-second
+  resolution. Using this tool in mice, we tested whether NE is released into the dorsal
+  hippocampus during event boundaries defined by unexpected transitions between spatial
+  contexts and presentations of novel objections. We found that NE binding dynamics
+  were well explained by the time elapsed after each of these environmental changes,
+  and were not related to conditioned behaviors, exploratory bouts of movement, or
+  reward. Familiarity with a spatial context accelerated the rate in which phasic
+  NE binding decayed to baseline. Knowing when NE is elevated, we tested how hippocampal
+  coding of space differs during these moments. Immediately after context transitions
+  we observed relatively unique patterns of neural spiking which settled into a modal
+  state at a similar rate in which NE returned to baseline. These results are consistent
+  with a model wherein NE release drives hippocampal representations away from a steady-state
+  attractor. We hypothesize that the distinctive neural codes observed after each
+  event boundary may facilitate long-term memory and contribute to the neural basis
+  for the primacy effect.

@@ -46,7 +46,7 @@ bibtex_raw: ' @article{Kodandaramaiah_2023, title={Brain-wide neural recordings 
   LLC}, author={Kodandaramaiah, Suhasa and Hope, James and Beckerle, Travis and Cheng,
   Pin-Hao and Viavattine, Zoey and Feldkamp, Michael and Fausner, Skylar and Saxena,
   Kapil and Ko, Eunsong and Hryb, Ihor and Carter, Russell and Ebner, Timothy}, year={2023},
-  month=nov }
+  month=Nov }
 
   '
 bibtex_source: crossref

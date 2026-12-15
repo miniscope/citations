@@ -28,7 +28,7 @@ bibtex_raw: ' @article{Glas_2018, title={Benchmarking miniaturized microscopy ag
   two-photon calcium imaging using single-cell orientation tuning in mouse visual
   cortex}, url={http://dx.doi.org/10.1101/494641}, DOI={10.1101/494641}, publisher={openRxiv},
   author={Glas, Annet and Huebener, Mark and Bonhoeffer, Tobias and Goltstein, Pieter
-  M}, year={2018}, month=dec }
+  M}, year={2018}, month=Dec }
 
   '
 bibtex_source: crossref

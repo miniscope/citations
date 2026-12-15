@@ -37,7 +37,7 @@ bibtex_raw: ' @article{de_Kraker_2020, title={SpecSeg: cross spectral power-base
   DOI={10.1101/2020.10.20.345371}, publisher={openRxiv}, author={de Kraker, Leander
   and Seignette, Koen and Thamizharasu, Premnath and van den Boom, Bastijn J. G. and
   Pica, Ildefonso Ferreira and Willuhn, Ingo and Levelt, Christiaan N. and van der
-  Togt, Chris}, year={2020}, month=oct }
+  Togt, Chris}, year={2020}, month=Oct }
 
   '
 bibtex_source: crossref

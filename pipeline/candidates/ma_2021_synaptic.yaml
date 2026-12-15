@@ -44,3 +44,10 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318777+00:00'
+abstract: Synapses are specialized sites where neurons connect and communicate with
+  each other. Activity-dependent modification of synaptic structure and function provides
+  a mechanism for learning and memory. The advent of high-resolution time-lapse imaging
+  in conjunction with fluorescent biosensors and actuators enables researchers to
+  monitor and manipulate the structure and function of synapses both in vitro and
+  in vivo. This review focuses on recent imaging studies on the synaptic modification
+  underlying learning and memory.

@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Sweis_2021, title={Dynamic and heterogeneous neural ensem
   contribute to a memory engram}, volume={67}, ISSN={0959-4388}, url={http://dx.doi.org/10.1016/j.conb.2020.11.017},
   DOI={10.1016/j.conb.2020.11.017}, journal={Current Opinion in Neurobiology}, publisher={Elsevier
   BV}, author={Sweis, Brian M and Mau, William and Rabinowitz, Sima and Cai, Denise
-  J}, year={2021}, month=apr, pages={199–206} }
+  J}, year={2021}, month=Apr, pages={199–206} }
 
   '
 bibtex_source: crossref

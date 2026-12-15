@@ -37,7 +37,7 @@ bibtex_raw: ' @article{Sasagawa_2026, title={Dual-Readout Self-Resetting CMOS Im
   ISSN={1424-8220}, url={http://dx.doi.org/10.3390/s26041396}, DOI={10.3390/s26041396},
   number={4}, journal={Sensors}, publisher={MDPI AG}, author={Sasagawa, Kiyotaka and
   Iwaki, Subaru and Morimoto, Kenji and Okada, Ryoma and Takehara, Hironari and Haruta,
-  Makito and Tashiro, Hiroyuki and Ohta, Jun}, year={2026}, month=feb, pages={1396}
+  Makito and Tashiro, Hiroyuki and Ohta, Jun}, year={2026}, month=Feb, pages={1396}
   }
 
   '
@@ -59,3 +59,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019931+00:00'
+abstract: We report a dual-readout self-resetting CMOS image sensor that achieves
+  a signal-to-noise ratio (SNR) exceeding 70 dB and resolves sub-percent optical contrast
+  variations by effectivly suppressing reset artifacts. The proposed sensor employs
+  a Dual-Readout architecture with two independent scanners operating with a temporal
+  offset; while one readout system is in the self-reset "dead time", the other remains
+  active, thereby physically ensuring continuous data acquisition. To minimize pixel
+  area while achieving high reconstruction accuracy, a minimum frame-to-frame difference
+  algorithm is utilized for signal restoration without requiring in-pixel counters.
+  A prototype chip fabricated in a 0.35-μm process demonstrated SNR characteristics
+  near the shot-noise limit, with a peak SNR exceeding 70 dB. Vascular phantom experiments
+  using a carbon black suspension successfully visualized ±0.25% contrast fluctuations-dynamic
+  signals previously undetectable by conventional sensors. This device provides a
+  powerful platform for high-precision bio-imaging applications, including brain surface
+  blood flow monitoring, where both wide dynamic range and high SNR are essential.

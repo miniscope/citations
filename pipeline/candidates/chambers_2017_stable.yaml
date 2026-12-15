@@ -24,7 +24,7 @@ bibtex_raw: ' @article{Chambers_2017, title={A stable brain from unstable compon
   Emerging concepts and implications for neural computation}, volume={357}, ISSN={0306-4522},
   url={http://dx.doi.org/10.1016/j.neuroscience.2017.06.005}, DOI={10.1016/j.neuroscience.2017.06.005},
   journal={Neuroscience}, publisher={Elsevier BV}, author={Chambers, Anna R. and Rumpel,
-  Simon}, year={2017}, month=aug, pages={172–184} }
+  Simon}, year={2017}, month=Aug, pages={172–184} }
 
   '
 bibtex_source: crossref

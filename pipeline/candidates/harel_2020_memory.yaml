@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Harel_2020, title={The memory toolbox: how genetic manipu
   volume={32}, ISSN={2352-1546}, url={http://dx.doi.org/10.1016/j.cobeha.2020.02.016},
   DOI={10.1016/j.cobeha.2020.02.016}, journal={Current Opinion in Behavioral Sciences},
   publisher={Elsevier BV}, author={Harel, Antoine and Ryan, Tomás J}, year={2020},
-  month=apr, pages={136–147} }
+  month=Apr, pages={136–147} }
 
   '
 bibtex_source: crossref

@@ -21,7 +21,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @inbook{K_tzel_2024, title={From Circuits to Drug Targets: The Promise
   of Opto- and Chemogenetics for Drug Discovery}, ISBN={9781837677467}, url={http://dx.doi.org/10.1039/9781837672059-00185},
   DOI={10.1039/9781837672059-00185}, booktitle={Drug Discovery for Schizophrenia},
-  publisher={Royal Society of Chemistry}, author={Kätzel, D.}, year={2024}, month=dec,
+  publisher={Royal Society of Chemistry}, author={Kätzel, D.}, year={2024}, month=Dec,
   pages={185–224} }
 
   '
@@ -43,3 +43,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326210+00:00'
+abstract: 'This chapter describes how genetically targeted expression of remote actuators
+  to control neural activity, either gated by light (optogenetics) or by inert compounds
+  (chemogenetics), can be applied to unravel the circuit mechanisms that underly schizophrenia-related
+  deficits in animal models. These tools are applied within three principal paradigms:
+  (1) the induction approach of causing schizophrenia-related symptoms by targeted
+  circuit manipulation, thereby producing a new class of animal models, (2) the rescue
+  approach of alleviating schizophrenia-related deficits in animal models of the disease
+  to directly establish causality between circuit elements and deficits, and (3) the
+  anatomical and functional characterization of neurons and neural projections thought
+  to be relevant to schizophrenia. In recent years, using all three paradigms, the
+  causal relationships between known endophenotypes seen in schizophrenia patients
+  – such has thalamic hypoactivity, hippocampal hyperactivity, PV-interneuron hypofunction,
+  or dopaminergic aberrations – and schizophrenia-related deficits have been established,
+  thereby confirming novel therapeutic concepts (NTCs) and cellular targets for treatment.
+  The further refinement of circuit models of schizophrenia and the successful translation
+  of cellular targets into druggable molecular targets that can enter clinical development,
+  however, still lie ahead of us.'

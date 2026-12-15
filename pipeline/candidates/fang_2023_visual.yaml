@@ -30,7 +30,7 @@ bibtex_raw: ' @inproceedings{Fang_2023, title={Visual Analytics and Exploration 
   Calcium Transient Imaging Data using Event-Based Clustering}, url={http://dx.doi.org/10.1109/bigdata59044.2023.10386744},
   DOI={10.1109/bigdata59044.2023.10386744}, booktitle={2023 IEEE International Conference
   on Big Data (BigData)}, publisher={IEEE}, author={Fang, Shiaofen and Lange, Michal
-  and Fu, Haoying and Chen, Yingying and Ma, Yaoying}, year={2023}, month=dec, pages={4868–4874}
+  and Fu, Haoying and Chen, Yingying and Ma, Yaoying}, year={2023}, month=Dec, pages={4868–4874}
   }
 
   '
@@ -52,3 +52,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322723+00:00'
+abstract: Advances in imaging technology and fluorescent calcium indicators have increased
+  the popularity of the application of miniature microscopes (miniscope) in freely-moving
+  rodents when they are performing sophisticated behaviors. The recently established
+  analysis tools, such as Minian, allow for the efficient extraction of neuronal calcium
+  transients from raw videos. However, there is still a gap in front of neuroscientists
+  to draw any conclusions based on the neuronal calcium signals detected during behavioral
+  tests. The poor signal-to-noise ratio and unreliable neuron registration in miniscope
+  images bring significant challenges to the data analysis tasks. This paper describes
+  a visual analytics approach to the exploration of potential neuronal clustering
+  based on the calcium signals and the behavioral tasks. This new interactive solution
+  can be applied for the analysis and exploration of the correlations between calcium
+  imaging data and addiction behavioral data using a combination of visualization,
+  user interaction, visual clustering, and event-related feature selection techniques.
+  The associated interactive software tool is designed to help neuroscientists develop
+  neurobiological hypotheses underlying both physiological and pathological behaviors,
+  which could be a milestone in the field of neuroscience to understanding behavioral
+  coding in the brain at the neuronal level.

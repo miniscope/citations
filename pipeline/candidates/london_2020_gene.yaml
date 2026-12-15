@@ -1,7 +1,7 @@
 doi: 10.1242/jeb.206516
 openalex_id: W3004901207
 pmid: null
-pmcid: null
+pmcid: PMC13227907
 title: 'Gene manipulation to test links between genome, brain and behavior in developing
   songbirds: a test case'
 authors:
@@ -23,12 +23,12 @@ bibtex_raw: ' @article{London_2020, title={Gene manipulation to test links betwe
   ISSN={0022-0949}, url={http://dx.doi.org/10.1242/jeb.206516}, DOI={10.1242/jeb.206516},
   number={Suppl_1}, journal={Journal of Experimental Biology}, publisher={The Company
   of Biologists}, author={London, Sarah E.}, editor={Dickinson, Michael H. and Vosshall,
-  Leslie B. and Dow, Julian A. T.}, year={2020}, month=feb }
+  Leslie B. and Dow, Julian A. T.}, year={2020}, month=Feb }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -44,3 +44,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322173+00:00'
+abstract: Songbird research has made many seminal contributions to the fields of ethology,
+  endocrinology, physiology, ecology, evolution and neurobiology. Genome manipulation
+  is thus a promising new methodological strategy to enhance the existing strengths
+  of the songbird system to advance and expand fundamental knowledge of how genetic
+  sequences and regulation of genomic function support complex natural learned behaviors.
+  In zebra finches (Taeniopygia guttata) in particular, a rich set of questions about
+  the complex process of developmental song learning in juvenile males has been defined.
+  This Review uses one area of zebra finch song learning to demonstrate how genome
+  editing can advance causal investigations into known genome-brain-behavior relationships.
+  Given the number and diversity of songbird species, comparative work leveraging
+  genome manipulation would expand the influence of these birds in additional fields
+  of ecology and evolution for song learning and other behaviors.

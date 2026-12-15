@@ -1,7 +1,7 @@
 doi: 10.1523/jneurosci.1084-20.2020
 openalex_id: W3092045833
 pmid: null
-pmcid: null
+pmcid: PMC7673003
 title: The Hippocampus and Dorsolateral Striatum Integrate Distinct Types of Memories
   through Time and Space, Respectively
 authors:
@@ -22,12 +22,12 @@ bibtex_raw: ' @article{Ferbinteanu_2020, title={The Hippocampus and Dorsolateral
   Integrate Distinct Types of Memories through Time and Space, Respectively}, volume={40},
   ISSN={1529-2401}, url={http://dx.doi.org/10.1523/jneurosci.1084-20.2020}, DOI={10.1523/jneurosci.1084-20.2020},
   number={47}, journal={The Journal of Neuroscience}, publisher={Society for Neuroscience},
-  author={Ferbinteanu, Janina}, year={2020}, month=oct, pages={9055–9065} }
+  author={Ferbinteanu, Janina}, year={2020}, month=Oct, pages={9055–9065} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -43,3 +43,34 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320558+00:00'
+abstract: 'Several decades of research have established that different kinds of memories
+  result from the activity of discrete neural networks. Studying how these networks
+  process information in experiments that target specific types of mnemonic representations
+  has provided deep insights into memory architecture and its neural underpinnings.
+  However, in natural settings reality confronts organisms with problems that are
+  not neatly compartmentalized. Thus, a critical problem in memory research that still
+  needs to be addressed is how distinct types of memories are ultimately integrated.
+  Here we demonstrate how two memory networks, the hippocampus and dorsolateral striatum,
+  may accomplish such a goal. The hippocampus supports memory for facts and events,
+  collectively known as declarative memory and often studied as spatial memory in
+  rodents. The dorsolateral striatum provides the basis for habits that are assessed
+  in stimulus-response types of tasks. Expanding previous findings, the current work
+  revealed that in male Long-Evans rats, the hippocampus and dorsolateral striatum
+  use time and space in distinct and largely complementary ways to integrate spatial
+  and habitual representations. Specifically, the hippocampus supported both types
+  of memories when they were formed in temporal juxtaposition, even if the learning
+  took place in different environments. In contrast, the lateral striatum supported
+  both types of memories if they were formed in the same environment, even at temporally
+  distinct points. These results reveal for the first time that by using fundamental
+  aspects of experience in specific ways, the hippocampus and dorsolateral striatum
+  can transcend their attributed roles in information storage. SIGNIFICANCE STATEMENT
+  The current paradigm in memory research postulates that different types of memories
+  reflected in separate types of behavioral strategies result from activity in distinct
+  neural circuits. However, recent data have shown that when rats concurrently acquired
+  in the same environment of hippocampal-dependent spatial navigation and striatal-dependent
+  approach of a visual cue, each of the two types of memories became dependent on
+  both the hippocampus and dorsolateral striatum. The current work reveals that the
+  hippocampus and dorsolateral striatum use distinct and complementary principles
+  to integrate different types of memories in time and space: the hippocampus integrates
+  memories formed in temporal proximity, while the lateral striatum integrates memories
+  formed in the same space.'

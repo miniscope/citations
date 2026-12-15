@@ -29,7 +29,7 @@ bibtex_raw: ' @article{Shen_2022, title={The emergence of molecular systems neur
   volume={15}, ISSN={1756-6606}, url={http://dx.doi.org/10.1186/s13041-021-00885-5},
   DOI={10.1186/s13041-021-00885-5}, number={1}, journal={Molecular Brain}, publisher={Springer
   Science and Business Media LLC}, author={Shen, Yang and Luchetti, Alessandro and
-  Fernandes, Giselle and Do Heo, Won and Silva, Alcino J.}, year={2022}, month=jan
+  Fernandes, Giselle and Do Heo, Won and Silva, Alcino J.}, year={2022}, month=Jan
   }
 
   '
@@ -51,3 +51,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321797+00:00'
+abstract: Systems neuroscience is focused on how ensemble properties in the brain,
+  such as the activity of neuronal circuits, gives rise to internal brain states and
+  behavior. Many of the studies in this field have traditionally involved electrophysiological
+  recordings and computational approaches that attempt to decode how the brain transforms
+  inputs into functional outputs. More recently, systems neuroscience has received
+  an infusion of approaches and techniques that allow the manipulation (e.g., optogenetics,
+  chemogenetics) and imaging (e.g., two-photon imaging, head mounted fluorescent microscopes)
+  of neurons, neurocircuits, their inputs and outputs. Here, we will review novel
+  approaches that allow the manipulation and imaging of specific molecular mechanisms
+  in specific cells (not just neurons), cell ensembles and brain regions. These molecular
+  approaches, with the specificity and temporal resolution appropriate for systems
+  studies, promise to infuse the field with novel ideas, emphases and directions,
+  and are motivating the emergence of a molecularly oriented systems neuroscience,
+  a new discipline that studies how the spatial and temporal patterns of molecular
+  systems modulate circuits and brain networks, and consequently shape the properties
+  of brain states and behavior.

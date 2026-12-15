@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Cheng_2025, title={Large field-of-view volumetric deep br
   imaging through gradient-index lenses}, volume={16}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-025-64529-1},
   DOI={10.1038/s41467-025-64529-1}, number={1}, journal={Nature Communications}, publisher={Springer
   Science and Business Media LLC}, author={Cheng, Zongyue and Li, Yuting and Lin,
-  Jianian and Cui, Meng}, year={2025}, month=oct }
+  Jianian and Cui, Meng}, year={2025}, month=Oct }
 
   '
 bibtex_source: crossref
@@ -48,3 +48,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019351+00:00'
+abstract: The rapid advance of genetically encoded fluorescent functional indicators
+  has transformed neuroscience research. Fluorescence-based optical neural recording
+  offers excellent sensitivity and spatiotemporal resolutions. A major limitation
+  of optical measurement is the superficial access depth due to the random light scattering
+  in the mammalian brain. Currently, implanting miniature gradient-index (GRIN) lenses
+  has become the preferred method for deep brain optical imaging. However, the image
+  quality and throughput are majorly impacted by the severe optical aberration of
+  GRIN lenses. In this work, we present an easy-to-adopt solution to overcome these
+  challenges and improve the image quality, volume, and throughput. Specifically,
+  we develop a correction objective lens that corrects the aberration of a GRIN lens
+  to enable high-throughput volumetric functional imaging with a ~ 400% larger field-of-view
+  (FOV). We demonstrate the capabilities of in vivo large-FOV 3D volumetric calcium
+  imaging by recording over 1000 neurons in deep brain regions through a 0.5 mm diameter
+  GRIN lens. The simplicity and robust performance of the method promise broad applications
+  in neuroscience research.

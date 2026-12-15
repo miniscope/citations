@@ -60,3 +60,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.375085+00:00'
+abstract: 'Objective: Current neuronal imaging methods mostly use bulky lenses that
+  either impede animal behavior or prohibit multi-depth imaging. To overcome these
+  limitations, we developed a lightweight lensless biophotonic system for neuronal
+  imaging, enabling compact and simultaneous visualization of multiple brain layers.
+  Approach: Our developed ''CIS-NAIST'' device integrates a micro-CMOS image sensor,
+  thin-film fluorescence filter, micro-LEDs, and a needle-shaped flexible printed
+  circuit. With this device, we monitored neuronal calcium dynamics during seizures
+  across the different layers of the hippocampus and employed machine learning techniques
+  for seizure classification and prediction. Main results: The CIS-NAIST device revealed
+  distinct calcium activity patterns across the CA1, molecular interlayer, and dentate
+  gyrus. Our findings indicated an elevated calcium amplitude activity specifically
+  in the dentate gyrus compared to other layers. Then, leveraging the multi-layer
+  data obtained from the device, we successfully classified seizure calcium activity
+  and predicted seizure behavior using Long Short-Term Memory and Hidden Markov models.
+  Significance: Taken together, our ''CIS-NAIST'' device offers an effective and minimally
+  invasive method of seizure monitoring that can help elucidate the mechanisms of
+  temporal lobe epilepsy.'

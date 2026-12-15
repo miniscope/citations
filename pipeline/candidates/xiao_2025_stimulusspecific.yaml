@@ -39,7 +39,7 @@ bibtex_raw: ' @article{Xiao_2025, title={Stimulus-specific recruitment of human 
   DOI={10.1101/2025.10.29.685162}, publisher={openRxiv}, author={Xiao, Jiayang and
   Daume, Jonathan and Salimpour, Yousef and Kurilenko, Natalia and Mosher, Clayton
   and Anderson, William S. and Valiante, Taufik A. and Mamelak, Adam N. and Rutishauser,
-  Ueli}, year={2025}, month=oct }
+  Ueli}, year={2025}, month=Oct }
 
   '
 bibtex_source: crossref

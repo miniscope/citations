@@ -48,3 +48,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320490+00:00'
+abstract: Accumulating evidence from a wide range of studies, including behavioral,
+  cellular, molecular and computational findings, support a key role of dendrites
+  in the encoding and recall of new memories. Dendrites can integrate synaptic inputs
+  in non-linear ways, provide the substrate for local protein synthesis and facilitate
+  the orchestration of signaling pathways that regulate local synaptic plasticity.
+  These capabilities allow them to act as a second layer of computation within the
+  neuron and serve as the fundamental unit of plasticity. As such, dendrites are integral
+  parts of the memory engram, namely the physical representation of memories in the
+  brain and are increasingly studied during learning tasks. Here, we review experimental
+  and computational studies that support a novel, dendritic view of the memory engram
+  that is centered on non-linear dendritic branches as elementary memory units. We
+  highlight the potential implications of dendritic engrams for the learning and memory
+  field and discuss future research directions.

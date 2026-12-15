@@ -57,3 +57,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318801+00:00'
+abstract: Memory is supported by a specific collection of neurons distributed in broad
+  brain areas, an engram. Despite recent advances in identifying an engram, how the
+  engram is created during memory formation remains elusive. To explore the relation
+  between a specific pattern of input activity and memory allocation, here we target
+  a sparse subset of neurons in the auditory cortex and thalamus. The synaptic inputs
+  from these neurons to the lateral amygdala (LA) are not potentiated by fear conditioning.
+  Using an optogenetic priming stimulus, we manipulate these synapses to be potentiated
+  by the learning. In this condition, fear memory is preferentially encoded in the
+  manipulated cell ensembles. This change, however, is abolished with optical long-term
+  depression (LTD) delivered shortly after training. Conversely, delivering optical
+  long-term potentiation (LTP) alone shortly after fear conditioning is sufficient
+  to induce the preferential memory encoding. These results suggest a synaptic plasticity-dependent
+  competition rule underlying memory formation.

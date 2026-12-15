@@ -22,7 +22,7 @@ bibtex_raw: ' @article{Lenck_Santini_2021, title={Bad Timing for Epileptic Netwo
   Role of Temporal Dynamics in Seizures and Cognitive Deficits}, volume={21}, ISSN={1535-7511},
   url={http://dx.doi.org/10.1177/15357597211001877}, DOI={10.1177/15357597211001877},
   number={3}, journal={Epilepsy Currents}, publisher={SAGE Publications}, author={Lenck-Santini,
-  Pierre-Pascal}, year={2021}, month=mar, pages={177–182} }
+  Pierre-Pascal}, year={2021}, month=Mar, pages={177–182} }
 
   '
 bibtex_source: crossref
@@ -43,3 +43,9 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.375697+00:00'
+abstract: The precise coordination of neuronal activity is critical for optimal brain
+  function. When such coordination fails, this can lead to dire consequences. In this
+  review, I will present evidence that in epilepsy, failed coordination leads not
+  only to seizures but also to alterations of the rhythmical patterns observed in
+  the electroencephalogram and cognitive deficits. Restoring the dynamic coordination
+  of epileptic networks could therefore both improve seizures and cognitive outcomes.

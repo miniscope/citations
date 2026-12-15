@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Lee_2017, title={Separation or binding? Role of the denta
   gyrus in hippocampal mnemonic processing}, volume={75}, ISSN={0149-7634}, url={http://dx.doi.org/10.1016/j.neubiorev.2017.01.049},
   DOI={10.1016/j.neubiorev.2017.01.049}, journal={Neuroscience &amp; Biobehavioral
   Reviews}, publisher={Elsevier BV}, author={Lee, Jong Won and Jung, Min Whan}, year={2017},
-  month=apr, pages={183–194} }
+  month=Apr, pages={183–194} }
 
   '
 bibtex_source: crossref

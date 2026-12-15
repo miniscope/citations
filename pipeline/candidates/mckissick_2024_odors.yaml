@@ -48,3 +48,11 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019262+00:00'
+abstract: As an evolutionarily ancient sense, olfaction is key to learning where to
+  find food, shelter, mates, and important landmarks in an animal's environment. Brain
+  circuitry linking odor and navigation appears to be a well conserved multi-region
+  system among mammals; the anterior olfactory nucleus, piriform cortex, entorhinal
+  cortex, and hippocampus each represent different aspects of olfactory and spatial
+  information. We review recent advances in our understanding of the neural circuits
+  underlying odor-place associations, highlighting key choices of behavioral task
+  design and neural circuit manipulations for investigating learning and memory.

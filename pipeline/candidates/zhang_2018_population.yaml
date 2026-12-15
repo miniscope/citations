@@ -22,7 +22,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Zhang_2018, title={Population coding of valence in the basolateral
   amygdala}, volume={9}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-018-07679-9},
   DOI={10.1038/s41467-018-07679-9}, number={1}, journal={Nature Communications}, publisher={Springer
-  Science and Business Media LLC}, author={Zhang, Xian and Li, Bo}, year={2018}, month=dec
+  Science and Business Media LLC}, author={Zhang, Xian and Li, Bo}, year={2018}, month=Dec
   }
 
   '
@@ -44,3 +44,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318052+00:00'
+abstract: The basolateral amygdala (BLA) plays important roles in associative learning,
+  by representing conditioned stimuli (CSs) and unconditioned stimuli (USs), and by
+  forming associations between CSs and USs. However, how such associations are formed
+  and updated remains unclear. Here we show that associative learning driven by reward
+  and punishment profoundly alters BLA population responses, reducing noise correlations
+  and transforming the representations of CSs to resemble the valence-specific representations
+  of USs. This transformation is accompanied by the emergence of prevalent inhibitory
+  CS and US responses, and by the plasticity of CS responses in individual BLA neurons.
+  During reversal learning wherein the expected valences are reversed, BLA population
+  CS representations are remapped onto ensembles representing the opposite valences
+  and predict the switching in valence-specific behaviors. Our results reveal how
+  signals predictive of opposing valences in the BLA evolve during learning, and how
+  these signals are updated during reversal learning thereby guiding flexible behaviors.

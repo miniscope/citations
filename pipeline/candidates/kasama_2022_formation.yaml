@@ -52,3 +52,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321921+00:00'
+abstract: Traumatic events frequently produce false fear memories. We investigated
+  the effect of hypothalamic corticotropin-releasing factor (CRF) knockdown (Hy-Crf-KD)
+  or overexpression (Hy-CRF-OE) on contextual fear memory, as fear stress-released
+  CRF and hypothalamic-pituitary-adrenal axis activation affects the memory system.
+  Mice were placed in a chamber with an electric footshock as a conditioning stimulus
+  (CS) in Context A, then exposed to a novel chamber without CS, as Context B, at
+  3 h (B-3h) or 24 h (B-24h). The freezing response in B-3h was intensified in the
+  experimental mice, compared to control mice not exposed to CS, indicating that a
+  false fear memory was formed at 3 h. The within-group freezing level at B-24h was
+  higher than that at B-3h, indicating that false context fear memory was enhanced
+  at B-24h. The difference in freezing levels between B-3h and B-24h in Hy-Crf-KD
+  mice was larger than that of controls. In Hy-CRF-OE mice, the freezing level at
+  B-3h was higher than that of control and Hy-Crf-KD mice, while the freezing level
+  in B-24h was similar to that in B-3h. Locomotor activity before CS and freezing
+  level during CS were similar among the groups. Therefore, we hypothesized that Hy-Crf-KD
+  potentiates the induction of false context fear memory, while Hy-CRF-OE enhances
+  the onset of false fear memory formation.

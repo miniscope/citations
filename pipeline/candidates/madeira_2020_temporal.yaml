@@ -26,13 +26,13 @@ bibtex_raw: ' @article{Madeira_2020, title={Temporal Gating of Synaptic Competit
   in the Amygdala by Cannabinoid Receptor Activation}, volume={30}, ISSN={1460-2199},
   url={http://dx.doi.org/10.1093/cercor/bhaa026}, DOI={10.1093/cercor/bhaa026}, number={7},
   journal={Cerebral Cortex}, publisher={Oxford University Press (OUP)}, author={Madeira,
-  Natália and Drumond, Ana and Fonseca, Rosalina}, year={2020}, month=mar, pages={4064–4075}
+  Natália and Drumond, Ana and Fonseca, Rosalina}, year={2020}, month=Mar, pages={4064–4075}
   }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending
@@ -48,3 +48,21 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321702+00:00'
+abstract: The acquisition of fear memories involves plasticity of the thalamic and
+  cortical pathways to the lateral amygdala (LA). In turn, the maintenance of synaptic
+  plasticity requires the interplay between input-specific synaptic tags and the allocation
+  of plasticity-related proteins. Based on this interplay, weakly activated synapses
+  can express long-lasting forms of synaptic plasticity by cooperating with strongly
+  activated synapses. Increasing the number of activated synapses can shift cooperation
+  to competition. Synaptic cooperation and competition can determine whether two events,
+  separated in time, are associated or whether a particular event is selected for
+  storage. The rules that determine whether synapses cooperate or compete are unknown.
+  We found that synaptic cooperation and competition, in the LA, are determined by
+  the temporal sequence of cortical and thalamic stimulation and that the strength
+  of the synaptic tag is modulated by the endocannabinoid signaling. This modulation
+  is particularly effective in thalamic synapses, supporting a critical role of endocannabinoids
+  in restricting thalamic plasticity. Also, we found that the availability of synaptic
+  proteins is activity-dependent, shifting competition to cooperation. Our data present
+  the first evidence that presynaptic modulation of synaptic activation, by the cannabinoid
+  signaling, functions as a temporal gating mechanism limiting synaptic cooperation
+  and competition.

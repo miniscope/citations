@@ -28,7 +28,7 @@ bibtex_raw: ' @article{Heys_2023, title={Medial entorhinal cortex plays a specia
   role in learning of flexible, context-dependent interval timing behavior}, url={http://dx.doi.org/10.21203/rs.3.rs-2681599/v1},
   DOI={10.21203/rs.3.rs-2681599/v1}, publisher={Springer Science and Business Media
   LLC}, author={Heys, James and Bigus, Erin and Lee, Hyun-Woo and Shi, Jiani}, year={2023},
-  month=apr }
+  month=Apr }
 
   '
 bibtex_source: crossref

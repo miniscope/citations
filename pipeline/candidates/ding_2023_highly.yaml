@@ -1,7 +1,7 @@
 doi: 10.1172/jci166408
 openalex_id: W4313544526
 pmid: null
-pmcid: null
+pmcid: PMC9974100
 title: Highly synchronized cortical circuit dynamics mediate spontaneous pain in mice
 authors:
 - first: Weihua
@@ -74,12 +74,12 @@ bibtex_raw: ' @article{Ding_2023, title={Highly synchronized cortical circuit dy
   Mulugeta and Dubreuil, Daniel M. and Wang, Shiyu and Xia, Suyun and Bao, Caroline
   and Zhu, Shengmei and Chen, Lucy and Wang, Changning and Wainger, Brian and Jin,
   Peng and Mao, Jianren and Feng, Guoping and Harnett, Mark T. and Shen, Shiqian},
-  year={2023}, month=mar }
+  year={2023}, month=Mar }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -95,3 +95,23 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374197+00:00'
+abstract: Cortical neural dynamics mediate information processing for the cerebral
+  cortex, which is implicated in fundamental biological processes such as vision and
+  olfaction, in addition to neurological and psychiatric diseases. Spontaneous pain
+  is a key feature of human neuropathic pain. Whether spontaneous pain pushes the
+  cortical network into an aberrant state and, if so, whether it can be brought back
+  to a "normal" operating range to ameliorate pain are unknown. Using a clinically
+  relevant mouse model of neuropathic pain with spontaneous pain-like behavior, we
+  report that orofacial spontaneous pain activated a specific area within the primary
+  somatosensory cortex (S1), displaying synchronized neural dynamics revealed by intravital
+  two-photon calcium imaging. This synchronization was underpinned by local GABAergic
+  interneuron hypoactivity. Pain-induced cortical synchronization could be attenuated
+  by manipulating local S1 networks or clinically effective pain therapies. Specifically,
+  both chemogenetic inhibition of pain-related c-Fos-expressing neurons and selective
+  activation of GABAergic interneurons significantly attenuated S1 synchronization.
+  Clinically effective pain therapies including carbamazepine and nerve root decompression
+  could also dampen S1 synchronization. More important, restoring a "normal" range
+  of neural dynamics through attenuation of pain-induced S1 synchronization alleviated
+  pain-like behavior. These results suggest that spontaneous pain pushed the S1 regional
+  network into a synchronized state, whereas reversal of this synchronization alleviated
+  pain.

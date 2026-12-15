@@ -51,7 +51,7 @@ bibtex_raw: ' @article{Lamothe_Molina_2022, title={ΔFosB accumulation in hippoc
   Media LLC}, author={Lamothe-Molina, Paul J. and Franzelin, Andreas and Beck, Lennart
   and Li, Dong and Auksutat, Lea and Fieblinger, Tim and Laprell, Laura and Alhbeck,
   Joachim and Gee, Christine E. and Kneussel, Matthias and Engel, Andreas K. and Hilgetag,
-  Claus C. and Morellini, Fabio and Oertner, Thomas G.}, year={2022}, month=oct }
+  Claus C. and Morellini, Fabio and Oertner, Thomas G.}, year={2022}, month=Oct }
 
   '
 bibtex_source: crossref
@@ -72,3 +72,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319116+00:00'
+abstract: Mice display signs of fear when neurons that express cFos during fear conditioning
+  are artificially reactivated. This finding gave rise to the notion that cFos marks
+  neurons that encode specific memories. Here we show that cFos expression patterns
+  in the mouse dentate gyrus (DG) change dramatically from day to day in a water maze
+  spatial learning paradigm, regardless of training level. Optogenetic inhibition
+  of neurons that expressed cFos on the first training day affected performance days
+  later, suggesting that these neurons continue to be important for spatial memory
+  recall. The mechanism preventing repeated cFos expression in DG granule cells involves
+  accumulation of ΔFosB, a long-lived splice variant of FosB. CA1 neurons, in contrast,
+  repeatedly expressed cFos. Thus, cFos-expressing granule cells may encode new features
+  being added to the internal representation during the last training session. This
+  form of timestamping is thought to be required for the formation of episodic memories.

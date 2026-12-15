@@ -37,7 +37,7 @@ bibtex_raw: ' @article{Gage_2021, title={Saracatinib, a Src Tyrosine Kinase Inhi
   DOI={10.3390/antiox11010061}, number={1}, journal={Antioxidants}, publisher={MDPI
   AG}, author={Gage, Meghan and Putra, Marson and Wachter, Logan and Dishman, Kylie
   and Gard, Megan and Gomez-Estrada, Crystal and Thippeswamy, Thimmasettappa}, year={2021},
-  month=dec, pages={61} }
+  month=Dec, pages={61} }
 
   '
 bibtex_source: crossref
@@ -58,3 +58,21 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374128+00:00'
+abstract: Diisopropylfluorophosphate (DFP), an organophosphate nerve agent (OPNA),
+  exposure causes status epilepticus (SE) and epileptogenesis. In this study, we tested
+  the protective effects of saracatinib (AZD0530), a Src kinase inhibitor, in mixed-sex
+  or male-only Sprague Dawley rats exposed to 4-5 mg/kg DFP followed by 2 mg/kg atropine
+  and 25 mg/kg 2-pralidoxime. Midazolam (3 mg/kg) was given to the mixed-sex cohort
+  (1 h post-DFP) and male-only cohort (~30 min post-DFP). Saracatinib (20 mg/kg, oral,
+  daily for 7 days) or vehicle was given two hours later and euthanized eight days
+  or ten weeks post-DFP. Brain immunohistochemistry (IHC) showed increased microgliosis,
+  astrogliosis, and neurodegeneration in DFP-treated animals. In the 10-week post-DFP
+  male-only group, there were no significant differences between groups in the novel
+  object recognition, Morris water maze, rotarod, or forced swim test. Brain IHC revealed
+  significant mitigation by saracatinib in contrast to vehicle-treated DFP animals
+  in microgliosis, astrogliosis, neurodegeneration, and nitro-oxidative stressors,
+  such as inducible nitric oxide synthase, GP91phox, and 3-Nitrotyrosine. These findings
+  suggest the protective effects of saracatinib on brain pathology seem to depend
+  on the initial SE severity. Further studies on dose optimization, including extended
+  treatment regimen depending on the SE severity, are required to determine its disease-modifying
+  potential in OPNA models.

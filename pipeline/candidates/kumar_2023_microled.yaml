@@ -1,7 +1,7 @@
 doi: 10.1364/oe.486754
 openalex_id: W4367049923
 pmid: null
-pmcid: null
+pmcid: PMC10316754
 title: MicroLED light source for optical sectioning structured illumination microscopy
 authors:
 - first: Vikrant
@@ -50,7 +50,7 @@ bibtex_raw: ' @article{Kumar_2023, title={MicroLED light source for optical sect
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -66,3 +66,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374249+00:00'
+abstract: Optical sectioning structured illumination microscopy (OS-SIM) provides
+  optical sectioning capability in wide-field microscopy. The required illumination
+  patterns have traditionally been generated using spatial light modulators (SLM),
+  laser interference patterns, or digital micromirror devices (DMDs) which are too
+  complex to implement in miniscope systems. MicroLEDs have emerged as an alternative
+  light source for patterned illumination due to their extreme brightness capability
+  and small emitter sizes. This paper presents a directly addressable striped microLED
+  microdisplay with 100 rows on a flexible cable (70 cm long) for use as an OS-SIM
+  light source in a benchtop setup. The overall design of the microdisplay is described
+  in detail with luminance-current-voltage characterization. OS-SIM implementation
+  with a benchtop setup shows the optical sectioning capability of the system by imaging
+  within a 500 µm thick fixed brain slice from a transgenic mouse where oligodendrocytes
+  are labeled with a green fluorescent protein (GFP). Results show improved contrast
+  in reconstructed optically sectioned images of 86.92% (OS-SIM) compared with 44.31%
+  (pseudo-widefield). MicroLED based OS-SIM therefore offers a new capability for
+  deep tissue widefield imaging.

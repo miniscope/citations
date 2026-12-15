@@ -44,7 +44,7 @@ bibtex_raw: ' @article{Das_2023, title={Large-scale recording of neuronal activi
   Science and Business Media LLC}, author={Das, Aniruddha and Holden, Sarah and Borovicka,
   Julie and Icardi, Jacob and O’Niel, Abigail and Chaklai, Ariel and Patel, Davina
   and Patel, Rushik and Kaech Petrie, Stefanie and Raber, Jacob and Dana, Hod}, year={2023},
-  month=oct }
+  month=Oct }
 
   '
 bibtex_source: crossref
@@ -65,3 +65,21 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019171+00:00'
+abstract: Current methods for recording large-scale neuronal activity from behaving
+  mice at single-cell resolution require either fixing the mouse head under a microscope
+  or attachment of a recording device to the animal's skull. Both of these options
+  significantly affect the animal behavior and hence also the recorded brain activity
+  patterns. Here, we introduce a different method to acquire snapshots of single-cell
+  cortical activity maps from freely-moving mice using a calcium sensor called CaMPARI.
+  CaMPARI has a unique property of irreversibly changing its color from green to red
+  inside active neurons when illuminated with 400 nm light. We capitalize on this
+  property to demonstrate cortex-wide activity recording without any head fixation,
+  tethering, or attachment of a miniaturized device to the mouse's head. Multiple
+  cortical regions were recorded while the mouse was performing a battery of behavioral
+  and cognitive tests. We identified task-dependent activity patterns across motor
+  and somatosensory cortices, with significant differences across sub-regions of the
+  motor cortex and correlations across several activity patterns and task parameters.
+  This CaMPARI-based recording method expands the capabilities of recording neuronal
+  activity from freely-moving and behaving mice under minimally-restrictive experimental
+  conditions and provides large-scale volumetric data that are currently not accessible
+  otherwise.

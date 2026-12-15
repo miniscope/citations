@@ -1,7 +1,7 @@
 doi: 10.1523/jneurosci.0846-23.2024
 openalex_id: W4393393520
 pmid: null
-pmcid: null
+pmcid: PMC11112642
 title: Intrinsic Neural Excitability Biases Allocation and Overlap of Memory Engrams
 authors:
 - first: Geoffroy
@@ -25,12 +25,12 @@ bibtex_raw: ' @article{Delamare_2024, title={Intrinsic Neural Excitability Biase
   Allocation and Overlap of Memory Engrams}, volume={44}, ISSN={1529-2401}, url={http://dx.doi.org/10.1523/jneurosci.0846-23.2024},
   DOI={10.1523/jneurosci.0846-23.2024}, number={21}, journal={The Journal of Neuroscience},
   publisher={Society for Neuroscience}, author={Delamare, Geoffroy and Tomé, Douglas
-  Feitosa and Clopath, Claudia}, year={2024}, month=apr, pages={e0846232024} }
+  Feitosa and Clopath, Claudia}, year={2024}, month=Apr, pages={e0846232024} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -46,3 +46,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320901+00:00'
+abstract: Memories are thought to be stored in neural ensembles known as engrams that
+  are specifically reactivated during memory recall. Recent studies have found that
+  memory engrams of two events that happened close in time tend to overlap in the
+  hippocampus and the amygdala, and these overlaps have been shown to support memory
+  linking. It has been hypothesized that engram overlaps arise from the mechanisms
+  that regulate memory allocation itself, involving neural excitability, but the exact
+  process remains unclear. Indeed, most theoretical studies focus on synaptic plasticity
+  and little is known about the role of intrinsic plasticity, which could be mediated
+  by neural excitability and serve as a complementary mechanism for forming memory
+  engrams. Here, we developed a rate-based recurrent neural network that includes
+  both synaptic plasticity and neural excitability. We obtained structural and functional
+  overlap of memory engrams for contexts that are presented close in time, consistent
+  with experimental and computational studies. We then investigated the role of excitability
+  in memory allocation at the network level and unveiled competitive mechanisms driven
+  by inhibition. This work suggests mechanisms underlying the role of intrinsic excitability
+  in memory allocation and linking, and yields predictions regarding the formation
+  and the overlap of memory engrams.

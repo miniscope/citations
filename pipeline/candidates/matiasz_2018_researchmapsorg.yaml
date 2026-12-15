@@ -58,3 +58,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321671+00:00'
+abstract: To plan experiments, a biologist needs to evaluate a growing set of empirical
+  findings and hypothetical assertions from diverse fields that use increasingly complex
+  techniques. To address this problem, we operationalized principles (e.g., convergence
+  and consistency) that biologists use to test causal relations and evaluate experimental
+  evidence. With the framework we derived, we then created a free, open-source web
+  application that allows biologists to create research maps, graph-based representations
+  of empirical evidence and hypothetical assertions found in research articles, reviews,
+  and other sources. With our ResearchMaps web application, biologists can systematically
+  reason through the research that is most important to them, as well as evaluate
+  and plan experiments with a breadth and precision that are unlikely without such
+  a tool.

@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Sherman_2022, title={Mnemonic Content and Hippocampal Pat
   Shape Judgments of Time}, volume={34}, ISSN={1467-9280}, url={http://dx.doi.org/10.1177/09567976221129533},
   DOI={10.1177/09567976221129533}, number={2}, journal={Psychological Science}, publisher={SAGE
   Publications}, author={Sherman, Brynn E. and DuBrow, Sarah and Winawer, Jonathan
-  and Davachi, Lila}, year={2022}, month=nov, pages={221–237} }
+  and Davachi, Lila}, year={2022}, month=Nov, pages={221–237} }
 
   '
 bibtex_source: crossref
@@ -48,3 +48,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320522+00:00'
+abstract: Our experience of time can feel dilated or compressed, rather than reflecting
+  true "clock time." Although many contextual factors influence the subjective perception
+  of time, it is unclear how memory accessibility plays a role in constructing our
+  experience of and memory for time. Here, we used a combination of behavioral and
+  functional MRI measures in healthy young adults (N = 147) to ask the question of
+  how memory is incorporated into temporal duration judgments. Behaviorally, we found
+  that event boundaries, which have been shown to disrupt ongoing memory integration
+  processes, result in the temporal compression of duration judgments. Additionally,
+  using a multivoxel pattern similarity analysis of functional MRI data, we found
+  that greater temporal pattern change in the left hippocampus within individual trials
+  was associated with longer duration judgments. Together, these data suggest that
+  mnemonic processes play a role in constructing representations of time.

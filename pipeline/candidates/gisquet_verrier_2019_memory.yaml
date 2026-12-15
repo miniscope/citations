@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Gisquet_Verrier_2019, title={Memory Integration as a Chal
   volume={12}, ISSN={1662-5137}, url={http://dx.doi.org/10.3389/fnsys.2018.00071},
   DOI={10.3389/fnsys.2018.00071}, journal={Frontiers in Systems Neuroscience}, publisher={Frontiers
   Media SA}, author={Gisquet-Verrier, Pascale and Riccio, David C.}, year={2019},
-  month=jan }
+  month=Jan }
 
   '
 bibtex_source: crossref
@@ -46,3 +46,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320435+00:00'
+abstract: 'We recently proposed that retrograde amnesia does not result from a disruption
+  of the consolidation/reconsolidation processes but rather to the integration of
+  the internal state induced by the amnesic treatment within the initial memory. Accordingly,
+  the performance disruption induced by an amnesic agent does not result from a disruption
+  of the memory fixation process, but from a difference in the internal state present
+  during the learning phase (or reactivation) and at the later retention test: a case
+  of state-dependency. In the present article, we will review similarities and differences
+  these two competing views may have on memory processing. We will also consider the
+  consequences the integration concept may have on the way memory is built, maintained
+  and retrieved, as well as future research perspectives that such a new view may
+  generate.'

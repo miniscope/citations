@@ -1,7 +1,7 @@
 doi: 10.1117/1.jbo.30.s2.s23904
 openalex_id: W4408598899
 pmid: null
-pmcid: null
+pmcid: PMC11922257
 title: Tetherless miniaturized point detector device for monitoring cortical surface
   hemodynamics in mice
 authors:
@@ -29,16 +29,17 @@ seed_paper_doi: 10.1126/sciadv.adg3918
 discovered_date: '2026-04-10'
 batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Bisht_2025, title={Tetherless miniaturized point detector device
-  for monitoring cortical surface hemodynamics in mice}, volume={30}, ISSN={1083-3668},
+  for monitoring cortical surface hemodynamics in mice}, volume={30}, ISSN={1560-2281},
   url={http://dx.doi.org/10.1117/1.jbo.30.s2.s23904}, DOI={10.1117/1.jbo.30.s2.s23904},
   number={S2}, journal={Journal of Biomedical Optics}, publisher={SPIE-Intl Soc Optical
   Eng}, author={Bisht, Anupam and Peringod, Govind and Yu, Linhui and Cheng, Ning
-  and Gordon, Grant R. and Murari, Kartikeya}, year={2025}, month=mar }
+  and Gordon, Grant  R. and Murari, Kartikeya}, year={2025}, month=Mar, pages={1–17}
+  }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -54,3 +55,29 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019765+00:00'
+abstract: 'Significance: Several miniaturized optical neuroimaging devices for preclinical
+  studies mimicking benchtop instrumentation have been proposed in the past. However,
+  they are generally relatively large, complex, and power-hungry, limiting their usability
+  for long-term measurements in freely moving animals. Further, there is limited research
+  in the development of algorithms to analyze long-term signals. Aim: We aim to develop
+  a cost-effective, easy-to-use miniaturized intrinsic optical monitoring system (TinyIOMS)
+  that can be reliably used to record spontaneous and stimulus-evoked hemodynamic
+  changes and further cluster brain states based on hemodynamic features. Approach:
+  We present the design and fabrication of TinyIOMS ( 8 mm × 13 mm × 9 mm 3 , 1.2
+  g with battery). A standard camera-based widefield system (WFIOS) is used to validate
+  the TinyIOMS signals. Next, TinyIOMS is used to continuously record stimulus-evoked
+  activity and spontaneous activity for 7 h in chronically implanted mice. We further
+  show up to 2 days of intermittent recording from an animal. An unsupervised machine
+  learning algorithm is used to analyze the TinyIOMS signals. Results: We observed
+  that the TinyIOMS data is comparable to the WFIOS data. Stimulus-evoked activity
+  recorded using the TinyIOMS was distinguishable based on stimulus magnitude. Using
+  TinyIOMS, we successfully achieved 7 h of continuous recording and up to 2 days
+  of intermittent recording in its home cage placed in the animal housing facility,
+  i.e., outside a controlled lab environment. Using an unsupervised machine learning
+  algorithm ( k -means clustering), we observed the grouping of data into two clusters
+  representing asleep and awake states with an accuracy of ∼ 91 % . The same algorithm
+  was then applied to the 2-day-long dataset, where similar clusters emerged. Conclusions:
+  TinyIOMS can be used for long-term hemodynamic monitoring applications in mice.
+  Results indicate that the device is suitable for measurements in freely moving mice
+  during behavioral studies synchronized with behavioral video monitoring and external
+  stimuli.'

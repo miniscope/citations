@@ -49,3 +49,28 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326104+00:00'
+abstract: Dimension reduction on neural activity paves a way for unsupervised neural
+  decoding by dissociating the measurement of internal neural pattern reactivation
+  from the measurement of external variable tuning. With assumptions only on the smoothness
+  of latent dynamics and of internal tuning curves, the Poisson gaussian-process latent
+  variable model (P-GPLVM; Wu et al., 2017) is a powerful tool to discover the low-dimensional
+  latent structure for high-dimensional spike trains. However, when given novel neural
+  data, the original model lacks a method to infer their latent trajectories in the
+  learned latent space, limiting its ability for estimating the neural reactivation.
+  Here, we extend the P-GPLVM to enable the latent variable inference of new data
+  constrained by previously learned smoothness and mapping information. We also describe
+  a principled approach for the constrained latent variable inference for temporally
+  compressed patterns of activity, such as those found in population burst events
+  during hippocampal sharp-wave ripples, as well as metrics for assessing the validity
+  of neural pattern reactivation and inferring the encoded experience. Applying these
+  approaches to hippocampal ensemble recordings during active maze exploration, we
+  replicate the result that P-GPLVM learns a latent space encoding the animal's position.
+  We further demonstrate that this latent space can differentiate one maze context
+  from another. By inferring the latent variables of new neural data during running,
+  certain neural patterns are observed to reactivate, in accordance with the similarity
+  of experiences encoded by its nearby neural trajectories in the training data manifold.
+  Finally, reactivation of neural patterns can be estimated for neural activity during
+  population burst events as well, allowing the identification for replay events of
+  versatile behaviors and more general experiences. Thus, our extension of the P-GPLVM
+  framework for unsupervised analysis of neural activity can be used to answer critical
+  questions related to scientific discovery.

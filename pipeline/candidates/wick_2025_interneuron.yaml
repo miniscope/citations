@@ -68,3 +68,25 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.375668+00:00'
+abstract: The timing of neuronal activity is highly precise and often organized by
+  brain-wide oscillations. Many neurons modulate their firing rates at specific phases
+  of theta (known as theta phase locking), creating discrete windows for information
+  processing. Disrupted theta phase locking has been found across several neurological
+  and psychiatric disorders (e.g., epilepsy), but gaps in technology have prevented
+  its causal influence from being tested. Here, we developed PhaSER, a closed-loop
+  optogenetic system designed to control the phase locking of specific interneurons,
+  and demonstrate a causal role for inhibitory phase locking in seizure susceptibility.
+  We first found that parvalbumin (PV+) and somatostatin (SOM+) expressing interneurons
+  in the dentate gyrus (DG) show distinct theta phase locking profiles and are differentially
+  impacted in a mouse model of chronic temporal lobe epilepsy. In healthy mice, PV+
+  interneurons have extremely consistent phase-locked firing near the trough of CA1
+  theta, aligned with excitatory inputs to DG. However, in epileptic mice, PV+ interneuron
+  activity is dispersed across the theta cycle, suggesting that altered inhibitory
+  phase locking could be a causal mediator of seizure susceptibility in epilepsy.
+  To test this hypothesis, we applied PhaSER to directly control the phase locking
+  of DG interneurons during an acute test of seizure susceptibility. In epileptic
+  mice, re-aligning DG PV+ interneuron theta phase locking reduced seizure susceptibility,
+  while in healthy mice, disrupting normal phase locking of PV+ interneurons increased
+  seizure susceptibility. Together, this provides the first causal evidence that inhibitory
+  theta phase locking can directly control network function by shifting seizure susceptibility
+  in the healthy and epileptic brain.

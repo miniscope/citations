@@ -38,7 +38,7 @@ bibtex_raw: ' @article{Pastore_2024, title={Prefrontal multistimulus integration
   DOI={10.1016/j.celrep.2024.114926}, number={11}, journal={Cell Reports}, publisher={Elsevier
   BV}, author={Pastore, Justin D. and Mayer, Johannes and Steinhauser, Jordan and
   Shuler, Kylene and Bailey, Tyler W. and Speigel, John H. and Papalexakis, Evangelos
-  E. and Korzus, Edward}, year={2024}, month=nov, pages={114926} }
+  E. and Korzus, Edward}, year={2024}, month=Nov, pages={114926} }
 
   '
 bibtex_source: crossref
@@ -59,3 +59,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.323102+00:00'
+abstract: Understanding how cortical network dynamics support learning is a challenge.
+  This study investigates the role of local neural mechanisms in the prefrontal cortex
+  during contingency judgment learning (CJL). To better understand brain network mechanisms
+  underlying CJL, we introduce ambiguity into associative learning after fear acquisition,
+  inducing a generalized fear response to an ambiguous stimulus sharing nontrivial
+  similarities with the conditioned stimulus. Real-time recordings at single-neuron
+  resolution from the prelimbic (PL) cortex show distinct PL network dynamics across
+  CJL phases. Fear acquisition triggers PL network reorganization, led by a disambiguation
+  circuit managing spurious and predictive relationships during cue-danger, cue-safety,
+  and cue-neutrality contingencies. Mice with PL-targeted memory deficiency show malfunctioning
+  disambiguation circuit function, while naive mice lacking unconditioned stimulus
+  exposure lack the disambiguation circuit. This study shows that fear conditioning
+  induces prefrontal cortex cognitive map reorganization and that subsequent CJL relies
+  on the disambiguation circuit's ability to learn predictive relationships.

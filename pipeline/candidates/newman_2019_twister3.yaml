@@ -30,7 +30,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Newman_2019, title={Twister3: a simple and fast microwire twister},
   url={http://dx.doi.org/10.1101/727644}, DOI={10.1101/727644}, publisher={openRxiv},
   author={Newman, Jonathan P. and Voigts, Jakob and Borius, Maxim and Karlsson, Mattias
-  and Harnett, Mark T. and Wilson, Matthew A.}, year={2019}, month=aug }
+  and Harnett, Mark T. and Wilson, Matthew A.}, year={2019}, month=Aug }
 
   '
 bibtex_source: crossref

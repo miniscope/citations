@@ -24,7 +24,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Deitch_2020, title={Representational drift in the mouse visual
   cortex}, url={http://dx.doi.org/10.1101/2020.10.05.327049}, DOI={10.1101/2020.10.05.327049},
   publisher={openRxiv}, author={Deitch, Daniel and Rubin, Alon and Ziv, Yaniv}, year={2020},
-  month=oct }
+  month=Oct }
 
   '
 bibtex_source: crossref

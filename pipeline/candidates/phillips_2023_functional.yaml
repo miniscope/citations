@@ -30,7 +30,7 @@ bibtex_raw: ' @article{Phillips_2023, title={Functional imaging of nine distinct
   populations under a miniscope in freely behaving animals}, url={http://dx.doi.org/10.1101/2023.12.13.571122},
   DOI={10.1101/2023.12.13.571122}, publisher={openRxiv}, author={Phillips, Mary L.
   and Urban, Nicolai T. and Salemi, Taddeo and Dong, Zhe and Yasuda, Ryohei}, year={2023},
-  month=dec }
+  month=Dec }
 
   '
 bibtex_source: crossref

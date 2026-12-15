@@ -30,7 +30,7 @@ bibtex_raw: ' @article{Shakhawat_2023, title={Systemic pharmacological suppressi
   of neural activity reverses learning impairment in a mouse model of Fragile X syndrome},
   url={http://dx.doi.org/10.1101/2023.10.05.561013}, DOI={10.1101/2023.10.05.561013},
   publisher={openRxiv}, author={Shakhawat, Amin Md and Foltz, Jacqueline G and Nance,
-  Adam B. and Bhateja, Jaydev and Raymond, Jennifer L}, year={2023}, month=oct }
+  Adam B. and Bhateja, Jaydev and Raymond, Jennifer L}, year={2023}, month=Oct }
 
   '
 bibtex_source: crossref

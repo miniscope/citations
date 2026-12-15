@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Hainmueller_2020, title={Dentate gyrus circuits for encod
   url={http://dx.doi.org/10.1038/s41583-019-0260-z}, DOI={10.1038/s41583-019-0260-z},
   number={3}, journal={Nature Reviews Neuroscience}, publisher={Springer Science and
   Business Media LLC}, author={Hainmueller, Thomas and Bartos, Marlene}, year={2020},
-  month=feb, pages={153–168} }
+  month=Feb, pages={153–168} }
 
   '
 bibtex_source: crossref

@@ -30,12 +30,12 @@ bibtex_raw: ' @article{Oesch_2025, title={Anterior cingulate cortex mixes retros
   cognitive signals and ongoing movement signatures during decision-making}, url={http://dx.doi.org/10.1101/2025.04.11.648398},
   DOI={10.1101/2025.04.11.648398}, publisher={openRxiv}, author={Oesch, Lukas T. and
   Thomas, Makenna C. and Sandberg, Davis and Couto, João and Churchland, Anne K.},
-  year={2025}, month=apr }
+  year={2025}, month=Apr }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending

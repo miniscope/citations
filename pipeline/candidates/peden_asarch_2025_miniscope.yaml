@@ -28,7 +28,7 @@ bibtex_raw: ' @article{Peden_Asarch_2025, title={Miniscope Processing Suite (MPS
   An Intuitive, No-Code, Scalable Pipeline for Long-Duration Calcium Imaging}, url={http://dx.doi.org/10.64898/2025.12.01.691517},
   DOI={10.64898/2025.12.01.691517}, publisher={openRxiv}, author={Peden-Asarch, Ari
   and Weinstock, Meredith and Coffey, Kevin R. and Neumaier, John F.}, year={2025},
-  month=dec }
+  month=Dec }
 
   '
 bibtex_source: crossref

@@ -42,7 +42,7 @@ bibtex_raw: ' @article{Kohli_2025, title={Ring deconvolution microscopy: exploit
   number={6}, journal={Nature Methods}, publisher={Springer Science and Business Media
   LLC}, author={Kohli, Amit and Angelopoulos, Anastasios N. and McAllister, David
   and Whang, Esther and You, Sixian and Yanny, Kyrollos and Gasparoli, Federico M.
-  and Chang, Bo-Jui and Fiolka, Reto and Waller, Laura}, year={2025}, month=apr, pages={1311–1320}
+  and Chang, Bo-Jui and Fiolka, Reto and Waller, Laura}, year={2025}, month=Apr, pages={1311–1320}
   }
 
   '
@@ -64,3 +64,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321047+00:00'
+abstract: The most ubiquitous form of aberration correction for microscopy is deconvolution;
+  however, deconvolution relies on the assumption that the system's point spread function
+  is the same across the entire field of view. This assumption is often inadequate,
+  but space-variant deblurring techniques generally require impractical amounts of
+  calibration and computation. We present an imaging pipeline that leverages symmetry
+  to provide simple and fast spatially varying deblurring. Our ring deconvolution
+  microscopy method utilizes the rotational symmetry of most microscopes and cameras,
+  and naturally extends to sheet deconvolution in the case of lateral symmetry. We
+  derive theory and algorithms for ring deconvolution microscopy and propose a neural
+  network based on Seidel aberration coefficients as a fast alternative. We demonstrate
+  improvements in speed and image quality as compared to standard deconvolution and
+  existing spatially varying deblurring across a diverse range of microscope modalities,
+  including miniature microscopy, multicolor fluorescence microscopy, multimode fiber
+  micro-endoscopy and light-sheet fluorescence microscopy. Our approach enables near-isotropic,
+  subcellular resolution in each of these applications.

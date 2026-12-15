@@ -50,3 +50,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321077+00:00'
+abstract: While synaptic plasticity is considered the basis of learning and memory,
+  modifications of the intrinsic excitability of neurons can amplify the output of
+  neuronal circuits and consequently change behavior. However, the mechanisms that
+  underlie learning-induced changes in intrinsic excitability during memory formation
+  are poorly understood. In the cerebellum, we find that silencing molecular layer
+  interneurons completely abolishes fear memory, revealing their critical role in
+  memory consolidation. The fear conditioning paradigm produces a lasting reduction
+  in hyperpolarization-activated cyclic nucleotide-gated (HCN) channels in these interneurons.
+  This change increases intrinsic membrane excitability and enhances the response
+  to synaptic stimuli. HCN loss is driven by a decrease in endocannabinoid levels
+  via altered cGMP signaling. In contrast, an increase in release of cerebellar endocannabinoids
+  during memory consolidation abolishes HCN plasticity. Thus, activity in cerebellar
+  interneurons drives fear memory formation via a learning-specific increase in intrinsic
+  excitability, and this process requires the loss of endocannabinoid-HCN signaling.

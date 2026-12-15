@@ -44,3 +44,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321629+00:00'
+abstract: Pituitary adenylate cyclase-activating polypeptide (PACAP) is a highly conserved
+  neuropeptide that regulates neuronal physiology and transcription through Gs/Gq-coupled
+  receptors. Its actions within hypothalamic, limbic, and mnemonic systems underlie
+  its roles in stress regulation, affective processing, neuroprotection, and cognition.
+  Recently, elevated PACAP levels and genetic disruption of PAC1 receptor signaling
+  in humans has been linked to maladaptive threat learning and pathological stress
+  and fear in post-traumatic stress disorder (PTSD). PACAP is positioned to integrate
+  stress and memory in PTSD for which memory of the traumatic experience is central
+  to the disorder. However, PACAP's role in memory has received comparatively less
+  attention than its role in stress. In this review, we consider the evidence for
+  PACAP-PAC1 receptor signaling in learning and plasticity, discuss emerging data
+  on sex differences in PACAP signaling, and raise key questions for further study
+  toward elucidating the contribution of PACAP to adaptive and maladaptive fear learning.

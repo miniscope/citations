@@ -26,9 +26,9 @@ bibtex_raw: ' @article{Morton_2020, title={Representations of common event struc
   in medial temporal lobe and frontoparietal cortex support efficient inference},
   volume={117}, ISSN={1091-6490}, url={http://dx.doi.org/10.1073/pnas.1912338117},
   DOI={10.1073/pnas.1912338117}, number={47}, journal={Proceedings of the National
-  Academy of Sciences}, publisher={Proceedings of the National Academy of Sciences},
-  author={Morton, Neal W and Schlichting, Margaret L. and Preston, Alison R.}, year={2020},
-  month=nov, pages={29338–29345} }
+  Academy of Sciences}, publisher={National Academy of Sciences}, author={Morton,
+  Neal W and Schlichting, Margaret L. and Preston, Alison R.}, year={2020}, month=Nov,
+  pages={29338–29345} }
 
   '
 bibtex_source: crossref
@@ -49,3 +49,26 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318430+00:00'
+abstract: Prior work has shown that the brain represents memories within a cognitive
+  map that supports inference about connections between individual related events.
+  Real-world adaptive behavior is also supported by recognizing common structure among
+  numerous distinct contexts; for example, based on prior experience with restaurants,
+  when visiting a new restaurant one can expect to first get a table, then order,
+  eat, and finally pay the bill. We used a neurocomputational approach to examine
+  how the brain extracts and uses abstract representations of common structure to
+  support novel decisions. Participants learned image pairs (AB, BC) drawn from distinct
+  triads (ABC) that shared the same internal structure and were then tested on their
+  ability to infer indirect (AC) associations. We found that hippocampal and frontoparietal
+  regions formed abstract representations that coded cross-triad relationships with
+  a common geometric structure. Critically, such common representational geometries
+  were formed despite the lack of explicit reinforcement to do so. Furthermore, we
+  found that representations in parahippocampal cortex are hierarchical, reflecting
+  both cross-triad relationships and distinctions between triads. We propose that
+  representations with common geometric structure provide a vector space that codes
+  inferred item relationships with a direction vector that is consistent across triads,
+  thus supporting faster inference. Using computational modeling of response time
+  data, we found evidence for dissociable vector-based retrieval and pattern-completion
+  processes that contribute to successful inference. Moreover, we found evidence that
+  these processes are mediated by distinct regions, with pattern completion supported
+  by hippocampus and vector-based retrieval supported by parahippocampal cortex and
+  lateral parietal cortex.

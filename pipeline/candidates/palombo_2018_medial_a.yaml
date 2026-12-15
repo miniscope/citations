@@ -28,12 +28,12 @@ bibtex_raw: ' @article{Palombo_2018, title={Medial temporal lobe amnesia is asso
   with a deficit in recovering temporal context}, url={http://dx.doi.org/10.31234/osf.io/xpe3q},
   DOI={10.31234/osf.io/xpe3q}, publisher={Center for Open Science}, author={Palombo,
   Daniela and Di Lascio, Joseph M. and Howard, Marc and Verfaellie, Mieke}, year={2018},
-  month=aug }
+  month=Aug }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

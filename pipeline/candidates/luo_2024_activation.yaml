@@ -47,7 +47,7 @@ bibtex_raw: ' @article{Luo_2024, title={Activation of feedforward wiring in adul
   Wenshu and Egger, Matteo and Cruz-Ochoa, Natalia and Tse, Alice and Maloveczky,
   Gyula and Tamás, Bálint and Lukacsovich, David and Seng, Charlotte and Amrein, Irmgard
   and Lukacsovich, Tamás and Wolfer, David and Földy, Csaba}, editor={Klann, Eric},
-  year={2024}, month=apr }
+  year={2024}, month=Apr }
 
   '
 bibtex_source: crossref
@@ -68,3 +68,13 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374764+00:00'
+abstract: Although evidence indicates that the adult brain retains a considerable
+  capacity for circuit formation, adult wiring has not been broadly considered and
+  remains poorly understood. In this study, we investigate wiring activation in adult
+  neurons. We show that the basic-helix-loop-helix transcription factor Ascl4 can
+  induce wiring in different types of hippocampal neurons of adult mice. The new axons
+  are mainly feedforward and reconfigure synaptic weights in the circuit. Mice with
+  the Ascl4-induced circuits do not display signs of pathology and solve spatial problems
+  equally well as controls. Our results demonstrate reprogrammed connectivity by a
+  single transcriptional factor and provide insights into the regulation of brain
+  wiring in adults.

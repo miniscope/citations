@@ -41,7 +41,7 @@ bibtex_raw: ' @article{Biane_2022, title={Population dynamics underlying associa
   DOI={10.21203/rs.3.rs-1176569/v1}, publisher={Springer Science and Business Media
   LLC}, author={Biane, Jeremy and Ladow, Max and Stefanini, Fabio and Boddu, Sayi
   and Fan, Austin and Hassan, Shazreh and Dundar, Naz and Apodaca-Montano, Daniel
-  and Woods, Nick and Kheirbek, Mazen}, year={2022}, month=jan }
+  and Woods, Nick and Kheirbek, Mazen}, year={2022}, month=Jan }
 
   '
 bibtex_source: crossref

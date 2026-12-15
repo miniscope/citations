@@ -26,7 +26,7 @@ bibtex_raw: ' @article{Howard_2019, title={A model of bidirectional interactions
   complementary learning systems for memory consolidation of sequential experiences},
   url={http://dx.doi.org/10.1101/2019.12.19.882035}, DOI={10.1101/2019.12.19.882035},
   publisher={openRxiv}, author={Howard, Michael D. and Skorheim, Steven W. and Pilly,
-  Praveen K.}, year={2019}, month=dec }
+  Praveen K.}, year={2019}, month=Dec }
 
   '
 bibtex_source: crossref

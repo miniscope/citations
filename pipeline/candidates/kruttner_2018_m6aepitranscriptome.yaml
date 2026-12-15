@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Kr_ttner_2018, title={m6A-epitranscriptome modulates memo
   strength}, volume={29}, ISSN={1748-7838}, url={http://dx.doi.org/10.1038/s41422-018-0121-8},
   DOI={10.1038/s41422-018-0121-8}, number={1}, journal={Cell Research}, publisher={Springer
   Science and Business Media LLC}, author={Krüttner, Sebastian and Caroni, Pico},
-  year={2018}, month=dec, pages={4–5} }
+  year={2018}, month=Dec, pages={4–5} }
 
   '
 bibtex_source: crossref

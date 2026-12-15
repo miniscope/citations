@@ -1,7 +1,7 @@
 doi: 10.1364/boe.384673
 openalex_id: W3007508039
 pmid: null
-pmcid: null
+pmcid: PMC7075622
 title: Design of a high-resolution light field miniscope for volumetric imaging in
   scattering tissue
 authors:
@@ -32,12 +32,12 @@ bibtex_raw: ' @article{Chen_2020, title={Design of a high-resolution light field
   for volumetric imaging in scattering tissue}, volume={11}, ISSN={2156-7085}, url={http://dx.doi.org/10.1364/boe.384673},
   DOI={10.1364/boe.384673}, number={3}, journal={Biomedical Optics Express}, publisher={Optica
   Publishing Group}, author={Chen, Yanqin and Xiong, Bo and Xue, Yujia and Jin, Xin
-  and Greene, Joseph and Tian, Lei}, year={2020}, month=feb, pages={1662} }
+  and Greene, Joseph and Tian, Lei}, year={2020}, month=Feb, pages={1662} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -53,3 +53,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374138+00:00'
+abstract: Integrating light field microscopy techniques with existing miniscope architectures
+  has allowed for volumetric imaging of targeted brain regions in freely moving animals.
+  However, the current design of light field miniscopes is limited by non-uniform
+  resolution and long imaging path length. In an effort to overcome these limitations,
+  this paper proposes an optimized Galilean-mode light field miniscope (Gali-MiniLFM),
+  which achieves a more consistent resolution and a significantly shorter imaging
+  path than its conventional counterparts. In addition, this paper provides a novel
+  framework that incorporates the anticipated aberrations of the proposed Gali-MiniLFM
+  into the point spread function (PSF) modeling. This more accurate PSF model can
+  then be used in 3D reconstruction algorithms to further improve the resolution of
+  the platform. Volumetric imaging in the brain necessitates the consideration of
+  the effects of scattering. We conduct Monte Carlo simulations to demonstrate the
+  robustness of the proposed Gali-MiniLFM for volumetric imaging in scattering tissue.

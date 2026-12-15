@@ -23,9 +23,9 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Natrajan_2025, title={Stability through plasticity: Finding
   robust memories through representational drift}, volume={122}, ISSN={1091-6490},
   url={http://dx.doi.org/10.1073/pnas.2500077122}, DOI={10.1073/pnas.2500077122},
-  number={45}, journal={Proceedings of the National Academy of Sciences}, publisher={Proceedings
-  of the National Academy of Sciences}, author={Natrajan, Maanasa and Fitzgerald,
-  James E.}, year={2025}, month=nov }
+  number={45}, journal={Proceedings of the National Academy of Sciences}, publisher={National
+  Academy of Sciences}, author={Natrajan, Maanasa and Fitzgerald, James E.}, year={2025},
+  month=Nov }
 
   '
 bibtex_source: crossref
@@ -46,3 +46,23 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322075+00:00'
+abstract: Memories are believed to be stored in synapses and retrieved by reactivating
+  neural ensembles. Learning alters synaptic weights, which can interfere with previously
+  stored memories that share the same synapses, creating a trade-off between plasticity
+  and stability. Interestingly, neural representations change even in stable environments,
+  without apparent learning or forgetting-a phenomenon known as representational drift.
+  Theoretical studies have suggested that multiple neural representations can correspond
+  to a memory, with postlearning exploration of these representation solutions driving
+  drift. However, it remains unclear whether representations explored through drift
+  differ from those learned or offer unique advantages. Here, we show that representational
+  drift uncovers noise-robust representations that are otherwise difficult to learn.
+  We first define the nonlinear solution space manifold of synaptic weights for fixed
+  input-output mappings, which allows us to disentangle drift from learning and forgetting
+  and simulate drift as diffusion within this manifold. Solutions explored by drift
+  have many inactive and saturated neurons, making them robust to weight perturbations
+  due to noise or continual learning. Such solutions are prevalent and entropically
+  favored by drift, but their lack of gradients makes them difficult to learn and
+  nonconducive to future learning. To overcome this, we introduce an allocation procedure
+  that selectively shifts representations for new stimuli into a learning-conducive
+  regime. By combining allocation with drift, we resolve the trade-off between learnability
+  and robustness.

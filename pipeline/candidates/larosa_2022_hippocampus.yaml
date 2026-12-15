@@ -24,13 +24,13 @@ bibtex_raw: ' @article{Larosa_2022, title={The hippocampus in stress susceptibil
   and resilience: Reviewing molecular and functional markers}, volume={119}, ISSN={0278-5846},
   url={http://dx.doi.org/10.1016/j.pnpbp.2022.110601}, DOI={10.1016/j.pnpbp.2022.110601},
   journal={Progress in Neuro-Psychopharmacology and Biological Psychiatry}, publisher={Elsevier
-  BV}, author={Larosa, Amanda and Wong, Tak Pan}, year={2022}, month=dec, pages={110601}
+  BV}, author={Larosa, Amanda and Wong, Tak Pan}, year={2022}, month=Dec, pages={110601}
   }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

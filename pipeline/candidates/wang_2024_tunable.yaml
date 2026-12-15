@@ -33,7 +33,7 @@ bibtex_raw: ' @article{Wang_2024, title={Tunable Imaging Distance Focusing Modul
   url={http://dx.doi.org/10.1002/adfm.202415918}, DOI={10.1002/adfm.202415918}, number={8},
   journal={Advanced Functional Materials}, publisher={Wiley}, author={Wang, Yingzhi
   and Deng, Jie and Ma, Shuo and Chen, Weishan and Zhang, Shijing and Liu, Yingxiang},
-  year={2024}, month=oct }
+  year={2024}, month=Oct }
 
   '
 bibtex_source: crossref
@@ -54,3 +54,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019091+00:00'
+abstract: With the advancement of imaging technology, the performance of optical focusing
+  modules becomes crucial for determining imaging quality. Conventional focusing modules
+  frequently face challenges of excessive bulk and weight, complicating the integrated
+  design and limiting application fields. Herein, this study presents a piezo‐actuated
+  optical focusing module (POFM) and the construction strategy to alleviate these
+  issues. A novel radial‐bending resonant‐type piezoelectric actuator (RB‐RPA) is
+  developed to directly drive the POFM. The RB‐RPA, which features a hollow structure
+  (27 × 27 × 7 mm 3), utilizes both radial and bending vibration modes of a thin metal
+  plate. It achieves a speed of 122.93 mm s −1, a thrust force of 0.14 N, and a displacement
+  resolution of 0.52 µm. Employing the proposed construction strategy, RB‐RPA is integrated
+  with imaging components to fabricate a POFM prototype. Furthermore, the micrometer‐level
+  displacement resolution of POFM facilitates optical focusing on imaging targets,
+  allowing the acquisition of sharp images within 70 ms. It achieves an image resolution
+  of 119.57 lp mm −1 within a 42 mm segment of the captured image. Finally, a QT‐based
+  interface for the POFM, enables real‐time image capture and sharpness evaluation,
+  thereby enhancing imaging efficiency and integration. This work provides a potential
+  candidate for next‐generation imaging devices.

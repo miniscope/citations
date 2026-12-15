@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Morton_2017, title={Memory integration constructs maps of
   time, and concepts}, volume={17}, ISSN={2352-1546}, url={http://dx.doi.org/10.1016/j.cobeha.2017.08.007},
   DOI={10.1016/j.cobeha.2017.08.007}, journal={Current Opinion in Behavioral Sciences},
   publisher={Elsevier BV}, author={Morton, Neal W and Sherrill, Katherine R and Preston,
-  Alison R}, year={2017}, month=oct, pages={161–168} }
+  Alison R}, year={2017}, month=Oct, pages={161–168} }
 
   '
 bibtex_source: crossref

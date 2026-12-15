@@ -37,7 +37,7 @@ bibtex_raw: ' @article{Hur_2024, title={Correlated signatures of social behavior
   DOI={10.7554/elife.88439.3}, journal={eLife}, publisher={eLife Sciences Publications,
   Ltd}, author={Hur, Sung Won and Safaryan, Karen and Yang, Long and Blair, Hugh T
   and Masmanidis, Sotiris C and Mathews, Paul J and Aharoni, Daniel and Golshani,
-  Peyman}, year={2024}, month=feb }
+  Peyman}, year={2024}, month=Feb }
 
   '
 bibtex_source: crossref
@@ -58,3 +58,25 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374306+00:00'
+abstract: The cerebellum has been implicated in the regulation of social behavior.
+  Its influence is thought to arise from communication, via the thalamus, to forebrain
+  regions integral in the expression of social interactions, including the anterior
+  cingulate cortex (ACC). However, the signals encoded or the nature of the communication
+  between the cerebellum and these brain regions is poorly understood. Here, we describe
+  an approach that overcomes technical challenges in exploring the coordination of
+  distant brain regions at high temporal and spatial resolution during social behavior.
+  We developed the E-Scope, an electrophysiology-integrated miniature microscope,
+  to synchronously measure extracellular electrical activity in the cerebellum along
+  with calcium imaging of the ACC. This single coaxial cable device combined these
+  data streams to provide a powerful tool to monitor the activity of distant brain
+  regions in freely behaving animals. During social behavior, we recorded the spike
+  timing of multiple single units in cerebellar right Crus I (RCrus I) Purkinje cells
+  (PCs) or dentate nucleus (DN) neurons while synchronously imaging calcium transients
+  in contralateral ACC neurons. We found that during social interactions a significant
+  subpopulation of cerebellar PCs were robustly inhibited, while most modulated neurons
+  in the DN were activated, and their activity was correlated with positively modulated
+  ACC neurons. These distinctions largely disappeared when only non-social epochs
+  were analyzed suggesting that cerebellar-cortical interactions were behaviorally
+  specific. Our work provides new insights into the complexity of cerebellar activation
+  and co-modulation of the ACC during social behavior and a valuable open-source tool
+  for simultaneous, multimodal recordings in freely behaving mice.

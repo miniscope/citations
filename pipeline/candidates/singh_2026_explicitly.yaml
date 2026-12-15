@@ -31,8 +31,8 @@ bibtex_raw: ' @article{Singh_2026, title={Explicitly acquired interrelations amo
   in mice and artificial neural networks}, volume={244}, ISSN={1432-1106}, url={http://dx.doi.org/10.1007/s00221-026-07252-7},
   DOI={10.1007/s00221-026-07252-7}, number={4}, journal={Experimental Brain Research},
   publisher={Springer Science and Business Media LLC}, author={Singh, Vikram Pal and
-  Shridhar, Shruti and Kundu, Shankanava and Bhatt, Richa and Jayaprakash, Balaji},
-  year={2026}, month=mar }
+  Shridhar, Shruti and Kundu, Sankhanava and Bhatt, Richa and Jayaprakash, Balaji},
+  year={2026}, month=Mar }
 
   '
 bibtex_source: crossref

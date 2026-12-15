@@ -53,3 +53,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.375397+00:00'
+abstract: Motivational states are regulated by complex networks across brain regions
+  that are composed of genetically and functionally distinct neuronal populations.
+  Disruption within these neural circuits leads to aberrant motivational states and
+  are thought to be the root cause of psychiatric disorders related to reward processing
+  and addiction. Critical technological advances in the field have revolutionized
+  the study of neural systems by allowing the use of optical strategies to precisely
+  control and visualize neural activity within genetically identified neural populations
+  in the brain. This review will provide a brief introduction into the history of
+  how technological advances in single-cell strategies have been applied to elucidate
+  the neural circuits that underlie aberrant motivational states that often lead to
+  dysfunction in reward processing and addiction.

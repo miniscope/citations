@@ -29,7 +29,7 @@ bibtex_raw: ' @article{Miscles_2025, title={Two-dimensional dynamic scanning uti
   electrowetting tunable prisms}, volume={33}, ISSN={1094-4087}, url={http://dx.doi.org/10.1364/oe.567484},
   DOI={10.1364/oe.567484}, number={21}, journal={Optics Express}, publisher={Optica
   Publishing Group}, author={Miscles, Eduardo J. and Quiroz, Darwin R. and Zohrabi,
-  Mo and Bright, Victor M. and Gopinath, Juliet T.}, year={2025}, month=oct, pages={44671}
+  Mo and Bright, Victor M. and Gopinath, Juliet T.}, year={2025}, month=Oct, pages={44671}
   }
 
   '
@@ -51,3 +51,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019791+00:00'
+abstract: We present a numerical and experimental investigation into the dynamics
+  of two-dimensional electrowetting prism scanners. These scanners are an attractive
+  option as they are transmissive, miniaturizable, nonmechanical and consume little
+  power. We characterize the resonant frequencies of an electrowetting tunable prism
+  for one-dimensional beam steering and find close agreement between simulation and
+  experiment. The resonance frequencies are shown to produce an inherent standing
+  wave resonance mode on the liquid-liquid interface that proves beneficial for linear
+  performance. We extend our results to analyze two-dimensional raster scanning performance
+  by driving the device on- and off-resonance modes. To validate the improvement in
+  performance, we integrate the electrowetting prism into a two-photon laser scanning
+  microscope as an optical scanner for fluorescence imaging.

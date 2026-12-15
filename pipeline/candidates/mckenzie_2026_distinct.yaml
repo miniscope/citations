@@ -38,7 +38,7 @@ bibtex_raw: ' @article{McKenzie_2026, title={Distinct CA1 inputs support shifts 
   DOI={10.64898/2026.01.14.699532}, publisher={openRxiv}, author={McKenzie, Cory and
   Ghosh, Arna and Ramsaran, Adam I. and Wu, Bozhi and Srinivasan, Sakthivel and Liu,
   Tianwei and Josselyn, Sheena A. and Richards, Blake and Frankland, Paul W.}, year={2026},
-  month=jan }
+  month=Jan }
 
   '
 bibtex_source: crossref
@@ -59,3 +59,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326627+00:00'
+abstract: Event-based memories may be encoded with high (e.g., episodic) or low (e.g.,
+  gist) mnemonic resolution. While the CA1 region of the hippocampus encodes events
+  at both scales, it is unclear how such dual coding emerges. Consistent with theoretical
+  predictions1,2, here we show that trisynaptic (from CA3) and monosynaptic (from
+  the medial entorhinal cortex) projections to CA1 encode high- and low-resolution
+  event-based memories, respectively. Recruitment of the trisynaptic pathway during
+  contextual fear conditioning promotes feedforward inhibition of CA1 via activation
+  of parvalbumin-positive (PV+) interneurons. This allows sparse encoding of event-based
+  memories in high-dimensional neural states that support high-resolution contextual
+  fear memories, where mice exhibit conditioned fear only in the training context
+  and not similar contexts. Inhibiting this input during training reduces activation
+  of CA1 PV+ interneurons and feedforward inhibition, shifting neural dynamics to
+  low-dimensional states that support low-resolution contextual fear memories where
+  mice freeze in the training context and similar contexts. These experiments identify
+  a circuit-based mechanism that causally links the dimensionality of CA1 neural dynamics
+  to mnemonic resolution.

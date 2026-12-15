@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Kim_2020, title={Encoding of contextual fear memory in hi
   circuit}, volume={11}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-020-15121-2},
   DOI={10.1038/s41467-020-15121-2}, number={1}, journal={Nature Communications}, publisher={Springer
   Science and Business Media LLC}, author={Kim, Woong Bin and Cho, Jun-Hyeong}, year={2020},
-  month=mar }
+  month=Mar }
 
   '
 bibtex_source: crossref
@@ -44,3 +44,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317663+00:00'
+abstract: In contextual fear conditioning, experimental subjects learn to associate
+  a neutral context with an aversive stimulus and display fear responses to a context
+  that predicts danger. Although the hippocampal-amygdala pathway has been implicated
+  in the retrieval of contextual fear memory, the mechanism by which fear memory is
+  encoded in this circuit has not been investigated. Here, we show that activity in
+  the ventral CA1 (vCA1) hippocampal projections to the basal amygdala (BA), paired
+  with aversive stimuli, contributes to encoding conditioned fear memory. Contextual
+  fear conditioning induced selective strengthening of a subset of vCA1-BA synapses,
+  which was prevented under anisomycin-induced retrograde amnesia. Moreover, a subpopulation
+  of BA neurons receives stronger monosynaptic inputs from context-responding vCA1
+  neurons, whose activity was required for contextual fear learning and synaptic potentiation
+  in the vCA1-BA pathway. Our study suggests that synaptic strengthening of vCA1 inputs
+  conveying contextual information to a subset of BA neurons contributes to encoding
+  adaptive fear memory for the threat-predictive context.

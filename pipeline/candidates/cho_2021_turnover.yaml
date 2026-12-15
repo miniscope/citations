@@ -42,7 +42,7 @@ bibtex_raw: ' @article{Cho_2021, title={Turnover of fear engram cells by repeate
   DOI={10.1016/j.cub.2021.10.004}, number={24}, journal={Current Biology}, publisher={Elsevier
   BV}, author={Cho, Hye-Yeon and Shin, Wangyong and Lee, Han-Sol and Lee, Yeji and
   Kim, Mujun and Oh, Jung-Pyo and Han, Junho and Jeong, Yire and Suh, Boin and Kim,
-  Eunjoon and Han, Jin-Hee}, year={2021}, month=dec, pages={5450-5461.e4} }
+  Eunjoon and Han, Jin-Hee}, year={2021}, month=Dec, pages={5450–5461.e4} }
 
   '
 bibtex_source: crossref

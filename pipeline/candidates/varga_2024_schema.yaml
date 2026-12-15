@@ -30,7 +30,7 @@ bibtex_raw: ' @inbook{Varga_2024, title={Schema, Inference, and Memory}, ISBN={9
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending
@@ -46,3 +46,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321321+00:00'
+abstract: Understanding how knowledge structures, or schemas, are formed and how they
+  influence memory and inference has posed long-standing challenges for cognitive
+  scientists. Recent neuroscientific work has helped elucidate the role of schemas
+  in cognition by quantifying their formation and expression in novel situations.
+  This chapter reviews evidence that the hippocampus and medial prefrontal cortex
+  (mPFC) mediate schema formation. This evidence suggests that bidirectional hippocampus-mPFC
+  interactions support formation of representations that integrate commonalities and
+  emphasize goal-related differences among related events. Consistent with this theory,
+  recent studies have found evidence that hippocampus supports schema formation by
+  binding current experience with reactivated memories. New data further suggest that
+  mPFC guides formation of hippocampal schemas by biasing encoding toward goal-relevant
+  information while compressing irrelevant features that differ across events. By
+  representing the commonalities and differences among previously and newly acquired
+  information, schemas extend beyond direct experience to support flexible behaviors,
+  such as inferential reasoning.

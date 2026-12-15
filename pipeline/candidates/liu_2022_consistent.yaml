@@ -35,7 +35,7 @@ bibtex_raw: ' @article{Liu_2022, title={Consistent population activity on the sc
   of minutes in the mouse hippocampus}, volume={32}, ISSN={1098-1063}, url={http://dx.doi.org/10.1002/hipo.23409},
   DOI={10.1002/hipo.23409}, number={5}, journal={Hippocampus}, publisher={Wiley},
   author={Liu, Yue and Levy, Samuel and Mau, William and Geva, Nitzan and Rubin, Alon
-  and Ziv, Yaniv and Hasselmo, Michael and Howard, Marc}, year={2022}, month=feb,
+  and Ziv, Yaniv and Hasselmo, Michael and Howard, Marc}, year={2022}, month=Feb,
   pages={359–372} }
 
   '
@@ -57,3 +57,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321766+00:00'
+abstract: Neurons in the hippocampus fire in consistent sequence over the timescale
+  of seconds during the delay period of some memory experiments. For longer timescales,
+  the firing of hippocampal neurons also changes slowly over minutes within experimental
+  sessions. It was thought that these slow dynamics are caused by stochastic drift
+  or a continuous change in the representation of the episode, rather than consistent
+  sequences unfolding over minutes. This paper studies the consistency of contextual
+  drift in three chronic calcium imaging recordings from the hippocampus CA1 region
+  in mice. Computational measures of consistency show reliable sequences within experimental
+  trials at the scale of seconds as one would expect from time cells or place cells
+  during the trial, as well as across experimental trials on the scale of minutes
+  within a recording session. Consistent sequences in the hippocampus are observed
+  over a wide range of time scales, from seconds to minutes. The hippocampal activity
+  could reflect a scale-invariant spatiotemporal context as suggested by theories
+  of memory from cognitive psychology.

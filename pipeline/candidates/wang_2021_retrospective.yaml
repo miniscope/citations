@@ -30,7 +30,7 @@ bibtex_raw: ' @article{Wang_2021, title={Retrospective memory integration accomp
   reconfiguration of neural cell assemblies}, volume={32}, ISSN={1098-1063}, url={http://dx.doi.org/10.1002/hipo.23399},
   DOI={10.1002/hipo.23399}, number={3}, journal={Hippocampus}, publisher={Wiley},
   author={Wang, Ye and Deng, Yaling and Cao, Lihong and Zhang, Jiahong and Yang, Lei},
-  year={2021}, month=dec, pages={179–192} }
+  year={2021}, month=Dec, pages={179–192} }
 
   '
 bibtex_source: crossref
@@ -51,3 +51,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322935+00:00'
+abstract: Memory is a dynamic process that is based on and can be altered by experiences.
+  Integrating memories of multiple experiences (memory integration) is the basis of
+  flexible and complex decision-making. However, the mechanism of memory integration
+  in neural networks of the brain remains poorly understood. In this study, we built
+  a recurrent spiking network model and investigated the neural mechanism of memory
+  integration before a decision is made (retrospective memory integration) at the
+  neural circuit level. Our simulations suggest that retrospective memory integration
+  accompanies reconfiguration of neural cell assemblies. Additionally, partially blocking
+  neural network plasticity leads to failure of memory integration. These findings
+  can potentially guide the experimental investigation of the neural mechanism of
+  retrospective memory integration and serve as the basis for developing new artificial
+  intelligence algorithms.

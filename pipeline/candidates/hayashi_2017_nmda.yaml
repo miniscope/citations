@@ -19,7 +19,7 @@ discovered_date: '2026-04-10'
 batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Hayashi_2017, title={NMDA receptor-dependent dynamics of hippocampal
   place cell ensembles}, url={http://dx.doi.org/10.1101/181131}, DOI={10.1101/181131},
-  publisher={openRxiv}, author={Hayashi, Yuichiro}, year={2017}, month=aug }
+  publisher={openRxiv}, author={Hayashi, Yuichiro}, year={2017}, month=Aug }
 
   '
 bibtex_source: crossref

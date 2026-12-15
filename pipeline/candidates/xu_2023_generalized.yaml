@@ -31,7 +31,7 @@ bibtex_raw: ' @article{Xu_2023, title={Generalized extinction of fear memory dep
   url={http://dx.doi.org/10.1038/s41467-023-35805-9}, DOI={10.1038/s41467-023-35805-9},
   number={1}, journal={Nature Communications}, publisher={Springer Science and Business
   Media LLC}, author={Xu, Zhiwei and Geron, Erez and Pérez-Cuesta, Luis M. and Bai,
-  Yang and Gan, Wen-Biao}, year={2023}, month=jan }
+  Yang and Gan, Wen-Biao}, year={2023}, month=Jan }
 
   '
 bibtex_source: crossref
@@ -52,3 +52,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321732+00:00'
+abstract: Memories can be modified by new experience in a specific or generalized
+  manner. Changes in synaptic connections are crucial for memory storage, but it remains
+  unknown how synaptic changes associated with different memories are distributed
+  within neuronal circuits and how such distributions affect specific or generalized
+  modification by novel experience. Here we show that fear conditioning with two different
+  auditory stimuli (CS) and footshocks (US) induces dendritic spine elimination mainly
+  on different dendritic branches of layer 5 pyramidal neurons in the mouse motor
+  cortex. Subsequent fear extinction causes CS-specific spine formation and extinction
+  of freezing behavior. In contrast, spine elimination induced by fear conditioning
+  with >2 different CS-USs often co-exists on the same dendritic branches. Fear extinction
+  induces CS-nonspecific spine formation and generalized fear extinction. Moreover,
+  activation of somatostatin-expressing interneurons increases the occurrence of spine
+  elimination induced by different CS-USs on the same dendritic branches and facilitates
+  the generalization of fear extinction. These findings suggest that specific or generalized
+  modification of existing memories by new experience depends on whether synaptic
+  changes induced by previous experiences are segregated or co-exist at the level
+  of individual dendritic branches.

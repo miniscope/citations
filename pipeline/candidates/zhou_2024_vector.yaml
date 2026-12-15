@@ -32,7 +32,7 @@ bibtex_raw: ' @article{Zhou_2024, title={Vector coding and place coding in hippo
   DOI={10.1038/s41467-024-54935-2}, number={1}, journal={Nature Communications}, publisher={Springer
   Science and Business Media LLC}, author={Zhou, Yue-Qing and Puliyadi, Vyash and
   Chen, Xiaojing and Lee, Joonhee Leo and Zhang, Lan-Yuan and Knierim, James J.},
-  year={2024}, month=dec }
+  year={2024}, month=Dec }
 
   '
 bibtex_source: crossref
@@ -53,3 +53,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321183+00:00'
+abstract: Vector coding is a major mechanism by which neural systems represent an
+  animal's location in both global and local, item-based reference frames. Landmark
+  vector cells (LVCs) in the hippocampus complement classic place cells by encoding
+  vector relationships between the organism and specific landmarks. How these place-
+  and vector-coding properties interact is not known. We recorded place cells and
+  LVCs using calcium imaging of the CA1 region of freely moving rats during cue-card
+  rotation studies. Place fields rotated around the center of the platform to follow
+  the cue rotation, whereas the fields of simultaneously recorded LVCs rotated by
+  the same amount around the nearby landmarks. Some neurons demonstrated conjunctive
+  coding of both classic place field properties and LVC properties. These results
+  demonstrate that CA1 neurons employ a common directional input, presumably provided
+  by the head direction cell system, to encode animals' locations in both world-centered
+  and landmark-centered reference frames.

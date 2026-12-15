@@ -1,7 +1,7 @@
 doi: 10.1101/2024.04.16.589790
 openalex_id: W4394989399
 pmid: null
-pmcid: null
+pmcid: PMC13261794
 title: CA1 Engram Cell Dynamics Before and After Learning
 authors:
 - first: Amy
@@ -32,13 +32,13 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Monasterio_2024, title={CA1 Engram Cell Dynamics Before and
   After Learning}, url={http://dx.doi.org/10.1101/2024.04.16.589790}, DOI={10.1101/2024.04.16.589790},
   publisher={openRxiv}, author={Monasterio, Amy and Lienkaemper, Caitlin and Coello,
-  Siria and Senne, Ryan and Ocker, Gabriel K. and Ramirez, Steve and Scott, Benjamin
-  B.}, year={2024}, month=apr }
+  Siria and Senne, Ryan and Ocker, Gabriel K. and Scott, Benjamin B. and Ramirez,
+  Steve}, year={2024}, month=Apr }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending

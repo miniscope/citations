@@ -32,7 +32,7 @@ bibtex_raw: ' @article{Miller_2023, title={Emergence of a predictive model in th
   DOI={10.1016/j.neuron.2023.03.011}, number={12}, journal={Neuron}, publisher={Elsevier
   BV}, author={Miller, Adam M.P. and Jacob, Alex D. and Ramsaran, Adam I. and De Snoo,
   Mitchell L. and Josselyn, Sheena A. and Frankland, Paul W.}, year={2023}, month=jun,
-  pages={1952-1965.e5} }
+  pages={1952–1965.e5} }
 
   '
 bibtex_source: crossref

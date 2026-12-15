@@ -29,7 +29,7 @@ bibtex_raw: ' @inbook{Bliss_2025, title={Synaptic Plasticity in the Hippocampus}
   ISBN={9780197691212}, url={http://dx.doi.org/10.1093/med/9780190065324.003.0010},
   DOI={10.1093/med/9780190065324.003.0010}, booktitle={The Hippocampus Book}, publisher={Oxford
   University PressNew York}, author={Bliss, Tim and Collingridge, Graham and Cooke,
-  Sam and Georgiou, John and Morris, Richard}, year={2025}, month=jan, pages={405–500}
+  Sam and Georgiou, John and Morris, Richard}, year={2025}, month=Jan, pages={405–500}
   }
 
   '
@@ -51,3 +51,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322807+00:00'
+abstract: This chapter provides an overview of activity-dependent synaptic plasticity
+  in the hippocampus. It outlines the basic properties of long-term potentiation (LTP)
+  and long-term depression (LTD) in the pathways that form the core hippocampal trisynaptic
+  circuit, notably the Schaffer collateral/commissural (SCC) pathway connecting CA3
+  to CA1 pyramidal cells. Other significant pathways include the projections from
+  medial and later entorhinal cortex (EC) to the distal dendrites of principal cells
+  in all hippocampal subfields and the mossy fiber projection from dendate granule
+  cells to CA3 pyramidal cells. The chapter then delves into the physiological and
+  cell biological mechanisms of hippocampal synaptic plasticity and its contribution
+  to hippocampus-dependent memory, including the relationship of synaptic plasticity
+  to engrams. Another major focus is the role of dysregulated synaptic plasticity
+  in synaptopathies, with a particular emphasis on neurodevelopmental, psychiatric
+  and neurodegenerative brain disorders.

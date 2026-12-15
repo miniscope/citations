@@ -22,7 +22,7 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Nakajima_2020, title={Understanding the circuit basis of cognitive
   functions using mouse models}, volume={152}, ISSN={0168-0102}, url={http://dx.doi.org/10.1016/j.neures.2019.12.009},
   DOI={10.1016/j.neures.2019.12.009}, journal={Neuroscience Research}, publisher={Elsevier
-  BV}, author={Nakajima, Miho and Schmitt, L. Ian}, year={2020}, month=mar, pages={44–58}
+  BV}, author={Nakajima, Miho and Schmitt, L. Ian}, year={2020}, month=Mar, pages={44–58}
   }
 
   '
@@ -44,3 +44,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320725+00:00'
+abstract: Understanding how cognitive functions arise from computations occurring
+  in the brain requires the ability to measure and perturb neural activity while the
+  relevant circuits are engaged for specific cognitive processes. Rapid technical
+  advances have led to the development of new approaches to transiently activate and
+  suppress neuronal activity as well as to record simultaneously from hundreds to
+  thousands of neurons across multiple brain regions during behavior. To realize the
+  full potential of these approaches for understanding cognition, however, it is critical
+  that behavioral conditions and stimuli are effectively designed to engage the relevant
+  brain networks. Here, we highlight recent innovations that enable this combined
+  approach. In particular, we focus on how to design behavioral experiments that leverage
+  the ever-growing arsenal of technologies for controlling and measuring neural activity
+  in order to understand cognitive functions.

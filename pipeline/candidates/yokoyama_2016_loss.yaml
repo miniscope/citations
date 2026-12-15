@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Yokoyama_2016, title={Loss of Ensemble Segregation in Den
   volume={10}, ISSN={1662-5153}, url={http://dx.doi.org/10.3389/fnbeh.2016.00218},
   DOI={10.3389/fnbeh.2016.00218}, journal={Frontiers in Behavioral Neuroscience},
   publisher={Frontiers Media SA}, author={Yokoyama, Marie and Matsuo, Naoki}, year={2016},
-  month=nov }
+  month=Nov }
 
   '
 bibtex_source: crossref
@@ -46,3 +46,23 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319369+00:00'
+abstract: The details of contextual or episodic memories are lost and generalized
+  with the passage of time. Proper generalization may underlie the formation and assimilation
+  of semantic memories and enable animals to adapt to ever-changing environments,
+  whereas overgeneralization of fear memory evokes maladaptive fear responses to harmless
+  stimuli, which is a symptom of anxiety disorders such as post-traumatic stress disorder
+  (PTSD). To understand the neural basis of fear memory generalization, we investigated
+  the patterns of neuronal ensemble reactivation during memory retrieval when contextual
+  fear memory expression is generalized using transgenic mice that allowed us to visualize
+  specific neuronal ensembles activated during memory encoding and retrieval. We found
+  preferential reactivations of neuronal ensembles in the primary somatosensory cortex
+  (SS), when mice were returned to the conditioned context to retrieve their memory
+  1 day after conditioning. In the hippocampal dentate gyrus (DG), exclusively separated
+  ensemble reactivation was observed when mice were exposed to a novel context. These
+  results suggest that the DG as well as the SS were likely to distinguish the two
+  different contexts at the ensemble activity level when memory is not generalized
+  at the behavioral level. However, 9 days after conditioning when animals exhibited
+  generalized fear, the unique reactivation pattern in the DG, but not in the SS,
+  was lost. Our results suggest that the alternations in the ensemble representation
+  within the DG, or in upstream structures that link the sensory cortex to the hippocampus,
+  may underlie generalized contextual fear memory expression.

@@ -28,13 +28,13 @@ bibtex_raw: ' @article{Palombo_2019, title={Medial Temporal Lobe Amnesia Is Asso
   with a Deficit in Recovering Temporal Context}, volume={31}, ISSN={1530-8898}, url={http://dx.doi.org/10.1162/jocn_a_01344},
   DOI={10.1162/jocn_a_01344}, number={2}, journal={Journal of Cognitive Neuroscience},
   publisher={MIT Press - Journals}, author={Palombo, Daniela J. and Di Lascio, Joseph
-  M. and Howard, Marc W. and Verfaellie, Mieke}, year={2019}, month=feb, pages={236–248}
+  M. and Howard, Marc W. and Verfaellie, Mieke}, year={2019}, month=Feb, pages={236–248}
   }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending
@@ -50,3 +50,25 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320078+00:00'
+abstract: 'Medial-temporal lobe (MTL) lesions are associated with severe impairments
+  in episodic memory. In the framework of the temporal context model, the hypothesized
+  mechanism for episodic memory is the reinstatement of a prior experienced context
+  (i.e., "jump back in time"), which relies upon the MTL [Howard, M. W., Fotedar,
+  M. S., Datey, A. V., & Hasselmo, M. E. The temporal context model in spatial navigation
+  and relational learning: Toward a common explanation of medial temporal lobe function
+  across domains. Psychological Review, 112, 75-116, 2005]. This hypothesis has proven
+  difficult to test in amnesia because of the floor-level performance by patients
+  in recall tasks. To circumvent this issue, in this study, we used a "looped-list"
+  format, in which a set of verbal stimuli was presented multiple times in a consistent
+  order. This allowed for comparison of statistical properties such as probability
+  of first recall and lag-conditional response probability (lag-CRP) between amnesic
+  patients and healthy controls. Results revealed that the lag-CRP, but not the probability
+  of first recall, is altered in amnesia, suggesting a selective disruption of temporal
+  contiguity. To further characterize the results, we fit a scale-invariant version
+  of the temporal context model [Howard, M. W., Shankar, K. H., Aue, W. R., & Criss,
+  A. H. A distributed representation of internal time. Psychological Review, 122,
+  24-53, 2015] to the probability of first recall and lag-CRP curves. The modeling
+  results suggested that the deficit in temporal contiguity in amnesia is best described
+  as a failure to recover temporal context. These results provide the first direct
+  evidence for an impairment in a jump-back-in-time mechanism in patients with MTL
+  amnesia.'

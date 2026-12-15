@@ -38,7 +38,7 @@ bibtex_raw: ' @article{Sun_2020, title={Functionally Distinct Neuronal Ensembles
   DOI={10.1016/j.cell.2020.02.055}, number={2}, journal={Cell}, publisher={Elsevier
   BV}, author={Sun, Xiaochen and Bernstein, Max J. and Meng, Meizhen and Rao, Siyuan
   and Sørensen, Andreas T. and Yao, Li and Zhang, Xiaohui and Anikeeva, Polina O.
-  and Lin, Yingxi}, year={2020}, month=apr, pages={410-423.e17} }
+  and Lin, Yingxi}, year={2020}, month=Apr, pages={410–423.e17} }
 
   '
 bibtex_source: crossref

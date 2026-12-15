@@ -47,7 +47,7 @@ bibtex_raw: ' @article{Jaeger_2018, title={A novel environment-evoked transcript
   Media LLC}, author={Jaeger, Baptiste N. and Linker, Sara B. and Parylak, Sarah L.
   and Barron, Jerika J. and Gallina, Iryna S. and Saavedra, Christian D. and Fitzpatrick,
   Conor and Lim, Christina K. and Schafer, Simon T. and Lacar, Benjamin and Jessberger,
-  Sebastian and Gage, Fred H.}, year={2018}, month=aug }
+  Sebastian and Gage, Fred H.}, year={2018}, month=Aug }
 
   '
 bibtex_source: crossref
@@ -68,3 +68,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318372+00:00'
+abstract: Activity-induced remodeling of neuronal circuits is critical for memory
+  formation. This process relies in part on transcription, but neither the rate of
+  activity nor baseline transcription is equal across neuronal cell types. In this
+  study, we isolated mouse hippocampal populations with different activity levels
+  and used single nucleus RNA-seq to compare their transcriptional responses to activation.
+  One hour after novel environment exposure, sparsely active dentate granule (DG)
+  neurons had a much stronger transcriptional response compared to more highly active
+  CA1 pyramidal cells and vasoactive intestinal polypeptide (VIP) interneurons. Activity
+  continued to impact transcription in DG neurons up to 5 h, with increased heterogeneity.
+  By re-exposing the mice to the same environment, we identified a unique transcriptional
+  signature that selects DG neurons for reactivation upon re-exposure to the same
+  environment. These results link transcriptional heterogeneity to functional heterogeneity
+  and identify a transcriptional correlate of memory encoding in individual DG neurons.

@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Liu_2023, title={Memory Trace for Fear Extinction: Fragil
   yet Reinforceable}, volume={40}, ISSN={1995-8218}, url={http://dx.doi.org/10.1007/s12264-023-01129-3},
   DOI={10.1007/s12264-023-01129-3}, number={6}, journal={Neuroscience Bulletin}, publisher={Springer
   Science and Business Media LLC}, author={Liu, Ying and Ye, Shuai and Li, Xin-Ni
-  and Li, Wei-Guang}, year={2023}, month=oct, pages={777–794} }
+  and Li, Wei-Guang}, year={2023}, month=Oct, pages={777–794} }
 
   '
 bibtex_source: crossref
@@ -48,3 +48,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319322+00:00'
+abstract: Fear extinction is a biological process in which learned fear behavior diminishes
+  without anticipated reinforcement, allowing the organism to re-adapt to ever-changing
+  situations. Based on the behavioral hypothesis that extinction is new learning and
+  forms an extinction memory, this new memory is more readily forgettable than the
+  original fear memory. The brain's cellular and synaptic traces underpinning this
+  inherently fragile yet reinforceable extinction memory remain unclear. Intriguing
+  questions are about the whereabouts of the engram neurons that emerged during extinction
+  learning and how they constitute a dynamically evolving functional construct that
+  works in concert to store and express the extinction memory. In this review, we
+  discuss recent advances in the engram circuits and their neural connectivity plasticity
+  for fear extinction, aiming to establish a conceptual framework for understanding
+  the dynamic competition between fear and extinction memories in adaptive control
+  of conditioned fear responses.

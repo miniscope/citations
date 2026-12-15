@@ -34,7 +34,7 @@ bibtex_raw: ' @article{Madruga_2024, title={Open-source, high performance miniat
   multiphoton microscopy systems for freely behaving animals}, url={http://dx.doi.org/10.1101/2024.03.29.586663},
   DOI={10.1101/2024.03.29.586663}, publisher={openRxiv}, author={Madruga, Blake A.
   and Dorian, Conor C. and Sehgal, Megha and Silva, Alcino J. and Shtrahman, Matthew
-  and Aharoni, Daniel and Golshani, Peyman}, year={2024}, month=mar }
+  and Aharoni, Daniel and Golshani, Peyman}, year={2024}, month=Mar }
 
   '
 bibtex_source: crossref

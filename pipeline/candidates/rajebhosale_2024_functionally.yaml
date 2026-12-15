@@ -1,7 +1,7 @@
 doi: 10.7554/elife.86581
 openalex_id: W4391878621
 pmid: null
-pmcid: null
+pmcid: PMC10928508
 title: Functionally refined encoding of threat memory by distinct populations of basal
   forebrain cholinergic projection neurons
 authors:
@@ -53,12 +53,12 @@ bibtex_raw: ' @article{Rajebhosale_2024, title={Functionally refined encoding of
   Prithviraj and Ananth, Mala R and Kim, Ronald and Crouse, Richard and Jiang, Li
   and López-Hernández, Gretchen and Zhong, Chongbo and Arty, Christian and Wang, Shaohua
   and Jone, Alice and Desai, Niraj S and Li, Yulong and Picciotto, Marina R and Role,
-  Lorna W and Talmage, David A}, year={2024}, month=feb }
+  Lorna W and Talmage, David A}, year={2024}, month=Feb }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -74,3 +74,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321741+00:00'
+abstract: Neurons of the basal forebrain nucleus basalis and posterior substantia
+  innominata (NBM/SIp) comprise the major source of cholinergic input to the basolateral
+  amygdala (BLA). Using a genetically encoded acetylcholine (ACh) sensor in mice,
+  we demonstrate that BLA-projecting cholinergic neurons can 'learn' the association
+  between a naive tone and a foot shock (training) and release ACh in the BLA in response
+  to the conditioned tone 24 hr later (recall). In the NBM/SIp cholinergic neurons
+  express the immediate early gene, Fos following both training and memory recall.
+  Cholinergic neurons that express Fos following memory recall display increased intrinsic
+  excitability. Chemogenetic silencing of these learning-activated cholinergic neurons
+  prevents expression of the defensive behavior to the tone. In contrast, we show
+  that NBM/SIp cholinergic neurons are not activated by an innately threatening stimulus
+  (predator odor). Instead, VP/SIa cholinergic neurons are activated and contribute
+  to defensive behaviors in response to predator odor, an innately threatening stimulus.
+  Taken together, we find that distinct populations of cholinergic neurons are recruited
+  to signal distinct aversive stimuli, demonstrating functionally refined organization
+  of specific types of memory within the cholinergic basal forebrain of mice.

@@ -35,7 +35,7 @@ bibtex_raw: ' @article{Cho_2022, title={Excitability-Independent Memory Allocati
   for Repeated Event}, volume={16}, ISSN={1662-5153}, url={http://dx.doi.org/10.3389/fnbeh.2022.860027},
   DOI={10.3389/fnbeh.2022.860027}, journal={Frontiers in Behavioral Neuroscience},
   publisher={Frontiers Media SA}, author={Cho, Hye-Yeon and Lee, Han-Sol and Jeong,
-  Yire and Han, Junho and Yoo, Miran and Han, Jin-Hee}, year={2022}, month=apr }
+  Yire and Han, Junho and Yoo, Miran and Han, Jin-Hee}, year={2022}, month=Apr }
 
   '
 bibtex_source: crossref
@@ -56,3 +56,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321830+00:00'
+abstract: How memory is organized in cell ensembles when an event is repeated is not
+  well-understood. Recently, we found that retraining 24 h after the initial fear
+  conditioning (FC) event induces turnover of neurons in the lateral amygdala (LA)
+  that encodes fear memory. Excitability-dependent competition between eligible neurons
+  has been suggested as a rule that governs memory allocation. However, it remains
+  undetermined whether excitability is also involved in the allocation of a repeated
+  event. By increasing excitability in a subset of neurons in the LA before FC, we
+  confirmed that these neurons preferentially participated in encoding fear memory
+  as previously reported. These neurons, however, became unnecessary for memory recall
+  after retraining 24 h following initial FC. Consistently, the initial memory-encoding
+  neurons became less likely to be reactivated during recall. This reorganization
+  in cell ensembles, however, was not induced and memory was co-allocated when retraining
+  occurred 6 h after the initial FC. In 24-h retraining condition, artificially increasing
+  excitability right before retraining failed to drive memory co-allocation. These
+  results suggest a distinct memory allocation mechanism for repeated events distantly
+  separated in time.

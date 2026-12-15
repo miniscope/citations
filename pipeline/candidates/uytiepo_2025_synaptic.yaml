@@ -1,7 +1,7 @@
 doi: 10.1126/science.ado8316
 openalex_id: W4408704260
 pmid: null
-pmcid: null
+pmcid: PMC12233322
 title: Synaptic architecture of a memory engram in the mouse hippocampus
 authors:
 - first: Marco
@@ -81,12 +81,12 @@ bibtex_raw: ' @article{Uytiepo_2025, title={Synaptic architecture of a memory en
   and Haberl, Matthias and Patapoutian, Luca and Shahbazi, Arya and Zhang, Yuxuan
   and Beutter, Elizabeth and Zhang, Weiheng and Dong, Brian and Khoury, Aureliano
   and Gu, Alton and McCue, Elle and Stowers, Lisa and Ellisman, Mark and Maximov,
-  Anton}, year={2025}, month=mar }
+  Anton}, year={2025}, month=Mar }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -102,3 +102,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319392+00:00'
+abstract: Memory engrams are formed through experience-dependent plasticity of neural
+  circuits, but their detailed architectures remain unresolved. Using three-dimensional
+  electron microscopy, we performed nanoscale reconstructions of the hippocampal CA3-CA1
+  pathway after chemogenetic labeling of cellular ensembles recruited during associative
+  learning. Neurons with a remote history of activity coinciding with memory acquisition
+  showed no strong preference for wiring with each other. Instead, their connectomes
+  expanded through multisynaptic boutons independently of the coactivation state of
+  postsynaptic partners. The rewiring of ensembles representing an initial engram
+  was accompanied by input-specific, spatially restricted upscaling of individual
+  synapses, as well as remodeling of mitochondria, smooth endoplasmic reticulum, and
+  interactions with astrocytes. Our findings elucidate the physical hallmarks of long-term
+  memory and offer a structural basis for the cellular flexibility of information
+  coding.

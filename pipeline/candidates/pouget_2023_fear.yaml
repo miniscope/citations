@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Pouget_2023, title={Fear memory engram is the mind-killer
   volume={26}, ISSN={1546-1726}, url={http://dx.doi.org/10.1038/s41593-023-01292-w},
   DOI={10.1038/s41593-023-01292-w}, number={5}, journal={Nature Neuroscience}, publisher={Springer
   Science and Business Media LLC}, author={Pouget, Clément and Vetere, Gisella}, year={2023},
-  month=apr, pages={729–731} }
+  month=Apr, pages={729–731} }
 
   '
 bibtex_source: crossref

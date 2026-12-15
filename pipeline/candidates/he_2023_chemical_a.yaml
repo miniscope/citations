@@ -32,7 +32,7 @@ bibtex_raw: ' @article{He_2023, title={Chemical composition and anticonvulsant a
   induced seizures in mice}, url={http://dx.doi.org/10.21203/rs.3.rs-2462098/v1},
   DOI={10.21203/rs.3.rs-2462098/v1}, publisher={Springer Science and Business Media
   LLC}, author={He, Xirui and Yang, Yan and Yuan, Xufang and Sun, Yin and Li, Yongsheng},
-  year={2023}, month=mar }
+  year={2023}, month=Mar }
 
   '
 bibtex_source: crossref

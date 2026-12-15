@@ -28,7 +28,7 @@ bibtex_raw: ' @misc{Delamare_2023, title={Author Response: Drift of neural ensem
   driven by slow fluctuations of intrinsic excitability}, url={http://dx.doi.org/10.7554/elife.88053.2.sa2},
   DOI={10.7554/elife.88053.2.sa2}, publisher={eLife Sciences Publications, Ltd}, author={Delamare,
   Geoffroy and Zaki, Yosif and Cai, Denise J and Clopath, Claudia}, editor={Giocomo,
-  Lisa M and Colgin, Laura L}, year={2023}, month=dec }
+  Lisa M and Colgin, Laura L}, year={2023}, month=Dec }
 
   '
 bibtex_source: crossref

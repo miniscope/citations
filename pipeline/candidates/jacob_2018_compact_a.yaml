@@ -34,7 +34,7 @@ bibtex_raw: ' @article{Jacob_2018, title={A compact head-mounted endoscope for i
   vivo calcium imaging in freely-behaving mice}, url={http://dx.doi.org/10.1101/252205},
   DOI={10.1101/252205}, publisher={openRxiv}, author={Jacob, Alexander D. and Ramsaran,
   Adam I. and Mocle, Andrew J. and Tran, Lina M. and Yan, Chen and Frankland, Paul
-  W. and Josselyn, Sheena A}, year={2018}, month=jan }
+  W. and Josselyn, Sheena A}, year={2018}, month=Jan }
 
   '
 bibtex_source: crossref

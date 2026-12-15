@@ -36,7 +36,7 @@ bibtex_raw: ' @article{Zhang_2021, title={All-optical imaging and patterned stim
   DOI={10.1101/2021.12.19.473349}, publisher={openRxiv}, author={Zhang, Jinyong and
   Hughes, Ryan N. and Kim, Namsoo and Fallon, Isabella P. and Bakhurin, Konstantin
   and Kim, Jiwon and Ulloa Severino, Francesco Paolo and Yin, Henry H.}, year={2021},
-  month=dec }
+  month=Dec }
 
   '
 bibtex_source: crossref

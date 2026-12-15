@@ -50,3 +50,12 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322434+00:00'
+abstract: 'Mammalian organs comprise a variety of cells that interact with each other
+  and have distinct biological roles. Access to evaluate and perturb intact biological
+  systems at the cellular and molecular levels is essential to fully understand their
+  functioning in normal and diseased conditions, yet technical limitations have constrained
+  most research to small pieces of tissue. Tissue clearing and optogenetics can help
+  overcome this hurdle: tissue clearing affords optical interrogation of whole organs
+  at the molecular level, and optogenetics enables the scalable control and measurement
+  of cellular activity with light. In this Q&A, we delineate recent advances and practical
+  challenges associated with these two techniques when applied body-wide.'

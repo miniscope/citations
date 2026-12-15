@@ -33,7 +33,7 @@ bibtex_raw: ' @article{Wang_2025, title={The intrinsic time tracker: temporal co
   ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-025-63633-6}, DOI={10.1038/s41467-025-63633-6},
   number={1}, journal={Nature Communications}, publisher={Springer Science and Business
   Media LLC}, author={Wang, Jingyi and Tambini, Arielle and Pritschet, Laura and Taylor,
-  Caitlin M. and Jacobs, Emily G. and Lapate, Regina C.}, year={2025}, month=oct }
+  Caitlin M. and Jacobs, Emily G. and Lapate, Regina C.}, year={2025}, month=Oct }
 
   '
 bibtex_source: crossref

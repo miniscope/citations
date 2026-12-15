@@ -1,7 +1,7 @@
 doi: 10.1530/joe-20-0028
 openalex_id: W3021457775
 pmid: null
-pmcid: null
+pmcid: PMC7354703
 title: 'Diving into the brain: deep-brain imaging techniques in conscious animals'
 authors:
 - first: Pauline
@@ -25,12 +25,12 @@ bibtex_raw: ' @article{Campos_2020, title={Diving into the brain: deep-brain ima
   techniques in conscious animals}, volume={246}, ISSN={1479-6805}, url={http://dx.doi.org/10.1530/joe-20-0028},
   DOI={10.1530/joe-20-0028}, number={2}, journal={Journal of Endocrinology}, publisher={Bioscientifica},
   author={Campos, Pauline and Walker, Jamie J and Mollard, Patrice}, year={2020},
-  month=aug, pages={R33–R50} }
+  month=Aug, pages={R33–R50} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -46,3 +46,22 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374662+00:00'
+abstract: In most species, survival relies on the hypothalamic control of endocrine
+  axes that regulate critical functions such as reproduction, growth, and metabolism.
+  For decades, the complexity and inaccessibility of the hypothalamic-pituitary axis
+  has prevented researchers from elucidating the relationship between the activity
+  of endocrine hypothalamic neurons and pituitary hormone secretion. Indeed, the study
+  of central control of endocrine function has been largely dominated by 'traditional'
+  techniques that consist of studying in vitro or ex vivo isolated cell types without
+  taking into account the complexity of regulatory mechanisms at the level of the
+  brain, pituitary and periphery. Nowadays, by exploiting modern neuronal transfection
+  and imaging techniques, it is possible to study hypothalamic neuron activity in
+  situ, in real time, and in conscious animals. Deep-brain imaging of calcium activity
+  can be performed through gradient-index lenses that are chronically implanted and
+  offer a 'window into the brain' to image multiple neurons at single-cell resolution.
+  With this review, we aim to highlight deep-brain imaging techniques that enable
+  the study of neuroendocrine neurons in awake animals whilst maintaining the integrity
+  of regulatory loops between the brain, pituitary and peripheral glands. Furthermore,
+  to assist researchers in setting up these techniques, we discuss the equipment required
+  and include a practical step-by-step guide to performing these deep-brain imaging
+  studies.

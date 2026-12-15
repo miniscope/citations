@@ -36,7 +36,7 @@ bibtex_raw: ' @article{Pennington_2021, title={ezTrack—A Step‐by‐Step Guid
   DOI={10.1002/cpz1.255}, number={10}, journal={Current Protocols}, publisher={Wiley},
   author={Pennington, Zachary T. and Diego, Keziah S. and Francisco, Taylor R. and
   LaBanca, Alexa R. and Lamsifer, Sophia I. and Liobimova, Olga and Shuman, Tristan
-  and Cai, Denise J.}, year={2021}, month=oct }
+  and Cai, Denise J.}, year={2021}, month=Oct }
 
   '
 bibtex_source: crossref
@@ -57,3 +57,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.373749+00:00'
+abstract: 'Tracking animal behavior by video is one of the most common tasks in neuroscience.
+  Previously, we have validated ezTrack, a free, flexible, and easy-to-use software
+  for the analysis of animal behavior. ezTrack''s Location Tracking Module can be
+  used for the positional analysis of an individual animal and is applicable to a
+  wide range of behavioral tasks. Separately, ezTrack''s Freeze Analysis Module is
+  designed for the analysis of defensive freezing behavior. ezTrack supports a range
+  of desirable tools, including options for cropping and masking portions of the field
+  of view, defining regions of interest, producing summary data for specified portions
+  of time, algorithms to remove the influence of electrophysiology cables and other
+  tethers, batch processing of multiple videos, and video down-sampling. Moreover,
+  ezTrack produces a range of interactive plots and visualizations to promote users''
+  confidence in their results. In this protocols paper, we provide step-by-step instructions
+  for the use of ezTrack, from tips for recording behavior to instructions for using
+  the software for video analysis. © 2021 Wiley Periodicals LLC. Basic Protocol 1:
+  Software environment installation Basic Protocol 2: Using the Location Tracking
+  Module Basic Protocol 3: Using the Freeze Analysis Module.'

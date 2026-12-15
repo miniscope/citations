@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Huston_2023, title={Probing the nature of episodic memory
   rodents}, volume={144}, ISSN={0149-7634}, url={http://dx.doi.org/10.1016/j.neubiorev.2022.104930},
   DOI={10.1016/j.neubiorev.2022.104930}, journal={Neuroscience &amp; Biobehavioral
   Reviews}, publisher={Elsevier BV}, author={Huston, Joseph P. and Chao, Owen Y.},
-  year={2023}, month=jan, pages={104930} }
+  year={2023}, month=Jan, pages={104930} }
 
   '
 bibtex_source: crossref

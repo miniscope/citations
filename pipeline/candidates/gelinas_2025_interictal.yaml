@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Gelinas_2025, title={Interictal network dysfunction and c
   impairment in epilepsy}, volume={26}, ISSN={1471-0048}, url={http://dx.doi.org/10.1038/s41583-025-00924-3},
   DOI={10.1038/s41583-025-00924-3}, number={7}, journal={Nature Reviews Neuroscience},
   publisher={Springer Science and Business Media LLC}, author={Gelinas, Jennifer N.
-  and Khodagholy, Dion}, year={2025}, month=apr, pages={399–414} }
+  and Khodagholy, Dion}, year={2025}, month=Apr, pages={399–414} }
 
   '
 bibtex_source: crossref

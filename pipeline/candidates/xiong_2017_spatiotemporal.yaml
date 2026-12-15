@@ -34,7 +34,7 @@ bibtex_raw: ' @inproceedings{Xiong_2017, title={Spatiotemporal compressed sensin
   booktitle={2017 IEEE 60th International Midwest Symposium on Circuits and Systems
   (MWSCAS)}, publisher={IEEE}, author={Xiong, Tao and Rattray, John and Zhang, Jie
   and Thakur, Chetan Singh and Chin, Sang Peter and Tran, Trac D. and Etienne-Cummings,
-  Ralph}, year={2017}, month=aug, pages={289–292} }
+  Ralph}, year={2017}, month=Aug, pages={289–292} }
 
   '
 bibtex_source: crossref
@@ -55,3 +55,11 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322882+00:00'
+abstract: 'We present a hardware-friendly spatiotemporal compressed sensing framework
+  for video compression. The spatiotemporal compressed sensing incorporates random
+  sampling in both spatial and temporal domain to encode the video scene into a single
+  coded image. During decoding, the video is reconstructed using dictionary learning
+  and sparse recovery. The evaluation results demonstrate the proposed approach can
+  achieve high compression rate (10 : 1-30 : 1) and robustness reconstruction quality
+  (> 20dB) on noisy database. Additionally, it also enables power efficient and real-time
+  CMOS implementation (0.7 nJ/pixel).'

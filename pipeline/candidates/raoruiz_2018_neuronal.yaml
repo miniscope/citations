@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Rao_Ruiz_2019, title={Neuronal competition: microcircuit 
   define the sparsity of the engram}, volume={54}, ISSN={0959-4388}, url={http://dx.doi.org/10.1016/j.conb.2018.10.013},
   DOI={10.1016/j.conb.2018.10.013}, journal={Current Opinion in Neurobiology}, publisher={Elsevier
   BV}, author={Rao-Ruiz, Priyanka and Yu, Julia and Kushner, Steven A and Josselyn,
-  Sheena A}, year={2019}, month=feb, pages={163–170} }
+  Sheena A}, year={2019}, month=Feb, pages={163–170} }
 
   '
 bibtex_source: crossref

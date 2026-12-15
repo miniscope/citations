@@ -25,7 +25,7 @@ bibtex_raw: ' @article{Choucry_2022, title={The locus coeruleus as a regulator o
   memory linking}, volume={110}, ISSN={0896-6273}, url={http://dx.doi.org/10.1016/j.neuron.2022.09.014},
   DOI={10.1016/j.neuron.2022.09.014}, number={20}, journal={Neuron}, publisher={Elsevier
   BV}, author={Choucry, Ali and Ghandour, Khaled and Inokuchi, Kaoru}, year={2022},
-  month=oct, pages={3227–3229} }
+  month=Oct, pages={3227–3229} }
 
   '
 bibtex_source: crossref

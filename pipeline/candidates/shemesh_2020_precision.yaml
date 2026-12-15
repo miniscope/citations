@@ -96,7 +96,7 @@ bibtex_raw: ' @article{Shemesh_2020, title={Precision Calcium Imaging of Dense N
   and Noamany, Habiba and Sheinkopf, Zoe R. and Park, Won Min and Asano, Shoh and
   Keating, Amy E. and Trimmer, James S. and Reimer, Jacob and Tolias, Andreas S. and
   Bear, Mark F. and Tye, Kay M. and Han, Xue and Ahrens, Misha B. and Boyden, Edward
-  S.}, year={2020}, month=aug, pages={470-486.e11} }
+  S.}, year={2020}, month=Aug, pages={470–486.e11} }
 
   '
 bibtex_source: crossref

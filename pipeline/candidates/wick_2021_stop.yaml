@@ -47,3 +47,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.375105+00:00'
+abstract: Closed-Loop Stimulation of the Medial Septum Terminates Epileptic SeizuresTakeuchi
+  Y, Harangozó M, Pedraza L, Földi T, Kozák G, Li Q, Berényi A. Brain. 2021;144(3):885-908.
+  doi:10.1093/brain/awaa450Temporal lobe epilepsy with distributed hippocampal seizure
+  foci is often intractable and its secondary generalization might lead to sudden
+  death. Early termination through spatially extensive hippocampal intervention is
+  not feasible directly, because of the large size and irregular shape of the hippocampus.
+  In contrast, the medial septum is a promising target to govern hippocampal oscillations
+  through its divergent connections to both hippocampi. Combining this “proxy intervention”
+  concept and precisely timed stimulation, we report here that closed-loop medial
+  septum electrical stimulation can quickly terminate intrahippocampal seizures and
+  suppress secondary generalization in a rat kindling model. Precise stimulus timing
+  governed by internal seizure rhythms was essential. Cell type-specific stimulation
+  revealed that the precisely timed activation of medial septum GABAergic neurons
+  underlaid the effects. Our concept of time-targeted proxy stimulation for intervening
+  pathological oscillations can be extrapolated to other neurological and psychiatric
+  disorders, and has potential for clinical translation.

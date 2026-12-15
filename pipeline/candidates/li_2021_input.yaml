@@ -53,7 +53,7 @@ bibtex_raw: ' @article{Li_2021, title={Input associativity underlies fear memory
   (OUP)}, author={Li, Wei-Guang and Wu, Yan-Jiao and Gu, Xue and Fan, Hui-Ran and
   Wang, Qi and Zhu, Jia-Jie and Yi, Xin and Wang, Qin and Jiang, Qin and Li, Ying
   and Yuan, Ti-Fei and Xu, Han and Lu, Jiangteng and Xu, Nan-Jie and Zhu, Michael
-  Xi and Xu, Tian-Le}, year={2021}, month=jan }
+  Xi and Xu, Tian-Le}, year={2021}, month=Jan }
 
   '
 bibtex_source: crossref
@@ -74,3 +74,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320608+00:00'
+abstract: Synaptic associativity, a feature of Hebbian plasticity wherein coactivation
+  of two inputs onto the same neuron produces synergistic actions on postsynaptic
+  activity, is a primary cellular correlate of associative learning. However, whether
+  and how synaptic associativity are implemented into context-dependent relapse of
+  extinguished memory (i.e. fear renewal) is unknown. Here, using an auditory fear
+  conditioning paradigm in mice, we show that fear renewal is determined by the associativity
+  between convergent inputs from the auditory cortex (ACx) and ventral hippocampus
+  (vHPC) onto the lateral amygdala (LA) that reactivate ensembles engaged during learning.
+  Fear renewal enhances synaptic strengths of both ACx to LA and the previously unknown
+  vHPC to LA monosynaptic inputs. While inactivating either of the afferents abolishes
+  fear renewal, optogenetic activation of their input associativity in the LA recapitulates
+  fear renewal. Thus, input associativity underlies fear memory renewal.

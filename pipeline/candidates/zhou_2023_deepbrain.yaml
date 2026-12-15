@@ -34,7 +34,7 @@ bibtex_raw: ' @article{Zhou_2023, title={Deep-brain optical recording of neural 
   DOI={10.1016/j.neuron.2023.09.006}, number={23}, journal={Neuron}, publisher={Elsevier
   BV}, author={Zhou, Zhe Charles and Gordon-Fennell, Adam and Piantadosi, Sean C.
   and Ji, Na and Smith, Spencer LaVere and Bruchas, Michael R. and Stuber, Garret
-  D.}, year={2023}, month=dec, pages={3716–3738} }
+  D.}, year={2023}, month=Dec, pages={3716–3738} }
 
   '
 bibtex_source: crossref

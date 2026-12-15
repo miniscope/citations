@@ -32,7 +32,7 @@ bibtex_raw: ' @article{Mohan_2024, title={Visual familiarity learning at multipl
   timescales in the primate inferotemporal cortex}, url={http://dx.doi.org/10.1101/2024.01.05.574412},
   DOI={10.1101/2024.01.05.574412}, publisher={openRxiv}, author={Mohan, Krithika and
   Pereira-Obilinovic, Ulises and Srednyak, Stanislav and Amit, Yali and Brunel, Nicolas
-  and Freedman, David}, year={2024}, month=jan }
+  and Freedman, David}, year={2024}, month=Jan }
 
   '
 bibtex_source: crossref

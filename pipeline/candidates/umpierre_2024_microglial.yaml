@@ -60,7 +60,7 @@ bibtex_raw: ' @article{Umpierre_2024, title={Microglial P2Y6 calcium signaling p
   Xie, Manling and Thyen, Grace and Hur, Benjamin and Zheng, Jiaying and Liang, Yue
   and Bosco, Dale B. and Maynes, Mark A. and Wu, Zhaofa and Yu, Xinzhu and Sung, Jaeyun
   and Johnson, Aaron J. and Li, Yulong and Wu, Long-Jun}, year={2024}, month=jun,
-  pages={1959-1977.e10} }
+  pages={1959–1977.e10} }
 
   '
 bibtex_source: crossref

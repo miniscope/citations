@@ -32,7 +32,7 @@ bibtex_raw: ' @article{Newman_2020, title={Twister3: a simple and fast microwire
   DOI={10.1088/1741-2552/ab77fa}, number={2}, journal={Journal of Neural Engineering},
   publisher={IOP Publishing}, author={Newman, Jonathan P and Voigts, Jakob and Borius,
   Maxim and Karlsson, Mattias and Harnett, Mark T and Wilson, Matthew A}, year={2020},
-  month=apr, pages={026040} }
+  month=Apr, pages={026040} }
 
   '
 bibtex_source: crossref
@@ -53,3 +53,20 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322180+00:00'
+abstract: 'OBJECTIVE: Twisted wire probes (TWPs, e.g. stereotrodes and tetrodes) provide
+  a cheap and reliable method for obtaining high quality, multiple single-unit neural
+  recordings in freely moving animals. Despite their ubiquity, TWPs are constructed
+  using a tedious procedure consisting of manually folding, turning, and fusing microwire.
+  This imposes a significant labor burden on research personnel who use TWPs in their
+  experiments. APPROACH: To address this issue, we created Twister3, an open-source
+  microwire twisting machine. This machine features a quick-draw wire feeder that
+  eliminates manual wire folding, an auto-aligning motor attachment mechanism which
+  results in consistently straight probes, and a high speed motor for rapid probe
+  turning. MAIN RESULTS: Twister3 greatly increases the speed and repeatability of
+  constructing twisted microwire probes compared to existing options. Users with less
+  than one hour of experience using the device were able to make ~70 tetrodes per
+  hour, on average. It is cheap, well documented, and all associated designs and source
+  code are open-source. SIGNIFICANCE: Twister3 significantly reduces the labor burden
+  of creating high-quality TWPs so electrophysiologists can spend more of their time
+  performing recordings rather than making probes. Therefore, this device is of interest
+  to any lab performing TWP neural recordings, for example, using microdrives.'

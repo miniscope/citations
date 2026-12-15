@@ -45,3 +45,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318437+00:00'
+abstract: 'Memory, defined as the storage and use of learned information in the brain,
+  is necessary to modulate behavior and critical for animals to adapt to their environments
+  and survive. Despite being a cornerstone of brain function, questions surrounding
+  the molecular and cellular mechanisms of how information is encoded, stored, and
+  recalled remain largely unanswered. One widely held theory is that an engram is
+  formed by a group of neurons that are active during learning, which undergoes biochemical
+  and physical changes to store information in a stable state, and that are later
+  reactivated during recall of the memory. In the past decade, the development of
+  engram labeling methodologies has proven useful to investigate the biology of memory
+  at the molecular and cellular levels. Engram technology allows the study of individual
+  memories associated with particular experiences and their evolution over time, with
+  enough experimental resolution to discriminate between different memory processes:
+  learning (encoding), consolidation (the passage from short-term to long-term memories),
+  and storage (the maintenance of memory in the brain). Here, we review the current
+  understanding of memory formation at a molecular and cellular level by focusing
+  on insights provided using engram technology.'

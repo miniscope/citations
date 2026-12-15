@@ -43,7 +43,7 @@ bibtex_raw: ' @article{Nguyen_2020, title={Microglial Remodeling of the Extracel
   BV}, author={Nguyen, Phi T. and Dorman, Leah C. and Pan, Simon and Vainchtein, Ilia
   D. and Han, Rafael T. and Nakao-Inoue, Hiromi and Taloma, Sunrae E. and Barron,
   Jerika J. and Molofsky, Ari B. and Kheirbek, Mazen A. and Molofsky, Anna V.}, year={2020},
-  month=jul, pages={388-403.e15} }
+  month=jul, pages={388–403.e15} }
 
   '
 bibtex_source: crossref

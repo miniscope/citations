@@ -24,8 +24,8 @@ batch_id: backlog_2026-04-10
 bibtex_raw: ' @article{Elyasaf_2024, title={Novel off-context experience constrains
   hippocampal representational drift}, volume={34}, ISSN={0960-9822}, url={http://dx.doi.org/10.1016/j.cub.2024.10.027},
   DOI={10.1016/j.cub.2024.10.027}, number={24}, journal={Current Biology}, publisher={Elsevier
-  BV}, author={Elyasaf, Gal and Rubin, Alon and Ziv, Yaniv}, year={2024}, month=dec,
-  pages={5769-5773.e3} }
+  BV}, author={Elyasaf, Gal and Rubin, Alon and Ziv, Yaniv}, year={2024}, month=Dec,
+  pages={5769–5773.e3} }
 
   '
 bibtex_source: crossref

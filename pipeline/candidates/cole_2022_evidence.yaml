@@ -59,3 +59,26 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374115+00:00'
+abstract: Electrical brain stimulation has become an essential treatment option for
+  more than one third of epilepsy patients who are resistant to pharmacological therapy
+  and are not candidates for surgical resection. However, currently approved stimulation
+  paradigms achieve only moderate success, on average providing approximately 75%
+  reduction in seizure frequency and extended periods of seizure freedom in nearly
+  20% of patients. Outcomes from electrical stimulation may be improved through the
+  identification of novel anatomical targets, particularly those with significant
+  anatomical and functional connectivity to the epileptogenic zone. Multiple studies
+  have investigated the medial septal nucleus (i.e., medial septum) as such a target
+  for the treatment of mesial temporal lobe epilepsy. The medial septum is a small
+  midline nucleus that provides a critical functional role in modulating the hippocampal
+  theta rhythm, a 4-7-Hz electrophysiological oscillation mechanistically associated
+  with memory and higher order cognition in both rodents and humans. Elevated theta
+  oscillations are thought to represent a seizure-resistant network activity state,
+  suggesting that electrical neuromodulation of the medial septum and restoration
+  of theta-rhythmic physiology may not only reduce seizure frequency, but also restore
+  cognitive comorbidities associated with mesial temporal lobe epilepsy. Here, we
+  review the anatomical and physiological function of the septohippocampal network,
+  evidence for seizure-resistant effects of the theta rhythm, and the results of stimulation
+  experiments across both rodent and human studies, to argue that deep brain stimulation
+  of the medial septum holds potential to provide an effective neuromodulation treatment
+  for mesial temporal lobe epilepsy. We conclude by discussing the considerations
+  necessary for further evaluating this treatment paradigm with a clinical trial.

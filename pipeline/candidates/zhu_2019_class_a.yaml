@@ -36,7 +36,7 @@ bibtex_raw: ' @article{Zhu_2019, title={Class IIa HDACs regulate learning and me
   through dynamic experience-dependent repression of transcription}, url={http://dx.doi.org/10.1101/540856},
   DOI={10.1101/540856}, publisher={openRxiv}, author={Zhu, Yongchuan and Huang, Min
   and Bushong, Eric and Uytiepo, Marco and Beutter, Elizabeth and Boemer, Daniel and
-  Ellisman, Mark and Maximov, Anton}, year={2019}, month=feb }
+  Ellisman, Mark and Maximov, Anton}, year={2019}, month=Feb }
 
   '
 bibtex_source: crossref

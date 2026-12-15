@@ -61,7 +61,7 @@ bibtex_raw: ' @article{Zaki_2024, title={Offline ensemble co-reactivation links 
   Taylor R. and LaBanca, Alexa R. and Sompolpong, Patlapa and Dong, Zhe and Lamsifer,
   Sophia and Chen, Hung-Tu and Carrillo Segura, Simón and Christenson Wick, Zoé and
   Silva, Alcino J. and Rajan, Kanaka and van der Meer, Matthijs and Fenton, André
-  and Shuman, Tristan and Cai, Denise J.}, year={2024}, month=nov, pages={145–155}
+  and Shuman, Tristan and Cai, Denise J.}, year={2024}, month=Nov, pages={145–155}
   }
 
   '
@@ -83,3 +83,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319244+00:00'
+abstract: Memories are encoded in neural ensembles during learning1-6 and are stabilized
+  by post-learning reactivation7-17. Integrating recent experiences into existing
+  memories ensures that memories contain the most recently available information,
+  but how the brain accomplishes this critical process remains unclear. Here we show
+  that in mice, a strong aversive experience drives offline ensemble reactivation
+  of not only the recent aversive memory but also a neutral memory formed 2 days before,
+  linking fear of the recent aversive memory to the previous neutral memory. Fear
+  specifically links retrospectively, but not prospectively, to neutral memories across
+  days. Consistent with previous studies, we find that the recent aversive memory
+  ensemble is reactivated during the offline period after learning. However, a strong
+  aversive experience also increases co-reactivation of the aversive and neutral memory
+  ensembles during the offline period. Ensemble co-reactivation occurs more during
+  wake than during sleep. Finally, the expression of fear in the neutral context is
+  associated with reactivation of the shared ensemble between the aversive and neutral
+  memories. Collectively, these results demonstrate that offline ensemble co-reactivation
+  is a neural mechanism by which memories are integrated across days.

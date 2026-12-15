@@ -31,7 +31,7 @@ bibtex_raw: ' @article{von_Ziegler_2018, title={Subregion-Specific Proteomic Sig
   url={http://dx.doi.org/10.1016/j.celrep.2018.02.079}, DOI={10.1016/j.celrep.2018.02.079},
   number={12}, journal={Cell Reports}, publisher={Elsevier BV}, author={von Ziegler,
   Lukas M. and Selevsek, Nathalie and Tweedie-Cullen, Ry Y. and Kremer, Eloïse and
-  Mansuy, Isabelle M.}, year={2018}, month=mar, pages={3362–3374} }
+  Mansuy, Isabelle M.}, year={2018}, month=Mar, pages={3362–3374} }
 
   '
 bibtex_source: crossref
@@ -52,3 +52,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320499+00:00'
+abstract: The hippocampal formation is a brain structure essential for higher-order
+  cognitive functions. It has a complex anatomical organization and cellular composition,
+  and hippocampal subregions have different properties and functional roles. In this
+  study, we used SWATH-MS to determine whether the proteomes of hippocampus areas
+  CA1 and CA3 can explain the commonalities or specificities of these subregions in
+  basal conditions and after recognition memory. We show that the proteomes of areas
+  CA1 and CA3 are largely different in basal conditions and that differential changes
+  and dynamics in protein expression are induced in these areas after recognition
+  of an object or object location. While changes are consistent across both recognition
+  paradigms in area CA1, they are not in area CA3, suggesting distinct proteomic responses
+  in areas CA1 and CA3 for memory formation.

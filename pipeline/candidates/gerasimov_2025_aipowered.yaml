@@ -53,3 +53,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374630+00:00'
+abstract: Investigating brain area functions requires advanced technologies, but meaningful
+  insights depend on correlating neural signals with behavior. Traditional mice behavior
+  annotation methods, including manual and semi-automated approaches, are limited
+  by subjectivity and time constraints. To overcome these limitations, our study employs
+  the YOLO neural network for precise mice tracking and composite RGB frames for behavioral
+  scoring. Our model, trained on over 10,000 frames, accurately classifies sitting,
+  running, and grooming behaviors. Additionally, we provide statistical metrics and
+  data visualization tools. We further combined AI-powered behavior labeling to examine
+  hippocampal neuronal activity using fluorescence microscopy. To analyze neuronal
+  circuit dynamics, we utilized a manifold analysis approach, revealing distinct functional
+  patterns corresponding to transgenic 5xFAD Alzheimer's model mice. This open-source
+  software enhances the accuracy and efficiency of behavioral and neural data interpretation,
+  advancing neuroscience research.

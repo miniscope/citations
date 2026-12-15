@@ -34,7 +34,7 @@ bibtex_raw: ' @article{Tsao_2018, title={Integrating time from experience in the
   DOI={10.1038/s41586-018-0459-6}, number={7721}, journal={Nature}, publisher={Springer
   Science and Business Media LLC}, author={Tsao, Albert and Sugar, Jørgen and Lu,
   Li and Wang, Cheng and Knierim, James J. and Moser, May-Britt and Moser, Edvard
-  I.}, year={2018}, month=aug, pages={57–62} }
+  I.}, year={2018}, month=Aug, pages={57–62} }
 
   '
 bibtex_source: crossref

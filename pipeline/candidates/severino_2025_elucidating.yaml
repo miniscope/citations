@@ -39,7 +39,7 @@ bibtex_raw: ' @article{Ulloa_Severino_2025, title={Elucidating an anterior cingu
   DOI={10.64898/2025.12.01.691607}, publisher={openRxiv}, author={Ulloa Severino,
   Francesco P. and Lu, Bryan and Kim, Jiwon and Friedman, Alexander and Roshchina,
   Marina and Johnson, Sarah A. and Bakhurin, Konstantin I. and Eroglu, Cagla and Yin,
-  Henry H.}, year={2025}, month=dec }
+  Henry H.}, year={2025}, month=Dec }
 
   '
 bibtex_source: crossref
@@ -60,3 +60,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326556+00:00'
+abstract: Dopamine (DA) depletion is known to result in Parkinsonian symptoms such
+  as the inability to initiate movements (akinesia). While Parkinsonian akinesia is
+  traditionally associated with reduced DA signaling in the striatum, the contribution
+  of cortical regions that also receive DA projections and project to the striatum
+  remains unclear. Here, we identify a previously unexplored cortical circuit involving
+  D1-like dopamine receptor-expressing neurons in the anterior cingulate cortex (ACC)
+  that is critical for initiating goal-directed movements. We find that a selective
+  activation of ACC-D1+ neurons can flexibly drive targeted movement and locomotion
+  even in akinetic mice after dopamine depletion or receptor antagonism. These findings
+  uncover a cortical mechanism for movement initiation and offer promising new therapeutic
+  targets for treating Parkinsonian akinesia.

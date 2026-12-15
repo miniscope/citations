@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Duszkiewicz_2019, title={Novelty and Dopaminergic Modulat
   of Memory Persistence: A Tale of Two Systems}, volume={42}, ISSN={0166-2236}, url={http://dx.doi.org/10.1016/j.tins.2018.10.002},
   DOI={10.1016/j.tins.2018.10.002}, number={2}, journal={Trends in Neurosciences},
   publisher={Elsevier BV}, author={Duszkiewicz, Adrian J. and McNamara, Colin G. and
-  Takeuchi, Tomonori and Genzel, Lisa}, year={2019}, month=feb, pages={102–114} }
+  Takeuchi, Tomonori and Genzel, Lisa}, year={2019}, month=Feb, pages={102–114} }
 
   '
 bibtex_source: crossref
@@ -48,3 +48,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317652+00:00'
+abstract: Adaptation to the ever-changing world is critical for survival, and our
+  brains are particularly tuned to remember events that differ from previous experiences.
+  Novel experiences induce dopamine release in the hippocampus, a process which promotes
+  memory persistence. While axons from the ventral tegmental area (VTA) were generally
+  thought to be the exclusive source of hippocampal dopamine, recent studies have
+  demonstrated that noradrenergic neurons in the locus coeruleus (LC) corelease noradrenaline
+  and dopamine in the hippocampus and that their dopamine release boosts memory retention
+  as well. In this opinion article, we propose that the projections originating from
+  the VTA and the LC belong to two distinct systems that enhance memory of novel events.
+  Novel experiences that share some commonality with past ones ('common novelty')
+  activate the VTA and promote semantic memory formation via systems memory consolidation.
+  By contrast, experiences that bear only a minimal relationship to past experiences
+  ('distinct novelty') activate the LC to trigger strong initial memory consolidation
+  in the hippocampus, resulting in vivid and long-lasting episodic memories.

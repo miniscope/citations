@@ -26,7 +26,7 @@ bibtex_raw: ' @article{Wirk_2025, title={Parvalbumin interneurons: the dark and 
   sides of a key playmaker of neural circuits and behavior}, volume={19}, ISSN={1662-5102},
   url={http://dx.doi.org/10.3389/fncel.2025.1738489}, DOI={10.3389/fncel.2025.1738489},
   journal={Frontiers in Cellular Neuroscience}, publisher={Frontiers Media SA}, author={Wirk,
-  Eesha and Quairiaux, Charles and Marissal, Thomas}, year={2025}, month=dec }
+  Eesha and Quairiaux, Charles and Marissal, Thomas}, year={2025}, month=Dec }
 
   '
 bibtex_source: crossref
@@ -47,3 +47,11 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.376436+00:00'
+abstract: With their morphological and electrophysiological properties as well as
+  exceptional connectivity, parvalbumin interneurons play a major role in the dynamics
+  of the neural circuits of the hippocampus and cortex, along with associated cognitive
+  functions. Their dysfunction, which is sometimes reversible, contributes to significant
+  disruptions in network activity and behavioral deficits related to various diseases
+  such as epilepsies or neuropsychiatric disorders. In this Mini Review, we present
+  these parvalbumin interneurons, their characteristics, pathophysiological roles,
+  and propose avenues for future investigations.

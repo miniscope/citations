@@ -52,7 +52,7 @@ bibtex_raw: ' @article{Newman_2024, title={ONIX: a unified open-source platform 
   Nicholas J. and Honda, Takato and van der Goes, Marie-Sophie H. and Leighton, Alexandra
   H. and Carvalho, Filipe and Lopes, Gonçalo and Lakunina, Anna and Siegle, Joshua
   H. and Harnett, Mark T. and Wilson, Matthew A. and Voigts, Jakob}, year={2024},
-  month=nov, pages={187–192} }
+  month=Nov, pages={187–192} }
 
   '
 bibtex_source: crossref
@@ -73,3 +73,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319384+00:00'
+abstract: 'Behavioral neuroscience faces two conflicting demands: long-duration recordings
+  from large neural populations and unimpeded animal behavior. To meet this challenge
+  we developed ONIX, an open-source data acquisition system with high data throughput
+  (2 GB s-1) and low closed-loop latencies (<1 ms) that uses a 0.3-mm thin tether
+  to minimize behavioral impact. Head position and rotation are tracked in three dimensions
+  and used to drive active commutation without torque measurements. ONIX can acquire
+  data from combinations of passive electrodes, Neuropixels probes, head-mounted microscopes,
+  cameras, three-dimensional trackers and other data sources. We performed uninterrupted,
+  long (~7 h) neural recordings in mice as they traversed complex three-dimensional
+  terrain, and multiday sleep-tracking recordings (~55 h). ONIX enabled exploration
+  with similar mobility as nonimplanted animals, in contrast to conventional tethered
+  systems, which have restricted movement. By combining long recordings with full
+  mobility, our technology will enable progress on questions that require high-quality
+  neural recordings during ethologically grounded behaviors.'

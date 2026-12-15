@@ -39,7 +39,7 @@ bibtex_raw: ' @article{Shimoda_2020, title={Extracellular glutamate and GABA tra
   DOI={10.1101/2020.11.13.381707}, publisher={openRxiv}, author={Shimoda, Yoshiteru
   and Leite, Marco and Graham, Robert T and Marvin, Jonathan S and Hasseman, Jeremy
   and Kolb, Ilya and Looger, Loren L and Magloire, Vincent and Kullmann, Dimitri M},
-  year={2020}, month=nov }
+  year={2020}, month=Nov }
 
   '
 bibtex_source: crossref

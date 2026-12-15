@@ -58,7 +58,7 @@ bibtex_raw: ' @article{Sehgal_2025, title={Compartmentalized dendritic plasticit
   and Kastellakis, George and Kim, Sungsoo and Lee, Jinsu and Shen, Yang and Huang,
   Shan and Lavi, Ayal and Fernandes, Giselle and Davila Mejia, Irene and Martin, Sunaina
   Soans and Pekcan, Asli and Wu, Melody Shana and Heo, Won Do and Poirazi, Panayiota
-  and Trachtenberg, Joshua T. and Silva, Alcino J.}, year={2025}, month=feb, pages={602–615}
+  and Trachtenberg, Joshua T. and Silva, Alcino J.}, year={2025}, month=Feb, pages={602–615}
   }
 
   '
@@ -80,3 +80,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319650+00:00'
+abstract: Events occurring close in time are often linked in memory, and recent studies
+  suggest that such memories are encoded by overlapping neuronal ensembles. However,
+  the role of dendritic plasticity mechanisms in linking memories is unknown. Here
+  we show that memory linking is dependent not only on neuronal ensemble overlap in
+  the mouse retrosplenial cortex, but also on branch-specific dendritic allocation
+  mechanisms. The same dendritic segments are preferentially activated by two linked
+  (but not independent) contextual memories, and spine clusters added after each of
+  two linked (but not independent) contextual memories are allocated to the same dendritic
+  segments. Importantly, we show that the reactivation of dendrites activated during
+  the first context exploration is sufficient to link two contextual memories. Our
+  results demonstrate a critical role for localized dendritic plasticity in memory
+  integration and reveal rules governing how linked and independent memories are allocated
+  to dendritic compartments.

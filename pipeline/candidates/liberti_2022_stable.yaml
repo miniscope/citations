@@ -30,7 +30,7 @@ bibtex_raw: ' @article{Liberti_2022, title={A stable hippocampal code in freely 
   DOI={10.1038/s41586-022-04560-0}, number={7904}, journal={Nature}, publisher={Springer
   Science and Business Media LLC}, author={Liberti, William A. and Schmid, Tobias
   A. and Forli, Angelo and Snyder, Madeleine and Yartsev, Michael M.}, year={2022},
-  month=mar, pages={98–103} }
+  month=Mar, pages={98–103} }
 
   '
 bibtex_source: crossref

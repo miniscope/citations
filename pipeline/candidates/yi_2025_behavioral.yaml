@@ -1,7 +1,7 @@
 doi: 10.1523/jneurosci.0193-25.2025
 openalex_id: W4414154033
 pmid: null
-pmcid: null
+pmcid: PMC12509503
 title: Behavioral Timing of Interictal Spikes, But Not Rate, Correlates with Impaired
   Working Memory Performance
 authors:
@@ -36,7 +36,7 @@ bibtex_raw: ' @article{Yi_2025, title={Behavioral Timing of Interictal Spikes, B
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -52,3 +52,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.375278+00:00'
+abstract: In temporal lobe epilepsy, interictal spikes (IS)-hyper-synchronous bursts
+  of network activity-occur at high rates in between seizures. We sought to understand
+  the influence of IS on working memory by recording hippocampal local field potentials
+  from male epileptic mice while they performed a delayed alternation task. Interestingly,
+  the rate of IS during behavior did not correlate with performance. Instead, we found
+  that IS were correlated with worse performance when they were spatially non-restricted
+  and occurred during running. In contrast, when IS were clustered at reward locations,
+  animals tended to perform well. A machine learning decoding approach revealed that
+  IS at reward sites were larger than IS elsewhere on the maze, and could be classified
+  as occurring at specific reward locations. Finally, a spiking neural network model
+  revealed that spatially clustered IS preserved hippocampal replay, while spatially
+  dispersed IS disrupted replay by causing over-generalization. Together, these results
+  show that the spatial specificity of IS on the maze, but not rate, correlates with
+  working memory deficits.

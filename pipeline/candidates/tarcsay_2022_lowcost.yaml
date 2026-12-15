@@ -1,7 +1,7 @@
 doi: 10.1523/eneuro.0283-22.2022
 openalex_id: W4300819271
 pmid: null
-pmcid: null
+pmcid: PMC9581574
 title: Low-Cost Platform for Multianimal Chronic Local Field Potential Video Monitoring
   with Graphical User Interface (GUI) for Seizure Detection and Behavioral Scoring
 authors:
@@ -27,12 +27,12 @@ bibtex_raw: ' @article{Tarcsay_2022, title={Low-Cost Platform for Multianimal Ch
   Detection and Behavioral Scoring}, volume={9}, ISSN={2373-2822}, url={http://dx.doi.org/10.1523/eneuro.0283-22.2022},
   DOI={10.1523/eneuro.0283-22.2022}, number={5}, journal={eneuro}, publisher={Society
   for Neuroscience}, author={Tarcsay, Gergely and Boublil, Brittney Lee and Ewell,
-  Laura A.}, year={2022}, month=sep, pages={ENEURO.0283-22.2022} }
+  Laura A.}, year={2022}, month=sep, pages={ENEURO.0283–22.2022} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -48,3 +48,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374419+00:00'
+abstract: Experiments employing chronic monitoring of neurophysiological signals and
+  video are commonly used in studies of epilepsy to characterize behavioral correlates
+  of seizures. Our objective was to design a low-cost platform that enables chronic
+  monitoring of several animals simultaneously, synchronizes bilateral local field
+  potential (LFP) and video streams in real time, and parses recorded data into manageable
+  file sizes. We present a hardware solution leveraging Intan and Open Ephys acquisition
+  systems and a software solution implemented in Bonsai. The platform was tested in
+  48-h continuous recordings simultaneously from multiple mice (male and female) with
+  chronic epilepsy. To enable seizure detection and scoring, we developed a graphical
+  user interface (GUI) that reads the data produced by our workflow and allows a user
+  with no coding expertise to analyze events. Our Bonsai workflow was designed to
+  maximize flexibility for a wide variety of experimental applications, and our use
+  of the Open Ephys acquisition board would allow for scaling recordings up to 128
+  channels per animal.

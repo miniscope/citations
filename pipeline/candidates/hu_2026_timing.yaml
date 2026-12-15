@@ -1,7 +1,7 @@
 doi: 10.1523/jneurosci.0273-25.2025
 openalex_id: W7125941419
 pmid: null
-pmcid: null
+pmcid: PMC12940454
 title: Timing and Convergence of Ensemble Activity Govern Auditory Thalamocortical
   Transmission
 authors:
@@ -26,12 +26,12 @@ bibtex_raw: ' @article{Hu_2026, title={Timing and Convergence of Ensemble Activi
   Govern Auditory Thalamocortical Transmission}, volume={46}, ISSN={1529-2401}, url={http://dx.doi.org/10.1523/jneurosci.0273-25.2025},
   DOI={10.1523/jneurosci.0273-25.2025}, number={8}, journal={The Journal of Neuroscience},
   publisher={Society for Neuroscience}, author={Hu, Congcong and Hasenstaub, Andrea
-  R. and Schreiner, Christoph E.}, year={2026}, month=jan, pages={e0273252025} }
+  R. and Schreiner, Christoph E.}, year={2026}, month=Jan, pages={e0273252025} }
 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: pmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -47,3 +47,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326642+00:00'
+abstract: Coordinated neuronal activity plays an important role in information processing
+  and transmission in the brain. While ensembles' activity provides a more specific
+  and less noisy version of sensory stimulus information than single neurons, their
+  role in information transmission in the auditory pathway remains unclear. We investigated
+  the effects of ensemble activity in the medial geniculate body (MGB) on the activation
+  of neurons in the primary auditory cortex (A1) in female rats. MGB ensembles synchronized
+  within narrow time windows more effectively induced A1 responses than single neurons
+  or ensembles defined in broader time windows. This was facilitated by the convergence
+  of ensemble inputs onto target neurons. Transmission efficacy was higher for narrow-spiking
+  (NS) A1 neurons compared with broad-spiking (BS) neurons. Cortical UP states in
+  isolation had no discernable effect on the transmission efficacy of thalamic cNEs.
+  These findings highlight neuronal ensembles as focal functional units that enhance
+  information transmission in the brain.

@@ -33,7 +33,7 @@ bibtex_raw: ' @article{Finkelstein_2021, title={Social Reactivation of Fear Engr
   Enhances Memory Recall}, url={http://dx.doi.org/10.1101/2021.01.07.425728}, DOI={10.1101/2021.01.07.425728},
   publisher={openRxiv}, author={Finkelstein, Abby Basya and Leblanc, Héloïse and Cole,
   Rebecca H. and Gallerani, Troy and Vieira, Anahita and Zaki, Yosif and Ramirez,
-  Steve}, year={2021}, month=jan }
+  Steve}, year={2021}, month=Jan }
 
   '
 bibtex_source: crossref
@@ -54,3 +54,37 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.324568+00:00'
+abstract: For group-living species such as humans and rodents, conspecific interactions
+  pervasively shape emotion (1–3), attention (4), and cognitive ability (5–8). Higher-order
+  cognitive processes such as memory within a social brain are thus interlaced with
+  social influences. Traditional laboratory rodent cages offer a limited but nonetheless
+  rich multi-modal landscape of communication, including auditory calls (9–12), chemical
+  signaling (13, 14), and tactile stimulation (15, 16). The absence of such social
+  encounters in singly housed animals results in cognitive impairments and depression-like
+  phenotypes (17), likely obscuring how the social brain has evolved to function.
+  It is thus important to understand the relationship between social context and how
+  individuals process memories. As social interaction recruits hippocampal (18) and
+  amygdalar (19) circuitry that also serves as hubs for non-social memory traces(20–24),
+  we hypothesized that pre-existing ensembles in these regions can be modulated by
+  social experiences and lead to changes in memory expression. Here we show that stressful
+  social experiences enhance the recall of previously acquired fear memories in male
+  but not female mice. Activity-dependent tagging of cells in the dentate gyrus (DG)
+  during fear learning revealed that these ensembles were endogenously reactivated
+  during the social experiences in males. These reactivated cells were shown to be
+  functional components of engrams, as optogenetic stimulation of the cells active
+  during the social experience in previously fear conditioned animals was sufficient
+  to drive fear-related behaviors. Our findings suggest that social encounters can
+  reactivate pre-existing DG engrams and thereby strengthen discrete memories. Significance
+  Statement Social environments can bolster and protect cognitive abilities. However,
+  the relationship between social stimuli and individually learned memories remains
+  enigmatic. Our work reveals that exposure to a stressed, naïve non-familiar conspecific
+  or to the ambient olfactory-auditory cues of a recently stressed familiar conspecific
+  induces reactivation of the cellular ensembles associated with a fear memory in
+  the hippocampus. Artificially activating the hippocampal ensemble active during
+  the social experience induces fearful behaviors only in animals that have previously
+  acquired a negative memory, suggesting a fear-driving function of the reactivated
+  ensembles and demonstrating the interaction between individual history and social
+  experience. The neural resurgence of fear-driving ensembles during social experiences
+  leads to a context-specific enhancement of fear recall. Our findings provide evidence
+  that unlike directly physical stressors, ambient social stimuli can reactivate and
+  amplify an individual’s memories.

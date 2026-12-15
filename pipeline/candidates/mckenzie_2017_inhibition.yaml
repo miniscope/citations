@@ -41,3 +41,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319849+00:00'
+abstract: Hippocampal neurons become tuned to stimuli that predict behaviorally salient
+  outcomes. This plasticity suggests that memory formation depends upon shifts in
+  how different anatomical inputs can drive hippocampal activity. Here, I present
+  evidence that inhibitory neurons can provide such a mechanism for learning-related
+  changes in the tuning of pyramidal cells. Inhibitory currents arriving on the dendrites
+  of pyramidal cells determine whether an excitatory input can drive action potential
+  output. Specificity and plasticity of this dendritic modulation allows for precise,
+  modifiable changes in how afferent inputs are integrated, a process that defines
+  a neuron's receptive field. In addition, feedback inhibition plays a fundamental
+  role in biasing which excitatory neurons may be co-active. By defining the rules
+  of synchrony and the rules of input integration, interneurons likely play an important
+  role in the organization of memory representation within the hippocampus.

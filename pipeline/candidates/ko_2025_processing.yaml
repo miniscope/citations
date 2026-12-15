@@ -58,7 +58,7 @@ bibtex_raw: ' @article{Ko_2025, title={Processing of pain and itch information b
   Dong Il and Lee, Chiwoo and Choi, Ja Eun and Oh, Jihae and Kwak, Chuljung and Han,
   Dae Hee and Kim, Jun-Nyeong and Ye, Sanghyun and Lee, Jiah and Lee, Jaehyun and
   Lee, Kyungmin and Lee, Jae-Hyung and Zhuo, Min and Kaang, Bong-Kiun}, year={2025},
-  month=mar }
+  month=Mar }
 
   '
 bibtex_source: crossref
@@ -79,3 +79,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319607+00:00'
+abstract: Pain and itch are aversive sensations with distinct qualities, processed
+  in overlapping pathways and brain regions, including the anterior cingulate cortex
+  (ACC), which is critical for their affective dimensions. However, the cellular mechanisms
+  underlying their processing in the ACC remain unclear. Here, we identify modality-specific
+  neuronal populations in layer II/III of the ACC in mice involved in pain and itch
+  processing. Using a synapse labeling tool, we show that pain- and itch-related neurons
+  selectively receive synaptic inputs from mediodorsal thalamic neurons activated
+  by pain and itch stimuli, respectively. Chemogenetic inhibition of these neurons
+  reduced pruriception or nociception without affecting the opposite modality. Conversely,
+  activation of these neurons did not enhance stimulus-specific responses but commonly
+  increased freezing-like behavior. These findings reveal that the processing of itch
+  and pain information in the ACC involves activity-dependent and modality-specific
+  neuronal populations, and that pain and itch are processed by functionally distinct
+  ACC neuronal subsets.

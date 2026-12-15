@@ -23,7 +23,7 @@ bibtex_raw: ' @article{Sarkar_2021, title={Scale-Dependent Relationships in Natu
   Language}, volume={4}, ISSN={2522-087X}, url={http://dx.doi.org/10.1007/s42113-020-00094-8},
   DOI={10.1007/s42113-020-00094-8}, number={2}, journal={Computational Brain &amp;
   Behavior}, publisher={Springer Science and Business Media LLC}, author={Sarkar,
-  Aakash and Howard, Marc W.}, year={2021}, month=jan, pages={164–177} }
+  Aakash and Howard, Marc W.}, year={2021}, month=Jan, pages={164–177} }
 
   '
 bibtex_source: crossref

@@ -31,7 +31,7 @@ bibtex_raw: ' @article{Rhee_2025, title={Neural correlates of visual object reco
   in rats}, volume={44}, ISSN={2211-1247}, url={http://dx.doi.org/10.1016/j.celrep.2025.115461},
   DOI={10.1016/j.celrep.2025.115461}, number={4}, journal={Cell Reports}, publisher={Elsevier
   BV}, author={Rhee, Juliana Y. and Echavarría, César and Soucy, Edward and Greenwood,
-  Joel and Masís, Javier A. and Cox, David D.}, year={2025}, month=apr, pages={115461}
+  Joel and Masís, Javier A. and Cox, David D.}, year={2025}, month=Apr, pages={115461}
   }
 
   '
@@ -53,3 +53,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019515+00:00'
+abstract: Invariant object recognition-the ability to recognize objects across size,
+  rotation, or context-is fundamental for making sense of a dynamic visual world.
+  Though traditionally studied in primates, emerging evidence suggests rodents recognize
+  objects across a range of identity-preserving transformations. We demonstrate that
+  rats robustly perform visual object recognition and explore a neural pathway that
+  may underlie this capacity by developing a pipeline from high-throughput behavior
+  training to cellular resolution imaging in awake, head-fixed animals. Leveraging
+  our optical approach, we systematically profile neurons in primary and higher-order
+  visual areas and their spatial organization. We find that rat visual cortex exhibits
+  several features similar to those observed in the primate ventral stream but also
+  marked deviations, suggesting species-specific differences in how brains solve visual
+  object recognition. This work reinforces the sophisticated visual abilities of rats
+  and offers the technical foundation to use them as a powerful model for mechanistic
+  perception.

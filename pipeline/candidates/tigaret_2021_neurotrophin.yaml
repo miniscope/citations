@@ -45,7 +45,7 @@ bibtex_raw: ' @article{Tigaret_2021, title={Neurotrophin receptor activation res
   Science and Business Media LLC}, author={Tigaret, Cezar M. and Lin, Tzu-Ching E.
   and Morrell, Edward R. and Sykes, Lucy and Moon, Anna L. and O’Donovan, Michael
   C. and Owen, Michael J. and Wilkinson, Lawrence S. and Jones, Matthew W. and Thomas,
-  Kerrie L. and Hall, Jeremy}, year={2021}, month=feb, pages={1748–1760} }
+  Kerrie L. and Hall, Jeremy}, year={2021}, month=Feb, pages={1748–1760} }
 
   '
 bibtex_source: crossref
@@ -66,3 +66,22 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320198+00:00'
+abstract: Genetic variation in CACNA1C, which encodes the alpha-1 subunit of CaV1.2
+  L-type voltage-gated calcium channels, is strongly linked to risk for psychiatric
+  disorders including schizophrenia and bipolar disorder. To translate genetics to
+  neurobiological mechanisms and rational therapeutic targets, we investigated the
+  impact of mutations of one copy of Cacna1c on rat cognitive, synaptic and circuit
+  phenotypes implicated by patient studies. We show that rats hemizygous for Cacna1c
+  harbour marked impairments in learning to disregard non-salient stimuli, a behavioural
+  change previously associated with psychosis. This behavioural deficit is accompanied
+  by dys-coordinated network oscillations during learning, pathway-selective disruption
+  of hippocampal synaptic plasticity, attenuated Ca2+ signalling in dendritic spines
+  and decreased signalling through the Extracellular-signal Regulated Kinase (ERK)
+  pathway. Activation of the ERK pathway by a small-molecule agonist of TrkB/TrkC
+  neurotrophin receptors rescued both behavioural and synaptic plasticity deficits
+  in Cacna1c+/- rats. These results map a route through which genetic variation in
+  CACNA1C can disrupt experience-dependent synaptic signalling and circuit activity,
+  culminating in cognitive alterations associated with psychiatric disorders. Our
+  findings highlight targeted activation of neurotrophin signalling pathways with
+  BDNF mimetic drugs as a genetically informed therapeutic approach for rescuing behavioural
+  abnormalities in psychiatric disorder.

@@ -29,7 +29,7 @@ bibtex_raw: ' @article{Chan_2017, title={Lingering representations of stimuli in
   recall organization}, volume={97}, ISSN={0028-3932}, url={http://dx.doi.org/10.1016/j.neuropsychologia.2017.01.029},
   DOI={10.1016/j.neuropsychologia.2017.01.029}, journal={Neuropsychologia}, publisher={Elsevier
   BV}, author={Chan, Stephanie C.Y. and Applegate, Marissa C. and Morton, Neal W and
-  Polyn, Sean M. and Norman, Kenneth A.}, year={2017}, month=mar, pages={72–82} }
+  Polyn, Sean M. and Norman, Kenneth A.}, year={2017}, month=Mar, pages={72–82} }
 
   '
 bibtex_source: crossref

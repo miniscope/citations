@@ -34,7 +34,7 @@ bibtex_raw: ' @article{Nebeling_2019, title={Microglia motility depends on neuro
   activity and promotes structural plasticity in the hippocampus}, url={http://dx.doi.org/10.1101/515759},
   DOI={10.1101/515759}, publisher={openRxiv}, author={Nebeling, Felix C. and Poll,
   Stefanie and Schmid, Lena C. and Mittag, Manuel and Steffen, Julia and Keppler,
-  Kevin and Fuhrmann, Martin}, year={2019}, month=jan }
+  Kevin and Fuhrmann, Martin}, year={2019}, month=Jan }
 
   '
 bibtex_source: crossref
