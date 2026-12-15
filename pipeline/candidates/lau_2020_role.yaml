@@ -55,3 +55,29 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319030+00:00'
+abstract: Memory is a constructive, not reproductive, process that is prone to errors.
+  Errors in memory, though, may originate from normally adaptive memory processes.
+  At the extreme of memory distortion is falsely "remembering" an event that did not
+  occur. False memories are well-studied in cognitive psychology, but have received
+  relatively less attention in neuroscience. Here, we took advantage of mechanistic
+  insights into how neurons are allocated or recruited into an engram (memory trace)
+  to generate a false memory in mice using only behavioral manipulations. At the time
+  of an event, neurons compete for allocation to an engram supporting the memory for
+  this event; neurons with higher excitability win this competition (Han et al., 2007).
+  Even after the event, these allocated "engram neurons" remain temporarily (~6 h)
+  more excitable than neighboring neurons. Should a similar event occur in this 6
+  h period of heightened engram neuron excitability, an overlapping population of
+  neurons will be co-allocated to this second engram, which serves to functionally
+  link the two memories (Rashid et al., 2016). Here, we applied this principle of
+  co-allocation and found that mice develop a false fear memory to a neutral stimulus
+  if exposed to this stimulus shortly (3 h), but not a longer time (24 h), after cued
+  fear conditioning. Similar to co-allocation, the generation of this false memory
+  depended on the post-training excitability of engram neurons such that these neurons
+  remained more excitable during exposure to the neutral stimulus at 3 h but not 24
+  h. Optogenetically silencing engram neurons 3 h after cued fear conditioning impaired
+  formation of a false fear memory to the neutral stimulus, while optogenetically
+  activating engram neurons 24 h after cued fear conditioning created a false fear
+  memory. These results suggest that some false memories may originate from normally
+  adaptive mnemonic processes such as neuronal excitability-dependent allocation and
+  memory linking.
+abstract_source: europepmc

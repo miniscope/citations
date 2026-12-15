@@ -1,0 +1,54 @@
+doi: 10.1101/2022.01.24.477445
+openalex_id: W4207053955
+pmid: null
+pmcid: null
+title: The temporal and contextual stability of activity levels in hippocampal CA1
+  cells
+authors:
+- first: Yuichiro
+  last: Hayashi
+- first: Ko
+  last: Kobayakawa
+- first: Reiko
+  last: Kobayakawa
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2022
+publication_date: '2022-01-25'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2022/12/11/2022.01.24.477445.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Hayashi_2022, title={The temporal and contextual stability
+  of activity levels in hippocampal CA1 cells}, url={http://dx.doi.org/10.1101/2022.01.24.477445},
+  DOI={10.1101/2022.01.24.477445}, publisher={openRxiv}, author={Hayashi, Yuichiro
+  and Kobayakawa, Ko and Kobayakawa, Reiko}, year={2022}, month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: references.bib:hayashi_2023_temporal
+  reasoning: Same paper as references.bib:hayashi_2023_temporal.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325574+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+published_doi: null

@@ -1,0 +1,64 @@
+doi: 10.1101/2025.02.21.639600
+openalex_id: W4407931543
+pmid: null
+pmcid: PMC11888180
+title: Motivating Effects of Negative-hedonic Valence Encoded in Engrams
+authors:
+- first: Hermina
+  last: Nedelescu
+- first: Elias
+  last: Meamari
+- first: Nami
+  last: Rajaei
+- first: Alexus
+  last: Grey
+- first: R. W.
+  last: Bullard
+- first: Nathan
+  last: O’Connor
+- first: Nobuyoshi
+  last: Suto
+- first: Friedbert
+  last: Weiss
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2025
+publication_date: '2025-02-25'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2025/02/25/2025.02.21.639600.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Nedelescu_2025, title={Motivating Effects of Negative-hedonic
+  Valence Encoded in Engrams}, url={http://dx.doi.org/10.1101/2025.02.21.639600},
+  DOI={10.1101/2025.02.21.639600}, publisher={openRxiv}, author={Nedelescu, Hermina
+  and Meamari, Elias and Rajaei, Nami and Grey, Alexus and Bullard, Ryan and O’Connor,
+  Nathan and Suto, Nobuyoshi and Weiss, Friedbert}, year={2025}, month=Feb }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/nedelescu_2025_motivating_a.yaml
+  reasoning: Same paper as candidates/nedelescu_2025_motivating_a.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326322+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+published_doi: null

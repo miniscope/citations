@@ -54,7 +54,7 @@ bibtex_raw: ' @article{Supekar_2022, title={Miniature structured illumination mi
   '
 bibtex_source: crossref
 fulltext:
-  source: pmc
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

@@ -38,7 +38,7 @@ bibtex_raw: ' @article{Concina_2024, title={Hippocampus-to-amygdala pathway driv
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

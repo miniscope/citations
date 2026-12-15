@@ -45,3 +45,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322142+00:00'
+abstract: Recent technical advances in molecular biology and optical imaging have
+  made it possible to record from up to thousands of densely packed neurons in superficial
+  and deep brain regions in vivo, with cellular subtype specificity and high spatiotemporal
+  fidelity. Such optical neurotechnologies are enabling increasingly fine-scaled studies
+  of neuronal circuits and reliably co-active groups of neurons, so-called ensembles.
+  Neuronal ensembles are thought to constitute the basic functional building blocks
+  of brain systems, potentially exhibiting collective computational properties. While
+  the technical framework of in vivo optical imaging and quantification of neuronal
+  activity follows certain widely held standards, analytical methods for study of
+  neuronal co-activity and ensembles lack consensus and are highly varied across the
+  field. Here we provide a comprehensive step-by-step overview of theoretical, experimental,
+  and analytical considerations for the identification and quantification of neuronal
+  ensemble dynamics in high-resolution in vivo optical imaging studies.
+abstract_source: europepmc

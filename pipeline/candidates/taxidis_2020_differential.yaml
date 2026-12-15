@@ -59,3 +59,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317992+00:00'
+abstract: Hippocampal spiking sequences encode external stimuli and spatiotemporal
+  intervals, linking sequential experiences in memory, but the dynamics controlling
+  the emergence and stability of such diverse representations remain unclear. Using
+  two-photon calcium imaging in CA1 while mice performed an olfactory working-memory
+  task, we recorded stimulus-specific sequences of "odor-cells" encoding olfactory
+  stimuli followed by "time-cells" encoding time points in the ensuing delay. Odor-cells
+  were reliably activated and retained stable fields during changes in trial structure
+  and across days. Time-cells exhibited sparse and dynamic fields that remapped in
+  both cases. During task training, but not in untrained task exposure, time-cell
+  ensembles increased in size, whereas odor-cell numbers remained stable. Over days,
+  sequences drifted to new populations with cell activity progressively converging
+  to a field and then diverging from it. Therefore, CA1 employs distinct regimes to
+  encode external cues versus their variable temporal relationships, which may be
+  necessary to construct maps of sequential experiences.
+abstract_source: europepmc

@@ -51,7 +51,7 @@ bibtex_raw: ' @article{Masala_2024, title={Aberrant hippocampal Ca2+ micro-waves
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: copied from masala_2023_aberrant (same paper)
   pdf_local_path: null
 analysis:
   status: pending
@@ -67,3 +67,25 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.325966+00:00'
+abstract: Genetically encoded calcium indicators (GECIs) such as GCaMP are invaluable
+  tools in neuroscience to monitor neuronal activity using optical imaging. The viral
+  transduction of GECIs is commonly used to target expression to specific brain regions,
+  can be conveniently used with any mouse strain of interest without the need for
+  prior crossing with a GECI mouse line, and avoids potential hazards due to the chronic
+  expression of GECIs during development. A key requirement for monitoring neuronal
+  activity with an indicator is that the indicator itself minimally affects activity.
+  Here, using common adeno-associated viral (AAV) transduction procedures, we describe
+  spatially confined aberrant Ca2+ microwaves slowly travelling through the hippocampus
+  following expression of GCaMP6, GCaMP7, or R-CaMP1.07 driven by the synapsin promoter
+  with AAV-dependent gene transfer in a titre-dependent fashion. Ca2+ microwaves developed
+  in hippocampal CA1 and CA3, but not dentate gyrus nor neocortex, were typically
+  first observed at 4 wk after viral transduction, and persisted up to at least 8
+  wk. The phenomenon was robust and observed across laboratories with various experimenters
+  and setups. Our results indicate that aberrant hippocampal Ca2+ microwaves depend
+  on the promoter and viral titre of the GECI, density of expression, as well as the
+  targeted brain region. We used an alternative viral transduction method of GCaMP
+  which avoids this artefact. The results show that commonly used Ca2+-indicator AAV
+  transduction procedures can produce artefactual Ca2+ responses. Our aim is to raise
+  awareness in the field of these artefactual transduction-induced Ca2+ microwaves,
+  and we provide a potential solution.
+abstract_source: openalex

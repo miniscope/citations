@@ -29,14 +29,21 @@ dispatch the analysis and never judge papers yourself.
 .venv/bin/python -m discovery.generate_candidates $ARGUMENTS
 ```
 
-## Phase 2: Pre-fetch BibTeX and full text
+## Phase 2: Set aside duplicates, then pre-fetch
+
+Run these in order; each rewrites candidate YAMLs, so never run two at once.
 
 ```bash
-.venv/bin/python -m discovery.fulltext --stage candidates
+.venv/bin/python -m discovery.dedupe --check-biorxiv --apply   # duplicates, non-papers
+.venv/bin/python -m discovery.fulltext --stage candidates       # .bib and .txt
+.venv/bin/python -m discovery.abstracts                         # abstracts where OpenAlex had none
 ```
 
-This writes companion `.bib` and `.txt` files next to each candidate YAML, so
-sub-agents need no network access.
+Dedupe moves preprints of tracked papers, extra versions and review material
+to rejected/ with `analyzed_by: dedupe`, so no model sees them. The pre-fetch
+writes companion `.bib` and `.txt` files next to each candidate YAML, so
+sub-agents need no network access. Rerun `discovery.fulltext --repair` to
+retry papers whose text is missing, a stub or a bot-check page.
 
 ## Phase 3: Check candidate count
 

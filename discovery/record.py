@@ -27,6 +27,7 @@ from pathlib import Path
 import yaml
 
 from discovery.analysis import load_citation, save_citation
+from discovery.fulltext import looks_like_paper
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 PAPER_TYPES = ["science", "methods", "software", "analysis_pipeline", "tool_paper",
@@ -35,21 +36,10 @@ ABSTRACT_ONLY_MAX_CONFIDENCE = 0.5
 CONFIDENT_REJECTION = 0.8
 # A fetched "full text" shorter than this, or one that is a bot-challenge or
 # paywall page, is treated as missing.
-MIN_FULLTEXT_CHARS = 5000
-JUNK_MARKERS = ("client challenge", "javascript is disabled", "enable javascript",
-                "access denied", "are you a robot", "captcha")
-
-
 def has_real_fulltext(yaml_path):
     """True when the companion .txt looks like an actual paper."""
     txt = Path(yaml_path).with_suffix(".txt")
-    if not txt.exists():
-        return False
-    text = txt.read_text(encoding="utf-8", errors="ignore")
-    if len(text) < MIN_FULLTEXT_CHARS:
-        return False
-    head = text[:3000].casefold()
-    return not any(marker in head for marker in JUNK_MARKERS)
+    return txt.exists() and looks_like_paper(txt.read_text(encoding="utf-8", errors="ignore"))
 
 
 def load_vocabulary(path=None):

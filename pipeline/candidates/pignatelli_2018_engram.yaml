@@ -55,3 +55,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317679+00:00'
+abstract: Animals need to optimize the efficacy of memory retrieval to adapt to environmental
+  circumstances for survival. The recent development of memory engram labeling technology
+  allows a precise investigation of the processes associated with the recall of a
+  specific memory. Here, we show that engram cell excitability is transiently increased
+  following memory reactivation. This short-term increase of engram excitability enhances
+  the subsequent retrieval of specific memory content in response to cues and is manifest
+  in the animal's ability to recognize contexts more precisely and more effectively.
+  These results reveal a hitherto unknown transient enhancement of context recognition
+  based on the plasticity of engram cell excitability. They also suggest that recall
+  of a contextual memory is influenced by previous but recent activation of the same
+  engram. The state of excitability of engram cells mediates differential behavioral
+  outcomes upon memory retrieval and may be crucial for survival by promoting adaptive
+  behavior.
+abstract_source: europepmc

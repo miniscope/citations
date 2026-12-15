@@ -26,7 +26,7 @@ bibtex_raw: ' @article{Hayashi_2019, title={NMDA Receptor-Dependent Dynamics of 
   '
 bibtex_source: crossref
 fulltext:
-  source: pmc
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

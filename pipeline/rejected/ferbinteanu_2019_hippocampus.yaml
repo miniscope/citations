@@ -1,0 +1,50 @@
+doi: 10.1101/2019.12.16.878470
+openalex_id: W2995967934
+pmid: null
+pmcid: null
+title: The hippocampus and dorso-lateral striatum link distinct types of memories
+  through time and space, respectively
+authors:
+- first: Janina
+  last: Ferbinteanu
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2019
+publication_date: '2019-12-18'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2020/06/03/2019.12.16.878470.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Ferbinteanu_2019, title={The hippocampus and dorso-lateral
+  striatum link distinct types of memories through time and space, respectively},
+  url={http://dx.doi.org/10.1101/2019.12.16.878470}, DOI={10.1101/2019.12.16.878470},
+  publisher={openRxiv}, author={Ferbinteanu, Janina}, year={2019}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/ferbinteanu_2020_hippocampus.yaml
+  reasoning: Same paper as candidates/ferbinteanu_2020_hippocampus.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.324813+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+published_doi: 10.1523/jneurosci.1084-20.2020

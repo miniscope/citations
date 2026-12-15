@@ -65,7 +65,7 @@ bibtex_raw: ' @article{Gu_2022, title={Dynamic tripartite construct of interregi
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: copied from gu_2022_dynamic_a (same paper)
   pdf_local_path: null
 analysis:
   status: pending
@@ -81,3 +81,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319236+00:00'
+abstract: Fear extinction allows for adaptive control of learned fear responses but
+  often fails, resulting in a renewal or spontaneous recovery of the extinguished
+  fear, i.e., forgetting of the extinction memory readily occurs. Using an activity-dependent
+  neuronal labeling strategy, we demonstrate that engram neurons for fear extinction
+  memory are dynamically positioned in the medial prefrontal cortex (mPFC), basolateral
+  amygdala (BLA), and ventral hippocampus (vHPC), which constitute an engram construct
+  in the term of directional engram synaptic connectivity from the BLA or vHPC to
+  mPFC, but not that in the opposite direction, for retrieval of extinction memory.
+  Fear renewal or spontaneous recovery switches the extinction engram construct from
+  an accessible to inaccessible state, whereas additional extinction learning or optogenetic
+  induction of long-term potentiation restores the directional engram connectivity
+  and prevents the return of fear. Thus, the plasticity of engram construct underlies
+  forgetting of extinction memory.
+abstract_source: europepmc

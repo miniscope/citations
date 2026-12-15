@@ -52,7 +52,7 @@ bibtex_raw: ' @article{Chen_2023, title={Progressive Excitability Changes in the
   '
 bibtex_source: crossref
 fulltext:
-  source: pmc
+  source: copied from chen_2023_progressive_a (same paper)
   pdf_local_path: null
 analysis:
   status: pending

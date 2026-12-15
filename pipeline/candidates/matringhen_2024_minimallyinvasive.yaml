@@ -52,3 +52,25 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.376262+00:00'
+published_doi: 10.1016/j.nbd.2025.107155
+abstract: Temporal lobe epilepsy (TLE) is associated with seizures and severe cognitive
+  impairments including memory deficits. The dysfunction of a large population of
+  hippocampal interneurons, composed of various subtypes, is proposed as a key mechanism
+  and a therapeutical target. However, the nature and extent of alterations in hippocampal
+  inhibitory neurons remain unclear, as does their impact on TLE pathology. To address
+  this issue, we combined immunolabeling, calcium imaging, electrophysiology, chemogenetic
+  tools, and behavioral assays in mouse pilocarpine TLE models to investigate the
+  survival and changes in the activity of a large population of Dlx-expressing interneurons
+  and test the effect of their manipulation on seizures and cognitive impairments.
+  We observed that a large population of Dlx-expressing interneurons, that includes
+  Cholecystokinine-, Parvalbumin- and Somatostatin-positive cells, were overall spared
+  from histological damage occurring in CA1 from TLE mice, despite subtype-specific
+  vulnerability. In addition, Dlx-expressing interneurons exhibited reduced activity
+  in vitro , correlated to hypersynchrony in the CA1 network. Enhancing CA1 interneuron
+  discharge in vitro using a chemogenetic strategy rescued CA1 activity and synchronization.
+  In vivo , a minimally invasive strategy to normalize interneuron activity does not
+  rescue the full range of pathological features associated with TLE, but significantly
+  reduces some cognitive impairments, such as behaviors related to nonspatial learning
+  and memory. Our findings suggest that enhancing local CA1 interneuron activity can
+  restore local network balance and improve cognitive function in TLE.
+abstract_source: crossref

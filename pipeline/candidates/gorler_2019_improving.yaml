@@ -30,7 +30,7 @@ bibtex_raw: ' @article{G_rler_2019, title={Improving sensory representations usi
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

@@ -64,3 +64,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326521+00:00'
+published_doi: 10.1016/j.neuron.2026.05.019
+abstract: SUMMARY Memory expression fluctuates even in response to identical cues,
+  suggesting that ongoing brain states bias memory accessibility. However, the cellular
+  and circuit principles governing these state-dependent fluctuations remain unclear.
+  Here, we show that spontaneous pre-cue activity of histaminergic neurons in the
+  hypothalamic tuberomammillary nucleus (TMN) modulates the expression of reward-associative
+  memory in mice. TMN histaminergic activity exhibited infraslow dynamics (0.05–0.1
+  Hz) that closely tracked an integrated brain–body state. Closed-loop cue delivery
+  during high histaminergic states enhanced memory expression. Brief optogenetic activation
+  or inhibition of these neurons before the cue bidirectionally modulated memory expression,
+  and direct activation of histaminergic terminals in the basolateral amygdala (BLA)
+  was sufficient to enhance memory expression. Furthermore, histaminergic inhibition
+  before the cue impaired the cue-evoked BLA population response. Thus, ongoing histaminergic
+  activity exerts an infraslow, state-setting influence that primes BLA circuits for
+  robust cue responses, and in turn, modulates moment-to-moment memory accessibility.
+abstract_source: europepmc

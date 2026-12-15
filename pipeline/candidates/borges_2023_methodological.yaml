@@ -41,3 +41,7 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.376051+00:00'
+abstract: This review compares the implementation (e.g. technical considerations,
+  surgeries), data acquisition, and data analysis of both techniques, providing insights
+  into the types of research questions suitable for each method.
+abstract_source: semanticscholar

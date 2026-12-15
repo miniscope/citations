@@ -50,7 +50,7 @@ bibtex_raw: ' @article{Lesuis_2021, title={Glucocorticoids Promote Fear Generali
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

@@ -53,3 +53,21 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326753+00:00'
+abstract: Mammalian brain has evolved to infer from past experiences and elicit context
+  relevant novel behavioural responses hitherto unexpressed by the animal. However,
+  little is known about how prior knowledge influences the emergence of such responses.
+  Remarkably, the brain not only arrives at these responses through logical inferences
+  based on previous learnings, but also acquire new related information, without causing
+  catastrophic interference. Mental schemas have often been proposed as the framework
+  for this phenomenon. In this study, using mice as a model animal, we show that schematic
+  networks not only enhance the cognitive load handling capacity (CLHC) and prevent
+  catastrophic interference, but also facilitate the generation of novel, contextually
+  relevant responses. Interestingly, when the animals were trained in a paradigm that
+  did not invoke the pre-formed mental schema, we observed neither an enhancement
+  to CLHC nor a generation of novel context relevant responses. Based on the principles
+  of mental schemas discovered in our animal experiments, we developed a biologically
+  plausible artificial neural network (ANN) that avoids catastrophic interference
+  and captures the learning properties observed in our experiments. The custom architecture
+  of this ANN enables it to generate responses similar to those of animals in novel
+  scenarios.
+abstract_source: semanticscholar

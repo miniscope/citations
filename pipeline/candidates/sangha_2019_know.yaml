@@ -48,3 +48,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317927+00:00'
+abstract: 'Every day we are bombarded by stimuli that must be assessed for their potential
+  for harm or benefit. Once a stimulus is learned to predict harm, it can elicit fear
+  responses. Such learning can last a lifetime but is not always beneficial for an
+  organism. For an organism to thrive in its environment, it must know when to engage
+  in defensive, avoidance behaviors and when to engage in non-defensive, approach
+  behaviors. Fear should be suppressed in situations that are not dangerous: when
+  a novel, innocuous stimulus resembles a feared stimulus, when a feared stimulus
+  no longer predicts harm, or when there is an option to avoid harm. A cardinal feature
+  of anxiety disorders is the inability to suppress fear adaptively. In PTSD, for
+  instance, learned fear is expressed inappropriately in safe situations and is resistant
+  to extinction. In this review, we discuss mechanisms of suppressing fear responses
+  during stimulus discrimination, fear extinction, and active avoidance, focusing
+  on the well-studied tripartite circuit consisting of the amygdala, medial prefrontal
+  cortex and hippocampus.'
+abstract_source: europepmc

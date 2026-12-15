@@ -1,0 +1,58 @@
+doi: 10.2139/ssrn.3906179
+openalex_id: W3194601441
+pmid: null
+pmcid: null
+title: Tracking Longitudinal Population Dynamics of Single Neuronal Calcium Signal
+  Using SCOUT
+authors:
+- first: Kevin G.
+  last: Johnston
+- first: Steven F.
+  last: Grieco
+- first: Suoqin
+  last: Jin
+- first: Xiangmin
+  last: Xu
+- first: Qing
+  last: Nie
+journal: SSRN Electronic Journal
+publication_year: 2021
+publication_date: '2021-01-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.2139/ssrn.3906179
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Johnston_2021, title={Tracking Longitudinal Population Dynamics
+  of Single Neuronal Calcium Signal Using SCOUT}, ISSN={1556-5068}, url={http://dx.doi.org/10.2139/ssrn.3906179},
+  DOI={10.2139/ssrn.3906179}, journal={SSRN Electronic Journal}, publisher={Elsevier
+  BV}, author={Johnston, Kevin G. and Grieco, Steven F. and Jin, Suoqin and Xu, Xiangmin
+  and Nie, Qing}, year={2021} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: references.bib:johnston_2022_tracking
+  reasoning: Same paper as references.bib:johnston_2022_tracking.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325406+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'

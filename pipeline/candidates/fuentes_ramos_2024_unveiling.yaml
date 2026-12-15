@@ -45,3 +45,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321241+00:00'
+abstract: Memory traces for behavioral experiences, such as fear conditioning or taste
+  aversion, are believed to be stored through biophysical and molecular changes in
+  distributed neuronal ensembles across various brain regions. These ensembles are
+  known as engrams, and the cells that constitute them are referred to as engram cells.
+  Recent advancements in techniques for labeling and manipulating neural activity
+  have facilitated the study of engram cells throughout different memory phases, including
+  acquisition, allocation, long-term storage, retrieval, and erasure. In this chapter,
+  we will explore the application of next-generation sequencing methods to engram
+  research, shedding new light on the contribution of transcriptional and epigenetic
+  mechanisms to engram formation and stability.
+abstract_source: europepmc

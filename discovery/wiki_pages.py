@@ -18,10 +18,15 @@ USER_AGENT = "miniscope-citations/0.1 (wiki DOI check)"
 
 
 def normalize_doi(doi):
-    """Lowercase a DOI and strip URL prefixes, so the same paper always compares equal."""
+    """Lowercase a DOI and strip URL prefixes, so the same paper always compares equal.
+
+    eLife gives each reviewed-preprint version its own DOI (10.7554/elife.88439.3);
+    those collapse to the article DOI. Review material (.saN) is left alone.
+    """
     doi = (doi or "").strip().lower()
     doi = re.sub(r"^(https?://)?(dx\.)?doi\.org/", "", doi)
-    return doi.removeprefix("doi:").strip()
+    doi = doi.removeprefix("doi:").strip()
+    return re.sub(r"^(10\.7554/elife\.\d+)\.\d+$", r"\1", doi)
 
 
 def _api_url():

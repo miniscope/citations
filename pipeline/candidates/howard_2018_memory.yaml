@@ -42,3 +42,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319717+00:00'
+abstract: In the visual system retinal space is compressed such that acuity decreases
+  further from the fovea. Different forms of memory may rely on a compressed representation
+  of time, manifested as decreased accuracy for events that happened further in the
+  past. Neurophysiologically, “time cells” show receptive fields in time. Analogous
+  to the compression of visual space, time cells show less acuity for events further
+  in the past. Behavioral evidence suggests memory can be accessed by scanning a compressed
+  temporal representation, analogous to visual search. This suggests a common computational
+  language for visual attention and memory retrieval. In this view, time functions
+  like a scaffolding that organizes memories in much the same way that retinal space
+  functions like a scaffolding for visual perception.
+abstract_source: semanticscholar

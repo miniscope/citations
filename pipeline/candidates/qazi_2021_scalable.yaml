@@ -83,3 +83,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374166+00:00'
+abstract: The use of rodents to acquire understanding of the function of neural circuits
+  and of the physiological, genetic and developmental underpinnings of behaviour has
+  been constrained by limitations in the scalability, automation and high-throughput
+  operation of implanted wireless neural devices. Here we report scalable and modular
+  hardware and software infrastructure for setting up and operating remotely programmable
+  miniaturized wireless networks leveraging Bluetooth Low Energy for the study of
+  the long-term behaviour of large groups of rodents. The integrated system allows
+  for automated, scheduled and real-time experimentation via the simultaneous and
+  independent use of multiple neural devices and equipment within and across laboratories.
+  By measuring the locomotion, feeding, arousal and social behaviours of groups of
+  mice or rats, we show that the system allows for bidirectional data transfer from
+  readily available hardware, and that it can be used with programmable pharmacological
+  or optogenetic stimulation. Scalable and modular wireless-network infrastructure
+  should facilitate the remote operation of fully automated large-scale and long-term
+  closed-loop experiments for the study of neural circuits and animal behaviour.
+abstract_source: europepmc

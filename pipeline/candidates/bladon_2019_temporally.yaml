@@ -34,7 +34,7 @@ bibtex_raw: ' @article{Bladon_2019, title={In a Temporally Segmented Experience 
   '
 bibtex_source: crossref
 fulltext:
-  source: pmc
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

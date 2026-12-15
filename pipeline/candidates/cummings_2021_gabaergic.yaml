@@ -46,3 +46,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320575+00:00'
+abstract: The paradigm of fear conditioning is largely responsible for our current
+  understanding of how memories are encoded at the cellular level. Its most fundamental
+  underlying mechanism is considered to be plasticity of synaptic connections between
+  excitatory projection neurons (PNs). However, recent studies suggest that while
+  PNs execute critical memory functions, their activity at key stages of learning
+  and recall is extensively orchestrated by a diverse array of GABAergic interneurons
+  (INs). Here we review the contributions of genetically-defined INs to processing
+  of threat-related stimuli in fear conditioning, with a particular focus on how synaptic
+  interactions within interconnected networks of INs modulates PN activity through
+  both inhibition and disinhibition. Furthermore, we discuss accumulating evidence
+  that GABAergic microcircuits are an important locus for synaptic plasticity during
+  fear learning and therefore a viable substrate for long-term memory. These findings
+  suggest that further investigation of INs could unlock unique conceptual insights
+  into the organization and function of fear memory networks.
+abstract_source: europepmc

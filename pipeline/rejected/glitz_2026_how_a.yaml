@@ -1,0 +1,54 @@
+doi: 10.7554/elife.111035
+openalex_id: W7148458215
+pmid: null
+pmcid: null
+title: How does curriculum learning influence cognitive map formation?
+authors:
+- first: Leonie
+  last: Glitz
+- first: Zilu
+  last: Liang
+- first: Helen C
+  last: Barron
+- first: Christopher
+  last: Summerfield
+journal: eLife
+publication_year: 2026
+publication_date: '2026-04-02'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.111035
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Glitz_2026, title={How does curriculum learning influence cognitive
+  map formation?}, url={http://dx.doi.org/10.7554/elife.111035}, DOI={10.7554/elife.111035},
+  publisher={eLife Sciences Publications, Ltd}, author={Glitz, Leonie and Liang, Zilu
+  and Barron, Helen C and Summerfield, Christopher}, year={2026}, month=Apr }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/glitz_2026_how.yaml
+  reasoning: Same paper as candidates/glitz_2026_how.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326780+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'

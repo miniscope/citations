@@ -13,6 +13,7 @@ import requests
 from discovery.analysis import get_existing_pipeline_dois, save_citation
 from discovery.wiki_pages import fetch_wiki_dois, normalize_doi
 from discovery.config import load_discovery_config
+from discovery.dedupe import NOT_A_PAPER_DOI
 from discovery.openalex import find_citing_works, resolve_doi_to_openalex
 
 
@@ -99,6 +100,10 @@ def deduplicate_candidates(
         doi = normalize_doi(candidate.get("doi")) or None
         title = candidate.get("title", "")
         year = candidate.get("publication_year")
+
+        # Skip eLife review material and Faculty Opinions recommendations
+        if doi and NOT_A_PAPER_DOI.search(doi):
+            continue
 
         if doi:
             # Skip if DOI already seen in this batch

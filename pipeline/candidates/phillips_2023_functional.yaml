@@ -51,3 +51,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:47.019652+00:00'
+published_doi: 10.7554/elife.110277
+abstract: Head-mounted miniscopes have enabled functional fluorescence imaging in
+  freely moving animals. However, current technology is limited to recording at most
+  two spectrally distinct fluorophores, severely restricting the number of identifiable
+  cell types. Here we introduce multiplexed neuronal imaging (Neuroplex), a pipeline
+  combining miniscope Ca 2+ recordings with in vivo multiplexed confocal spectral
+  imaging to distinguish nine projection-defined neuronal subtypes through the same
+  GRIN lens. By co-registering defined neurons with fluorophore-specific spectral
+  fingerprints via linear unmixing, we link projection-defined identities to behaviorally
+  relevant neuronal activity. This approach overcomes spectral constraints of miniscopes,
+  enabling circuit-level dissection of behavior in single animals.
+abstract_source: europepmc

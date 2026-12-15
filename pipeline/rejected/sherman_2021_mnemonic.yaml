@@ -1,0 +1,55 @@
+doi: 10.1101/2021.08.03.454949
+openalex_id: W3190754565
+pmid: null
+pmcid: null
+title: Mnemonic content and hippocampal patterns shape judgments of time
+authors:
+- first: Brynn E.
+  last: Sherman
+- first: Sarah
+  last: DuBrow
+- first: Jonathan
+  last: Winawer
+- first: Lila
+  last: Davachi
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2021
+publication_date: '2021-08-04'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2021/08/04/2021.08.03.454949.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Sherman_2021, title={Mnemonic content and hippocampal patterns
+  shape judgments of time}, url={http://dx.doi.org/10.1101/2021.08.03.454949}, DOI={10.1101/2021.08.03.454949},
+  publisher={openRxiv}, author={Sherman, Brynn E. and DuBrow, Sarah and Winawer, Jonathan
+  and Davachi, Lila}, year={2021}, month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/sherman_2022_mnemonic.yaml
+  reasoning: Same paper as candidates/sherman_2022_mnemonic.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.324598+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+published_doi: 10.1177/09567976221129533

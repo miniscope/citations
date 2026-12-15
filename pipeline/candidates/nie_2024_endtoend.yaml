@@ -33,7 +33,7 @@ bibtex_raw: ' @article{Nie_2025, title={End-to-end aberration correction network
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

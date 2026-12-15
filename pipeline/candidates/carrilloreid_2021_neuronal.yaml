@@ -42,3 +42,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320450+00:00'
+abstract: A neuronal ensemble represents the concomitant activity of a specific group
+  of neurons that could encompass a broad repertoire of brain functions such as motor,
+  perceptual, memory or cognitive states. On the other hand, a memory engram portrays
+  the physical manifestation of memory or the changes that enable learning and retrieval.
+  Engram studies focused for many years on finding where memories are stored as in,
+  which cells or brain regions represent a memory trace, and disregarded the investigation
+  of how neuronal activity patterns give rise to such memories. Recent experiments
+  suggest that the association and reactivation of specific neuronal groups could
+  be the main mechanism underlying the brain's ability to remember past experiences
+  and envision future actions. Thus, the growing consensus is that the interaction
+  between neuronal ensembles could allow sequential activity patterns to become memories
+  and recurrent memories to compose complex behaviors. The goal of this review is
+  to propose how the neuronal ensemble framework could be translated and useful to
+  understand memory processes.
+abstract_source: europepmc

@@ -46,3 +46,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319510+00:00'
+abstract: 'Summary: Neuronal activity-regulated gene expression plays a crucial role
+  in sculpting neural circuits that underpin adaptive brain function. Transcriptional
+  enhancers are now recognized as key components of gene regulation that orchestrate
+  spatiotemporally precise patterns of gene transcription. We propose that the dynamics
+  of enhancer activation uniquely position these genomic elements to finely tune activity-dependent
+  cellular plasticity. Enhancer specificity and modularity can be exploited to gain
+  selective genetic access to specific cell states, and the precise modulation of
+  target gene expression within restricted cellular contexts enabled by targeted enhancer
+  manipulation allows for fine-grained evaluation of gene function. Mounting evidence
+  also suggests that enduring stimulus-induced changes in enhancer states can modify
+  target gene activation upon restimulation, thereby contributing to a form of cell-wide
+  metaplasticity. We advocate for focused exploration of activity-dependent enhancer
+  function to gain new insight into the mechanisms underlying brain plasticity and
+  cognitive dysfunction.'
+abstract_source: semanticscholar

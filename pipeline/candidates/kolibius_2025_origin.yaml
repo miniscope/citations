@@ -30,7 +30,7 @@ bibtex_raw: ' @article{Kolibius_2025, title={On the origin of memory neurons in 
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

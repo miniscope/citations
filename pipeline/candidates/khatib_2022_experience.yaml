@@ -52,3 +52,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.323506+00:00'
+published_doi: null
+abstract: Summary Memories of past events can be recalled long after the event, indicating
+  stability. But new experiences are also integrated into existing memories, indicating
+  plasticity. In the hippocampus, spatial representations are known to remain stable,
+  but have also been shown to drift over long periods of time. We hypothesized that
+  experience, more than the passage of time, is the driving force behind memory plasticity.
+  We compared the stability of place cells in the hippocampus of mice traversing two
+  similar, familiar tracks for different durations. We found that the more time spent
+  in an environment, the greater the representational drift, regardless of the total
+  elapsed time. Our results suggest that spatial representation is a dynamic process,
+  related to the ongoing experiences within a specific context, and is related to
+  the accumulation of new memories rather than to passive forgetting. Highlights Representational
+  drift is related to experience within an environment. Representational drift is
+  a dynamic context-wide process. Place cell number decreases with experience, spatial
+  information content increases.
+abstract_source: europepmc

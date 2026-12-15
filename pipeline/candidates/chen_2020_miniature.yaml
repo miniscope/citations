@@ -56,3 +56,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320103+00:00'
+abstract: An ultimate goal of neuroscience is to decipher the principles underlying
+  neuronal information processing at the molecular, cellular, circuit, and system
+  levels. The advent of miniature fluorescence microscopy has furthered the quest
+  by visualizing brain activities and structural dynamics in animals engaged in self-determined
+  behaviors. In this brief review, we summarize recent advances in miniature fluorescence
+  microscopy for neuroscience, focusing mostly on two mainstream solutions - miniature
+  single-photon microscopy, and miniature two-photon microscopy. We discuss their
+  technical advantages and limitations as well as unmet challenges for future improvement.
+  Examples of preliminary applications are also presented to reflect on a new trend
+  of brain imaging in experimental paradigms involving body movements, long and complex
+  protocols, and even disease progression and aging.
+abstract_source: europepmc

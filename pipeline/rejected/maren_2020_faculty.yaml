@@ -1,0 +1,64 @@
+doi: 10.3410/f.737540199.793577233
+openalex_id: W4241234833
+pmid: null
+pmcid: null
+title: Faculty Opinions recommendation of Encoding of contextual fear memory in hippocampal-amygdala
+  circuit.
+authors:
+- first: Stephen
+  last: Maren
+journal: Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature
+publication_year: 2020
+publication_date: '2020-07-31'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://facultyopinions.com/download/737540199
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @misc{Maren_2020, title={Faculty Opinions recommendation of Encoding
+  of contextual fear memory in hippocampal-amygdala circuit.}, url={http://dx.doi.org/10.3410/f.737540199.793577233},
+  DOI={10.3410/f.737540199.793577233}, journal={Faculty Opinions – Post-Publication
+  Peer Review of the Biomedical Literature}, publisher={H1 Connect}, author={Maren,
+  Stephen}, year={2020}, month=jul }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: not_a_paper
+  duplicate_of: null
+  reasoning: Not a research paper (review material or a recommendation).
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325627+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+abstract: In contextual fear conditioning, experimental subjects learn to associate
+  a neutral context with an aversive stimulus and display fear responses to a context
+  that predicts danger. Although the hippocampal-amygdala pathway has been implicated
+  in the retrieval of contextual fear memory, the mechanism by which fear memory is
+  encoded in this circuit has not been investigated. Here, we show that activity in
+  the ventral CA1 (vCA1) hippocampal projections to the basal amygdala (BA), paired
+  with aversive stimuli, contributes to encoding conditioned fear memory. Contextual
+  fear conditioning induced selective strengthening of a subset of vCA1-BA synapses,
+  which was prevented under anisomycin-induced retrograde amnesia. Moreover, a subpopulation
+  of BA neurons receives stronger monosynaptic inputs from context-responding vCA1
+  neurons, whose activity was required for contextual fear learning and synaptic potentiation
+  in the vCA1-BA pathway. Our study suggests that synaptic strengthening of vCA1 inputs
+  conveying contextual information to a subset of BA neurons contributes to encoding
+  adaptive fear memory for the threat-predictive context.

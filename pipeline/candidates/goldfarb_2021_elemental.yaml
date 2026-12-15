@@ -48,3 +48,28 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321853+00:00'
+abstract: Emotional experiences often contain a multitude of details that may be represented
+  in memory as individual elements or integrated into a single representation. How
+  details associated with a negative emotional event are represented in memory can
+  have important implications for extinction strategies designed to reduce emotional
+  responses. For example, is extinguishing one cue associated with an aversive outcome
+  sufficient to reduce learned behavior to other cues present at the time of learning
+  that were not directly extinguished? Here, we used a between-subjects multi-day
+  threat conditioning and extinction task to assess whether participants generalize
+  extinction from one cue to unextinguished cues. On Day 1, one group of participants
+  learned that a compound conditioned stimulus, composed of a tone and colored square,
+  predicted an uncomfortable shock to the wrist (Compound group). A second group learned
+  that the tone and square separately predicted shock (Separate group). On Day 2,
+  participants in both groups were exposed to the tone in the absence of shocks (cue
+  extinction). On Day 3, we tested whether extinction generalized from the extinguished
+  to the unextinguished cue, as well as to a compound composed of both cues. Results
+  showed that configural and elemental learning had unique and opposite effects on
+  extinction generalization. Subjects who initially learned that a compound cue predicted
+  shock successfully generalized extinction learning from the tone to the square,
+  but exhibited threat relapse to the compound cue. In contrast, subjects who initially
+  learned that each cue individually predicted shock did not generalize extinction
+  learning from the tone to the square, but threat responses to the compound were
+  low. These results highlight the importance of whether details of an aversive event
+  are represented as integrated or separated memories, as these representations affect
+  the success or limits of extinction generalization.
+abstract_source: europepmc

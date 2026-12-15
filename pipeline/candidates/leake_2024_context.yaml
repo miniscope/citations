@@ -36,7 +36,7 @@ bibtex_raw: ' @article{Leake_2024, title={Context and time regulate fear memory 
   '
 bibtex_source: crossref
 fulltext:
-  source: pmc
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

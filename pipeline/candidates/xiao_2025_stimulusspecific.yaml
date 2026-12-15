@@ -44,7 +44,7 @@ bibtex_raw: ' @article{Xiao_2025, title={Stimulus-specific recruitment of human 
   '
 bibtex_source: crossref
 fulltext:
-  source: pmc
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending
@@ -60,3 +60,24 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.326514+00:00'
+published_doi: null
+abstract: Controlling whether a given experience is encoded into long-term memory
+  and thus later remembered is a crucial component of our memory system whose failure
+  is often at the root of memory disorders. One brain area that takes part in controlling
+  which experiences are remembered is the amygdala, but the mechanisms by which it
+  does so remain poorly understood. Here we examined single-neuron activity and local
+  field potentials as human participants performed recognition memory tasks with visual
+  stimuli. Category-selective amygdala neurons exhibited elevated firing rates during
+  encoding of later remembered items versus forgotten items. This subsequent memory
+  effect was restricted to images of the preferred category of a given cell, was stronger
+  and appeared earlier in the amygdala compared to the hippocampus, and did not depend
+  on the valence and arousal of the stimuli. In contrast, category selective cells
+  immediately upstream in the ventral temporal cortex did not exhibit a subsequent
+  memory effect, highlighting specificity to the amygdala. Successful memory formation
+  was accompanied by enhanced spike-field coherence between the activity of category
+  cells in the amygdala and hippocampal field potentials. These findings, replicated
+  in two large independent datasets with two different tasks, demonstrate that recruitment
+  of stimulus-specific amygdala representations predicts episodic memory formation,
+  particularly in the right amygdala. This data suggests category cells in the right
+  amygdala as a cellular target for interventions to treat memory disorders in humans.
+abstract_source: crossref

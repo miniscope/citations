@@ -44,3 +44,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318768+00:00'
+abstract: As a major component of the hippocampal trisynaptic circuit, the dentate
+  gyrus (DG) relays inputs from the entorhinal cortex to the CA3 subregion. Although
+  the anatomy of the DG is well characterized, its contribution to hippocampal mnemonic
+  processing is still unclear. A currently popular theory proposes that the primary
+  function of the DG is to orthogonalize incoming input patterns into non-overlapping
+  patterns (pattern separation). We critically review the available data and conclude
+  that the theoretical support and empirical evidence for this theory are not strong.
+  We then review an alternative theory that posits a role for the DG in binding together
+  different types of incoming sensory information. We conclude that 'binding' better
+  captures the contribution of the DG to memory encoding than 'pattern separation'.
+abstract_source: europepmc

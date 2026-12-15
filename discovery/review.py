@@ -117,8 +117,9 @@ def spot_check_queue():
     items = []
     for p in list_citations("rejected", PIPELINE):
         data = load_citation(p)
-        if data.get("curation") or not (data.get("analysis") or {}).get("analyzed_by"):
-            continue  # already decided by a person, or from before agent records
+        by = (data.get("analysis") or {}).get("analyzed_by")
+        if data.get("curation") or not by or by == "dedupe":
+            continue  # decided by a person, from before agent records, or a duplicate
         txt = p.with_suffix(".txt")
         text = txt.read_text(encoding="utf-8", errors="ignore") if txt.exists() else ""
         hit = bool(SPOT_CHECK_TERMS.search(text + (data.get("abstract") or "")))

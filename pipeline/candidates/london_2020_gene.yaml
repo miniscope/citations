@@ -28,7 +28,7 @@ bibtex_raw: ' @article{London_2020, title={Gene manipulation to test links betwe
   '
 bibtex_source: crossref
 fulltext:
-  source: pmc
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

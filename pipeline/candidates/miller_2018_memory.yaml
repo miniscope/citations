@@ -46,3 +46,8 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321127+00:00'
+abstract: Individual hippocampal neurons encode time over seconds, whereas large-scale
+  changes in population activity of hippocampal neurons encode time over minutes and
+  days. New research shows how the hippocampus represents these multiple timescales
+  simultaneously.
+abstract_source: europepmc

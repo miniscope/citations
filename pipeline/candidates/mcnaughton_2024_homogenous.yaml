@@ -29,7 +29,7 @@ bibtex_raw: ' @article{McNaughton_2024, title={The homogenous hippocampus: How h
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending

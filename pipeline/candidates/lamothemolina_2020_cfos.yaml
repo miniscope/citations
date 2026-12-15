@@ -71,3 +71,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.324420+00:00'
+published_doi: null
+abstract: Transgenic cFos reporter mice are used to identify and manipulate neurons
+  that store contextual information during fear learning. It is not clear, however,
+  how spatial information acquired over several training days is integrated in the
+  hippocampus. Using a water maze task, we observed that cFos expression patterns
+  in the dentate gyrus are temporally unstable and shift daily. Surprisingly, cFos
+  patterns did not get more stable with increasing spatial memory precision. Despite
+  the fact that cFos was no longer expressed, optogenetic inhibition of neurons that
+  expressed cFos on the first training day affected performance days later. Triggered
+  by training, ΔFosB accumulates and provides a negative feedback mechanism that makes
+  the cFos ensemble in the dentate gyrus dependent on the history of activity. Shifting
+  cFos expression to a different set of granule cells every day may aid the formation
+  of episodic memories.
+abstract_source: europepmc

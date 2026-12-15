@@ -60,3 +60,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.375525+00:00'
+published_doi: 10.1073/pnas.2106830119
+abstract: The dentate gyrus (DG) plays critical roles in cognitive functions such
+  as learning, memory, and spatial coding, and its dysfunction is implicated in various
+  neuropsychiatric disorders. However, it remains largely unknown how information
+  is represented in this region. Here, we recorded neuronal activity in the DG using
+  Ca 2+ imaging in freely moving mice and analysed this activity using machine learning.
+  The activity patterns of populations of DG neurons enabled us to successfully decode
+  position, speed, and motion direction in an open field as well as current and future
+  location in a T-maze, and each individual neuron was diversely and independently
+  tuned to these multiple information types. In αCaMKII heterozygous knockout mice,
+  which present deficits in spatial remote and working memory, the decoding accuracy
+  of position in the open field and future location in the T-maze were selectively
+  reduced. These results suggest that multiple types of information are independently
+  distributed in DG neurons.
+abstract_source: crossref

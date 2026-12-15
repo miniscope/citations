@@ -45,3 +45,26 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.323200+00:00'
+published_doi: 10.1037/rev0000132
+abstract: Emotion enhances episodic memory, an effect thought to be an adaptation
+  to prioritise the memories that best serve evolutionary fitness. But viewing this
+  effect largely in terms of prioritising what to encode or consolidate neglects broader
+  rational considerations about what sorts of associations should be formed at encoding,
+  and which should be retrieved later. Although neurobiological investigations have
+  provided many mechanistic clues about how emotional arousal modulates item memory,
+  these effects have not been wholly integrated with the cognitive and computational
+  neuroscience of memory more generally. Here we apply the Context Maintenance and
+  Retrieval Model (CMR, Polyn, Norman & Kahana, 2009) to this problem by extending
+  it to describe the way people may represent and process emotional information. A
+  number of ways to operationalise the effect of emotion were tested. The winning
+  emotional CMR (eCMR) model reconceptualises emotional memory effects as arising
+  from the modulation of a process by which memories become bound to ever-changing
+  temporal and emotional contexts. eCMR provides a good qualitative fit for the emotional
+  list-composition effect and the emotional oddball effect, illuminating how these
+  effects are jointly determined by the interplay of encoding and retrieval processes.
+  eCMR explains the increased advantage of emotional memories in delayed memory tests
+  through the limited ability of retrieval to reinstate the temporal context of encoding.
+  By leveraging the rich tradition of temporal context models, eCMR helps integrate
+  existing effects of emotion and provides a powerful tool to test mechanisms by which
+  emotion affects memory in a broad range of paradigms.
+abstract_source: crossref

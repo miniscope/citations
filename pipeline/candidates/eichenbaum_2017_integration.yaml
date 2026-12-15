@@ -41,3 +41,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317564+00:00'
+abstract: The hippocampus is famous for mapping locations in spatially organized environments
+  and several recent studies have shown that hippocampal networks also map moments
+  in temporally organized experiences. Here I consider how space and time are integrated
+  in the representation of memories. The brain pathways for spatial and temporal cognition
+  involve overlapping and interacting systems that converge on the hippocampal region.
+  There is evidence that spatial and temporal aspects of memory are processed somewhat
+  differently in the circuitry of hippocampal subregions but become fully integrated
+  within CA1 neuronal networks as independent, multiplexed representations of space
+  and time. Hippocampal networks also map memories across a broad range of abstract
+  relations among events, suggesting that the findings on spatial and temporal organization
+  reflect a generalized mechanism for organizing memories.
+abstract_source: semanticscholar

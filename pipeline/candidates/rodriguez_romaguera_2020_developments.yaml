@@ -37,7 +37,7 @@ bibtex_raw: ' @article{Rodriguez_Romaguera_2020, title={Developments from Bulk O
   '
 bibtex_source: crossref
 fulltext:
-  source: pmc
+  source: unpaywall
   pdf_local_path: null
 analysis:
   status: pending
@@ -64,3 +64,4 @@ abstract: Motivational states are regulated by complex networks across brain reg
   how technological advances in single-cell strategies have been applied to elucidate
   the neural circuits that underlie aberrant motivational states that often lead to
   dysfunction in reward processing and addiction.
+published_doi: null
