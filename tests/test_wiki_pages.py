@@ -22,3 +22,10 @@ def test_fetch_wiki_dois_reads_category_pages():
         "2": {"title": "Publication/b", "revisions": [{"slots": {"main": {"*": "no doi here"}}}]},
     }}})
     assert fetch_wiki_dois(API) == {"10.1/a": "Publication/a"}
+
+
+def test_elife_versions_collapse_but_review_material_does_not():
+    from discovery.wiki_pages import normalize_doi
+    assert normalize_doi("10.7554/eLife.88439.3") == "10.7554/elife.88439"
+    assert normalize_doi("https://doi.org/10.7554/elife.88439") == "10.7554/elife.88439"
+    assert normalize_doi("10.7554/elife.88053.2.sa1") == "10.7554/elife.88053.2.sa1"
