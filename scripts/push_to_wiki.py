@@ -4,8 +4,12 @@
 Reads the manifest produced by bib_to_wikitext.py, logs in with bot credentials,
 and creates/updates pages. Performs field-level merge: BibTeX fields always win,
 but wiki-only fields added inside the template are preserved.
+
+Pass --dry-run to preview: pages are read without logging in (only
+WIKI_API_URL is needed), nothing is written, and each update prints its diff.
 """
 
+import difflib
 import json
 import os
 import re
@@ -14,7 +18,7 @@ from pathlib import Path
 
 import requests
 
-from bib_utils import build_template_call
+from bib_utils import AUTHOR_TEMPLATE, PUBLICATION_TEMPLATE, build_template_call
 
 MARKER_START = "<!-- citations-sync start -->"
 MARKER_END = "<!-- citations-sync end -->"
@@ -185,12 +189,14 @@ def extract_template_blocks(content):
     inner = marker_match.group(1)
 
     # Find main Publication template (not the subobject ones)
-    main_match = re.search(r"\{\{Publication\n(.*?)\}\}", inner, re.DOTALL)
+    main_match = re.search(
+        r"\{\{" + re.escape(PUBLICATION_TEMPLATE) + r"\n(.*?)\}\}", inner, re.DOTALL
+    )
     main_block = main_match.group(0) if main_match else None
 
     # Find all author subobject blocks
     author_blocks = re.findall(
-        r"\{\{Subobject/Has publication author\n.*?\}\}", inner, re.DOTALL
+        r"\{\{" + re.escape(AUTHOR_TEMPLATE) + r"\n.*?\}\}", inner, re.DOTALL
     )
 
     return main_block, author_blocks
@@ -224,7 +230,7 @@ def merge_with_existing(new_content, existing_content):
     merged_params = {**existing_params, **new_params}
 
     # Rebuild marker block
-    merged_main = build_template_call("Publication", merged_params)
+    merged_main = build_template_call(PUBLICATION_TEMPLATE, merged_params)
     marker_content = merged_main
     if new_author_blocks:
         marker_content += "\n\n" + "\n\n".join(new_author_blocks)
@@ -259,10 +265,20 @@ def main():
         print("No entries to push or delete.")
         return
 
-    api_url, username, password = get_credentials()
-    client = WikiClient(api_url)
-    client.login(username, password)
-    csrf_token = client.get_csrf_token()
+    dry_run = "--dry-run" in sys.argv
+    if dry_run:
+        # Read-only preview: page reads need no login, and nothing is written.
+        api_url = os.environ.get("WIKI_API_URL")
+        if not api_url:
+            print("Error: set WIKI_API_URL", file=sys.stderr)
+            sys.exit(1)
+        client = WikiClient(api_url)
+        csrf_token = None
+    else:
+        api_url, username, password = get_credentials()
+        client = WikiClient(api_url)
+        client.login(username, password)
+        csrf_token = client.get_csrf_token()
 
     created = 0
     updated = 0
@@ -279,6 +295,22 @@ def main():
 
         if existing is not None and final_content == existing:
             skipped += 1
+            continue
+
+        if dry_run:
+            if existing is None:
+                created += 1
+                print(f"  + {title} (would create)")
+            else:
+                updated += 1
+                print(f"  ~ {title} (would update)")
+                diff = difflib.unified_diff(
+                    existing.splitlines(), final_content.splitlines(),
+                    lineterm="", n=0,
+                )
+                for line in list(diff)[2:]:
+                    if not line.startswith("@@"):
+                        print(f"      {line}")
             continue
 
         success, result = client.edit_page(
@@ -300,6 +332,10 @@ def main():
     already_missing = 0
     for entry in deleted_entries:
         title = entry["page_title"]
+        if dry_run:
+            deleted += 1
+            print(f"  - {title} (would delete)")
+            continue
         success, result = client.delete_page(
             title, "citations-sync: removed from BibTeX", csrf_token
         )
@@ -316,8 +352,9 @@ def main():
             print(f"  ! {title} (delete): {result}", file=sys.stderr)
 
     missing_note = f", {already_missing} already absent" if already_missing else ""
+    prefix = "Dry run (nothing written)" if dry_run else "Done"
     print(
-        f"\nDone: {created} created, {updated} updated, {skipped} unchanged, "
+        f"\n{prefix}: {created} created, {updated} updated, {skipped} unchanged, "
         f"{deleted} deleted{missing_note}, {errors} errors"
     )
 

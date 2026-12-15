@@ -8,6 +8,7 @@ on:
       - "discovery/**"
       - "tests/**"
       - "scripts/**"
+      - "pipeline/**"
       - "requirements.txt"
       - "pyproject.toml"
 

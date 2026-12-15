@@ -19,7 +19,7 @@ seed_papers:
     openalex_id: null
 
 # Tools: what to look for in paper full text.
-# Each tool has a canonical name (used in BibTeX component field) and aliases.
+# Each tool has a canonical name and aliases; wiki_project is the wiki page it maps to.
 tools:
   - name: "Miniscope V4"
     aliases:

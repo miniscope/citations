@@ -12,6 +12,11 @@ import bibtexparser
 from bibtexparser.bparser import BibTexParser
 from bibtexparser.customization import convert_to_unicode
 
+# Wiki template names emitted by bib_to_wikitext.py and parsed back by
+# push_to_wiki.py. Keep them in one place so the two scripts cannot drift.
+PUBLICATION_TEMPLATE = "Publication"
+AUTHOR_TEMPLATE = "Publication author/subobject"
+
 STOP_WORDS = {"a", "an", "the", "of", "and", "in", "for", "on", "to", "with", "by", "is", "are"}
 
 
