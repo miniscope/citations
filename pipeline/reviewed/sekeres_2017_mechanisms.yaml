@@ -1,0 +1,62 @@
+doi: 10.1007/978-3-319-45066-7_2
+openalex_id: W2586614630
+pmid: null
+pmcid: null
+title: Mechanisms of Memory Consolidation and Transformation
+authors:
+- first: Melanie J.
+  last: Sekeres
+- first: Morris
+  last: Moscovitch
+- first: Gordon
+  last: Winocur
+journal: Studies in neuroscience, psychology and behavioral economics
+publication_year: 2017
+publication_date: '2017-01-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Sekeres_2017, title={Mechanisms of Memory Consolidation and
+  Transformation}, ISBN={9783319450667}, ISSN={2196-6613}, url={http://dx.doi.org/10.1007/978-3-319-45066-7_2},
+  DOI={10.1007/978-3-319-45066-7_2}, booktitle={Cognitive Neuroscience of Memory Consolidation},
+  publisher={Springer International Publishing}, author={Sekeres, Melanie J. and Moscovitch,
+  Morris and Winocur, Gordon}, year={2017}, pages={17–44} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.3
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence: []
+  reasoning: 'Title-only judgment: no full text (fulltext source null, no .txt) and
+    no abstract in the YAML. The book chapter ''Mechanisms of Memory Consolidation
+    and Transformation'' is a general review of memory consolidation with no evident
+    use, modification, or review of Miniscope tools. Low confidence because the title
+    alone cannot rule out a substantive review of the tools, so this should go to
+    the curator.'
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-15T04:32:58+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319730+00:00'
+- stage: reviewed
+  timestamp: '2026-12-15T04:32:58+00:00'

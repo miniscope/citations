@@ -1,0 +1,61 @@
+doi: 10.1016/j.neuron.2022.09.006
+openalex_id: W4301395966
+pmid: null
+pmcid: null
+title: Multiscale imaging informs translational mouse modeling of neurological disease
+authors:
+- first: Yundi
+  last: Wang
+- first: Jeffrey
+  last: LeDue
+- first: Timothy H.
+  last: Murphy
+journal: Neuron
+publication_year: 2022
+publication_date: '2022-10-04'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Wang_2022, title={Multiscale imaging informs translational
+  mouse modeling of neurological disease}, volume={110}, ISSN={0896-6273}, url={http://dx.doi.org/10.1016/j.neuron.2022.09.006},
+  DOI={10.1016/j.neuron.2022.09.006}, number={22}, journal={Neuron}, publisher={Elsevier
+  BV}, author={Wang, Yundi and LeDue, Jeffrey M. and Murphy, Timothy H.}, year={2022},
+  month=Nov, pages={3688–3710} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.4
+  paper_type: review
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence: []
+  reasoning: No full text or abstract was available (paywalled Neuron review, fetch
+    returned none), so this is judged from the title only. A broad review of multiscale
+    imaging for mouse models of neurological disease likely cites the seed (Shuman
+    et al. 2020) for context; whether it engages with UCLA Miniscopes in depth cannot
+    be verified. Needs human check.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: opus
+  analyzed_at: '2026-12-15T04:31:33+00:00'
+  label_note: run by Opus via a misconfigured batch; recorded as haiku, corrected
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374818+00:00'
+- stage: reviewed
+  timestamp: '2026-12-15T04:31:33+00:00'

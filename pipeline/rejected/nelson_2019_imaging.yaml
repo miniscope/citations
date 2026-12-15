@@ -1,0 +1,69 @@
+doi: 10.1016/j.expneurol.2019.112974
+openalex_id: W2953184967
+pmid: null
+pmcid: PMC7840222
+title: Imaging spinal cord activity in behaving animals
+authors:
+- first: Nicholas A.
+  last: Nelson
+- first: Xiang
+  last: Wang
+- first: Daniela
+  last: Cook
+- first: Erin M.
+  last: Carey
+- first: Axel
+  last: Nimmerjahn
+journal: Experimental Neurology
+publication_year: 2019
+publication_date: '2019-06-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/7840222
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Nelson_2019, title={Imaging spinal cord activity in behaving
+  animals}, volume={320}, ISSN={0014-4886}, url={http://dx.doi.org/10.1016/j.expneurol.2019.112974},
+  DOI={10.1016/j.expneurol.2019.112974}, journal={Experimental Neurology}, publisher={Elsevier
+  BV}, author={Nelson, Nicholas A. and Wang, Xiang and Cook, Daniela and Carey, Erin
+  M. and Nimmerjahn, Axel}, year={2019}, month=Oct, pages={112974} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Miniature one-photon microscopes allow cellular-resolution imaging across large
+    fields of view (FOVs)
+  - First-generation hardware solutions for wire-free imaging in unrestrained animals
+    already exist
+  reasoning: 'Review of spinal cord imaging in behaving animals that surveys miniature
+    microscopes in general. The UCLA Miniscope and its wire-free version (Shuman et
+    al. 2018) and Cai et al. 2016 appear only inside citation lists with no discussion
+    of the project, its scopes, or its data, so it does not engage with the tools.
+    Rule: a review that cites the Miniscope in passing is unrelated. Full text checked;
+    no Methods, no Miniscope use.'
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-15T04:33:09+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320095+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T04:33:09+00:00'

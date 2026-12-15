@@ -1,0 +1,60 @@
+doi: 10.1101/2024.12.19.629245
+openalex_id: W4405711413
+pmid: null
+pmcid: null
+title: 'Stability through plasticity: Finding robust memories through representational
+  drift'
+authors:
+- first: Maanasa
+  last: Natrajan
+- first: James E.
+  last: Fitzgerald
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2024
+publication_date: '2024-12-20'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2024/12/20/2024.12.19.629245.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Natrajan_2024, title={Stability through plasticity: Finding
+  robust memories through representational drift}, url={http://dx.doi.org/10.1101/2024.12.19.629245},
+  DOI={10.1101/2024.12.19.629245}, publisher={openRxiv}, author={Natrajan, Maanasa
+  and Fitzgerald, James E.}, year={2024}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.5
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'Stability through plasticity: Finding robust memories through representational
+    drift'
+  reasoning: 'Title-only triage: no full text (.txt absent) and no abstract in the
+    YAML, so no Methods could be checked. The title (''Stability through plasticity:
+    Finding robust memories through representational drift'') reads as a theory or
+    modeling paper on representational drift, with no sign of miniscope use. Routed
+    to human review because the call rests on the title alone.'
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-15T04:30:10+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326249+00:00'
+- stage: reviewed
+  timestamp: '2026-12-15T04:30:10+00:00'

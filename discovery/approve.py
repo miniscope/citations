@@ -155,15 +155,22 @@ def approve_citations(pipeline_root=None, bib_path=None, wiki_dois=None):
         # `suggested_component` is the legacy field name from before the
         # Has component → Has project rename; accept it as a fallback so
         # YAMLs analyzed before the schema simplification still work.
+        # A curator's decision (from discovery.review) wins over the agent's
+        # suggestions, including a deliberately blank project.
         analysis = data.get("analysis", {})
+        curation = data.get("curation") or {}
         overrides = {}
-        project = analysis.get("suggested_project") or analysis.get("suggested_component")
+        if "project" in curation:
+            project = curation.get("project")
+        else:
+            project = analysis.get("suggested_project") or analysis.get("suggested_component")
         if project:
             overrides["project"] = project
-        paper_type = _canonical_paper_type(analysis.get("paper_type"))
+        paper_type = _canonical_paper_type(curation.get("paper_type") or analysis.get("paper_type"))
         if paper_type:
             overrides["paper_type"] = paper_type
-        keywords = _format_keywords(analysis.get("suggested_keywords"))
+        kw_source = curation["keywords"] if "keywords" in curation else analysis.get("suggested_keywords")
+        keywords = _format_keywords(kw_source)
         if keywords:
             overrides["keywords"] = keywords
 

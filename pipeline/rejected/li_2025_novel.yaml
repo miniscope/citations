@@ -1,0 +1,108 @@
+doi: 10.3389/fpsyt.2025.1692751
+openalex_id: W4416390641
+pmid: null
+pmcid: PMC12671390
+title: 'Novel and emerging anesthetic drugs for the treatments of major depression:
+  a comprehensive review of efficacy, mechanism, and outlook'
+authors:
+- first: Chao
+  last: Li
+- first: Zhihui
+  last: Wang
+- first: X.
+  last: Ye
+- first: Jiahui
+  last: Lv
+- first: Fang‐Ming
+  last: Chen
+- first: Yining
+  last: Zhang
+- first: Jianhua
+  last: Liu
+- first: Xin
+  last: Li
+- first: Jingjing
+  last: Duan
+- first: Ying
+  last: Wang
+- first: Bin
+  last: Wang
+- first: Wei
+  last: Tang
+- first: Jinghui
+  last: Zhang
+- first: Yun
+  last: Teng
+journal: Frontiers in Psychiatry
+publication_year: 2025
+publication_date: '2025-11-18'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://public-pages-files-2025.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2025.1692751/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Li_2025, title={Novel and emerging anesthetic drugs for the
+  treatments of major depression: a comprehensive review of efficacy, mechanism, and
+  outlook}, volume={16}, ISSN={1664-0640}, url={http://dx.doi.org/10.3389/fpsyt.2025.1692751},
+  DOI={10.3389/fpsyt.2025.1692751}, journal={Frontiers in Psychiatry}, publisher={Frontiers
+  Media SA}, author={Li, Congyi and Wang, Zhihui and Ye, Xinman and Lv, Jiahui and
+  Chen, Fangming and Zhang, Yining and Liu, Jianhua and Li, Xin and Duan, Jinnian
+  and Wang, Ying and Wang, Bin and Tang, Wei and Zhang, Jinghui and Teng, Yun}, year={2025},
+  month=Nov }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This review summarizes recent advances in both experimental and clinical research
+    on the antidepressant effects of anesthetics, highlighting their underlying molecular
+    and neural mechanisms, therapeutic potential, and current limitations.
+  reasoning: Full text (PMC12671390) is a review of anesthetic drugs (ketamine, propofol,
+    N2O, sevoflurane, isoflurane) for depression. A search of the full text finds
+    no mention of miniscope, miniature microscope, Inscopix, UCLA, Minian, or calcium
+    imaging, so it has no connection to the UCLA Miniscope tools and cites none of
+    the seed papers. Unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-15T04:29:34+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326542+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T04:29:34+00:00'
+abstract: 'Clinical and preclinical studies increasingly support the antidepressant
+  potential of several anesthetic agents, including ketamine, propofol, nitrous oxide
+  (N2O), sevoflurane, and isoflurane. Their therapeutic effects appear to arise from
+  the regulation of multiple interconnected systems: modulation of glutamatergic and
+  GABAergic signaling, interaction with monoaminergic neurotransmitters (5-HT, DA,
+  NE), activation of neuropeptide-related pathways such as BDNF and VGF, regulation
+  of the hypothalamic-pituitary-adrenal (HPA) axis, and suppression of inflammatory
+  responses. These pathways overlap with core pathophysiological changes in depression
+  and thus represent promising targets for intervention. Given the limited efficacy
+  and delayed onset of traditional antidepressants, anesthetics with rapid antidepressant
+  properties have emerged as attractive alternatives. However, their precise mechanisms
+  of action, as well as questions regarding long-term safety and optimal clinical
+  application, remain to be fully clarified. This review summarizes recent advances
+  in both experimental and clinical research on the antidepressant effects of anesthetics,
+  highlighting their underlying molecular and neural mechanisms, therapeutic potential,
+  and current limitations. By integrating mechanistic insights with translational
+  evidence, this article provides new perspectives and serves as a reference for future
+  research aimed at developing safe and effective anesthetic-based therapies for treatment-resistant
+  depression.'

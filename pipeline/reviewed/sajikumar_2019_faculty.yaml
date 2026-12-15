@@ -1,0 +1,76 @@
+doi: 10.3410/f.734996995.793556932
+openalex_id: W4214743806
+pmid: null
+pmcid: null
+title: Faculty Opinions recommendation of Dorsolateral septum somatostatin interneurons
+  gate mobility to calibrate context-specific behavioral fear responses.
+authors:
+- first: Sreedharan
+  last: Sajikumar
+- first: Radha
+  last: Raghuraman
+journal: Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature
+publication_year: 2019
+publication_date: '2019-03-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://facultyopinions.com/download/734996995
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @misc{Sreedharan_2019, title={Faculty Opinions recommendation of Dorsolateral
+  septum somatostatin interneurons gate mobility to calibrate context-specific behavioral
+  fear responses.}, url={http://dx.doi.org/10.3410/f.734996995.793556932}, DOI={10.3410/f.734996995.793556932},
+  journal={Faculty Opinions – Post-Publication Peer Review of the Biomedical Literature},
+  publisher={H1 Connect}, author={Sreedharan, Sajikumar and Raghuraman, Radha}, year={2019},
+  month=Mar }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.3
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Longitudinal in vivo calcium imaging of DLS SST-INs in awake, behaving mice identified
+    a stable population of footshock responsive SST-INs
+  reasoning: Faculty Opinions recommendation (commentary) of a dorsolateral septum
+    SST-interneuron paper. No full text is available and the abstract never names
+    a miniscope or any tool, only longitudinal in vivo calcium imaging in awake mice.
+    Whether the underlying study used a UCLA Miniscope or another system (e.g. Inscopix)
+    cannot be determined from the local files, so this is low confidence and should
+    go to the curator.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-15T04:33:18+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325604+00:00'
+- stage: reviewed
+  timestamp: '2026-12-15T04:33:18+00:00'
+abstract: Adaptive fear responses to external threats rely upon efficient relay of
+  computations underlying contextual encoding to subcortical circuits. Brain-wide
+  analysis of highly co-activated ensembles following contextual fear discrimination
+  identified the Dorsolateral septum (DLS) as a relay of the dentate gyrus-CA3 circuit.
+  Retrograde mono-synaptic tracing and electrophysiological whole-cell recordings
+  demonstrated that DLS somatostatin-expressing interneurons (SST-INs) receive direct
+  CA3 inputs. Longitudinal in vivo calcium imaging of DLS SST-INs in awake, behaving
+  mice identified a stable population of footshock responsive SST-INs during contextual
+  conditioning whose activity tracked and predicted non-freezing epochs during subsequent
+  recall in the training Users may view, print, copy, and download text and data-mine
+  the content in such documents, for the purposes of academic research, subject always
+  to the full Conditions of use:http://www.nature.com/

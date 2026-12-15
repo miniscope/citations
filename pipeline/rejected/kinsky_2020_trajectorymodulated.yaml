@@ -1,0 +1,86 @@
+doi: 10.1038/s41467-020-16226-4
+openalex_id: W3024023201
+pmid: null
+pmcid: PMC7229120
+title: Trajectory-modulated hippocampal neurons persist throughout memory-guided navigation
+authors:
+- first: Nathaniel R.
+  last: Kinsky
+- first: William
+  last: Mau
+- first: David W.
+  last: Sullivan
+- first: Samuel J.
+  last: Levy
+- first: Evan A.
+  last: Ruesch
+- first: Michael E.
+  last: Hasselmo
+journal: Nature Communications
+publication_year: 2020
+publication_date: '2020-05-15'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-020-16226-4.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kinsky_2020, title={Trajectory-modulated hippocampal neurons
+  persist throughout memory-guided navigation}, volume={11}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-020-16226-4},
+  DOI={10.1038/s41467-020-16226-4}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Kinsky, Nathaniel R. and Mau, William and
+  Sullivan, David W. and Levy, Samuel J. and Ruesch, Evan A. and Hasselmo, Michael
+  E.}, year={2020}, month=may }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified:
+  - Inscopix nVista HD
+  evidence:
+  - Brain imaging data was obtained using nVista HD (Inscopix) v2/v3 at 1440 × 1280
+    pixels and a 20 Hz sample rate.
+  - we would like to acknowledge Inscopix, Inc. for making single-photon calcium imaging
+    miniscopes widely available
+  reasoning: Calcium imaging in dorsal CA1 was performed with the commercial Inscopix
+    nVista HD v2/v3, not a UCLA Miniscope; the paper cites Cai et al. 2016 for scientific
+    context only. Analysis used the lab's own Tenaspis MATLAB software, unrelated
+    to the Miniscope ecosystem.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: opus
+  analyzed_at: '2026-12-15T04:31:07+00:00'
+  label_note: run by Opus via a misconfigured batch; recorded as haiku, corrected
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318686+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T04:31:07+00:00'
+abstract: Trajectory-dependent splitter neurons in the hippocampus encode information
+  about a rodent's prior trajectory during performance of a continuous alternation
+  task. As such, they provide valuable information for supporting memory-guided behavior.
+  Here, we employed single-photon calcium imaging in freely moving mice to investigate
+  the emergence and fate of trajectory-dependent activity through learning and mastery
+  of a continuous spatial alternation task. In agreement with others, the quality
+  of trajectory-dependent information in hippocampal neurons correlated with task
+  performance. We thus hypothesized that, due to their utility, splitter neurons would
+  exhibit heightened stability. We find that splitter neurons were more likely to
+  remain active and retained more consistent spatial information across multiple days
+  than other neurons. Furthermore, we find that both splitter neurons and place cells
+  emerged rapidly and maintained stable trajectory-dependent/spatial activity thereafter.
+  Our results suggest that neurons with useful functional coding exhibit heightened
+  stability to support memory guided behavior.

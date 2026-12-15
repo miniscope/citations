@@ -1,0 +1,93 @@
+doi: 10.3389/fnbeh.2023.1130840
+openalex_id: W4387258975
+pmid: null
+pmcid: PMC10564998
+title: Memory discrimination is promoted by the expression of the transcription repressor
+  WT1 in the dentate gyrus
+authors:
+- first: Leonardo
+  last: Munari
+- first: Vishwendra
+  last: Patel
+- first: Nicholas P.
+  last: Johnson
+- first: Chiara
+  last: Mariottini
+- first: S.
+  last: Prabha
+- first: Robert D.
+  last: Blitzer
+- first: Ravi
+  last: Iyengar
+journal: Frontiers in Behavioral Neuroscience
+publication_year: 2023
+publication_date: '2023-09-27'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fnbeh.2023.1130840/pdf?isPublishedV2=False
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Munari_2023, title={Memory discrimination is promoted by the
+  expression of the transcription repressor WT1 in the dentate gyrus}, volume={17},
+  ISSN={1662-5153}, url={http://dx.doi.org/10.3389/fnbeh.2023.1130840}, DOI={10.3389/fnbeh.2023.1130840},
+  journal={Frontiers in Behavioral Neuroscience}, publisher={Frontiers Media SA},
+  author={Munari, Leonardo and Patel, Vishwendra and Johnson, Nicholas and Mariottini,
+  Chiara and Prabha, Som and Blitzer, Robert D. and Iyengar, Ravi}, year={2023}, month=sep
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - It is known that the CA1 region is involved in the recall of overlapping memories
+    ( Cai et al., 2016 )
+  - More recent studies analyzing memory linking and engram formation in the amygdala
+    ( Rashid et al., 2016 ) and the CA1 region ( Cai et al., 2016 ) demonstrated that
+    two similar events that occur in close temporal proximity can be linked by co-allocation
+    of neurons to overlapping engrams
+  reasoning: Full text (PMC) has no mention of Miniscope, miniature microscopes, Inscopix,
+    or calcium imaging; methods are viral/transgenic WT1 deletion, slice electrophysiology,
+    behavior, and chemogenetics. Cai et al. 2016 is cited only for scientific context
+    on memory linking and CA1 engrams.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: opus
+  analyzed_at: '2026-12-15T04:31:31+00:00'
+  label_note: run by Opus via a misconfigured batch; recorded as haiku, corrected
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322745+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T04:31:31+00:00'
+abstract: The hippocampus is critical for the precise formation of contextual memories.
+  Overlapping inputs coming from the entorhinal cortex are processed by the trisynaptic
+  pathway to form distinct memories. Disruption in any step of the circuit flow can
+  lead to a lack of memory precision, and to memory interference. We have identified
+  the transcriptional repressor Wilm's Tumor 1 (WT1) as an important regulator of
+  synaptic plasticity involved in memory discrimination in the hippocampus. In male
+  mice, using viral and transgenic approaches, we showed that WT1 deletion in granule
+  cells of the dentate gyrus (DG) disrupts memory discrimination. With electrophysiological
+  methods, we then identified changes in granule cells' excitability and DG synaptic
+  transmission indicating that WT1 knockdown in DG granule cells disrupts the inhibitory
+  feedforward input from mossy fibers to CA3 by decreasing mIPSCs and shifting the
+  normal excitatory/inhibitory (E/I) balance in the DG → CA3 circuit in favor of excitation.
+  Finally, using a chemogenetic approach, we established a causal link between granule
+  cell hyperexcitability and memory discrimination impairments. Our results suggest
+  that WT1 enables a circuit-level computation that drives pattern discrimination
+  behavior.

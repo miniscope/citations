@@ -14,3 +14,4 @@ pipeline/**/*.bib
 
 # Curator-only working files (not part of the published pipeline)
 Publications Using Our Tools.bib
+.playwright-mcp/

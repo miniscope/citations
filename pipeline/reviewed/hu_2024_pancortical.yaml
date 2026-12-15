@@ -1,0 +1,89 @@
+doi: 10.1101/2024.07.04.601964
+openalex_id: W4400386125
+pmid: null
+pmcid: PMC11245122
+title: Pan-cortical cellular imaging in freely behaving mice using a miniaturized
+  micro-camera array microscope (mini-MCAM)
+authors:
+- first: Jia
+  last: Hu
+- first: Arun
+  last: Cherkkil
+- first: Daniel
+  last: Surinach
+- first: Ibrahim
+  last: Oladepo
+- first: Ridwan F.
+  last: Hossain
+- first: Skylar
+  last: Fausner
+- first: Kapil
+  last: Saxena
+- first: Eunsong
+  last: Ko
+- first: Ryan M.
+  last: Peters
+- first: Michael D.
+  last: Feldkamp
+- first: Pavan Chandra
+  last: Konda
+- first: Vinayak
+  last: Pathak
+- first: Roarke
+  last: Horstmeyer
+- first: Suhasa B.
+  last: Kodandaramaiah
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2024
+publication_date: '2024-07-06'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2024/07/29/2024.07.04.601964.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Hu_2024, title={Pan-cortical cellular imaging in freely behaving
+  mice using a miniaturized micro-camera array microscope (mini-MCAM)}, url={http://dx.doi.org/10.1101/2024.07.04.601964},
+  DOI={10.1101/2024.07.04.601964}, publisher={openRxiv}, author={Hu, Jia and Cherkkil,
+  Arun and Surinach, Daniel A and Oladepo, Ibrahim and Hossain, Ridwan F and Fausner,
+  Skylar and Saxena, Kapil and Ko, Eunsong and Peters, Ryan and Feldkamp, Michael
+  and Konda, Pavan C and Pathak, Vinayak and Horstmeyer, Roarke and Kodandaramaiah,
+  Suhasa B}, year={2024}, month=jul }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here we present a miniaturized micro-camera array microscope (mini-MCAM) that
+    consists of four fluorescence imaging micro-cameras
+  - Science Advances 10.1126/sciadv.adt3634
+  reasoning: bioRxiv preprint whose published version exists (Science Advances, 10.1126/sciadv.adt3634,
+    also queued as hu_2025_pancortical); preprints of published papers are unrelated
+    by curation rule. Independently, the mini-MCAM is the Kodandaramaiah/Horstmeyer
+    labs' own four-camera array design, not a UCLA Miniscope lineage device; local
+    full text is metadata plus abstract only, so the build is not confirmed from Methods.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: opus
+  analyzed_at: '2026-12-15T04:31:14+00:00'
+  label_note: run by Opus via a misconfigured batch; recorded as haiku, corrected
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.324483+00:00'
+- stage: reviewed
+  timestamp: '2026-12-15T04:31:14+00:00'

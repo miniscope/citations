@@ -1,0 +1,67 @@
+doi: 10.1101/494641
+openalex_id: W2950215742
+pmid: null
+pmcid: null
+title: Benchmarking miniaturized microscopy against two-photon calcium imaging using
+  single-cell orientation tuning in mouse visual cortex
+authors:
+- first: Annet
+  last: Glas
+- first: Mark
+  last: Huebener
+- first: Tobias
+  last: Bonhoeffer
+- first: Pieter M.
+  last: Goltstein
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2018
+publication_date: '2018-12-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2018/12/13/494641.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Glas_2018, title={Benchmarking miniaturized microscopy against
+  two-photon calcium imaging using single-cell orientation tuning in mouse visual
+  cortex}, url={http://dx.doi.org/10.1101/494641}, DOI={10.1101/494641}, publisher={openRxiv},
+  author={Glas, Annet and Huebener, Mark and Bonhoeffer, Tobias and Goltstein, Pieter
+  M}, year={2018}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified:
+  - none (Doric Lenses commercial miniaturized microscope)
+  evidence:
+  - Images were acquired with a commercially available miniaturized microscope
+  - the miniaturized microscope was mounted on a rigid holder (Doric Lenses)
+  reasoning: Benchmarks a commercial Doric Lenses miniaturized microscope against
+    two-photon imaging in mouse V1. The Methods never name a UCLA Miniscope, Inscopix,
+    or any open-source UCLA-lineage scope, and the full text has no UCLA reference.
+    Per the curation rules, another group's or vendor's scope is unrelated. The preprint's
+    published version (PLOS ONE 2019) is the same work; that does not change the verdict.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-15T04:33:10+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.324778+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T04:33:10+00:00'

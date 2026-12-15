@@ -1,0 +1,66 @@
+doi: 10.1101/2024.08.19.608588
+openalex_id: W4401713037
+pmid: null
+pmcid: null
+title: CA1 ensemble plasticity is coupled to context change and modulated by task
+  familiarity
+authors:
+- first: Branislav
+  last: Krajčovič
+- first: Daniela
+  last: Černotová
+- first: Aleš
+  last: Stuchlı́k
+- first: Štěpán
+  last: Kubík
+- first: Jan
+  last: Svoboda
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2024
+publication_date: '2024-08-19'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2024/08/19/2024.08.19.608588.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Krajcovic_2024, title={CA1 ensemble plasticity is coupled to
+  context change and modulated by task familiarity}, url={http://dx.doi.org/10.1101/2024.08.19.608588},
+  DOI={10.1101/2024.08.19.608588}, publisher={openRxiv}, author={Krajcovic, Branislav
+  and Cernotova, Daniela and Stuchlik, Ales and Kubik, Stepan and Svoboda, Jan}, year={2024},
+  month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.3
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - CA1 ensemble plasticity is coupled to context change and modulated by task familiarity
+  reasoning: 'No companion full text and no abstract in the YAML, so the judgment
+    rests on the title alone: ''CA1 ensemble plasticity is coupled to context change
+    and modulated by task familiarity'' (Krajcovic et al., bioRxiv 2024). The title
+    names no miniscope or UCLA tool, and nothing in the local files shows a UCLA Miniscope
+    was used. Low confidence so a human checks the full text for Methods tool names.'
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-15T04:33:02+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326129+00:00'
+- stage: reviewed
+  timestamp: '2026-12-15T04:33:02+00:00'

@@ -1,0 +1,91 @@
+doi: 10.1101/2024.10.21.619528
+openalex_id: W4403625451
+pmid: null
+pmcid: PMC11526896
+title: 'Opto2P-FCM: A MEMS based miniature two-photon microscope with two-photon patterned
+  optogenetic stimulation'
+authors:
+- first: Gregory L.
+  last: Futia
+- first: M.
+  last: Zohrabi
+- first: Connor
+  last: McCullough
+- first: A.R.
+  last: Teel
+- first: Fabio Simoes de
+  last: Souza
+- first: Ryan
+  last: Oroke
+- first: Eduardo J.
+  last: Miscles
+- first: Baris N.
+  last: Ozbay
+- first: Karl
+  last: Kilborn
+- first: Victor M.
+  last: Bright
+- first: Diego
+  last: Restrepo
+- first: Juliet T.
+  last: Gopinath
+- first: Emily A.
+  last: Gibson
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2024
+publication_date: '2024-10-22'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2024/10/22/2024.10.21.619528.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Futia_2024, title={Opto2P-FCM: A MEMS based miniature two-photon
+  microscope with two-photon patterned optogenetic stimulation}, url={http://dx.doi.org/10.1101/2024.10.21.619528},
+  DOI={10.1101/2024.10.21.619528}, publisher={openRxiv}, author={Futia, Gregory L.
+  and Zohrabi, Mo and McCullough, Connor and Teel, Alec and Simoes de Souza, Fabio
+  and Oroke, Ryan and Miscles, Eduardo J. and Ozbay, Baris N. and Kilborn, Karl and
+  Bright, Victor M. and Restrepo, Diego and Gopinath, Juliet T. and Gibson, Emily
+  A.}, year={2024}, month=Oct }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Miniaturized head-attached microscopes are valuable tools to measure the activation
+    of neural networks in vivo within a behavioral context. These devices enable researchers
+    to observe and analyze neural activity, providing insight into how neural circuits
+    function in real time during various behaviors 1 – 6 .
+  - The Opto2P-FCM is compatible with base plates designed by Zong et al . 10 .
+  - SlideBook 2024 (Intelligent Imaging Innovations, Inc.) software was used to control
+    the MEMS scanning mirror
+  reasoning: Introduces the Opto2P-FCM, a MEMS-based fiber-coupled miniature two-photon
+    microscope from the Gibson/Gopinath groups (Colorado), not a UCLA Miniscope lineage
+    device; baseplates follow Zong et al. and acquisition uses SlideBook. The seed
+    (Shuman et al. 2020) and Miniscope-LFOV are cited only as background in the introduction's
+    list of head-attached microscopes; no UCLA Miniscope hardware or software is used.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: opus
+  analyzed_at: '2026-12-15T04:31:16+00:00'
+  label_note: run by Opus via a misconfigured batch; recorded as haiku, corrected
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375572+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T04:31:16+00:00'
