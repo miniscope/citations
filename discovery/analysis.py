@@ -1,5 +1,6 @@
 """YAML I/O and pipeline stage management for citation files."""
 
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -26,8 +27,13 @@ def save_citation(filepath, data):
     """Write a citation data dict to a YAML file."""
     filepath = Path(filepath)
     filepath.parent.mkdir(parents=True, exist_ok=True)
-    with open(filepath, "w", encoding="utf-8") as f:
+    # Write to a temporary file and rename it into place, so a crash or two
+    # agents saving the same paper at once can never leave a half-written or
+    # interleaved file behind (both have corrupted pipeline YAMLs before).
+    tmp = filepath.with_name(f".{filepath.name}.{os.getpid()}.tmp")
+    with open(tmp, "w", encoding="utf-8") as f:
         yaml.dump(data, f, default_flow_style=False, allow_unicode=True, sort_keys=False)
+    os.replace(tmp, filepath)
 
 
 def move_to_stage(filename, new_stage, pipeline_root=None):

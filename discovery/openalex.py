@@ -7,6 +7,14 @@ import requests
 OPENALEX_BASE = "https://api.openalex.org"
 
 
+def abstract_from_inverted_index(index):
+    """Rebuild abstract text from OpenAlex's abstract_inverted_index."""
+    if not index:
+        return None
+    positions = [(pos, word) for word, poss in index.items() for pos in poss]
+    return " ".join(word for _, word in sorted(positions)) or None
+
+
 def parse_openalex_work(work):
     """Convert an OpenAlex work object to a normalized candidate dict.
 
@@ -46,6 +54,7 @@ def parse_openalex_work(work):
         "pmid": None,
         "pmcid": None,
         "title": work.get("title"),
+        "abstract": abstract_from_inverted_index(work.get("abstract_inverted_index")),
         "authors": authors,
         "journal": journal,
         "publication_year": work.get("publication_year"),
@@ -84,7 +93,7 @@ def find_citing_works(openalex_id, email=None, from_date=None, to_date=None):
             "filter": ",".join(filter_parts),
             "per-page": 50,
             "cursor": cursor,
-            "select": "id,doi,title,publication_date,publication_year,authorships,"
+            "select": "id,doi,title,abstract_inverted_index,publication_date,publication_year,authorships,"
                       "type,is_retracted,open_access,primary_location",
         }
         if email:

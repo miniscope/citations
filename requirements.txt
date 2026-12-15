@@ -1,4 +1,4 @@
-bibtexparser>=1.4.0
+bibtexparser>=1.4.0,<2  # v2 removed the bparser/bwriter API we use
 pymupdf>=1.25.0
 requests>=2.31.0
 pyyaml>=6.0

@@ -27,7 +27,7 @@ def approved_citation(sample_candidate_data, sample_bibtex):
     data["bibtex_source"] = "crossref"
     data["analysis"] = {
         "status": "completed",
-        "uses_tool": True,
+        "related_to_project": True,
         "confidence": 0.9,
         "tools_identified": [
             {"tool": "UCLA Miniscope v4", "confidence": 0.9, "section": "methods"}
@@ -134,6 +134,26 @@ class TestFormatKeywords:
 
 
 class TestApproveCitations:
+    def test_rerun_does_not_duplicate_paper_without_doi(self, pipeline_dirs, approved_citation, bib_file):
+        data = dict(approved_citation)
+        data["doi"] = None
+        data["bibtex_raw"] = "\n".join(l for l in data["bibtex_raw"].splitlines() if "doi" not in l.lower())
+        save_citation(pipeline_dirs["approved"] / "test.yaml", data)
+        root = pipeline_dirs["candidates"].parent
+        assert approve_citations(pipeline_root=root, bib_path=bib_file)["added"] == 1
+        assert approve_citations(pipeline_root=root, bib_path=bib_file)["added"] == 0
+        assert bib_file.read_text().count("@article") == 1
+
+    def test_skips_doi_already_on_wiki(self, pipeline_dirs, approved_citation, bib_file):
+        save_citation(pipeline_dirs["approved"] / "test.yaml", approved_citation)
+        stats = approve_citations(
+            pipeline_root=pipeline_dirs["candidates"].parent,
+            bib_path=bib_file,
+            wiki_dois={approved_citation["doi"].upper(): "Publication/x"},
+        )
+        assert stats == {"added": 0, "skipped": 1}
+        assert bib_file.read_text() == ""
+
     def test_appends_to_bib(self, pipeline_dirs, approved_citation, bib_file):
         save_citation(pipeline_dirs["approved"] / "test.yaml", approved_citation)
 

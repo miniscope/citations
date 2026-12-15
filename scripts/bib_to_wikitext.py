@@ -17,6 +17,8 @@ import re
 import sys
 
 from bib_utils import (
+    AUTHOR_TEMPLATE,
+    PUBLICATION_TEMPLATE,
     build_template_call,
     clean_latex,
     entry_changed,
@@ -136,7 +138,7 @@ def entry_to_wikitext(entry):
                 value = value.replace("--", "–")
             params[param_name] = value
 
-    main_block = build_template_call("Publication", params)
+    main_block = build_template_call(PUBLICATION_TEMPLATE, params)
 
     # -- Author subobject template calls --
     # Emitted as {{Publication author/subobject|...}}, matching the
@@ -157,7 +159,7 @@ def entry_to_wikitext(entry):
                 a_params["has_is_first_author"] = "true"
 
             author_blocks.append(
-                build_template_call("Publication author/subobject", a_params)
+                build_template_call(AUTHOR_TEMPLATE, a_params)
             )
 
     # -- Assemble page --

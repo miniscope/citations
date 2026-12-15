@@ -9,12 +9,14 @@ import sys
 from pathlib import Path
 
 import bibtexparser
+import requests
 from bibtexparser.bwriter import BibTexWriter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
-from bib_utils import generate_key, load_bib_entries, make_parser
+from bib_utils import generate_key, load_bib_entries, make_parser, normalize_title
 
+from discovery.wiki_pages import fetch_wiki_dois, normalize_doi
 from discovery.analysis import list_citations, load_citation
 
 
@@ -89,8 +91,11 @@ def apply_bibtex_overrides(bibtex_str, overrides):
     return bibtexparser.dumps(db, writer=writer)
 
 
-def approve_citations(pipeline_root=None, bib_path=None):
+def approve_citations(pipeline_root=None, bib_path=None, wiki_dois=None):
     """Process all approved citation YAML files into references.bib.
+
+    A paper whose DOI already has a wiki page (wiki_dois, {doi: title}) is
+    skipped: adding it to the bib would make the sync create a second page.
 
     Returns:
         Dict with 'added' and 'skipped' counts.
@@ -113,6 +118,16 @@ def approve_citations(pipeline_root=None, bib_path=None):
         if e.get("doi")
     }
 
+    wiki_dois = {normalize_doi(d): t for d, t in (wiki_dois or {}).items()}
+
+    # Papers stay in approved/ after they are added, so every run sees them
+    # again. Papers without a DOI must be recognized by title and year.
+    existing_title_years = {
+        (normalize_title(e.get("title", "")), str(e.get("year", "")).strip())
+        for e in existing.values()
+        if e.get("title")
+    }
+
     approved_files = list_citations("approved", pipeline_root)
     stats = {"added": 0, "skipped": 0}
 
@@ -128,6 +143,11 @@ def approve_citations(pipeline_root=None, bib_path=None):
         doi = data.get("doi", "")
         if doi and doi.strip().lower() in existing_dois:
             print(f"  Skipping {filepath.name}: DOI already in references.bib")
+            stats["skipped"] += 1
+            continue
+
+        if doi and normalize_doi(doi) in wiki_dois:
+            print(f"  Skipping {filepath.name}: already on the wiki as {wiki_dois[normalize_doi(doi)]}")
             stats["skipped"] += 1
             continue
 
@@ -158,6 +178,11 @@ def approve_citations(pipeline_root=None, bib_path=None):
             continue
 
         entry = db.entries[0]
+        title_year = (normalize_title(entry.get("title", "")), str(entry.get("year", "")).strip())
+        if title_year[0] and title_year in existing_title_years:
+            print(f"  Skipping {filepath.name}: same title and year already in references.bib")
+            stats["skipped"] += 1
+            continue
         entry["ID"] = generate_key(entry)
 
         # Append to bib file
@@ -171,6 +196,7 @@ def approve_citations(pipeline_root=None, bib_path=None):
         # Track the new DOI so we don't add it twice in the same run
         if doi:
             existing_dois.add(doi.strip().lower())
+        existing_title_years.add(title_year)
 
         stats["added"] += 1
         print(f"  Added {entry['ID']} from {filepath.name}")
@@ -179,7 +205,19 @@ def approve_citations(pipeline_root=None, bib_path=None):
 
 
 def main():
-    stats = approve_citations()
+    import argparse
+    ap = argparse.ArgumentParser(description="Add approved citations to references.bib")
+    ap.add_argument("--skip-wiki-check", action="store_true",
+                    help="do not check the wiki for existing pages (risks duplicate pages)")
+    args = ap.parse_args()
+    wiki_dois = {}
+    if not args.skip_wiki_check:
+        try:
+            wiki_dois = fetch_wiki_dois()
+        except (requests.RequestException, KeyError, ValueError) as e:
+            raise SystemExit(f"Could not read wiki DOIs ({e}). Retry, or pass --skip-wiki-check.")
+        print(f"{len(wiki_dois)} DOIs already have wiki pages")
+    stats = approve_citations(wiki_dois=wiki_dois)
     print(f"\nDone: {stats['added']} added, {stats['skipped']} skipped")
 
 
