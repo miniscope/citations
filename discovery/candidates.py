@@ -39,6 +39,7 @@ def build_candidate(parsed_work, source, seed_paper_doi, batch_id):
         "pmid": None,
         "pmcid": None,
         "title": parsed_work.get("title"),
+        "abstract": parsed_work.get("abstract"),
         "authors": parsed_work.get("authors", []),
         "journal": parsed_work.get("journal"),
         "publication_year": parsed_work.get("publication_year"),

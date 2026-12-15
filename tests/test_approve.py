@@ -134,6 +134,16 @@ class TestFormatKeywords:
 
 
 class TestApproveCitations:
+    def test_rerun_does_not_duplicate_paper_without_doi(self, pipeline_dirs, approved_citation, bib_file):
+        data = dict(approved_citation)
+        data["doi"] = None
+        data["bibtex_raw"] = "\n".join(l for l in data["bibtex_raw"].splitlines() if "doi" not in l.lower())
+        save_citation(pipeline_dirs["approved"] / "test.yaml", data)
+        root = pipeline_dirs["candidates"].parent
+        assert approve_citations(pipeline_root=root, bib_path=bib_file)["added"] == 1
+        assert approve_citations(pipeline_root=root, bib_path=bib_file)["added"] == 0
+        assert bib_file.read_text().count("@article") == 1
+
     def test_skips_doi_already_on_wiki(self, pipeline_dirs, approved_citation, bib_file):
         save_citation(pipeline_dirs["approved"] / "test.yaml", approved_citation)
         stats = approve_citations(

@@ -26,9 +26,34 @@ microscope" or "miniscope" with no maker, look in Methods for the supplier,
 the citation it gives, or open-source part names before deciding. If it stays
 ambiguous, say so and lower the confidence.
 
+## Curation rules from past approvals
+
+The curator has decided these cases before; apply them the same way.
+
+- **Other groups' open-source scopes are not ours.** A miniscope that is not
+  from the UCLA Miniscope lineage (for example the Barbera or Bagramyan
+  designs, or Inscopix) is unrelated, even when the paper is about miniscopes.
+- **Competing analysis tools are unrelated** unless they are built for, or
+  demonstrated on, UCLA Miniscope data as a main point.
+- **Reviews must engage.** A review that only lists the Miniscope among many
+  tools or cites it in passing is unrelated. A review that discusses the
+  project or showcases its scopes is related (`review`).
+- **Future-direction mentions are unrelated.** "Miniscopes could be used
+  to..." is not use.
+- **Preprints of a published paper are unrelated** when the published version
+  exists. Say which one in the reasoning.
+- **Version: V3 or V4.** The V4 came out around 2019–2020. Experiments run
+  before that almost always used the V3, so tag V4 only when the Methods say
+  V4 (or v4.x) or the timing makes it clear. Papers that misname the version
+  are common; go by the evidence.
+- **Ecosystem-adjacent work** (operant chambers, accessories, field reviews
+  that use no specific scope) is related, with the project left blank.
+- **Several tools in one paper** means a comma-separated project list, e.g.
+  `Miniscope V4, Miniscope DAQ, Minian`.
+
 ## Steps
 
-1. Read the YAML (title, journal, seed_paper_doi). Read `discovery_config.yaml`
+1. Read the YAML (title, abstract, journal, seed_paper_doi). Read `discovery_config.yaml`
    for tool names and aliases, and `vocabulary.yaml` for allowed projects,
    paper types and keywords.
 2. If a companion `.txt` with the same name exists, it is the full text and may
@@ -36,8 +61,11 @@ ambiguous, say so and lower the confidence.
    `nVista`, `UCLA`, `open-source` and `open source`, with a few lines of
    context. Then read the Methods passages that come up. If there is no
    `.txt`, or it is not the paper (a bot-check, login or paywall page), judge
-   from the title alone and keep the confidence low. The script sends an
-   unrelated call without full text to a human rather than rejecting it.
+   from the abstract, or the title if there is no abstract. Tool use is often
+   named only in Methods, so an abstract that mentions calcium imaging in
+   freely moving animals is not grounds to reject. The script sends a
+   title-only or unsure (below 0.8) unrelated call to a human rather than
+   rejecting it.
 3. Decide, and gather 1–3 **exact quotes** from the paper as evidence (copied
    verbatim, never paraphrased).
 4. Record the verdict with one command. Do not edit the YAML yourself:
@@ -55,7 +83,8 @@ ambiguous, say so and lower the confidence.
    ```
 
    If it prints "Not recorded", fix the arguments it lists and run it again.
-   Use project names exactly as in vocabulary.yaml. A keyword that is missing
+   Use project names exactly as in vocabulary.yaml, or `--project ""` for
+   ecosystem-adjacent work. A keyword that is missing
    from the vocabulary is kept as a proposal for the curator, so do not force
    one that does not fit.
 

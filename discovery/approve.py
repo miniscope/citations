@@ -14,7 +14,7 @@ from bibtexparser.bwriter import BibTexWriter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
-from bib_utils import generate_key, load_bib_entries, make_parser
+from bib_utils import generate_key, load_bib_entries, make_parser, normalize_title
 
 from discovery.wiki_pages import fetch_wiki_dois, normalize_doi
 from discovery.analysis import list_citations, load_citation
@@ -120,6 +120,14 @@ def approve_citations(pipeline_root=None, bib_path=None, wiki_dois=None):
 
     wiki_dois = {normalize_doi(d): t for d, t in (wiki_dois or {}).items()}
 
+    # Papers stay in approved/ after they are added, so every run sees them
+    # again. Papers without a DOI must be recognized by title and year.
+    existing_title_years = {
+        (normalize_title(e.get("title", "")), str(e.get("year", "")).strip())
+        for e in existing.values()
+        if e.get("title")
+    }
+
     approved_files = list_citations("approved", pipeline_root)
     stats = {"added": 0, "skipped": 0}
 
@@ -170,6 +178,11 @@ def approve_citations(pipeline_root=None, bib_path=None, wiki_dois=None):
             continue
 
         entry = db.entries[0]
+        title_year = (normalize_title(entry.get("title", "")), str(entry.get("year", "")).strip())
+        if title_year[0] and title_year in existing_title_years:
+            print(f"  Skipping {filepath.name}: same title and year already in references.bib")
+            stats["skipped"] += 1
+            continue
         entry["ID"] = generate_key(entry)
 
         # Append to bib file
@@ -183,6 +196,7 @@ def approve_citations(pipeline_root=None, bib_path=None, wiki_dois=None):
         # Track the new DOI so we don't add it twice in the same run
         if doi:
             existing_dois.add(doi.strip().lower())
+        existing_title_years.add(title_year)
 
         stats["added"] += 1
         print(f"  Added {entry['ID']} from {filepath.name}")

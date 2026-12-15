@@ -13,7 +13,8 @@ pipeline files before (unescaped quotes, interleaved writes).
 
 Related papers go to reviewed/ (a human approves them), unrelated ones to
 rejected/. An unrelated call made without real full text goes to reviewed/
-with needs_human set, because a title-only rejection is a guess. The file may sit in any stage: recording again (for example a
+with needs_human set, unless it is a confident call from a real abstract,
+because a title-only or unsure rejection is a guess. The file may sit in any stage: recording again (for example a
 second opinion from a stronger model) keeps the earlier verdict in
 analysis.history.
 """
@@ -31,6 +32,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 PAPER_TYPES = ["science", "methods", "software", "analysis_pipeline", "tool_paper",
                "review", "opinion", "protocol", "unrelated"]
 ABSTRACT_ONLY_MAX_CONFIDENCE = 0.5
+CONFIDENT_REJECTION = 0.8
 # A fetched "full text" shorter than this, or one that is a bot-challenge or
 # paywall page, is treated as missing.
 MIN_FULLTEXT_CHARS = 5000
@@ -68,9 +70,10 @@ def _match(value, allowed):
     return lookup.get(value.casefold())
 
 
-def build_analysis(args, projects, keywords, has_fulltext):
+def build_analysis(args, projects, keywords, has_fulltext, has_abstract=False):
     """Validate CLI arguments and return (analysis dict, list of errors)."""
     errors = []
+    basis = "fulltext" if has_fulltext else ("abstract" if has_abstract else "title")
     related = args.related == "yes"
 
     paper_type = args.paper_type.strip().lower().replace(" ", "_")
@@ -92,8 +95,6 @@ def build_analysis(args, projects, keywords, has_fulltext):
             project_list.append(canon)
         else:
             errors.append(f"--project {p!r} is not in vocabulary.yaml projects: {', '.join(projects)}")
-    if related and not project_list:
-        errors.append("a related paper needs --project")
 
     known, proposed = [], []
     for k in _split(args.keywords):
@@ -117,9 +118,12 @@ def build_analysis(args, projects, keywords, has_fulltext):
         "evidence": list(args.evidence or []),
         "reasoning": args.reasoning.strip(),
         "fulltext_used": has_fulltext,
-        # Without full text a "not related" call is a guess from the title, and
-        # a wrong rejection is never seen again. Send those to a human instead.
-        "needs_human": (not related and not has_fulltext),
+        # Without full text a "not related" call rests on the abstract or only
+        # the title, and a wrong rejection is never seen again. Only a
+        # confident call from a real abstract may reject; the rest go to a human.
+        "evidence_basis": basis,
+        "needs_human": (not related and basis != "fulltext"
+                        and (basis == "title" or confidence < CONFIDENT_REJECTION)),
         "analyzed_by": args.model,
         "analyzed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
@@ -182,7 +186,8 @@ def main(argv=None):
     if not path.exists():
         sys.exit(f"error: {path} not found")
     projects, keywords = load_vocabulary()
-    analysis, errors = build_analysis(args, projects, keywords, has_real_fulltext(path))
+    has_abstract = bool((load_citation(path).get("abstract") or "").strip())
+    analysis, errors = build_analysis(args, projects, keywords, has_real_fulltext(path), has_abstract)
     if errors:
         print("Not recorded. Fix and rerun:", *[f"  - {e}" for e in errors], sep="\n", file=sys.stderr)
         sys.exit(2)

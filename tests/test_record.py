@@ -8,12 +8,12 @@ from discovery import record as rec
 GOOD_TEXT = "Methods. We imaged CA1 with a UCLA Miniscope V4. " * 200
 
 
-def make_paper(tmp_path, text=None, bib=None):
+def make_paper(tmp_path, text=None, bib=None, abstract=None):
     pdir = tmp_path / "pipeline" / "in-progress"
     pdir.mkdir(parents=True)
     path = pdir / "smith_2024_x.yaml"
     path.write_text(yaml.safe_dump({"doi": "10.1/x", "title": "X", "stage": "in-progress",
-                                    "analysis": {"status": "pending"}}))
+                                    "abstract": abstract, "analysis": {"status": "pending"}}))
     if text is not None:
         path.with_suffix(".txt").write_text(text)
     if bib is not None:
@@ -100,3 +100,13 @@ def test_second_opinion_keeps_history(tmp_path):
     assert a["analyzed_by"] == "sonnet"
     assert [h["analyzed_by"] for h in a["history"]] == ["haiku"]
     assert rejected.with_suffix(".txt").exists()
+
+
+@pytest.mark.parametrize("confidence,stage", [("0.9", "rejected"), ("0.6", "reviewed")])
+def test_abstract_only_rejection_needs_confidence(tmp_path, confidence, stage):
+    path = make_paper(tmp_path, abstract="We recorded with silicon probes in CA1.")
+    run(path, "--related", "no", "--confidence", confidence, "--paper-type", "unrelated",
+        "--reasoning", "Electrophysiology only.")
+    a = yaml.safe_load((tmp_path / "pipeline" / stage / path.name).read_text())["analysis"]
+    assert a["evidence_basis"] == "abstract"
+    assert a["needs_human"] is (stage == "reviewed")
