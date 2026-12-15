@@ -64,3 +64,23 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.375267+00:00'
+abstract: Unlocking the neural regulation of complex behavior is a foundational goal
+  of brain science. Touchscreen-based assessments of behavior have been used extensively
+  in the pursuit of this goal, with traditional pharmacological and neurochemical
+  approaches being employed to provide key insights into underlying neural systems.
+  So far, optically based approaches to measure and manipulate neural function, which
+  have begun to revolutionize our understanding of relatively simple behaviors, have
+  been less widely adopted for more complex cognitive functions of the type assessed
+  with touchscreen-based behavioral tasks. Here we provide guidance and procedural
+  descriptions to enable researchers to integrate optically based manipulation and
+  measurement techniques into their touchscreen experimental systems. We focus primarily
+  on three techniques, optogenetic manipulation, fiber photometry and microendoscopic
+  imaging, describing experimental design adjustments that we have found to be critical
+  to the successful integration of these approaches with extant touchscreen behavior
+  pipelines. These include factors related to surgical procedures and timing, alterations
+  to touchscreen operant environments and approaches to synchronizing light delivery
+  and task design. A detailed protocol is included for each of the three techniques,
+  covering their use from implementation through data analysis. The procedures in
+  this protocol can be conducted in as short a time as a few days or over the course
+  of weeks or months.
+abstract_source: europepmc

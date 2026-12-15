@@ -27,7 +27,7 @@ bibtex_raw: ' @article{Levy_2023, title={Hippocampal remapping induced by new be
   '
 bibtex_source: crossref
 fulltext:
-  source: unpaywall
+  source: copied from levy_2023_hippocampal (same paper)
   pdf_local_path: null
 analysis:
   status: pending

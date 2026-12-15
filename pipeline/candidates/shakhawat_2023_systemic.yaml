@@ -52,3 +52,29 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321373+00:00'
+abstract: The enhancement of associative synaptic plasticity often results in impaired
+  rather than enhanced learning. Previously, we proposed that such learning impairments
+  can result from saturation of the plasticity mechanism (Nguyen-Vu et al., 2017),
+  or, more generally, from a history-dependent change in the threshold for plasticity.
+  This hypothesis was based on experimental results from mice lacking two class I
+  major histocompatibility molecules, MHCI H2-Kb and H2-Db (MHCI KbDb-/-), which have
+  enhanced associative long-term depression at the parallel fiber-Purkinje cell synapses
+  in the cerebellum (PF-Purkinje cell LTD). Here, we extend this work by testing predictions
+  of the threshold metaplasticity hypothesis in a second mouse line with enhanced
+  PF-Purkinje cell LTD, the Fmr1 knockout mouse model of Fragile X syndrome (FXS).
+  Mice lacking Fmr1 gene expression in cerebellar Purkinje cells (L7-Fmr1 KO) were
+  selectively impaired on two oculomotor learning tasks in which PF-Purkinje cell
+  LTD has been implicated, with no impairment on LTD-independent oculomotor learning
+  tasks. Consistent with the threshold metaplasticity hypothesis, behavioral pre-training
+  designed to reverse LTD at the PF-Purkinje cell synapses eliminated the oculomotor
+  learning deficit in the L7-Fmr1 KO mice, as previously reported in MHCI KbDb-/-mice.
+  In addition, diazepam treatment to suppress neural activity and thereby limit the
+  induction of associative LTD during the pre-training period also eliminated the
+  learning deficits in L7-Fmr1 KO mice. These results support the hypothesis that
+  cerebellar LTD-dependent learning is governed by an experience-dependent sliding
+  threshold for plasticity. An increased threshold for LTD in response to elevated
+  neural activity would tend to oppose firing rate stability, but could serve to stabilize
+  synaptic weights and recently acquired memories. The metaplasticity perspective
+  could inform the development of new clinical approaches for addressing learning
+  impairments in autism and other disorders of the nervous system.
+abstract_source: openalex

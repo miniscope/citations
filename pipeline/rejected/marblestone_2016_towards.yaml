@@ -1,0 +1,53 @@
+doi: 10.1101/058545
+openalex_id: W2437478628
+pmid: null
+pmcid: null
+title: Towards an integration of deep learning and neuroscience
+authors:
+- first: Adam
+  last: Marblestone
+- first: Greg
+  last: Wayne
+- first: Konrad P.
+  last: Körding
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2016
+publication_date: '2016-06-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2016/08/22/058545.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Marblestone_2016, title={Towards an integration of deep learning
+  and neuroscience}, url={http://dx.doi.org/10.1101/058545}, DOI={10.1101/058545},
+  publisher={openRxiv}, author={Marblestone, Adam Henry and Wayne, Greg and Kording,
+  Konrad P}, year={2016}, month=jun }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/marblestone_2016_toward.yaml
+  reasoning: Same paper as candidates/marblestone_2016_toward.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.323136+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+published_doi: 10.3389/fncom.2016.00094

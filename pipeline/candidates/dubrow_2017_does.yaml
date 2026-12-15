@@ -48,3 +48,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318025+00:00'
+abstract: Theories of episodic memory have generally proposed that individual memory
+  traces are linked together by a representation of context that drifts slowly over
+  time. Recent data challenge the notion that contextual drift is always slow and
+  passive. In particular, changes in one's external environment or internal model
+  induce discontinuities in memory that are reflected in sudden changes in neural
+  activity, suggesting that context can shift abruptly. Furthermore, context change
+  effects are sensitive to top-down goals, suggesting that contextual drift may be
+  an active process. These findings call for revising models of the role of context
+  in memory, in order to account for abrupt contextual shifts and the controllable
+  nature of context change.
+abstract_source: europepmc

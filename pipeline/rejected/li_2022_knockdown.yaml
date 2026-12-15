@@ -1,0 +1,71 @@
+doi: 10.21203/rs.3.rs-1936095/v1
+openalex_id: W4293702171
+pmid: null
+pmcid: null
+title: Knockdown of METTL16 Disrupts Learning and Memory by Reducing the Stability
+  of MAT2A mRNA
+authors:
+- first: Sha
+  last: Li
+- first: Runjiao
+  last: Zhang
+- first: Yizhou
+  last: Zhang
+- first: Fangzhen
+  last: Guo
+- first: Guannan
+  last: Huang
+- first: Yan
+  last: Zhao
+- first: Bingyu
+  last: Chen
+- first: Chang
+  last: Wang
+- first: Chengran
+  last: Cui
+- first: Yichun
+  last: Shi
+- first: Huixian
+  last: Cui
+journal: Research Square
+publication_year: 2022
+publication_date: '2022-08-30'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.researchsquare.com/article/rs-1936095/latest.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Li_2022, title={Knockdown of METTL16 Disrupts Learning and
+  Memory by Reducing the Stability of MAT2A mRNA}, url={http://dx.doi.org/10.21203/rs.3.rs-1936095/v1},
+  DOI={10.21203/rs.3.rs-1936095/v1}, publisher={Springer Science and Business Media
+  LLC}, author={Li, Sha and Zhang, Runjiao and Zhang, Yizhou and Guo, Fangzhen and
+  Huang, Guannan and Zhao, Yan and Chen, Bingyu and Wang, Chang and Cui, Chengran
+  and Shi, Yichun and Cui, Huixian}, year={2022}, month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/zhang_2022_knockdown.yaml
+  reasoning: Same paper as candidates/zhang_2022_knockdown.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325692+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'

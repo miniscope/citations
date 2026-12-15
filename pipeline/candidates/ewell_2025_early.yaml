@@ -69,3 +69,23 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.375677+00:00'
+published_doi: null
+abstract: SUMMARY The dentate gyrus of the hippocampal formation utilizes sparse neural
+  coding to support memory formation. In temporal lobe epilepsy (TLE), the dentate
+  undergoes extensive restructuring, including loss of local inhibition. It is unknown
+  how circuit changes impact dentate network computations in awake behaving animals.
+  Here we perform high-density tetrode recordings from the dentate in male rats treated
+  with systemic kainic acid (KA) to induce TLE. In KA-treated rats, dentate spatial
+  representations were less precise at the single neuron level, however the stability
+  of the spatial code in representing repeated visits to the same location was retained
+  at the population level. Despite spared spatial representation, the network computations
+  for pattern separation were disrupted. The reorganized dentate network in KA-treated
+  rats generated less distinct population activity patterns for different environments,
+  specifically as a result of impaired rate-remapping. Changes in network computations
+  paralleled impairments in a dentate-dependent memory task, potentially providing
+  a link between altered pattern separation and behavioral discrimination. These deficits
+  were present in animals with confirmed dentate circuit reorganization that had not
+  yet developed spontaneous seizures – suggesting that the dentate network changes
+  underlying altered rate-remapping and impaired dentate-dependent memory occur early
+  in epileptogenesis.
+abstract_source: europepmc

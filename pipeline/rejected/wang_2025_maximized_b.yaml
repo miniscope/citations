@@ -1,0 +1,57 @@
+doi: 10.7554/elife.108991.1
+openalex_id: W4417507404
+pmid: null
+pmcid: null
+title: Maximized field-of-view deep-brain calcium imaging through gradient-index lenses
+authors:
+- first: Chenmao
+  last: Wang
+- first: Zongyue
+  last: Cheng
+- first: Y.
+  last: Li
+- first: Jianian
+  last: Lin
+- first: Meng
+  last: Cui
+journal: eLife
+publication_year: 2025
+publication_date: '2025-12-19'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.108991.1
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Wang_2025, title={Maximized field-of-view deep-brain calcium
+  imaging through gradient-index lenses}, url={http://dx.doi.org/10.7554/elife.108991.1},
+  DOI={10.7554/elife.108991.1}, publisher={eLife Sciences Publications, Ltd}, author={Wang,
+  Chenmao and Cheng, Zongyue and Li, Yuting and Lin, Jianian and Cui, Meng}, year={2025},
+  month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/wang_2025_maximized_a.yaml
+  reasoning: Same paper as candidates/wang_2025_maximized_a.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019890+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'

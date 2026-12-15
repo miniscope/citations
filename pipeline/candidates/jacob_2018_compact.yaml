@@ -40,7 +40,7 @@ bibtex_raw: ' @article{Jacob_2018, title={A Compact Head‐Mounted Endoscope for
   '
 bibtex_source: crossref
 fulltext:
-  source: null
+  source: copied from jacob_2018_compact_a (same paper)
   pdf_local_path: null
 analysis:
   status: pending

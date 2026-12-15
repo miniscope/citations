@@ -48,3 +48,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318597+00:00'
+abstract: Extensive work in computational modeling has highlighted the advantages
+  for employing sparse yet distributed data representation and storage Kanerva (1998),
+  properties that extend to neuronal networks encoding mnemonic information (memory
+  traces or engrams). While neurons that participate in an engram are distributed
+  across multiple brain regions, within each region, the cellular sparsity of the
+  mnemonic representation appears to be quite fixed. Although technological advances
+  have enabled significant progress in identifying and manipulating engrams, relatively
+  little is known about the region-dependent microcircuit rules governing the cellular
+  sparsity of an engram. Here we review recent studies examining the mechanisms that
+  help shape engram architecture and examine how these processes may regulate memory
+  function. We speculate that countervailing forces in local microcircuits contribute
+  to the generation and maintenance of engrams and discuss emerging questions regarding
+  how engrams are formed, stored and used.
+abstract_source: europepmc

@@ -48,3 +48,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318863+00:00'
+abstract: In the century since the notion of the “engram” was first introduced to
+  describe the physical manifestation of memory, new technologies for identifying
+  cellular activity have enabled us to deepen our understanding of the possible physical
+  substrate of memory. A number of studies have shown that memories are stored in
+  a sparse population of neurons known as a neural ensemble or engram cells. While
+  earlier investigations highlighted that the stability of neural ensembles underlie
+  a memory representation, recent studies have found that neural ensembles are more
+  dynamic and fluid than previously understood. Additionally, a number of studies
+  have begun to dissect the cellular and molecular diversity of functionally distinct
+  sub-populations of cells contained within an engram. We propose that ensemble fluidity
+  and compositional heterogeneity support memory flexibility and functional diversity.
+abstract_source: semanticscholar

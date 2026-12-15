@@ -1,0 +1,65 @@
+doi: 10.1101/540856
+openalex_id: W2911697779
+pmid: null
+pmcid: null
+title: Class IIa HDACs regulate learning and memory through dynamic experience-dependent
+  repression of transcription
+authors:
+- first: Yongchuan
+  last: Zhu
+- first: Min
+  last: Huang
+- first: Eric A.
+  last: Bushong
+- first: Marco
+  last: Uytiepo
+- first: Elizabeth
+  last: Beutter
+- first: Daniel
+  last: Boemer
+- first: Mark H.
+  last: Ellisman
+- first: Anton
+  last: Maximov
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2019
+publication_date: '2019-02-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2019/07/24/540856.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zhu_2019, title={Class IIa HDACs regulate learning and memory
+  through dynamic experience-dependent repression of transcription}, url={http://dx.doi.org/10.1101/540856},
+  DOI={10.1101/540856}, publisher={openRxiv}, author={Zhu, Yongchuan and Huang, Min
+  and Bushong, Eric and Uytiepo, Marco and Beutter, Elizabeth and Boemer, Daniel and
+  Ellisman, Mark and Maximov, Anton}, year={2019}, month=Feb }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/zhu_2019_class.yaml
+  reasoning: Same paper as candidates/zhu_2019_class.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.323574+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+published_doi: 10.1038/s41467-019-11409-0

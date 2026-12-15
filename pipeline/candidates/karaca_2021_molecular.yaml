@@ -46,3 +46,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322465+00:00'
+abstract: Understanding how we learn and remember has been a long-standing question
+  in neuroscience. Technological developments of the past 15 years have allowed for
+  dramatically increased access to the neurons that hold the physical representation
+  of memory, also known as a memory trace or engram. Such developments have tremendously
+  facilitated advancement of the memory field, since they made possible interrogation
+  of the cellular and molecular mechanisms underlying memory formation with unprecedented
+  cellular specificity. Here, we discuss the studies that have investigated rules
+  governing neuronal recruitment to a particular memory engram. Furthermore, we provide
+  an overview of the evidence that functional and structural changes associated with
+  memory consolidation occur in engram neurons. Moreover, we summarize the expanding
+  literature showing that transcriptional regulatory factors such as transcription
+  factors and epigenetic mechanisms play an important role in the maintained allocation
+  of behaviorally-selected neurons to an engram. Together, these studies have begun
+  elucidating how neuronal networks are selected and modified in order to support
+  memory formation and storage.
+abstract_source: semanticscholar

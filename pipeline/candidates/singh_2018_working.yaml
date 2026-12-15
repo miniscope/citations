@@ -48,3 +48,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320584+00:00'
+abstract: A growing body of evidence suggests that short-term memory does not only
+  store the identity of recently experienced stimuli, but also information about when
+  they were presented. This representation of 'what' happened 'when' constitutes a
+  neural timeline of recent past. Behavioral results suggest that people can sequentially
+  access memories for the recent past, as if they were stored along a timeline to
+  which attention is sequentially directed. In the short-term judgment of recency
+  (JOR) task, the time to choose between two probe items depends on the recency of
+  the more recent probe but not on the recency of the more remote probe. This pattern
+  of results suggests a backward self-terminating search model. We review recent neural
+  evidence from the macaque lateral prefrontal cortex (lPFC) (Tiganj, Cromer, Roy,
+  Miller, & Howard, in press) and behavioral evidence from human JOR task (Singh &
+  Howard, 2017) bearing on this question. Notably, both lines of evidence suggest
+  that the timeline is logarithmically compressed as predicted by Weber-Fechner scaling.
+  Taken together, these findings provide an integrative perspective on temporal organization
+  and neural underpinnings of short-term memory.
+abstract_source: europepmc

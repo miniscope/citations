@@ -46,3 +46,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317580+00:00'
+abstract: The dentate gyrus (DG) has a key role in hippocampal memory formation. Intriguingly,
+  DG lesions impair many, but not all, hippocampus-dependent mnemonic functions, indicating
+  that the rest of the hippocampus (CA1-CA3) can operate autonomously under certain
+  conditions. An extensive body of theoretical work has proposed how the architectural
+  elements and various cell types of the DG may underlie its function in cognition.
+  Recent studies recorded and manipulated the activity of different neuron types in
+  the DG during memory tasks and have provided exciting new insights into the mechanisms
+  of DG computational processes, particularly for the encoding, retrieval and discrimination
+  of similar memories. Here, we review these DG-dependent mnemonic functions in light
+  of the new findings and explore mechanistic links between the cellular and network
+  properties of, and the computations performed by, the DG.
+abstract_source: europepmc

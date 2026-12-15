@@ -75,3 +75,22 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.325145+00:00'
+published_doi: null
+abstract: Cooperation is a hallmark of social species, enabling individuals to achieve
+  goals that are unattainable alone. Across species, cooperative behaviors are often
+  organized by distinct social roles such as leaders and followers, yet the neural
+  mechanisms supporting such role-based coordination remain elusive. Here we introduce
+  a new paradigm for studying cooperation in mice, where pairs of animals engage in
+  a joint spatial foraging task that naturally gives rise to stable leader-follower
+  roles predictive of learning speed. Disruption of medial prefrontal cortex (mPFC)
+  activity, particularly in followers, impairs cooperation and induces reciprocal
+  shifts in how animals weigh self- and partner-related cues for decision-making.
+  Calcium imaging reveals that mPFC encodes both leadership dynamics and an egocentric
+  social value map of the partner’s position, each in an asymmetric, role-specific
+  manner. Combining this behavior with a novel multi-agent inverse reinforcement learning
+  framework, we identify latent value functions that guide cooperative decisions and
+  are decodable from mPFC activity. These findings uncover fundamental neural computations
+  that support cooperation, revealing how social roles shape decision-making in real
+  time. Our work opens new avenues for investigating the cellular and circuit basis
+  of social cognition and collective behavior.
+abstract_source: europepmc

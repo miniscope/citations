@@ -1,0 +1,75 @@
+doi: 10.1101/2020.08.05.238741
+openalex_id: W3047040413
+pmid: null
+pmcid: null
+title: Dynamic patterns of correlated activity in the prefrontal cortex encode information
+  about social behavior
+authors:
+- first: Nicholas A.
+  last: Frost
+- first: Anna
+  last: Haggart
+- first: Vikaas S.
+  last: Sohal
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2020
+publication_date: '2020-08-06'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2020/11/04/2020.08.05.238741.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Frost_2020, title={Dynamic patterns of correlated activity
+  in the prefrontal cortex encode information about social behavior}, url={http://dx.doi.org/10.1101/2020.08.05.238741},
+  DOI={10.1101/2020.08.05.238741}, publisher={openRxiv}, author={Frost, Nicholas A.
+  and Haggart, Anna and Sohal, Vikaas S.}, year={2020}, month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/frost_2021_dynamic.yaml
+  reasoning: Same paper as candidates/frost_2021_dynamic.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.323627+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+abstract: New technologies have made it possible to measure activity from many neurons
+  simultaneously. Nevertheless, most studies still analyze the activity of simultaneously
+  recorded neurons one-at-a-time, then group together neurons which increase their
+  activity during similar behaviors into an ‘ensemble.’ This notion of an ensemble
+  ignores the ability of neurons to act collectively, and encode and transmit information
+  in ways that are not reflected by their individual activity levels. We used microendoscopic
+  GCaMP imaging to measure prefrontal activity while mice were either alone or engaged
+  in social interaction. We developed new approaches, using neural network classifiers
+  and surrogate (shuffled) datasets, to characterize how neurons synergistically transmit
+  information about social behavior. Surrogate datasets which preserve behaviorally-specific
+  patterns of coactivity (correlations) outperform those which preserve behaviorally-driven
+  changes in activity levels but not correlated activity. This shows that prefrontal
+  neurons act collectively to transmit information about socialization, because social
+  behavior elicits increases in correlated activity that are not explained simply
+  by the activity levels of the underlying neurons. Notably, this ability of correlated
+  activity to enhance the information transmitted by neuronal ensembles is lost in
+  mice lacking the autism-associated gene Shank3. These results show that synergy
+  is an important concept for the coding of social behavior which can be disrupted
+  in disease states, reveal a specific mechanism underlying this synergy (social behavior
+  increases correlated activity within specific ensembles), and outlines methods for
+  studying how neurons within an ensemble can work together to encode information.
+published_doi: 10.1371/journal.pbio.3001235

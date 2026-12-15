@@ -46,3 +46,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318339+00:00'
+abstract: Recent evidence demonstrates that new events are learned in the context
+  of their relationships to existing memories. Within the hippocampus and medial prefrontal
+  cortex, related memories are represented by integrated codes that connect events
+  experienced at different times and places. Integrated codes form the basis of spatial,
+  temporal, and conceptual maps of experience. These maps represent information that
+  goes beyond direct experience and support generalization behaviors that require
+  knowledge be used in new ways. The degree to which an individual memory is integrated
+  into a coherent map is determined by its spatial, temporal, and conceptual proximity
+  to existing knowledge. Integration is observed over a wide range of scales, suggesting
+  that memories contain information about both broad and fine-grained contexts.
+abstract_source: europepmc

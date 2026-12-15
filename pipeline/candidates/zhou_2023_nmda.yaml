@@ -40,7 +40,7 @@ bibtex_raw: ' @article{Zhou_2023, title={NMDA Receptors Control Activity Hierarc
   '
 bibtex_source: crossref
 fulltext:
-  source: pmc
+  source: europepmc
   pdf_local_path: null
 analysis:
   status: pending
@@ -77,3 +77,4 @@ abstract: While it is known that associative memory is preferentially encoded by
   hierarchy and identifies NMDA receptors as a key factor that controls the hierarchy.
   It presents the first evidence suggesting that hierarchy disruption by NMDAR blockade
   causes dissociation and psychosis.
+published_doi: null

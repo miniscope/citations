@@ -1,0 +1,88 @@
+doi: 10.1101/2020.03.03.973131
+openalex_id: W3010301547
+pmid: null
+pmcid: null
+title: A neural code for egocentric spatial maps in the human medial temporal lobe
+authors:
+- first: Lukas
+  last: Kunz
+- first: Armin
+  last: Brandt
+- first: Peter C.
+  last: Reinacher
+- first: Bernhard P.
+  last: Staresina
+- first: Eric T.
+  last: Reifenstein
+- first: Christoph T.
+  last: Weidemann
+- first: Nora A.
+  last: Herweg
+- first: Melina
+  last: Tsitsiklis
+- first: Richard
+  last: Kempter
+- first: Michael J.
+  last: Kahana
+- first: Andreas
+  last: Schulze‐Bonhage
+- first: Joshua
+  last: Jacobs
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2020
+publication_date: '2020-03-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1101/2020.03.03.973131
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kunz_2020, title={A neural code for egocentric spatial maps
+  in the human medial temporal lobe}, url={http://dx.doi.org/10.1101/2020.03.03.973131},
+  DOI={10.1101/2020.03.03.973131}, publisher={openRxiv}, author={Kunz, Lukas and Brandt,
+  Armin and Reinacher, Peter C. and Staresina, Bernhard P. and Reifenstein, Eric T.
+  and Weidemann, Christoph T. and Herweg, Nora A. and Tsitsiklis, Melina and Kempter,
+  Richard and Kahana, Michael J. and Schulze-Bonhage, Andreas and Jacobs, Joshua},
+  year={2020}, month=Mar }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/kunz_2021_neural.yaml
+  reasoning: Same paper as candidates/kunz_2021_neural.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375316+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+abstract: 'Summary Spatial navigation relies on neural systems that encode information
+  about places, distances, and directions in relation to the external world or relative
+  to the navigating organism. Since the proposal of cognitive maps, the neuroscience
+  of navigation has focused on allocentric (world-referenced) neural representations
+  including place, grid, and head-direction cells. Here, using single-neuron recordings
+  during virtual navigation, we identify “anchor cells” in the human brain as a neural
+  code for egocentric (self-centered) spatial maps: Anchor cells represent egocentric
+  directions towards “anchor points” located in the environmental center or periphery.
+  Anchor cells were abundant in parahippocampal cortex, supported full vectorial representations
+  of egocentric space, and were integrated into a neural memory network. Neurons encoding
+  allocentric direction complemented anchor-cell activity, potentially assisting anchor
+  cells in transforming percepts into allocentric representations. Anchor cells may
+  facilitate egocentric navigation strategies, may support route planning from egocentric
+  viewpoints, and may underlie the first-person perspective in episodic memories.'
+published_doi: 10.1016/j.neuron.2021.06.019

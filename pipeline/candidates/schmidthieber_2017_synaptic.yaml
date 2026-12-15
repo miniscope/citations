@@ -44,3 +44,11 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319972+00:00'
+abstract: Synaptic integrative mechanisms have profound effects on electrical signaling
+  in the brain that, although largely hidden from recording methods that observe the
+  spiking activity of neurons, may be critical for the encoding, storage and retrieval
+  of information. Here we review roles for synaptic integrative mechanisms in the
+  selection, generation and plasticity of place and grid fields, and in related temporal
+  codes for the representation of space. We outline outstanding questions and challenges
+  in the testing of hypothesized models for spatial computation and memory.
+abstract_source: europepmc

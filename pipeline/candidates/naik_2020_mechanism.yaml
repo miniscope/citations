@@ -53,3 +53,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374076+00:00'
+abstract: Seizures cause retrograde amnesia, but underlying mechanisms are poorly
+  understood. We tested whether seizure activated neuronal circuits overlap with spatial
+  memory engram and whether seizures saturate LTP in engram cells. A seizure caused
+  retrograde amnesia for spatial memory task. Spatial learning and a seizure caused
+  cFos expression and synaptic plasticity overlapping set of neurons in the CA1 of
+  the hippocampus. Recordings from learning-labeled CA1 pyramidal neurons showed potentiated
+  synapses. Seizure-tagged neurons were also more excitable with larger rectifying
+  excitatory postsynaptic currents than surrounding unlabeled neurons. These neurons
+  had enlarged dendritic spines and saturated LTP. A seizure immediately after learning,
+  reset the memory engram. Seizures cause retrograde amnesia through shared ensembles
+  and mechanisms.
+abstract_source: europepmc

@@ -1,0 +1,62 @@
+doi: 10.1101/2023.02.02.526824
+openalex_id: W4319231002
+pmid: null
+pmcid: PMC9915633
+title: Erasable Hippocampal Neural Signatures Predict Memory Discrimination
+authors:
+- first: Nathaniel R.
+  last: Kinsky
+- first: Daniel J.
+  last: Orlin
+- first: Evan A.
+  last: Ruesch
+- first: Brian
+  last: Kim
+- first: Siria
+  last: Coello
+- first: Kamran
+  last: Diba
+- first: Steve
+  last: Ramirez
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2023
+publication_date: '2023-02-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2023/03/04/2023.02.02.526824.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kinsky_2023, title={Erasable Hippocampal Neural Signatures
+  Predict Memory Discrimination}, url={http://dx.doi.org/10.1101/2023.02.02.526824},
+  DOI={10.1101/2023.02.02.526824}, publisher={openRxiv}, author={Kinsky, Nathaniel
+  R. and Orlin, Daniel J. and Ruesch, Evan A. and Kim, Brian and Coello, Siria and
+  Diba, Kamran and Ramirez, Steve}, year={2023}, month=Feb }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: reviewed/kinsky_2023_erasable_a.yaml
+  reasoning: Same paper as reviewed/kinsky_2023_erasable_a.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.324634+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+published_doi: 10.1016/j.celrep.2025.115391

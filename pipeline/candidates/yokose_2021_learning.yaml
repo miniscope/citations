@@ -46,3 +46,8 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321430+00:00'
+abstract: Memory engram cells are a subpopulation of neurons activated during learning,
+  and are necessary and sufficient for memory recall. New findings show that relearning
+  induces the turnover of the memory engram cell population involved in fear memory
+  recall.
+abstract_source: europepmc

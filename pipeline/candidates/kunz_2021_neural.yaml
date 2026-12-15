@@ -69,3 +69,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.373479+00:00'
+abstract: Spatial navigation and memory rely on neural systems that encode places,
+  distances, and directions in relation to the external world or relative to the navigating
+  organism. Place, grid, and head-direction cells form key units of world-referenced,
+  allocentric cognitive maps, but the neural basis of self-centered, egocentric representations
+  remains poorly understood. Here, we used human single-neuron recordings during virtual
+  spatial navigation tasks to identify neurons providing a neural code for egocentric
+  spatial maps in the human brain. Consistent with previous observations in rodents,
+  these neurons represented egocentric bearings toward reference points positioned
+  throughout the environment. Egocentric bearing cells were abundant in the parahippocampal
+  cortex and supported vectorial representations of egocentric space by also encoding
+  distances toward reference points. Beyond navigation, the observed neurons showed
+  activity increases during spatial and episodic memory recall, suggesting that egocentric
+  bearing cells are not only relevant for navigation but also play a role in human
+  memory.
+abstract_source: europepmc

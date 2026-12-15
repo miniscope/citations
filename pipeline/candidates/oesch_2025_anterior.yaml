@@ -51,3 +51,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.324498+00:00'
+published_doi: null
+abstract: In dynamic environments, animals must closely monitor the effects of their
+  actions to inform switches in behavioral strategy. Anterior cingulate cortex (ACC)
+  neurons track decision outcomes in these environments. Yet, it remains unclear whether
+  ACC neurons similarly monitor behavioral history in static environments and, if
+  so, whether these signals are distinct from movement representations. We recorded
+  large-scale ACC activity in freely moving mice making visual evidence-accumulation
+  decisions. Many ACC neurons exhibited nonlinear mixed selectivity for previous choices
+  and outcomes (trial history) and were modulated by movements. Trial history could
+  be stably decoded from population activity and accounted for a separable component
+  of neural activity than posture and movements. Trial history encoding was conserved
+  across different subjects and was unaffected by fluctuating behavioral biases. These
+  findings demonstrate that trial history monitoring in ACC is implemented in a conserved
+  population code that is independent of the volatility of subjects’ task environment.
+abstract_source: europepmc

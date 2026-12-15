@@ -1,0 +1,60 @@
+doi: 10.1101/2023.09.17.555183
+openalex_id: W4386838203
+pmid: null
+pmcid: null
+title: Neural correlates of visual object recognition in rats
+authors:
+- first: Juliana Y.
+  last: Rhee
+- first: César
+  last: Echavarría
+- first: Ed
+  last: Soucy
+- first: Joel
+  last: Greenwood
+- first: Javier
+  last: Masís
+- first: David
+  last: Cox
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2023
+publication_date: '2023-09-17'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2023/09/17/2023.09.17.555183.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Rhee_2023, title={Neural correlates of visual object recognition
+  in rats}, url={http://dx.doi.org/10.1101/2023.09.17.555183}, DOI={10.1101/2023.09.17.555183},
+  publisher={openRxiv}, author={Rhee, Juliana Y. and Echavarría, César and Soucy,
+  Ed and Greenwood, Joel and Masís, Javier A. and Cox, David D.}, year={2023}, month=sep
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/rhee_2025_neural.yaml
+  reasoning: Same paper as candidates/rhee_2025_neural.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019644+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+published_doi: 10.1016/j.celrep.2025.115461

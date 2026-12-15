@@ -49,3 +49,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.373886+00:00'
+abstract: Epileptic encephalopathies are generally considered to be functional disruptions
+  in the balance between neural excitation and inhibition. Excitatory and inhibitory
+  voltage-gated ion channels are key targets of antiepileptic drugs, playing a critical
+  role in regulating neuronal excitation and synaptic transmission. Recent research
+  has highlighted the significance of ion channels in various aspects of epilepsy,
+  including presynaptic neurotransmitter release, intrinsic neuronal excitability,
+  and neural synchrony. Genetic alterations in excitatory and inhibitory ion channels
+  within principal neurons and in inhibitory interneurons have also been identified
+  as key contributors to the development of epilepsies. We review these recent studies
+  and shed light on the bidirectional relationship between epilepsy and neuronal excitability
+  and the latest advancements in pharmacological therapeutics targeting ion channels
+  for epilepsy treatment.
+abstract_source: europepmc

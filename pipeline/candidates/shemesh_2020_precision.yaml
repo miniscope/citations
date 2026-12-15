@@ -117,3 +117,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318009+00:00'
+abstract: Methods for one-photon fluorescent imaging of calcium dynamics can capture
+  the activity of hundreds of neurons across large fields of view at a low equipment
+  complexity and cost. In contrast to two-photon methods, however, one-photon methods
+  suffer from higher levels of crosstalk from neuropil, resulting in a decreased signal-to-noise
+  ratio and artifactual correlations of neural activity. We address this problem by
+  engineering cell-body-targeted variants of the fluorescent calcium indicators GCaMP6f
+  and GCaMP7f. We screened fusions of GCaMP to natural, as well as artificial, peptides
+  and identified fusions that localized GCaMP to within 50 μm of the cell body of
+  neurons in mice and larval zebrafish. One-photon imaging of soma-targeted GCaMP
+  in dense neural circuits reported fewer artifactual spikes from neuropil, an increased
+  signal-to-noise ratio, and decreased artifactual correlation across neurons. Thus,
+  soma-targeting of fluorescent calcium indicators facilitates usage of simple, powerful,
+  one-photon methods for imaging neural calcium dynamics.
+abstract_source: europepmc

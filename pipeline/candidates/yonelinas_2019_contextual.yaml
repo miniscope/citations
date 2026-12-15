@@ -49,3 +49,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317589+00:00'
+abstract: Episodic memory reflects the ability to recollect the temporal and spatial
+  context of past experiences. Episodic memories depend on the hippocampus but have
+  been proposed to undergo rapid forgetting unless consolidated during offline periods
+  such as sleep to neocortical areas for long-term storage. Here, we propose an alternative
+  to this standard systems consolidation theory (SSCT) — a contextual binding account
+  — in which the hippocampus binds item-related and context-related information. We
+  compare these accounts in light of behavioural, lesion, neuroimaging and sleep studies
+  of episodic memory and contend that forgetting is largely due to contextual interference,
+  episodic memory remains dependent on the hippocampus across time, contextual drift
+  produces post-encoding activity and sleep benefits memory by reducing contextual
+  interference. In this Opinion, Yonelinas et al. propose that the hippocampus binds
+  together item-related and content-related information to form memories. They compare
+  the evidence for this contextual binding theory with that for another theory of
+  memory, standard systems consolidation theory.
+abstract_source: semanticscholar

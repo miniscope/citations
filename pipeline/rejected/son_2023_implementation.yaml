@@ -1,0 +1,53 @@
+doi: 10.1364/opticaopen.22080692.v1
+openalex_id: W4320485280
+pmid: null
+pmcid: null
+title: Implementation of miniaturized modular-array fluorescence microscopy for long-term
+  live-cell imaging
+authors:
+- first: Jeonghwan
+  last: Son
+- first: Qingyu
+  last: Chen
+- first: Jia
+  last: Shu
+journal: null
+publication_year: 2023
+publication_date: '2023-02-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://figshare.com/articles/preprint/Implementation_of_miniaturized_modular-array_fluorescence_microscopy_for_long-term_live-cell_imaging/22080692
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{SON_2023, title={Implementation of miniaturized modular-array
+  fluorescence microscopy for long-term live-cell imaging}, url={http://dx.doi.org/10.1364/opticaopen.22080692.v1},
+  DOI={10.1364/opticaopen.22080692.v1}, publisher={Optica Publishing Group}, author={SON,
+  JEONGHWAN and Chen, Qingyu and Jia, Shu}, year={2023}, month=Feb }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: references.bib:chen_2023_implementation
+  reasoning: Same paper as references.bib:chen_2023_implementation.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375977+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'

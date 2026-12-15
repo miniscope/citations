@@ -43,3 +43,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318723+00:00'
+abstract: The hippocampus is crucial for the formation and recall of long-term memories
+  about people, places, objects, and events. Capitalizing on high-resolution microscopy,
+  in vivo electrophysiology, and genetic manipulation, recent research in rodents
+  provides evidence for hippocampal ensemble coding on the spatial, episodic, and
+  contextual dimensions. Here we highlight the functional contribution of newly described
+  long-range connections between hippocampus and cortical areas, and the relative
+  impact of inhibitory and excitatory dynamics in generating behaviorally relevant
+  population activity. Our goal is to provide an integrated view of hippocampal circuit
+  function to understand mnemonic computations at the systems and cellular levels
+  that underlie adaptive learned behaviors.
+abstract_source: europepmc

@@ -62,3 +62,23 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.376495+00:00'
+abstract: Mesial temporal lobe epilepsy (TLE) is the most common form of acquired
+  epilepsy involving the hippocampus and is a frequent sequelae of head trauma. TLE
+  is associated with refractory seizures and significant cognitive deficits. Yet,
+  the gene expression patterns and cell types driving epileptogenesis and the associated
+  cognitive deficits are poorly understood. To address this, we performed single nucleus
+  RNA sequencing on hippocampal tissue from mice at 3 and 6 weeks following pilocarpine-induced
+  status epilepticus, a robust model of TLE. At these early timepoints, epilepsy samples
+  showed reductions in specific Cck and Lamp5-Lhx6 interneuron subclusters, alongside
+  increases in Cajal-Retzius cells, dentate granule (DG) cell precursors, and a mature
+  DG cell subcluster. Among glia, an astrocyte subcluster and a markedly expanded
+  microglia sublcuster were increased. We term this microglia population epilepsy-associated
+  microglia (EAM). The transcriptomic profile of EAM partially overlaps with microglia
+  described in models of Alzheimer’s disease and traumatic brain injury, with enrichment
+  of genes including Myo1e and Igf1 . EAM display amoeboid morphology, can be found
+  in dense clumps around pyramidal and granule cell body layers, and exhibit enlarged
+  vesicles and mitochondria on electron microscopy. Cell-cell interaction analysis
+  predict that DG cells are the main interaction partners of EAM. This dataset recapitulates
+  known cellular alterations in TLE while defining their underlying transcriptomic
+  programs, enabling mechanistic dissection of the key processes driving epileptogenesis.
+abstract_source: europepmc

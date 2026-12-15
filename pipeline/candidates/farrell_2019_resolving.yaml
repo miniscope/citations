@@ -46,3 +46,15 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318832+00:00'
+abstract: Current drug treatments for epilepsy attempt to broadly restrict excitability
+  to mask a symptom, seizures, with little regard for the heterogeneous mechanisms
+  that underlie disease manifestation across individuals. Here, we discuss the need
+  for a more complete view of epilepsy, outlining how key features at the cellular
+  and microcircuit level can significantly impact disease mechanisms that are not
+  captured by the most common methodology to study epilepsy, electroencephalography
+  (EEG). We highlight how major advances in neuroscience tool development now enable
+  multi-scale investigation of fundamental questions to resolve the currently controversial
+  understanding of seizure networks. These findings will provide essential insight
+  into what has emerged as a disconnect between the different levels of investigation
+  and identify new targets and treatment options.
+abstract_source: europepmc

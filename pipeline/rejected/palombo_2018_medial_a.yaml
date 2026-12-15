@@ -1,0 +1,56 @@
+doi: 10.31234/osf.io/xpe3q
+openalex_id: W4249462252
+pmid: null
+pmcid: null
+title: Medial temporal lobe amnesia is associated with a deficit in recovering temporal
+  context
+authors:
+- first: Daniela J.
+  last: Palombo
+- first: Joseph M. Di
+  last: Lascio
+- first: Marc W.
+  last: Howard
+- first: Mieke
+  last: Verfaellie
+journal: null
+publication_year: 2018
+publication_date: '2018-08-30'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.31234/osf.io/xpe3q
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Palombo_2018, title={Medial temporal lobe amnesia is associated
+  with a deficit in recovering temporal context}, url={http://dx.doi.org/10.31234/osf.io/xpe3q},
+  DOI={10.31234/osf.io/xpe3q}, publisher={Center for Open Science}, author={Palombo,
+  Daniela and Di Lascio, Joseph M. and Howard, Marc and Verfaellie, Mieke}, year={2018},
+  month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/palombo_2018_medial.yaml
+  reasoning: Same paper as candidates/palombo_2018_medial.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322943+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'

@@ -78,3 +78,4 @@ abstract: The precise timing of neuronal spiking relative to the brain's endogen
   preferred firing phase of opsin+ SOM neurons without altering the referenced theta
   power or phase. All software and hardware requirements to implement real-time phase
   manipulations during behavior are available online (https://github.com/ShumanLab/PhaSER).
+published_doi: null

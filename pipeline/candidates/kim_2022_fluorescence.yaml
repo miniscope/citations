@@ -44,3 +44,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317938+00:00'
+abstract: Recent progress in fluorescence imaging allows neuroscientists to observe
+  the dynamics of thousands of individual neurons, identified genetically or by their
+  connectivity, across multiple brain areas and for extended durations in awake behaving
+  mammals. We discuss advances in fluorescent indicators of neural activity, viral
+  and genetic methods to express these indicators, chronic animal preparations for
+  long-term imaging studies, and microscopes to monitor and manipulate the activity
+  of large neural ensembles. Ca2+ imaging studies of neural activity can track brain
+  area interactions and distributed information processing at cellular resolution.
+  Across smaller spatial scales, high-speed voltage imaging reveals the distinctive
+  spiking patterns and coding properties of targeted neuron-types. Collectively, these
+  innovations will propel studies of brain function and dovetail with ongoing neuroscience
+  initiatives to identify new neuron-types and develop widely applicable, non-human
+  primate models. The optical toolkit’s growing sophistication also suggests that
+  ‘Brain Observatory’ facilities would be useful open resources for future brain-imaging
+  studies.
+abstract_source: semanticscholar

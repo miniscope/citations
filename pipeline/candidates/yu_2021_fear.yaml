@@ -47,3 +47,14 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320975+00:00'
+abstract: Fear generalization is a symptom of anxiety-related disorders, including
+  acute stress disorder and post-traumatic stress disorder. Using a contextual fear
+  conditioning paradigm, we found that mice exposed to a similar neutral context but
+  not a different neutral context soon after training showed fear generalization immediately
+  after contextual fear memory consolidation (i.e., 6 h after training). This fear
+  generalization was reflected by a change not only in the total amount but also the
+  pattern of freezing between conditioned and generalized contexts. These results
+  provide insight into the factors that influence fear generalization and can facilitate
+  future studies investigating the underlying pathophysiological mechanisms of anxiety-related
+  disorders.
+abstract_source: semanticscholar

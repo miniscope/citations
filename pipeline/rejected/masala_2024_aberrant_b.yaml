@@ -1,0 +1,74 @@
+doi: 10.7554/elife.93804.2
+openalex_id: W4393853503
+pmid: null
+pmcid: null
+title: Aberrant hippocampal Ca2+ micro-waves following synapsin-dependent adeno-associated
+  viral expression of Ca2+ indicators
+authors:
+- first: Nicola
+  last: Masala
+- first: Manuel
+  last: Mittag
+- first: Eleonora Ambrad
+  last: Giovannetti
+- first: Darik A.
+  last: O’Neil
+- first: Fabian
+  last: Distler
+- first: Peter
+  last: Rupprecht
+- first: Fritjof
+  last: Helmchen
+- first: Rafael
+  last: Yuste
+- first: Martin
+  last: Fuhrmann
+- first: Heinz
+  last: Beck
+- first: Michael
+  last: Wenzel
+- first: T.
+  last: Kelly
+journal: null
+publication_year: 2024
+publication_date: '2024-04-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.93804.2
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Masala_2024, title={Aberrant hippocampal Ca2+ micro-waves following
+  synapsin-dependent adeno-associated viral expression of Ca2+ indicators}, url={http://dx.doi.org/10.7554/elife.93804.2},
+  DOI={10.7554/elife.93804.2}, publisher={eLife Sciences Publications, Ltd}, author={Masala,
+  Nicola and Mittag, Manuel and Ambrad Giovannetti, Eleonora and O’Neil, Darik A.
+  and Distler, Fabian and Rupprecht, Peter and Helmchen, Fritjof and Yuste, Rafael
+  and Fuhrmann, Martin and Beck, Heinz and Wenzel, Michael and Kelly, Tony}, year={2024},
+  month=Apr }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/masala_2024_aberrant_a.yaml
+  reasoning: Same paper as candidates/masala_2024_aberrant_a.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.323094+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'

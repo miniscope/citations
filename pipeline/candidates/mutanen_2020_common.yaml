@@ -46,3 +46,23 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320951+00:00'
+abstract: 'Our memories frequently have features in common. For example, a learned
+  sequence of words or actions can follow a common rule, which determines their serial
+  order, despite being composed of very different events [1, 2]. This common abstract
+  structure might link the fates of memories together. We tested this idea by creating
+  different types of memory task: a sequence of words or actions that either did or
+  did not have a common structure. Participants learned one of these memory tasks
+  and then they learned another type of memory task 6 h later, either with or without
+  the same structure. We then tested the newly formed memory''s susceptibility to
+  interference. We found that the newly formed memory was protected from interference
+  when it shared a common structure with the earlier memory. Specifically, learning
+  a sequence of words protected a subsequent sequence of actions learned hours later
+  from interference, and conversely, learning a sequence of actions protected a subsequent
+  sequence of words learned hours later from interference provided the sequences shared
+  a common structure. Yet this protection of the newly formed memory came at a cost.
+  The earlier memory had disrupted recall when it had the same rather than a different
+  structure to the newly formed and protected memory. Thus, a common structure can
+  determine what is retained (i.e., protected) and what is modified (i.e., disrupted).
+  Our work reveals that a shared common structure links the fate of otherwise different
+  types of memories together and identifies a novel mechanism for memory modification.'
+abstract_source: europepmc

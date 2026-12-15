@@ -1,0 +1,55 @@
+doi: 10.1101/526624
+openalex_id: W2912543117
+pmid: null
+pmcid: null
+title: Temporal gating of synaptic competition in the lateral amygdala by cannabinoid
+  receptor modulation of the thalamic input
+authors:
+- first: Ana
+  last: Drumond
+- first: Natália
+  last: Madeira
+- first: Rosalina
+  last: Fonseca
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2019
+publication_date: '2019-01-23'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2019/01/23/526624.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Drumond_2019, title={Temporal gating of synaptic competition
+  in the lateral amygdala by cannabinoid receptor modulation of the thalamic input},
+  url={http://dx.doi.org/10.1101/526624}, DOI={10.1101/526624}, publisher={openRxiv},
+  author={Drumond, Ana and Madeira, Natália and Fonseca, Rosalina}, year={2019}, month=Jan
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/madeira_2020_temporal.yaml
+  reasoning: Same paper as candidates/madeira_2020_temporal.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325209+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+published_doi: 10.1093/cercor/bhaa026

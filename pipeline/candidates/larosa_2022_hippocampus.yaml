@@ -46,3 +46,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319074+00:00'
+abstract: Understanding the individual variability that comes with the likelihood
+  of developing stress-related psychopathologies is of paramount importance when addressing
+  mechanisms of their neurobiology. This article focuses on the hippocampus as a region
+  that is highly influenced by chronic stress exposure and that has strong ties to
+  the development of related disorders, such as depression and post-traumatic stress
+  disorder. We first outline three commonly used animal models that have been used
+  to separate animals into susceptible and resilient cohorts. Next, we review molecular
+  and functional hippocampal markers of susceptibility and resilience. We propose
+  that the hippocampus plays a crucial role in the differences in the processing and
+  storage of stress-related information in animals with different stress susceptibilities.
+  These hippocampal markers not only help us attain a more comprehensive understanding
+  of the various facets of stress-related pathophysiology, but also could be targeted
+  for the development of new treatments.
+abstract_source: europepmc

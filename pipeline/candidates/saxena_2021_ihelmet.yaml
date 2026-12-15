@@ -50,3 +50,19 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322574+00:00'
+abstract: BACKGROUND In vivo calcium imaging using a microendoscope is a state-of-the-art
+  technique to study the cellular activity inside the brain of freely moving animals
+  such as mice or rats. A problem that can arise in social behaviour tests in rats,
+  or similar size rodents, is that one animal interferes with or may even damage the
+  miniature endoscopic camera attached to the second animal. NEW METHOD We outline
+  an inexpensive, lightweight, 3D-printed protector (iHELMET) that surrounds but is
+  not in physical contact with the camera, together with details of its design and
+  construction. RESULTS Using a simple design, we demonstrate successful protection
+  of the endoscope and recording in a social situation such as the social dominance
+  tube test. COMPARISON WITH EXISTING METHODS The helmet's 3D-printed dimensions can
+  be readily adjusted work with various micro-endoscopes, which may be more difficult
+  for the only other system of which we are aware. CONCLUSIONS In addition to camera
+  protection, features of the design aid camera stability, helping to secure more
+  optimal imaging of calcium transients in specific regions of interest during long
+  recording sessions.
+abstract_source: semanticscholar

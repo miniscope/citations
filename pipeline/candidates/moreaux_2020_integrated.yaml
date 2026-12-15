@@ -72,3 +72,17 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.373705+00:00'
+abstract: We propose a new paradigm for dense functional imaging of brain activity
+  to surmount the limitations of present methodologies. We term this approach "integrated
+  neurophotonics"; it combines recent advances in microchip-based integrated photonic
+  and electronic circuitry with those from optogenetics. This approach has the potential
+  to enable lens-less functional imaging from within the brain itself to achieve dense,
+  large-scale stimulation and recording of brain activity with cellular resolution
+  at arbitrary depths. We perform a computational study of several prototype 3D architectures
+  for implantable probe-array modules that are designed to provide fast and dense
+  single-cell resolution (e.g., within a 1-mm 3 volume of mouse cortex comprising
+  ∼100,000 neurons). We describe progress toward realizing integrated neurophotonic
+  imaging modules, which can be produced en masse with current semiconductor foundry
+  protocols for chip manufacturing. Implantation of multiple modules can cover extended
+  brain regions.
+abstract_source: europepmc

@@ -55,3 +55,18 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.325076+00:00'
+published_doi: 10.1016/j.celrep.2025.116229
+abstract: The striatum is required for normal action selection, movement, and sensorimotor
+  learning. Although action-specific striatal ensembles have been well documented,
+  it is not well understood how these ensembles are formed and how their dynamics
+  may evolve throughout motor learning. Here we used longitudinal 2-photon Ca 2+ imaging
+  of dorsal striatal neurons in head-fixed mice as they learned to self-generate locomotion.
+  We observed a significant activation of both direct- and indirect-pathway spiny
+  projection neurons (dSPNs and iSPNs, respectively) during early locomotion bouts
+  and sessions that gradually decreased over time. For dSPNs, onset- and offset-ensembles
+  were gradually refined from active motion-nonspecific cells. iSPN ensembles emerged
+  from neurons initially active during opponent actions before becoming onset- or
+  offset-specific. Our results show that as striatal ensembles are progressively refined,
+  the number of active nonspecific striatal neurons decrease and the overall efficiency
+  of the striatum information encoding for learned actions increases.
+abstract_source: crossref

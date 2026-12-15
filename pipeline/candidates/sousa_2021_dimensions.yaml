@@ -46,3 +46,16 @@ stage: candidate
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319096+00:00'
+abstract: 'Summary Memory formation is dynamic in nature and acquisition of new information
+  is often influenced by previous experiences. Memories sharing certain attributes
+  are known to interact such that retrieval of one increases the likelihood of retrieving
+  the other, raising the possibility that related memories are organized into associative
+  mnemonic structures of interconnected representations. While the formation and retrieval
+  of single memories have been extensively studied, very little is known about the
+  brain mechanisms that organize and link related memories. Here, we review studies
+  that suggest the existence of mnemonic structures in humans and animal models. These
+  studies suggest three main dimensions of experience that can serve to organize related
+  memories: time, space, and perceptual/conceptual similarities. We propose potential
+  molecular, cellular and systems mechanisms that might support the organization of
+  memories according to these dimensions.'
+abstract_source: semanticscholar

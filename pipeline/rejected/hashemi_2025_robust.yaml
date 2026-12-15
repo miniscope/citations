@@ -1,0 +1,53 @@
+doi: 10.1101/2025.06.10.658823
+openalex_id: W4411218953
+pmid: null
+pmcid: null
+title: Robust Input Disentanglement Through Dendritic Calcium-Mediated Action Potentials
+authors:
+- first: Sayed Hossein
+  last: Hashemi
+- first: Shirin
+  last: Shafiee
+- first: Christian
+  last: Tetzlaff
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2025
+publication_date: '2025-06-10'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1101/2025.06.10.658823
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Hashemi_2025, title={Robust Input Disentanglement Through Dendritic
+  Calcium-Mediated Action Potentials}, url={http://dx.doi.org/10.1101/2025.06.10.658823},
+  DOI={10.1101/2025.06.10.658823}, publisher={openRxiv}, author={Hashemi, Sima and
+  Shafiee, Shirin and Tetzlaff, Christian}, year={2025}, month=jun }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/hashemi_2026_robust.yaml
+  reasoning: Same paper as candidates/hashemi_2026_robust.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325131+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+published_doi: 10.1073/pnas.2515371123

@@ -1,0 +1,86 @@
+doi: 10.1101/2024.09.27.615234
+openalex_id: W4402939360
+pmid: null
+pmcid: PMC11463448
+title: HEXIM1/P-TEFb complex controls RNA polymerase II pause release and immediate
+  early gene induction following neuronal depolarization
+authors:
+- first: Myo
+  last: Htet
+- first: Camila
+  last: Estay-Olmos
+- first: Lan
+  last: Hu
+- first: Yiyang
+  last: Wu
+- first: Brian E.
+  last: Powers
+- first: Clorissa D.
+  last: Campbell
+- first: Aishwarya
+  last: Rameshwar
+- first: Mohamed R.
+  last: Ahmed
+- first: Timothy J.
+  last: Hohman
+- first: Yanling
+  last: Wang
+- first: Julie A.
+  last: Schneider
+- first: David A.
+  last: Bennett
+- first: Vilas
+  last: Menon
+- first: Philip L. De
+  last: Jager
+- first: Garrett A.
+  last: Kaas
+- first: Roger
+  last: Colbran
+- first: Celeste B.
+  last: Greer
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2024
+publication_date: '2024-09-28'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2024/09/28/2024.09.27.615234.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Htet_2024, title={HEXIM1/P-TEFb complex controls RNA polymerase
+  II pause release and immediate early gene induction following neuronal depolarization},
+  url={http://dx.doi.org/10.1101/2024.09.27.615234}, DOI={10.1101/2024.09.27.615234},
+  publisher={openRxiv}, author={Htet, Myo and Estay-Olmos, Camila and Hu, Lan and
+  Wu, Yiyang and Powers, Brian E. and Campbell, Clorissa D. and Rameshwar, Aishwarya
+  and Ahmed, Mohamed R. and Hohman, Timothy J. and Wang, Yanling and Schneider, Julie
+  A. and Bennett, David A. and Menon, Vilas and De Jager, Philip L. and Kaas, Garrett
+  A. and Colbran, Roger J. and Greer, Celeste B.}, year={2024}, month=sep }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/htet_2026_hexim1ptefb.yaml
+  reasoning: Same paper as candidates/htet_2026_hexim1ptefb.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.324707+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+published_doi: 10.1016/j.jbc.2026.111325

@@ -1,0 +1,73 @@
+doi: 10.7554/elife.109858
+openalex_id: W7134943999
+pmid: null
+pmcid: null
+title: 'Miniscope Processing Suite (MPS): An Intuitive, No-Code, Scalable Pipeline
+  for Long-Duration Calcium Imaging'
+authors:
+- first: Ari M.
+  last: Peden-Asarch
+- first: M.
+  last: Weinstock
+- first: Kevin R.
+  last: Coffey
+- first: John F.
+  last: Neumaier
+journal: eLife
+publication_year: 2026
+publication_date: '2026-03-10'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://elifesciences.org/reviewed-preprints/109858.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Peden_Asarch_2026, title={Miniscope Processing Suite (MPS):
+  An Intuitive, No-Code, Scalable Pipeline for Long-Duration Calcium Imaging}, url={http://dx.doi.org/10.7554/elife.109858},
+  DOI={10.7554/elife.109858}, publisher={eLife Sciences Publications, Ltd}, author={Peden-Asarch,
+  Ari and Weinstock, Meredith and Coffey, Kevin R and Neumaier, John F}, year={2026},
+  month=Mar }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: candidates/peden_asarch_2025_miniscope.yaml
+  reasoning: Same paper as candidates/peden_asarch_2025_miniscope.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-15T05:00:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326710+00:00'
+- stage: rejected
+  timestamp: '2026-12-15T05:00:38+00:00'
+abstract: 'Miniscope calcium imaging provides a unique window into the activity of
+  neurons during behavior while enabling spatial localization of individual cells
+  across time. Despite its potential to revolutionize in vivo imaging alongside the
+  rise of optogenetic tools, miniscopes remain underutilized. This gap may stem from
+  the lack of an easy-to-use preprocessing software tailored to miniscope data. To
+  address this need, we developed the first no-code end-to-end scalable pipeline for
+  preprocessing large miniscope recordings: the Miniscope Processing Suite (MPS).
+  MPS is the first implementation of Constrained Non-negative Matrix Factorization
+  (CNMF) with Nonnegative Double Singular Value Decomposition (NNDSVD) initialization,
+  multi-lasso segmentation, and parallelized temporal and spatial updates, enabling
+  analysis of recordings exceeding three hours on a standard hardware. We tested a
+  large dataset consisting of 28 operant behavior sessions (77 hrs, 7.26 TB of video
+  data) on a single workstation. MPS completed the analysis in 55.6 hrs, (averaging
+  0.72 minute of processing time per minute of recording), which is 10-20X faster
+  than traditional pipelines. Packaged as an easy downloadable plug-and-play software
+  with a graphical user interface and requiring no coding or Git experience, MPS lowers
+  the barrier to miniscope analysis while improving on current methodologies.'
