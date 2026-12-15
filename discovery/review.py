@@ -22,6 +22,7 @@ import webbrowser
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from urllib.parse import urlparse
 
 import yaml
 
@@ -73,6 +74,9 @@ def card(path):
     names = ", ".join(f"{x.get('first', '')} {x.get('last', '')}".strip() for x in authors[:6])
     if len(authors) > 6:
         names += f", … (+{len(authors) - 6})"
+    # Links come from external metadata; only http(s) may reach an href.
+    links = {k: v for k, v in links.items()
+             if urlparse(str(v)).scheme in ("http", "https")}
     return {
         "file": path.name,
         "stage": path.parent.name,
@@ -289,7 +293,7 @@ function render() {
     <p class="title">${esc(c.title)}</p>
     <div class="meta">${esc(c.authors)}</div>
     <div class="meta">${esc(c.journal)} ${esc(c.year)}</div>
-    <div class="links">${Object.entries(c.links).map(([k, v]) => `<a href="${esc(v)}" target="_blank">${k} ↗</a>`).join("")}</div>
+    <div class="links">${Object.entries(c.links).map(([k, v]) => /^https?:\/\//i.test(v) ? `<a href="${esc(v)}" target="_blank" rel="noopener noreferrer">${esc(k)} ↗</a>` : "").join("")}</div>
     <div class="verdict">${verdict}
       <span class="pill">confidence ${a.confidence ?? "?"}</span>
       <span class="pill ${a.basis === "fulltext" ? "" : "warn"}">from ${esc(a.basis || "?")}</span>

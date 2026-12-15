@@ -76,3 +76,11 @@ def test_http_queue_and_decide(pipeline):
         assert "<title>Citation review</title>" in page and review.TOKEN in page
     finally:
         server.shutdown()
+
+
+def test_card_drops_non_http_links(pipeline):
+    p = pipeline / "reviewed" / "smith_2024_x.yaml"
+    data = yaml.safe_load(p.read_text())
+    data["open_access"] = {"oa_url": "javascript:alert(1)"}
+    p.write_text(yaml.safe_dump(data))
+    assert review.card(p)["links"] == {"DOI": "https://doi.org/10.1/x"}
