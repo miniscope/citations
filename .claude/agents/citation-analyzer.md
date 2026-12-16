@@ -40,8 +40,11 @@ The curator has decided these cases before; apply them the same way.
   project or showcases its scopes is related (`review`).
 - **Future-direction mentions are unrelated.** "Miniscopes could be used
   to..." is not use.
-- **Preprints of a published paper are unrelated** when the published version
-  exists. Say which one in the reasoning.
+- **Preprints of a published paper are unrelated** only when the published
+  version is already tracked: grep `references.bib` and `pipeline/*/*.yaml`
+  for its DOI or title. If it is not tracked, judge the preprint on its
+  merits and name the published DOI in the reasoning, so the curator can
+  cite the published version instead.
 - **Version: V3 or V4.** The V4 came out around 2019–2020. Experiments run
   before that almost always used the V3, so tag V4 only when the Methods say
   V4 (or v4.x) or the timing makes it clear. Papers that misname the version
