@@ -1,0 +1,96 @@
+doi: 10.1038/s41386-020-0631-1
+openalex_id: W3004682154
+pmid: null
+pmcid: PMC7162965
+title: Optogenetic reactivation of prefrontal social neural ensembles mimics social
+  buffering of fear
+authors:
+- first: Vanessa A.
+  last: Gutzeit
+- first: Kylia
+  last: Ahuna
+- first: Tabia
+  last: Santos
+- first: Ashley M.
+  last: Cunningham
+- first: Meghin Sadsad
+  last: Rooney
+- first: Andrea
+  last: Zamora
+- first: Christine A.
+  last: Denny
+- first: Zoe R.
+  last: Donaldson
+journal: Neuropsychopharmacology
+publication_year: 2020
+publication_date: '2020-02-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41386-020-0631-1.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Gutzeit_2020, title={Optogenetic reactivation of prefrontal
+  social neural ensembles mimics social buffering of fear}, volume={45}, ISSN={1740-634X},
+  url={http://dx.doi.org/10.1038/s41386-020-0631-1}, DOI={10.1038/s41386-020-0631-1},
+  number={6}, journal={Neuropsychopharmacology}, publisher={Springer Science and Business
+  Media LLC}, author={Gutzeit, Vanessa A. and Ahuna, Kylia and Santos, Tabia L. and
+  Cunningham, Ashley M. and Sadsad Rooney, Meghin and Muñoz Zamora, Andrea and Denny,
+  Christine A. and Donaldson, Zoe R.}, year={2020}, month=Feb, pages={1068–1077} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.5
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Optogenetics
+  - Prefrontal Cortex
+  - Fear & Anxiety
+  - Social Behavior
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We then utilized an activity-dependent tagging murine line, the ArcCreER T2 mice,
+    to express channelrhodopsin (ChR2) in neurons active during the social encoding
+    of a new cagemate.
+  reasoning: The full text on disk is only front matter and abstract with no Methods
+    section. The abstract and text describe ArcCreER-ChR2 optogenetic reactivation
+    of IL-PFC ensembles in social buffering of fear, with no miniscope, UCLA or Inscopix
+    mention. Tool use cannot be ruled out without Methods, so confidence is capped
+    at 0.5 and the call goes to a human.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:17+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318945+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:06:17+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:42:53+00:00'
+  by: curator
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:42:53+00:00'
+  project: ''
+  paper_type: null
+  keywords:
+  - Optogenetics
+  - Fear & Anxiety
+  - Social Behavior
+  - Prefrontal Cortex
+  note: null
+  was_stage: reviewed

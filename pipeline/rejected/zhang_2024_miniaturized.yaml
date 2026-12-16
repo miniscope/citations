@@ -1,0 +1,114 @@
+doi: 10.1038/s41551-024-01226-2
+openalex_id: W4399861164
+pmid: null
+pmcid: null
+title: A miniaturized mesoscope for the large-scale single-neuron-resolved imaging
+  of neuronal activity in freely behaving mice
+authors:
+- first: Yuanlong
+  last: Zhang
+- first: Lekang
+  last: Yuan
+- first: Qiyu
+  last: Zhu
+- first: Jiamin
+  last: Wu
+- first: Tobias
+  last: Nöbauer
+- first: Rujin
+  last: Zhang
+- first: Guihua
+  last: Xiao
+- first: M W
+  last: Wang
+- first: Hao
+  last: Xie
+- first: Zengcai V.
+  last: Guo
+- first: Qionghai
+  last: Dai
+- first: Alipasha
+  last: Vaziri
+journal: Nature Biomedical Engineering
+publication_year: 2024
+publication_date: '2024-06-20'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zhang_2024, title={A miniaturized mesoscope for the large-scale
+  single-neuron-resolved imaging of neuronal activity in freely behaving mice}, volume={8},
+  ISSN={2157-846X}, url={http://dx.doi.org/10.1038/s41551-024-01226-2}, DOI={10.1038/s41551-024-01226-2},
+  number={6}, journal={Nature Biomedical Engineering}, publisher={Springer Science
+  and Business Media LLC}, author={Zhang, Yuanlong and Yuan, Lekang and Zhu, Qiyu
+  and Wu, Jiamin and Nöbauer, Tobias and Zhang, Rujin and Xiao, Guihua and Wang, Mingrui
+  and Xie, Hao and Guo, Zengcai and Dai, Qionghai and Vaziri, Alipasha}, year={2024},
+  month=jun, pages={754–774} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.75
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified:
+  - none
+  evidence:
+  - Here we report a miniaturized head-mounted fluorescent mesoscope that we systematically
+    optimized for calcium imaging at single-neuron resolution
+  - Weighing less than 2.5 g, the mesoscope enabled recordings of neuronal-population
+    activity at up to 16 Hz
+  reasoning: Abstract-only review (no full text fetched). The paper reports a custom
+    miniaturized head-mounted mesoscope from the Vaziri/Dai lineage, not a UCLA Miniscope
+    or any tracked tool, and no abstract mention of UCLA, Minian or Miniscope hardware.
+    Other groups' open-source scopes are not ours, so unrelated, but without Methods
+    the call is not fully certain.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:40+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319484+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:14:40+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:41:06+00:00'
+  by: curator
+abstract: Exploring the relationship between neuronal dynamics and ethologically relevant
+  behaviour involves recording neuronal-population activity using technologies that
+  are compatible with unrestricted animal behaviour. However, head-mounted microscopes
+  that accommodate weight limits to allow for free animal behaviour typically compromise
+  field of view, resolution or depth range, and are susceptible to movement-induced
+  artefacts. Here we report a miniaturized head-mounted fluorescent mesoscope that
+  we systematically optimized for calcium imaging at single-neuron resolution, for
+  increased fields of view and depth of field, and for robustness against motion-generated
+  artefacts. Weighing less than 2.5 g, the mesoscope enabled recordings of neuronal-population
+  activity at up to 16 Hz, with 4 μm resolution over 300 μm depth-of-field across
+  a field of view of 3.6 × 3.6 mm 2 in the cortex of freely moving mice. We used the
+  mesoscope to record large-scale neuronal-population activity in socially interacting
+  mice during free exploration and during fear-conditioning experiments, and to investigate
+  neurovascular coupling across multiple cortical regions.
+abstract_source: europepmc
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:41:06+00:00'
+  project: ''
+  paper_type: null
+  keywords: []
+  note: null
+  was_stage: reviewed

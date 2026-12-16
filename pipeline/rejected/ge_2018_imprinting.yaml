@@ -1,0 +1,62 @@
+doi: null
+openalex_id: W3157696951
+pmid: null
+pmcid: null
+title: Imprinting and recalling amygdala ensembles
+authors:
+- first: Yu
+  last: Ge
+journal: TSpace (University of Toronto)
+publication_year: 2018
+publication_date: '2018-11-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://hdl.handle.net/1807/102844
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: null
+bibtex_source: null
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.4
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence: []
+  reasoning: No abstract, BibTeX or full text available (fulltext fetch returned no
+    data); judged from title only. A 2018 University of Toronto thesis on amygdala
+    engram ensembles citing Cai et al. 2016 likely cites it for memory-linking context,
+    but tool use cannot be ruled out without the Methods, so this needs human review.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: opus
+  analyzed_at: '2026-12-15T04:31:08+00:00'
+  label_note: run by Opus via a misconfigured batch; recorded as haiku, corrected
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325325+00:00'
+- stage: reviewed
+  timestamp: '2026-12-15T04:31:08+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:45:49+00:00'
+  by: curator
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:45:49+00:00'
+  project: ''
+  paper_type: null
+  keywords: []
+  note: null
+  was_stage: reviewed

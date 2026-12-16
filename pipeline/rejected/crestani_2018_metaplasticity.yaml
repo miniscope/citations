@@ -1,0 +1,108 @@
+doi: 10.1038/s41386-018-0096-7
+openalex_id: W2804845665
+pmid: null
+pmcid: PMC6300591
+title: Metaplasticity contributes to memory formation in the hippocampus
+authors:
+- first: Ana Paula
+  last: Crestani
+- first: Jamie N.
+  last: Krueger
+- first: Eden V.
+  last: Barragan
+- first: Yuki
+  last: Nakazawa
+- first: Sonya E.
+  last: Nemes
+- first: Jorge Alberto
+  last: Quillfeldt
+- first: J.A.
+  last: Gray
+- first: Brian J.
+  last: Wiltgen
+journal: Neuropsychopharmacology
+publication_year: 2018
+publication_date: '2018-05-16'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41386-018-0096-7.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Crestani_2018, title={Metaplasticity contributes to memory
+  formation in the hippocampus}, volume={44}, ISSN={1740-634X}, url={http://dx.doi.org/10.1038/s41386-018-0096-7},
+  DOI={10.1038/s41386-018-0096-7}, number={2}, journal={Neuropsychopharmacology},
+  publisher={Springer Science and Business Media LLC}, author={Crestani, Ana P. and
+  Krueger, Jamie N. and Barragan, Eden V. and Nakazawa, Yuki and Nemes, Sonya E. and
+  Quillfeldt, Jorge A. and Gray, John A. and Wiltgen, Brian J.}, year={2018}, month=may,
+  pages={408–414} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.5
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This increase was selective and only observed in neurons that were activated by
+    the learning event.
+  - memory formation required the activation of mGluRs instead of NMDARs
+  reasoning: 'Abstract-only evidence: the companion text is just PMC front matter
+    and abstract, with no Methods. The paper studies intrinsic excitability and mGluR-dependent
+    memory formation in hippocampal neurons after fear conditioning, with no mention
+    of any miniscope, UCLA Miniscope, or other imaging tool. Unrelated; the Cai et
+    al. 2016 link looks like scientific context only.'
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:14+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320014+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:00:14+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:42:30+00:00'
+  by: curator
+abstract: Prior learning can modify the plasticity mechanisms that are used to encode
+  new information. For example, NMDA receptor (NMDAR) activation is typically required
+  for new spatial and contextual learning in the hippocampus. However, once animals
+  have acquired this information, they can learn new tasks even if NMDARs are blocked.
+  This finding suggests that behavioral training alters cellular plasticity mechanisms
+  such that NMDARs are not required for subsequent learning. The mechanisms that mediate
+  this change are currently unknown. To address this issue, we tested the idea that
+  changes in intrinsic excitability (induced by learning) facilitate the encoding
+  of new memories via metabotropic glutamate receptor (mGluR) activation. Consistent
+  with this hypothesis, hippocampal neurons exhibited increases in intrinsic excitability
+  after learning that lasted for several days. This increase was selective and only
+  observed in neurons that were activated by the learning event. When animals were
+  trained on a new task during this period, excitable neurons were reactivated and
+  memory formation required the activation of mGluRs instead of NMDARs. These data
+  suggest that increases in intrinsic excitability may serve as a metaplastic mechanism
+  for memory formation.
+abstract_source: europepmc
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:42:30+00:00'
+  project: ''
+  paper_type: null
+  keywords:
+  - Memory
+  - Hippocampus
+  note: null
+  was_stage: reviewed

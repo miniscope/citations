@@ -1,0 +1,104 @@
+doi: 10.3390/cells14010004
+openalex_id: W4405782531
+pmid: null
+pmcid: PMC11719922
+title: Calcium Signalling in Neurological Disorders, with Insights from Miniature
+  Fluorescence Microscopy
+authors:
+- first: Dechuan
+  last: Sun
+- first: Mona
+  last: Amiri
+- first: Qi
+  last: Meng
+- first: Ranjith Rajasekharan
+  last: Unnithan
+- first: Chris
+  last: French
+journal: Cells
+publication_year: 2024
+publication_date: '2024-12-25'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.mdpi.com/2073-4409/14/1/4/pdf?version=1735116036
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Sun_2024, title={Calcium Signalling in Neurological Disorders,
+  with Insights from Miniature Fluorescence Microscopy}, volume={14}, ISSN={2073-4409},
+  url={http://dx.doi.org/10.3390/cells14010004}, DOI={10.3390/cells14010004}, number={1},
+  journal={Cells}, publisher={MDPI AG}, author={Sun, Dechuan and Amiri, Mona and Meng,
+  Qi and Unnithan, Ranjith R. and French, Chris}, year={2024}, month=Dec, pages={4}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.8
+  paper_type: review
+  suggested_project: Miniscope V3
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  - Open-Source
+  proposed_keywords: []
+  tools_identified:
+  - UCLA Miniscope V3
+  - UCLA Miniscope V4
+  evidence:
+  - Among these, the UCLA miniscope is perhaps the most influential, with multiple
+    iterations including the V3 and V4 miniscopes
+  - An example of a C57BL/6 mouse wearing the UCLA miniscope (version 3)
+  reasoning: Review of calcium signalling in neurological disorders that devotes a
+    section to miniscope technology. It names the UCLA miniscope as the most influential
+    open-source design, describes its V3 and V4 iterations, and shows the UCLA miniscope
+    (version 3) in Figure 2, so it engages with the project rather than citing it
+    in passing. Confidence is 0.8 because the review covers many topics and the project
+    is a central but not sole focus.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:35+00:00'
+stage: approved
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019146+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:12:35+00:00'
+- stage: approved
+  timestamp: '2026-12-16T17:33:02+00:00'
+  by: curator
+abstract: Neurological disorders (NDs), such as amyotrophic lateral sclerosis (ALS),
+  Alzheimer's disease (AD), Parkinson's disease (PD), Huntington's disease (HD), and
+  schizophrenia, represent a complex and multifaceted health challenge that affects
+  millions of people around the world. Growing evidence suggests that disrupted neuronal
+  calcium signalling contributes to the pathophysiology of NDs. Additionally, calcium
+  functions as a ubiquitous second messenger involved in diverse cellular processes,
+  from synaptic activity to intercellular communication, making it a potential therapeutic
+  target. Recently, the development of the miniature fluorescence microscope (miniscope)
+  enabled simultaneous recording of the spatiotemporal calcium activity from large
+  neuronal ensembles in unrestrained animals, providing a novel method for studying
+  NDs. In this review, we discuss the abnormalities observed in calcium signalling
+  and its potential as a therapeutic target for NDs. Additionally, we highlight recent
+  studies that utilise miniscope technology to investigate the alterations in calcium
+  dynamics associated with NDs.
+curation:
+  decision: approve
+  by: daharoni
+  at: '2026-12-16T17:33:02+00:00'
+  project: Miniscope V3
+  paper_type: Review
+  keywords:
+  - Open-Source
+  - Calcium Imaging
+  - Freely-Behaving
+  note: null
+  was_stage: reviewed

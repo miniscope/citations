@@ -1,0 +1,96 @@
+doi: 10.21007/etd.cghs.2017.0444
+openalex_id: W2900778002
+pmid: null
+pmcid: null
+title: 'Habituation and Dishabituation in the Olfactory Bulb: From Neural Responses
+  to Behavior'
+authors:
+- first: M. Cameron
+  last: Ogg
+journal: null
+publication_year: 2017
+publication_date: '2017-12-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.21007/etd.cghs.2017.0444
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @phdthesis{1, title={Habituation and Dishabituation in the Olfactory
+  Bulb: From Neural Responses to Behavior}, url={http://dx.doi.org/10.21007/etd.cghs.2017.0444},
+  DOI={10.21007/etd.cghs.2017.0444}, school={University of Tennessee Health Science
+  Center Library}, author={ and Ogg, Mary} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Widefield imaging of the dendritic, or glomerular, response of OB output cells
+    demonstrated that prolonged odor input habituates glomerular responses
+  - Two-photon imaging revealed that, unlike the glomerular responses, soma responses
+    of different OB cell types can be quite different from each other during a prolonged
+    odor presentation.
+  reasoning: PhD dissertation on olfactory bulb habituation; imaging methods named
+    in the abstract are widefield and two-photon calcium imaging, plus optogenetics
+    and behavior, with no mention of a miniscope or head-mounted microscope. It likely
+    cites Cai et al. 2016 for scientific context only. No full text was available,
+    so this is abstract-only.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: opus
+  analyzed_at: '2026-12-15T04:31:33+00:00'
+  label_note: run by Opus via a misconfigured batch; recorded as haiku, corrected
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325203+00:00'
+- stage: reviewed
+  timestamp: '2026-12-15T04:31:33+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:42:10+00:00'
+  by: curator
+abstract: Habituation and dishabituation modulate the neural resources and behavioral
+  significance allocated to incoming stimuli across the sensory systems. The purpose
+  of the research presented in this dissertation was to characterize these processes
+  in the mouse olfactory bulb (OB) and to determine if OB acetylcholine (ACh) has
+  a role in physiological and behavioral olfactory dishabituation. Calcium imaging
+  was used to determine the timecourse and magnitude of habituation in different parts
+  of the OB during and after a prolonged odor presentation. Widefield imaging of the
+  dendritic, or glomerular, response of OB output cells demonstrated that prolonged
+  odor input habituates glomerular responses during the presentation as well as to
+  subsequent presentations of the odor. Manipulation of OB ACh release during prolonged
+  odor presentations using electrical stimulation dishabituated these decreased glomerular
+  odor responses. A novel behavioral investigation paradigm was developed to see how
+  prolonged odor input affects odor salience in awake, behaving mice. Optogenetic
+  stimulation of OB cholinergic neurons rapidly modulated odor salience in this paradigm,
+  causing mice to suddenly investigate a previously ignored odor. Non-olfactory sensory
+  stimulation also dishabituated odor investigation and this increase could be blocked
+  pharmacologically with a cholinergic antagonist in the OB, demonstrating the ecological
+  validity of this ACh effect. Two-photon imaging revealed that, unlike the glomerular
+  responses, soma responses of different OB cell types can be quite different from
+  each other during a prolonged odor presentation. These results highlight the need
+  for future studies that explore the role of different OB cell types in the representation
+  of olfactory information over time and behavioral dishabituation.
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:42:10+00:00'
+  project: ''
+  paper_type: null
+  keywords: []
+  note: null
+  was_stage: reviewed

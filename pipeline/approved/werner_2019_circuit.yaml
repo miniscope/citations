@@ -1,0 +1,140 @@
+doi: 10.3389/fnins.2019.01174
+openalex_id: W2987489141
+pmid: null
+pmcid: PMC6834692
+title: 'Circuit Mechanisms of Neurodegenerative Diseases: A New Frontier With Miniature
+  Fluorescence Microscopy'
+authors:
+- first: Craig
+  last: Werner
+- first: Christopher J.
+  last: Williams
+- first: Mercedes R.
+  last: Fermelia
+- first: Da‐Ting
+  last: Lin
+- first: Yun
+  last: Li
+journal: Frontiers in Neuroscience
+publication_year: 2019
+publication_date: '2019-10-31'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fnins.2019.01174/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Werner_2019, title={Circuit Mechanisms of Neurodegenerative
+  Diseases: A New Frontier With Miniature Fluorescence Microscopy}, volume={13}, ISSN={1662-453X},
+  url={http://dx.doi.org/10.3389/fnins.2019.01174}, DOI={10.3389/fnins.2019.01174},
+  journal={Frontiers in Neuroscience}, publisher={Frontiers Media SA}, author={Werner,
+  Craig T. and Williams, Christopher J. and Fermelia, Mercedes R. and Lin, Da-Ting
+  and Li, Yun}, year={2019}, month=Oct }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.75
+  paper_type: review
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Open-Source
+  - Freely-Behaving
+  - Neural Circuits
+  - Chronic Imaging
+  proposed_keywords: []
+  tools_identified:
+  - UCLA Miniscope
+  evidence:
+  - The first miniscope was developed by Ghosh et al. (2011)
+  - Innovation of the miniscope has been dramatically accelerated by open-source sharing
+    of miniscope projects
+  reasoning: Mini-review devoted entirely to miniscope calcium imaging in neurodegenerative
+    disease models; discusses miniscope history, open-source sharing and tabulates
+    open-source miniscopes including the UCLA Miniscope. It engages with the field
+    in depth rather than citing in passing, though no specific UCLA version is the
+    focus.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T17:15:21+00:00'
+  history:
+  - status: done
+    related_to_project: false
+    confidence: 0.7
+    paper_type: unrelated
+    suggested_project: null
+    suggested_keywords:
+    - Calcium Imaging
+    - Open-Source
+    proposed_keywords: []
+    tools_identified:
+    - UCLA miniscope (Table 2 listing only); NIDA miniScope (Barbera design
+    - Figure 1)
+    evidence:
+    - Innovation of the miniscope has been dramatically accelerated by open-source
+      sharing of miniscope projects
+    - The first miniscope was developed by Ghosh et al. (2011)
+    - Using transgenic Cre-driver mouse lines and a commercial miniscope, Parker et
+      al. (2018) reported
+    reasoning: Mini-review on miniscope imaging for neurodegenerative disease circuits.
+      The Methods-free text covers the miniscope field generally; the UCLA Miniscope
+      appears only as one row of an open-source scope table, and the figure and examples
+      come from other groups' designs (NIDA miniScope, commercial miniscope). Per
+      the curation rules, a review that lists the UCLA scope among many tools without
+      engaging the project is unrelated, though the review is about miniscopes, so
+      this is a judgment call.
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T17:14:01+00:00'
+stage: approved
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320158+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:01+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:15:21+00:00'
+- stage: approved
+  timestamp: '2026-12-16T17:33:13+00:00'
+  by: curator
+abstract: Neurodegenerative diseases (NDDs), such as Alzheimer's disease (AD), Parkinson's
+  disease (PD), Huntington's disease (HD), amyotrophic lateral sclerosis (ALS), and
+  frontotemporal dementia (FTD), are devastating age-associated brain disorders. Significant
+  efforts have been made to uncover the molecular and cellular pathogenic mechanisms
+  that underlie NDDs. However, our understanding of the neural circuit mechanisms
+  that mediate NDDs and associated symptomatic features have been hindered by technological
+  limitations. Our inability to identify and track individual neurons longitudinally
+  in subcortical brain regions that are preferentially targeted in NDDs has left gaping
+  holes in our knowledge of NDDs. Recent development and advancement of the miniature
+  fluorescence microscope (miniscope) has opened up new avenues for examining spatially
+  and temporally coordinated activity from hundreds of cells in deep brain structures
+  in freely moving rodents. In the present mini-review, we examine the capabilities
+  of current and future miniscope tools and discuss the innovative applications of
+  miniscope imaging techniques that can push the boundaries of our understanding of
+  neural circuit mechanisms of NDDs into new territories.
+curation:
+  decision: approve
+  by: daharoni
+  at: '2026-12-16T17:33:13+00:00'
+  project: ''
+  paper_type: Review
+  keywords:
+  - Open-Source
+  - Calcium Imaging
+  - Freely-Behaving
+  - Chronic Imaging
+  - Neural Circuits
+  note: null
+  was_stage: reviewed

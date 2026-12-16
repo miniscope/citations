@@ -1,0 +1,92 @@
+doi: 10.1038/s41583-024-00817-x
+openalex_id: W4396689478
+pmid: null
+pmcid: null
+title: 'Remapping revisited: how the hippocampus represents different spaces'
+authors:
+- first: André A.
+  last: Fenton
+journal: Nature reviews. Neuroscience
+publication_year: 2024
+publication_date: '2024-05-07'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Fenton_2024, title={Remapping revisited: how the hippocampus
+  represents different spaces}, volume={25}, ISSN={1471-0048}, url={http://dx.doi.org/10.1038/s41583-024-00817-x},
+  DOI={10.1038/s41583-024-00817-x}, number={6}, journal={Nature Reviews Neuroscience},
+  publisher={Springer Science and Business Media LLC}, author={Fenton, André A.},
+  year={2024}, month=may, pages={428–448} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.5
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Place Cells
+  - Hippocampus
+  - Spatial Navigation
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, I propose that remapping is a misnomer for the changes in place fields across
+    environments and suggest instead that internally organized manifold representations
+    of hippocampal activity are actively registered to different environments
+  reasoning: Abstract-only review (no full text fetched) of hippocampal remapping
+    theory. The abstract names no UCLA Miniscope, Minian, or other tracked tool and
+    no miniscope imaging; it cites place cells generally. Cannot rule out a discussion
+    of miniscope data in the body, so confidence is capped for human check.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:07+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319139+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:05:07+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:42:40+00:00'
+  by: curator
+abstract: The representation of distinct spaces by hippocampal place cells has been
+  linked to changes in their place fields (the locations in the environment where
+  the place cells discharge strongly), a phenomenon that has been termed 'remapping'.
+  Remapping has been assumed to be accompanied by the reorganization of subsecond
+  cofiring relationships among the place cells, potentially maximizing hippocampal
+  information coding capacity. However, several observations challenge this standard
+  view. For example, place cells exhibit mixed selectivity, encode non-positional
+  variables, can have multiple place fields and exhibit unreliable discharge in fixed
+  environments. Furthermore, recent evidence suggests that, when measured at subsecond
+  timescales, the moment-to-moment cofiring of a pair of cells in one environment
+  is remarkably similar in another environment, despite remapping. Here, I propose
+  that remapping is a misnomer for the changes in place fields across environments
+  and suggest instead that internally organized manifold representations of hippocampal
+  activity are actively registered to different environments to enable navigation,
+  promote memory and organize knowledge.
+abstract_source: europepmc
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:42:40+00:00'
+  project: ''
+  paper_type: null
+  keywords:
+  - Spatial Navigation
+  - Place Cells
+  - Hippocampus
+  note: null
+  was_stage: reviewed

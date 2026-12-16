@@ -1,0 +1,72 @@
+doi: 10.1007/s13311-017-0528-9
+openalex_id: W2613222887
+pmid: null
+pmcid: PMC5509626
+title: Modulation of Aversive Memory by Adult Hippocampal Neurogenesis
+authors:
+- first: Michael R.
+  last: Drew
+- first: Kylie A.
+  last: Huckleberry
+journal: Neurotherapeutics
+publication_year: 2017
+publication_date: '2017-05-09'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://link.springer.com/content/pdf/10.1007/s13311-017-0528-9.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Drew_2017, title={Modulation of Aversive Memory by Adult Hippocampal
+  Neurogenesis}, volume={14}, ISSN={1878-7479}, url={http://dx.doi.org/10.1007/s13311-017-0528-9},
+  DOI={10.1007/s13311-017-0528-9}, number={3}, journal={Neurotherapeutics}, publisher={Elsevier
+  BV}, author={Drew, Michael R. and Huckleberry, Kylie A.}, year={2017}, month=jul,
+  pages={646–661} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.75
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In this review, we consider evidence that AHN modulates fear and anxiety by altering
+    the processing of and memory for traumatic experiences.
+  reasoning: Review of adult hippocampal neurogenesis and fear/anxiety memory. The
+    companion text holds only the article metadata and abstract (no body text), and
+    neither mentions miniscopes, UCLA Miniscope, Minian, or any tool in the family.
+    Confidence is capped below 0.8 because the Methods and Results could not be checked
+    and a review could still discuss the Miniscope in depth.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-15T04:29:31+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319915+00:00'
+- stage: reviewed
+  timestamp: '2026-12-15T04:29:31+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:39:43+00:00'
+  by: curator
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:39:43+00:00'
+  project: ''
+  paper_type: null
+  keywords: []
+  note: null
+  was_stage: reviewed

@@ -1,0 +1,91 @@
+doi: 10.1016/j.jneumeth.2020.108905
+openalex_id: W3048585446
+pmid: null
+pmcid: null
+title: Functional interrogation of neural circuits with virally transmitted optogenetic
+  tools
+authors:
+- first: Brice de la
+  last: Crompe
+- first: Philippe
+  last: Coulon
+- first: Ilka
+  last: Diester
+journal: Journal of Neuroscience Methods
+publication_year: 2020
+publication_date: '2020-08-11'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.jneumeth.2020.108905
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{De_La_Crompe_2020, title={Functional interrogation of neural
+  circuits with virally transmitted optogenetic tools}, volume={345}, ISSN={0165-0270},
+  url={http://dx.doi.org/10.1016/j.jneumeth.2020.108905}, DOI={10.1016/j.jneumeth.2020.108905},
+  journal={Journal of Neuroscience Methods}, publisher={Elsevier BV}, author={De La
+  Crompe, Brice and Coulon, Philippe and Diester, Ilka}, year={2020}, month=Nov, pages={108905}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We then summarize combinations of optogenetics with behavioral read out and neuronal
+    imaging.
+  reasoning: Review of optogenetic tools (opsin expression, targeting, optogenetics
+    with behavior and imaging) with no mention of the Miniscope, UCLA Miniscope, or
+    any miniature microscope in the abstract. No full text was available, so this
+    is judged from the abstract alone and the confidence is lowered accordingly.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:10+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322106+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:00:10+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:41:53+00:00'
+  by: curator
+abstract: 'The vertebrate brain comprises a plethora of cell types connected by intertwined
+  pathways. Optogenetics enriches the neuroscientific tool set for disentangling these
+  neuronal circuits in a manner which exceeds the spatio-temporal precision of previously
+  existing techniques. Technically, optogenetics can be divided in three types of
+  optical and genetic combinations: (1) it is primarily understood as the manipulation
+  of the activity of genetically modified cells (typically neurons) with light, i.e.
+  optical actuators. (2) A second combination refers to visualizing the activity of
+  genetically modified cells (again typically neurons), i.e. optical sensors. (3)
+  A completely different interpretation of optogenetics refers to the light activated
+  expression of a genetically induced construct. Here, we focus on the first two types
+  of optogenetics, i.e. the optical actuators and sensors in an attempt to give an
+  overview into the topic. We first cover methods to express opsins into neurons and
+  introduce strategies of targeting specific neuronal populations in different animal
+  species. We then summarize combinations of optogenetics with behavioral read out
+  and neuronal imaging. Finally, we give an overview of the current state-of-the-art
+  and an outlook on future perspectives.'
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:41:53+00:00'
+  project: ''
+  paper_type: null
+  keywords: []
+  note: null
+  was_stage: reviewed

@@ -1,0 +1,129 @@
+doi: 10.3389/fpsyg.2022.990316
+openalex_id: W4293555588
+pmid: null
+pmcid: PMC9470241
+title: New research tools suggest a “levels-less” image of the behaving organism and
+  dissolution of the reduction vs. anti-reduction dispute
+authors:
+- first: John
+  last: Bickle
+- first: André F. de
+  last: Sousa
+- first: Alcino J.
+  last: Silva
+journal: Frontiers in Psychology
+publication_year: 2022
+publication_date: '2022-08-29'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fpsyg.2022.990316/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Bickle_2022, title={New research tools suggest a “levels-less”
+  image of the behaving organism and dissolution of the reduction vs. anti-reduction
+  dispute}, volume={13}, ISSN={1664-1078}, url={http://dx.doi.org/10.3389/fpsyg.2022.990316},
+  DOI={10.3389/fpsyg.2022.990316}, journal={Frontiers in Psychology}, publisher={Frontiers
+  Media SA}, author={Bickle, John and De Sousa, André F. and Silva, Alcino J.}, year={2022},
+  month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.6
+  paper_type: opinion
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified:
+  - miniscope
+  evidence:
+  - used miniature head-mounted fluorescent microscopes (miniscopes; Ghosh et al.,
+    2011 ; Cai et al., 2016 ), to image the activity of many individual neurons
+  - The development of new technologies like miniscopes, iTango2, and Opto-CCR5 is
+    allowing MCC and other neuroscience researchers to transcend constraints
+  reasoning: Philosophy-of-science perspective that uses the CCR5 memory-linking studies,
+    which imaged CA1 with head-mounted miniscopes (citing Cai et al. 2016), as a central
+    case of new tools. Miniscopes are discussed as a key enabling technology rather
+    than in passing, but no specific version is named and the paper uses no scope
+    itself.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T16:55:08+00:00'
+  history:
+  - status: done
+    related_to_project: true
+    confidence: 0.6
+    paper_type: opinion
+    suggested_project: null
+    suggested_keywords:
+    - Calcium Imaging
+    - Freely-Behaving
+    - Memory
+    - Hippocampus
+    - Chronic Imaging
+    proposed_keywords: []
+    tools_identified:
+    - Miniscope (maker not named; cites Ghosh et al. 2011 and Cai et al. 2016)
+    evidence:
+    - used miniature head-mounted fluorescent microscopes (miniscopes; Ghosh et al.,
+      2011 ; Cai et al., 2016 ), to image the activity of many individual neurons
+    - The use of miniscopes permitted meaningful and long-term imaging of the activation
+      patterns of entire neuronal ensembles in freely behaving animals.
+    reasoning: Philosophy of science perspective on new MCC tools. Its exemplary case
+      study (Shen et al. 2022 CCR5 memory-linking work) describes head-mounted miniscopes
+      imaging CA1 ensembles in freely behaving mice, citing the seed Cai et al. 2016
+      for the scope. The text never names the UCLA Miniscope lineage or a version,
+      so this is a review-style discussion with ambiguous tool identity; the curator
+      should confirm. Related is kept at moderate confidence.
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T16:54:06+00:00'
+stage: approved
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.323070+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T16:54:06+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T16:55:08+00:00'
+- stage: approved
+  timestamp: '2026-12-16T17:35:40+00:00'
+  by: curator
+abstract: A kind of "ruthless reductionism" characterized the experimental practices
+  of the first two decades of molecular and cellular cognition (MCC). More recently,
+  new research tools have expanded experimental practices in this field, enabling
+  researchers to image and manipulate individual molecular mechanisms in behaving
+  organisms with an unprecedented temporal, sub-cellular, cellular, and even circuit-wide
+  specificity. These tools dramatically expand the range and reach of experiments
+  in MCC, and in doing so they may help us transcend the worn-out and counterproductive
+  debates about "reductionism" and "emergence" that divide neuroscientists and philosophers
+  alike. We describe examples of these new tools and illustrate their practical power
+  by presenting an exemplary recent case of MCC research using them. From these tools
+  and results, we provide an initial sketch of a new image of the behaving organism
+  in its full causal-interactive complexity, with its molecules, cells, and circuits
+  combined within the single system that it is. This new image stands in opposition
+  to the traditional "levels" image of the behaving organism, and even the initial
+  sketch we provide of it here offers hope for avoiding the dreary metaphysical debates
+  about "emergence" and "downward causation," and even the reduction vs. anti-reduction
+  dispute, all dependent upon the familiar "levels" image.
+curation:
+  decision: approve
+  by: daharoni
+  at: '2026-12-16T17:35:40+00:00'
+  project: ''
+  paper_type: Opinion
+  keywords: []
+  note: null
+  was_stage: reviewed

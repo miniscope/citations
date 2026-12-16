@@ -1,0 +1,102 @@
+doi: 10.1523/jneurosci.1160-24.2024
+openalex_id: W4402451531
+pmid: null
+pmcid: PMC11391492
+title: The Role of Intrinsic Plasticity in Engram Physiology and Temporal Memory Linking
+authors:
+- first: Walter
+  last: Peregrim
+- first: Tim
+  last: O'Leary
+journal: Journal of Neuroscience
+publication_year: 2024
+publication_date: '2024-09-11'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11391492/pdf/jneuro-44-e1160242024.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Peregrim_2024, title={The Role of Intrinsic Plasticity in Engram
+  Physiology and Temporal Memory Linking}, volume={44}, ISSN={1529-2401}, url={http://dx.doi.org/10.1523/jneurosci.1160-24.2024},
+  DOI={10.1523/jneurosci.1160-24.2024}, number={37}, journal={The Journal of Neuroscience},
+  publisher={Society for Neuroscience}, author={Peregrim, Walter and O’Leary, Tim},
+  year={2024}, month=sep, pages={e1160242024} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.6
+  paper_type: opinion
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - research into the formation of engrams, the neural assemblies, and codes by which
+    memories are created and stored is primarily focused on synaptic plasticity
+  reasoning: Journal Club commentary on Delamare et al. about intrinsic plasticity
+    in engrams and temporal memory linking. Neither the abstract nor the full text
+    (only PMC front matter was available) mentions a miniscope, UCLA Miniscope, Minian
+    or any other tracked tool, so there is no tool connection. Confidence is moderate
+    because the body text was not available to check Methods.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:37+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321468+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:10:37+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:42:16+00:00'
+  by: curator
+abstract: The neuroplastic mechanisms that endow the brain with the capacity to learn
+  and form memories remain a major topic of research in neuroscience and in the development
+  of brain-inspired computational algorithms. Although research into the formation
+  of engrams, the neural assemblies, and codes by which memories are created and stored
+  is primarily focused on synaptic plasticity, a growing body of research is investigating
+  the connection between other forms of plasticity, including intrinsic plasticity,
+  and memory storage. Intrinsic plasticity, in contrast to synaptic plasticity, is
+  a modification of neuronal excitability. Evidence to support the existence of a
+  relationship between memory formation and intrinsic excitability has existed for
+  nearly half a century (Zhang and Linden, 2003). An early study, conducted by Brons
+  and Woody, of pavlovian conditioning in cats’ sensorimotor cortices found that learned
+  motor performance was reflected in sustained increases of cortical neural excitability
+  recorded via surface electrodes (reviewed in Zhang and Linden, 2003), a landmark
+  observation that motivated thousands of studies. One notable experiment, performed
+  by Moyer, investigated the transience of learning-related changes in rabbits after
+  the animals were conditioned to blink in response to a tone in order to avoid a
+  puff of air to the eye (reviewed in Zhang and Linden, 2003). In electrophysiological
+  recordings of the rabbits’ hippocampal pyramidal neurons, Moyer et al. observed
+  persistent increases in intrinsic excitability for up to 7 d post-training. After
+  which, the conditioned eyeblink response remained strong, despite intrinsic excitability
+  levels returning to their baseline values. Based on this finding, the authors speculated
+  that increases in excitability prime neurons for learning and memory consolidation
+  over a short time period. This led to the hypothesis that neuron priming via intrinsic
+  plasticity makes the network more amenable to changes in synaptic efficacy. Further
+  efforts to unravel the mechanisms of … Correspondence should be addressed to Walter
+  Peregrim at peregrim{at}umd.edu or Tim O’Leary at tso24{at}cam.ac.uk.
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:42:16+00:00'
+  project: ''
+  paper_type: Opinion
+  keywords:
+  - Memory
+  - Engrams
+  note: null
+  was_stage: reviewed

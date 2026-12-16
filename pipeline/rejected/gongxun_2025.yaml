@@ -1,0 +1,75 @@
+doi: 10.3788/lop251298
+openalex_id: W4414251167
+pmid: null
+pmcid: null
+title: 热调控光学器件研究进展（特邀）
+authors:
+- first: 姜功勋 Jiang
+  last: Gongxun
+- first: 戴博 Dai
+  last: Bo
+- first: 魏利 Wei
+  last: Li
+- first: Dawei
+  last: Zhang
+journal: Laser & Optoelectronics Progress
+publication_year: 2025
+publication_date: '2025-01-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Jiang_Gongxun_2025, title={热调控光学器件研究进展（特邀）}, volume={62}, ISSN={1006-4125},
+  url={http://dx.doi.org/10.3788/lop251298}, DOI={10.3788/lop251298}, number={17},
+  journal={Laser &amp; Optoelectronics Progress}, publisher={Shanghai Institute of
+  Optics and Fine Mechanics}, author={Jiang Gongxun, 姜功勋 and Dai Bo, 戴博 and Wei Li,
+  魏利 and Zhang Dawei, 张大伟}, year={2025}, pages={1739012} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 热调控光学器件研究进展（特邀）
+  reasoning: Title-only record (no full text or abstract in the YAML). The title,
+    'Research progress on thermally regulated optical devices (invited)', describes
+    a Chinese-language review of thermally tunable optics with no link to UCLA Miniscope
+    hardware, software or applications, and the seed paper is cited only for context.
+    Sent as unrelated at moderate confidence because it rests on the title alone.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:49+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019818+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:05:49+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:42:02+00:00'
+  by: curator
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:42:02+00:00'
+  project: ''
+  paper_type: null
+  keywords: []
+  note: null
+  was_stage: reviewed
