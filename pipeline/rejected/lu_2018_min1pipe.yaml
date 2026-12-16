@@ -1,0 +1,87 @@
+doi: 10.1016/j.celrep.2018.05.062
+openalex_id: W2952986861
+pmid: null
+pmcid: PMC6084484
+title: 'MIN1PIPE: A Miniscope 1-Photon-Based Calcium Imaging Signal Extraction Pipeline'
+authors:
+- first: Jinghao
+  last: Lu
+- first: Chunyuan
+  last: Li
+- first: Jonnathan
+  last: Singh-Alvarado
+- first: Zhe
+  last: Zhou
+- first: Flavio
+  last: Frӧhlich
+- first: Richard
+  last: Mooney
+- first: Fan
+  last: Wang
+journal: Cell Reports
+publication_year: 2018
+publication_date: '2018-06-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S221112471830826X/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lu_2018, title={MIN1PIPE: A Miniscope 1-Photon-Based Calcium
+  Imaging Signal Extraction Pipeline}, volume={23}, ISSN={2211-1247}, url={http://dx.doi.org/10.1016/j.celrep.2018.05.062},
+  DOI={10.1016/j.celrep.2018.05.062}, number={12}, journal={Cell Reports}, publisher={Elsevier
+  BV}, author={Lu, Jinghao and Li, Chunyuan and Singh-Alvarado, Jonnathan and Zhou,
+  Zhe Charles and Fröhlich, Flavio and Mooney, Richard and Wang, Fan}, year={2018},
+  month=jun, pages={3673–3684} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - collected from mouse barrel cortexand zebra finch AreaXusing nVista (Inscopix)
+  - popular miniscope platforms (e.g., Inscopix nVista, UCLA open-source miniscope)
+  - commercially available Mosaic software (Inscopix)
+  reasoning: MIN1PIPE is a general miniscope 1-photon signal extraction pipeline.
+    Its real-data comparisons use an Inscopix nVista scope (Methods) and synthetic
+    data, and the UCLA open-source miniscope appears only in passing as a platform
+    whose parameters the algorithm accommodates. Per the curation rules, competing
+    analysis tools are unrelated unless demonstrated on UCLA Miniscope data as a main
+    point.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:07+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317880+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:07+00:00'
+abstract: In vivo calcium imaging using a 1-photon-based miniscope and a microendoscopic
+  lens enables studies of neural activities in freely behaving animals. However, the
+  high and fluctuating background, the inevitable movements and distortions of imaging
+  field, and the extensive spatial overlaps of fluorescent signals emitted from imaged
+  neurons inherent in this 1-photon imaging method present major challenges for extracting
+  neuronal signals reliably and automatically from the raw imaging data. Here, we
+  develop a unifying algorithm called the miniscope 1-photon imaging pipeline (MIN1PIPE),
+  which contains several stand-alone modules and can handle a wide range of imaging
+  conditions and qualities with minimal parameter tuning and automatically and accurately
+  isolate spatially localized neural signals. We have quantitatively compared MIN1PIPE
+  with other existing partial methods using both synthetic and real datasets obtained
+  from different animal models and show that MIN1PIPE has superior efficiency and
+  precision in analyzing noisy miniscope calcium imaging data.

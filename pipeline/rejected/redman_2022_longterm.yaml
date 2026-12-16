@@ -1,0 +1,91 @@
+doi: 10.7554/elife.75391
+openalex_id: W4283753315
+pmid: null
+pmcid: PMC9249394
+title: Long-term transverse imaging of the hippocampus with glass microperiscopes
+authors:
+- first: William T.
+  last: Redman
+- first: Nora S.
+  last: Wolcott
+- first: Luca
+  last: Montelisciani
+- first: Gabriel
+  last: Luna
+- first: Tyler D.
+  last: Marks
+- first: Kevin K.
+  last: Sit
+- first: Che‐Hang
+  last: Yu
+- first: Spencer L.
+  last: Smith
+- first: Michael J.
+  last: Goard
+journal: eLife
+publication_year: 2022
+publication_date: '2022-06-14'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.75391
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Redman_2022, title={Long-term transverse imaging of the hippocampus
+  with glass microperiscopes}, volume={11}, ISSN={2050-084X}, url={http://dx.doi.org/10.7554/elife.75391},
+  DOI={10.7554/elife.75391}, journal={eLife}, publisher={eLife Sciences Publications,
+  Ltd}, author={Redman, William T and Wolcott, Nora S and Montelisciani, Luca and
+  Luna, Gabriel and Marks, Tyler D and Sit, Kevin K and Yu, Che-Hang and Smith, Spencer
+  and Goard, Michael J}, year={2022}, month=jul }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Two-Photon
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - GFP or GCaMP6s fluorescence was imaged using a Prairie Investigator 2P microscopy
+    system with a resonant galvo scanning module (Bruker).
+  - Images were acquired using PrairieView acquisition software (Bruker)
+  reasoning: The full text images CA1 and other hippocampal subfields with a Prairie
+    Investigator 2P system from Bruker, a commercial scope, and never mentions a UCLA
+    Miniscope, Minian, or any miniature microscope. The paper introduces glass microperiscopes
+    for two-photon imaging, which is not a UCLA Miniscope lineage tool, so it is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:15+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319399+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:15+00:00'
+abstract: The hippocampus consists of a stereotyped neuronal circuit repeated along
+  the septal-temporal axis. This transverse circuit contains distinct subfields with
+  stereotyped connectivity that support crucial cognitive processes, including episodic
+  and spatial memory. However, comprehensive measurements across the transverse hippocampal
+  circuit in vivo are intractable with existing techniques. Here, we developed an
+  approach for two-photon imaging of the transverse hippocampal plane in awake mice
+  via implanted glass microperiscopes, allowing optical access to the major hippocampal
+  subfields and to the dendritic arbor of pyramidal neurons. Using this approach,
+  we tracked dendritic morphological dynamics on CA1 apical dendrites and characterized
+  spine turnover. We then used calcium imaging to quantify the prevalence of place
+  and speed cells across subfields. Finally, we measured the anatomical distribution
+  of spatial information, finding a non-uniform distribution of spatial selectivity
+  along the DG-to-CA1 axis. This approach extends the existing toolbox for structural
+  and functional measurements of hippocampal circuitry.

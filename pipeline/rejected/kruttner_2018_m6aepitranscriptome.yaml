@@ -1,0 +1,61 @@
+doi: 10.1038/s41422-018-0121-8
+openalex_id: W2903359164
+pmid: null
+pmcid: PMC6318321
+title: m6A-epitranscriptome modulates memory strength
+authors:
+- first: Sebastian
+  last: Krüttner
+- first: Pico
+  last: Caroni
+journal: Cell Research
+publication_year: 2018
+publication_date: '2018-12-04'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41422-018-0121-8.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kr_ttner_2018, title={m6A-epitranscriptome modulates memory
+  strength}, volume={29}, ISSN={1748-7838}, url={http://dx.doi.org/10.1038/s41422-018-0121-8},
+  DOI={10.1038/s41422-018-0121-8}, number={1}, journal={Cell Research}, publisher={Springer
+  Science and Business Media LLC}, author={Krüttner, Sebastian and Caroni, Pico},
+  year={2018}, month=Dec, pages={4–5} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Memory traces are modiﬁed during several hours following learning, to produce
+    behaviorally adaptive long-term mem- ories.
+  - Cai, D. J. et al. Nature 534, 115–118 (2016).
+  reasoning: Research highlight on m6A/METTL3 regulation of memory strength in mice,
+    using contextual fear conditioning and water maze with no microscopy or imaging.
+    It cites the seed paper Cai et al. 2016 only for memory consolidation context,
+    and no miniscope or UCLA tool appears in the text.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:43+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321136+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:43+00:00'

@@ -1,0 +1,106 @@
+doi: 10.1101/2020.08.29.273391
+openalex_id: W3082205311
+pmid: null
+pmcid: null
+title: cFos ensembles in the dentate gyrus rapidly segregate over time and do not
+  form a stable map of space
+authors:
+- first: Paul J.
+  last: Lamothe‐Molina
+- first: Andreas
+  last: Franzelin
+- first: Lennart
+  last: Beck
+- first: Dong
+  last: Li
+- first: Lea
+  last: Auksutat
+- first: Tim
+  last: Fieblinger
+- first: Laura
+  last: Laprell
+- first: Joachim
+  last: Alhbeck
+- first: Christine E.
+  last: Gee
+- first: Matthias
+  last: Kneussel
+- first: Andreas K.
+  last: Engel
+- first: Claus C.
+  last: Hilgetag
+- first: Fabio
+  last: Morellini
+- first: Thomas G.
+  last: Oertner
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2020
+publication_date: '2020-08-31'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2020/08/31/2020.08.29.273391.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lamothe_Molina_2020, title={cFos ensembles in the dentate gyrus
+  rapidly segregate over time and do not form a stable map of space}, url={http://dx.doi.org/10.1101/2020.08.29.273391},
+  DOI={10.1101/2020.08.29.273391}, publisher={openRxiv}, author={Lamothe-Molina, Paul
+  J. and Franzelin, Andreas and Beck, Lennart and Li, Dong and Auksutat, Lea and Fieblinger,
+  Tim and Laprell, Laura and Alhbeck, Joachim and Gee, Christine E. and Kneussel,
+  Matthias and Engel, Andreas K. and Hilgetag, Claus C. and Morellini, Fabio and Oertner,
+  Thomas G.}, year={2020}, month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Engrams
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here we show that cFos expression patterns in the mouse dentate gyrus (DG) change
+    dramatically from day to day in a water maze spatial learning paradigm, regardless
+    of training level.
+  - For cFos overlap experiments, immunostained slices were imaged with a confocal
+    microscope (Olympus Fluoview FV 1000)
+  reasoning: Full text (bioRxiv version) studies cFos and DeltaFosB ensembles in the
+    dentate gyrus during a water maze task with optogenetic inhibition and immunohistochemistry.
+    No miniscope, UCLA Miniscope, Minian or other tracked tool appears in the text,
+    and the imaging is confocal microscopy of fixed slices. Unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:59+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.324420+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:59+00:00'
+published_doi: null
+abstract: Transgenic cFos reporter mice are used to identify and manipulate neurons
+  that store contextual information during fear learning. It is not clear, however,
+  how spatial information acquired over several training days is integrated in the
+  hippocampus. Using a water maze task, we observed that cFos expression patterns
+  in the dentate gyrus are temporally unstable and shift daily. Surprisingly, cFos
+  patterns did not get more stable with increasing spatial memory precision. Despite
+  the fact that cFos was no longer expressed, optogenetic inhibition of neurons that
+  expressed cFos on the first training day affected performance days later. Triggered
+  by training, ΔFosB accumulates and provides a negative feedback mechanism that makes
+  the cFos ensemble in the dentate gyrus dependent on the history of activity. Shifting
+  cFos expression to a different set of granule cells every day may aid the formation
+  of episodic memories.
+abstract_source: europepmc

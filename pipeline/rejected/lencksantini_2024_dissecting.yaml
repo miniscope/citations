@@ -1,0 +1,76 @@
+doi: 10.1093/med/9780197549469.003.0057
+openalex_id: W4401032248
+pmid: null
+pmcid: null
+title: Dissecting Epileptic and Cognitive Network Dysfunction in Epilepsy
+authors:
+- first: Pierre‐Pascal
+  last: Lenck‐Santini
+- first: Gregory L.
+  last: Holmes
+journal: null
+publication_year: 2024
+publication_date: '2024-07-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Lenck_Santini_2024, title={Dissecting Epileptic and Cognitive
+  Network Dysfunction in Epilepsy}, ISBN={9780197549490}, url={http://dx.doi.org/10.1093/med/9780197549469.003.0057},
+  DOI={10.1093/med/9780197549469.003.0057}, booktitle={Jasper’s Basic Mechanisms of
+  the Epilepsies}, publisher={Oxford University PressNew York}, author={Lenck-Santini,
+  Pierre-Pascal and Holmes, Gregory}, editor={Noebels, Jeffrey L.}, year={2024}, month=jul,
+  pages={1179–1206} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - calcium imaging to investigate place cell activity in wireless, freely moving
+    mice
+  - Shuman et al. (2020), who used, among other techniques, calcium imaging to investigate
+  reasoning: Book chapter reviewing epileptic network dysfunction and cognitive deficits.
+    The full text mentions calcium imaging only generically in work by other groups
+    and never names a miniscope, the UCLA Miniscope, Inscopix or any tool in the family,
+    so it cites the field for scientific context only.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:32+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374586+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:32+00:00'
+abstract: 'Cognitive and behavioral impairment can drastically affect the quality
+  of life of patients with epilepsy, particularly when seizures appear in early childhood.
+  Treating such deficits is therefore critical, and understanding the mechanisms involved
+  is an important step toward this goal. Although seizures are believed to play a
+  critical role in these deficits, the underlying etiology of the epilepsy may also
+  directly affect brain function. Unfortunately, dissociating the impact of seizure
+  activity from the impact of etiology is complex. Experimental strategies developed
+  to make this dissociation consist of three levels of investigation: behavioral performance
+  analysis, neural coding properties of epileptic networks, and organization of neuronal
+  dynamics through brain rhythms and oscillations. From this strategy, evidence suggests
+  that both seizures and cognitive deficits take their origin in a discoordination
+  of epileptic networks, caused by GABAergic dysfunction and/or the abnormal presence
+  of excitatory loops. Such network discoordination manifests itself in the form of
+  abnormal rhythmical activity or of epileptiform activity. Restoring such rhythmopathies
+  might be the focus of future therapeutic perspectives.'

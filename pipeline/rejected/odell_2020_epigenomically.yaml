@@ -1,0 +1,111 @@
+doi: 10.1016/j.celrep.2020.107789
+openalex_id: W3036458710
+pmid: null
+pmcid: PMC7440841
+title: Epigenomically Bistable Regions across Neuron-Specific Genes Govern Neuron
+  Eligibility to a Coding Ensemble in the Hippocampus
+authors:
+- first: Shannon C.
+  last: Odell
+- first: Faten
+  last: Taki
+- first: Shifra
+  last: Klein
+- first: Rosa J.
+  last: Chen
+- first: Olivia B.
+  last: Levine
+- first: Mary Jane
+  last: Skelly
+- first: Anika
+  last: Nabila
+- first: Elizabeth
+  last: Brindley
+- first: Judit Gal
+  last: Toth
+- first: Friederike
+  last: Dündar
+- first: Caroline
+  last: Sheridan
+- first: Robert N.
+  last: Fetcho
+- first: Alicia
+  last: Alonso
+- first: Conor
+  last: Liston
+- first: Dan A.
+  last: Landau
+- first: Kristen E.
+  last: Pleil
+- first: Miklós
+  last: Tóth
+journal: Cell Reports
+publication_year: 2020
+publication_date: '2020-06-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S2211124720307695/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Odell_2020, title={Epigenomically Bistable Regions across Neuron-Specific
+  Genes Govern Neuron Eligibility to a Coding Ensemble in the Hippocampus}, volume={31},
+  ISSN={2211-1247}, url={http://dx.doi.org/10.1016/j.celrep.2020.107789}, DOI={10.1016/j.celrep.2020.107789},
+  number={12}, journal={Cell Reports}, publisher={Elsevier BV}, author={Odell, Shannon
+  C. and Taki, Faten and Klein, Shifra Liba and Chen, Rosa J. and Levine, Olivia B.
+  and Skelly, Mary Jane and Nabila, Anika and Brindley, Elizabeth and Gal Toth, Judit
+  and Dündar, Friederike and Sheridan, Caroline K. and Fetcho, Robert N. and Alonso,
+  Alicia and Liston, Conor and Landau, Dan A. and Pleil, Kristen E. and Toth, Miklos},
+  year={2020}, month=jun, pages={107789} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified:
+  - none
+  evidence:
+  - This behavioral test was performed in conjunction with fiber photometry to assess
+    the activation of the dDG during familiar and novel object exploration.
+  reasoning: Full text (PMC7440841) has no miniscope or miniature microscope mention;
+    the only in vivo imaging-adjacent method is fiber photometry during novel object
+    recognition, a different tool. The paper is an epigenomics study of dentate gyrus
+    neuron eligibility and cites Cai et al. 2016 only in passing, so it is unrelated
+    to the UCLA Miniscope lineage.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:19+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320766+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:19+00:00'
+abstract: Sensory inputs activate sparse neuronal ensembles in the dentate gyrus of
+  the hippocampus, but how eligibility of individual neurons to recruitment is determined
+  remains elusive. We identify thousands of largely bistable (CpG methylated or unmethylated)
+  regions within neuronal gene bodies, established during mouse dentate gyrus development.
+  Reducing DNA methylation and the proportion of the methylated epialleles at bistable
+  regions compromises novel context-induced neuronal activation. Conversely, increasing
+  methylation and the frequency of the methylated epialleles at bistable regions enhances
+  intrinsic excitability. Single-nucleus profiling reveals enrichment of specific
+  epialleles related to a subset of primarily exonic, bistable regions in activated
+  neurons. Genes displaying both differential methylation and expression in activated
+  neurons define a network of proteins regulating neuronal excitability and structural
+  plasticity. We propose a model in which bistable regions create neuron heterogeneity
+  and constellations of exonic methylation, which may contribute to cell-specific
+  gene expression, excitability, and eligibility to a coding ensemble.

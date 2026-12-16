@@ -1,0 +1,96 @@
+doi: 10.1364/boe.449533
+openalex_id: W4220882506
+pmid: null
+pmcid: PMC9045919
+title: Miniature structured illumination microscope for in vivo 3D imaging of brain
+  structures with optical sectioning
+authors:
+- first: Omkar D.
+  last: Supekar
+- first: Andrew
+  last: Sias
+- first: Sean R.
+  last: Hansen
+- first: Gabriel
+  last: Martinez
+- first: Graham C.
+  last: Peet
+- first: Xiaoyu
+  last: Peng
+- first: Victor M.
+  last: Bright
+- first: Ethan G.
+  last: Hughes
+- first: Diego
+  last: Restrepo
+- first: Douglas P.
+  last: Shepherd
+- first: Cristin G.
+  last: Welle
+- first: Juliet T.
+  last: Gopinath
+- first: Emily A.
+  last: Gibson
+journal: Biomedical Optics Express
+publication_year: 2022
+publication_date: '2022-03-14'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1364/boe.449533
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Supekar_2022, title={Miniature structured illumination microscope
+  for in vivo 3D imaging of brain structures with optical sectioning}, volume={13},
+  ISSN={2156-7085}, url={http://dx.doi.org/10.1364/boe.449533}, DOI={10.1364/boe.449533},
+  number={4}, journal={Biomedical Optics Express}, publisher={Optica Publishing Group},
+  author={Supekar, Omkar D. and Sias, Andrew and Hansen, Sean R. and Martinez, Gabriel
+  and Peet, Graham C. and Peng, Xiaoyu and Bright, Victor M. and Hughes, Ethan G.
+  and Restrepo, Diego and Shepherd, Douglas P. and Welle, Cristin G. and Gopinath,
+  Juliet T. and Gibson, Emily A.}, year={2022}, month=Mar, pages={2530} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The miniature microscope (SIMscope3D) delivers structured light using a coherent
+    fiber bundle to obtain optical sectioning with an axial resolution of 18 µm.
+  - The widely used UCLA miniscope includes an LED source and miniature camera and
+    is designed with enough spatial and temporal resolution to ca
+  reasoning: The paper presents SIMscope3D, a separate fiber-bundle structured illumination
+    miniature microscope with an electrowetting lens from the Gibson/Gopinath groups,
+    not a UCLA Miniscope or any tool in the lineage. The UCLA miniscope is mentioned
+    only as background in the introduction and is not used, extended, or built upon.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:37+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373774+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:37+00:00'
+abstract: We present a high-resolution miniature, light-weight fluorescence microscope
+  with electrowetting lens and onboard CMOS for high resolution volumetric imaging
+  and structured illumination for rejection of out-of-focus and scattered light. The
+  miniature microscope (SIMscope3D) delivers structured light using a coherent fiber
+  bundle to obtain optical sectioning with an axial resolution of 18 µm. Volumetric
+  imaging of eGFP labeled cells in fixed mouse brain tissue at depths up to 260 µm
+  is demonstrated. The functionality of SIMscope3D to provide background free 3D imaging
+  is shown by recording time series of microglia dynamics in awake mice at depths
+  up to 120 µm in the brain.

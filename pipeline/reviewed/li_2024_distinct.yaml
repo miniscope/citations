@@ -1,0 +1,81 @@
+doi: 10.1038/s41467-024-52466-4
+openalex_id: W4402645186
+pmid: null
+pmcid: PMC11413373
+title: Distinct ventral hippocampal inhibitory microcircuits regulating anxiety and
+  fear behaviors
+authors:
+- first: Kaizhen
+  last: Li
+- first: Konstantinos
+  last: Koukoutselos
+- first: Masanori
+  last: Sakaguchi
+- first: Stéphane
+  last: Ciocchi
+journal: Nature Communications
+publication_year: 2024
+publication_date: '2024-09-19'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-024-52466-4.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Li_2024, title={Distinct ventral hippocampal inhibitory microcircuits
+  regulating anxiety and fear behaviors}, volume={15}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-024-52466-4},
+  DOI={10.1038/s41467-024-52466-4}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Li, Kaizhen and Koukoutselos, Konstantinos
+  and Sakaguchi, Masanori and Ciocchi, Stéphane}, year={2024}, month=sep }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.95
+  paper_type: science
+  suggested_project: Miniscope V3
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  - Hippocampus
+  - Fear & Anxiety
+  - Neural Circuits
+  - Optogenetics
+  proposed_keywords: []
+  tools_identified:
+  - Miniscope V3
+  evidence:
+  - Ca 2+ imaging was performed using a miniscope (UCLA V3) or a custom-made dual-color
+    miniscope for simultaneous Ca 2+ imaging and optogenetic manipulation.
+  - to attach an aluminum baseplate for miniscope (UCLA, V3) above the GRIN lens
+  reasoning: Science paper that images vCA1 pyramidal neurons in freely behaving mice
+    with a head-mounted miniscope. Methods name the UCLA V3 miniscope outright, and
+    the paper also uses a custom dual-color miniscope variant for optogenetic combination.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:12+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319293+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:09:12+00:00'
+abstract: In emotion research, anxiety and fear have always been interconnected, sharing
+  overlapping brain structures and neural circuitry. Recent investigations, however,
+  have unveiled parallel long-range projection pathways originating from the ventral
+  hippocampus, shedding light on their distinct roles in anxiety and fear. Yet, the
+  mechanisms governing the emergence of projection-specific activity patterns to mediate
+  different negative emotions remain elusive. Here, we show a division of labor in
+  local GABAergic inhibitory microcircuits of the ventral hippocampus, orchestrating
+  the activity of subpopulations of pyramidal neurons to shape anxiety and fear behaviors
+  in mice. These findings offer a comprehensive insight into how distinct inhibitory
+  microcircuits are dynamically engaged to encode different emotional states.

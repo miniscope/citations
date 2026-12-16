@@ -1,0 +1,73 @@
+doi: 10.1038/s41583-025-00924-3
+openalex_id: W4409871210
+pmid: null
+pmcid: null
+title: Interictal network dysfunction and cognitive impairment in epilepsy
+authors:
+- first: Jennifer N.
+  last: Gelinas
+- first: Dion
+  last: Khodagholy
+journal: Nature reviews. Neuroscience
+publication_year: 2025
+publication_date: '2025-04-28'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://escholarship.org/uc/item/8q6035m8
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Gelinas_2025, title={Interictal network dysfunction and cognitive
+  impairment in epilepsy}, volume={26}, ISSN={1471-0048}, url={http://dx.doi.org/10.1038/s41583-025-00924-3},
+  DOI={10.1038/s41583-025-00924-3}, number={7}, journal={Nature Reviews Neuroscience},
+  publisher={Springer Science and Business Media LLC}, author={Gelinas, Jennifer N.
+  and Khodagholy, Dion}, year={2025}, month=Apr, pages={399–414} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.8
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, we provide an overview of neural network abnormalities with the potential
+    to contribute to cognitive dysfunction in epilepsy.
+  reasoning: 'Abstract-only judgment: no full text (.txt) was available. This Nature
+    Reviews Neuroscience review covers neural network abnormalities in epilepsy and
+    names no miniscope, miniature microscope or UCLA tool in the abstract. Nothing
+    indicates use, modification, software or engagement with the Miniscope project.'
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:30+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373922+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:30+00:00'
+abstract: Epilepsy is diagnosed when neural networks become capable of generating
+  excessive or hypersynchronous activity patterns that result in observable seizures.
+  In many cases, epilepsy is associated with cognitive comorbidities that persist
+  between seizures and negatively impact quality of life. Dysregulation of the coordinated
+  physiological network interactions that are required for cognitive function has
+  been implicated in mediating these enduring symptoms, but the causal mechanisms
+  are often elusive. Here, we provide an overview of neural network abnormalities
+  with the potential to contribute to cognitive dysfunction in epilepsy. We examine
+  these pathological interactions across spatial and temporal scales, additionally
+  highlighting the dynamics that arise in response to the brain's intrinsic capacity
+  for plasticity. Understanding these processes will facilitate development of network-level
+  interventions to address cognitive comorbidities that remain undertreated by currently
+  available epilepsy therapeutics.
+abstract_source: europepmc

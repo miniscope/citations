@@ -1,0 +1,79 @@
+doi: 10.1111/ejn.14160
+openalex_id: W2893969499
+pmid: null
+pmcid: PMC6431587
+title: 'Nicotine and alcohol: the role of midbrain dopaminergic neurons in drug reinforcement'
+authors:
+- first: Carole
+  last: Morel
+- first: Sarah
+  last: Montgomery
+- first: Ming‐Hu
+  last: Han
+journal: European Journal of Neuroscience
+publication_year: 2018
+publication_date: '2018-09-25'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/6431587
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Morel_2018, title={Nicotine and alcohol: the role of midbrain
+  dopaminergic neurons in drug reinforcement}, volume={50}, ISSN={1460-9568}, url={http://dx.doi.org/10.1111/ejn.14160},
+  DOI={10.1111/ejn.14160}, number={3}, journal={European Journal of Neuroscience},
+  publisher={Wiley}, author={Morel, Carole and Montgomery, Sarah and Han, Ming‐Hu},
+  year={2018}, month=Oct, pages={2180–2200} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Dopamine
+  - Reward
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - VTA DA neurons play a crucial role in associative learning and reinforcement.
+  - In this review, we will first describe how nicotine and alcohol individually affect
+    VTA DA neurons
+  reasoning: Review of nicotine and alcohol effects on VTA dopamine neurons. The full
+    text contains no mention of the Miniscope, Inscopix, Minian or any miniature microscope
+    or calcium imaging tool, so it cites no tool from the lineage for experiments
+    or as a review subject.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:53+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319866+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:53+00:00'
+abstract: Nicotine and alcohol addiction are leading causes of preventable death worldwide
+  and continue to constitute a huge socio-economic burden. Both nicotine and alcohol
+  perturb the brain's mesocorticolimbic system. Dopamine (DA) neurons projecting from
+  the ventral tegmental area (VTA) to multiple downstream structures, including the
+  nucleus accumbens, prefrontal cortex, and amygdala, are highly involved in the maintenance
+  of healthy brain function. VTA DA neurons play a crucial role in associative learning
+  and reinforcement. Nicotine and alcohol usurp these functions, promoting reinforcement
+  of drug taking behaviors. In this review, we will first describe how nicotine and
+  alcohol individually affect VTA DA neurons by examining how drug exposure alters
+  the heterogeneous VTA microcircuit and network-wide projections. We will also examine
+  how coadministration or previous exposure to nicotine or alcohol may augment the
+  reinforcing effects of the other. Additionally, this review briefly summarizes the
+  role of VTA DA neurons in nicotine, alcohol, and their synergistic effects in reinforcement
+  and also addresses the remaining questions related to the circuit-function specificity
+  of the dopaminergic system in mediating nicotine/alcohol reinforcement and comorbidity.

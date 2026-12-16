@@ -1,0 +1,96 @@
+doi: 10.1126/science.aaf0594
+openalex_id: W2488937931
+pmid: null
+pmcid: PMC6737336
+title: Competition between engrams influences fear memory formation and recall
+authors:
+- first: Asim J.
+  last: Rashid
+- first: Yan
+  last: Chen
+- first: Valentina
+  last: Mercaldo
+- first: Hwa‐Lin
+  last: Hsiang
+- first: Sungmo
+  last: Park
+- first: Christina
+  last: Cole
+- first: Antonietta De
+  last: Cristofaro
+- first: Julia
+  last: Yu
+- first: Charu
+  last: Ramakrishnan
+- first: Soo Yeun
+  last: Lee
+- first: Karl
+  last: Deisseroth
+- first: Paul W.
+  last: Frankland
+- first: Sheena A.
+  last: Josselyn
+journal: Science
+publication_year: 2016
+publication_date: '2016-07-22'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/6737336
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Rashid_2016, title={Competition between engrams influences
+  fear memory formation and recall}, volume={353}, ISSN={1095-9203}, url={http://dx.doi.org/10.1126/science.aaf0594},
+  DOI={10.1126/science.aaf0594}, number={6297}, journal={Science}, publisher={American
+  Association for the Advancement of Science (AAAS)}, author={Rashid, Asim J. and
+  Yan, Chen and Mercaldo, Valentina and Hsiang, Hwa-Lin (Liz) and Park, Sungmo and
+  Cole, Christina J. and De Cristofaro, Antonietta and Yu, Julia and Ramakrishnan,
+  Charu and Lee, Soo Yeun and Deisseroth, Karl and Frankland, Paul W. and Josselyn,
+  Sheena A.}, year={2016}, month=jul, pages={383–387} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Mice received two distinct fear conditioning events separated by different intervals.
+  - LA neuron excitability was optogenetically manipulated and revealed a transient
+    competitive process
+  reasoning: Fear-memory engram study in mice using HSV-NpACY optogenetics, PV-Cre
+    chemogenetics and FISH; no miniscope or UCLA Miniscope hardware, software or data
+    appears anywhere in the full text. The paper does not cite the Miniscope for any
+    scientific context tied to the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:01+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317606+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:01+00:00'
+abstract: Collections of cells called engrams are thought to represent memories. Although
+  there has been progress in identifying and manipulating single engrams, little is
+  known about how multiple engrams interact to influence memory. In lateral amygdala
+  (LA), neurons with increased excitability during training outcompete their neighbors
+  for allocation to an engram. We examined whether competition based on neuronal excitability
+  also governs the interaction between engrams. Mice received two distinct fear conditioning
+  events separated by different intervals. LA neuron excitability was optogenetically
+  manipulated and revealed a transient competitive process that integrates memories
+  for events occurring closely in time (coallocating overlapping populations of neurons
+  to both engrams) and separates memories for events occurring at distal times (disallocating
+  nonoverlapping populations to each engram).

@@ -1,0 +1,89 @@
+doi: 10.1038/s41586-022-05113-1
+openalex_id: W4293004892
+pmid: null
+pmcid: PMC9452297
+title: Fos ensembles encode and shape stable spatial maps in the hippocampus
+authors:
+- first: Noah L.
+  last: Pettit
+- first: Ee-Lynn
+  last: Yap
+- first: Michael E.
+  last: Greenberg
+- first: Christopher D.
+  last: Harvey
+journal: Nature
+publication_year: 2022
+publication_date: '2022-08-24'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41586-022-05113-1.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Pettit_2022, title={Fos ensembles encode and shape stable spatial
+  maps in the hippocampus}, volume={609}, ISSN={1476-4687}, url={http://dx.doi.org/10.1038/s41586-022-05113-1},
+  DOI={10.1038/s41586-022-05113-1}, number={7926}, journal={Nature}, publisher={Springer
+  Science and Business Media LLC}, author={Pettit, Noah L. and Yap, Ee-Lynn and Greenberg,
+  Michael E. and Harvey, Christopher D.}, year={2022}, month=Aug, pages={327–334}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  - Place Cells
+  - Engrams
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Data were collected using a custom-built resonant-scanning two-photon microscope.
+  - Here we measured the activity of CA1 neurons with calcium imaging while monitoring
+    Fos induction in mice performing a hippocampus-dependent spatial learning task
+    in virtual reality.
+  reasoning: Full text shows calcium imaging in head-fixed mice performed with a custom-built
+    resonant-scanning two-photon microscope, not a UCLA Miniscope or any other miniscope.
+    The paper cites the seed Cai et al. 2016 only for the engram and Fos context,
+    so it has no connection to the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:56+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317888+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:56+00:00'
+abstract: 'In the hippocampus, spatial maps are formed by place cells while contextual
+  memories are thought to be encoded as engrams1-6. Engrams are typically identified
+  by expression of the immediate early gene Fos, but little is known about the neural
+  activity patterns that drive, and are shaped by, Fos expression in behaving animals7-10.
+  Thus, it is unclear whether Fos-expressing hippocampal neurons also encode spatial
+  maps and whether Fos expression correlates with and affects specific features of
+  the place code11. Here we measured the activity of CA1 neurons with calcium imaging
+  while monitoring Fos induction in mice performing a hippocampus-dependent spatial
+  learning task in virtual reality. We find that neurons with high Fos induction form
+  ensembles of cells with highly correlated activity, exhibit reliable place fields
+  that evenly tile the environment and have more stable tuning across days than nearby
+  non-Fos-induced cells. Comparing neighbouring cells with and without Fos function
+  using a sparse genetic loss-of-function approach, we find that neurons with disrupted
+  Fos function have less reliable activity, decreased spatial selectivity and lower
+  across-day stability. Our results demonstrate that Fos-induced cells contribute
+  to hippocampal place codes by encoding accurate, stable and spatially uniform maps
+  and that Fos itself has a causal role in shaping these place codes. Fos ensembles
+  may therefore link two key aspects of hippocampal function: engrams for contextual
+  memories and place codes that underlie cognitive maps.'

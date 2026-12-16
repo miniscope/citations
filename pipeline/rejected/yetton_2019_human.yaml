@@ -1,0 +1,83 @@
+doi: 10.3389/fnhum.2019.00315
+openalex_id: W2969359332
+pmid: null
+pmcid: PMC6753892
+title: Human Memories Can Be Linked by Temporal Proximity
+authors:
+- first: Benjamin D.
+  last: Yetton
+- first: Denise J.
+  last: Cai
+- first: Victor I.
+  last: Spoormaker
+- first: Alcino J.
+  last: Silva
+- first: Sara C.
+  last: Mednick
+journal: Frontiers in Human Neuroscience
+publication_year: 2019
+publication_date: '2019-09-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fnhum.2019.00315/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Yetton_2019, title={Human Memories Can Be Linked by Temporal
+  Proximity}, volume={13}, ISSN={1662-5161}, url={http://dx.doi.org/10.3389/fnhum.2019.00315},
+  DOI={10.3389/fnhum.2019.00315}, journal={Frontiers in Human Neuroscience}, publisher={Frontiers
+  Media SA}, author={Yetton, Benjamin D. and Cai, Denise J. and Spoormaker, Victor
+  I. and Silva, Alcino J. and Mednick, Sara C.}, year={2019}, month=sep }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Recent rodent studies show that distinct memories encoded within a few hours,
+    but not several days, share a common neural ensemble
+  - Here, we tested if distinct memories could be linked by temporal proximity in
+    humans. 74 young adults encoded two memories
+  reasoning: Human fear-conditioning and memory-linking study with 74 young adults;
+    no miniscope, miniature microscope, or calcium imaging appears in the full text.
+    The rodent studies are cited only for scientific context, which matches the unrelated
+    rule for seed-paper citations.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:21+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321549+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:21+00:00'
+abstract: Real-world memories involve the integration of multiple events across time,
+  yet the mechanisms underlying this integration is unknown. Recent rodent studies
+  show that distinct memories encoded within a few hours, but not several days, share
+  a common neural ensemble, and a common fate whereby later fear conditioning can
+  transfer from one memory to the other. Here, we tested if distinct memories could
+  be linked by temporal proximity in humans. 74 young adults encoded two memories
+  (A and B) close (3-h) or far apart (7-day) in time. One day after encoding the second
+  memory (B), Memory A was updated by pairing it with electric shock (i.e., fear conditioning).
+  We tested whether the memory and fear associated with Memory B would be stronger
+  in the 3-h, compared with the 7-day condition. Results were generally consistent
+  with rodent studies, where we found heightened Memory B fear expression when the
+  two memories were encoded close, but not far apart, in time. Furthermore, there
+  was less forgetting of Memory B in the 3-h compared to 7-day condition. Our results
+  suggest that temporally proximal memories may be linked, such that updating one
+  experience updates the other.

@@ -1,0 +1,97 @@
+doi: 10.1007/s00221-021-06282-7
+openalex_id: W4205122732
+pmid: null
+pmcid: null
+title: A new paradigm for investigating temporal order memory shows higher order associations
+  are present in recent but not in remote retrieval
+authors:
+- first: Shruti
+  last: Shridhar
+- first: Vikram
+  last: Singh
+- first: Richa
+  last: Bhatt
+- first: Sankhanava
+  last: Kundu
+- first: J.
+  last: Balaji
+journal: Experimental Brain Research
+publication_year: 2022
+publication_date: '2022-01-05'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Shridhar_2022, title={A new paradigm for investigating temporal
+  order memory shows higher order associations are present in recent but not in remote
+  retrieval}, volume={240}, ISSN={1432-1106}, url={http://dx.doi.org/10.1007/s00221-021-06282-7},
+  DOI={10.1007/s00221-021-06282-7}, number={2}, journal={Experimental Brain Research},
+  publisher={Springer Science and Business Media LLC}, author={Shridhar, Shruti and
+  Singh, Vikram Pal and Bhatt, Richa and Kundu, Sankhanava and Balaji, J.}, year={2022},
+  month=Jan, pages={611–629} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - using order place association task where the animal learns to associate the location
+    of the food pellet
+  - The inter-trial intervals (> 30 min) are chosen deliberately to minimize the inputs
+    from working memory
+  reasoning: Behavioral study of temporal order memory in mice using an order-place
+    association task with food pellets and flavour cues. The full text has no miniscope,
+    Inscopix, nVista or GRIN-lens imaging and no implant or imaging methods, so no
+    UCLA Miniscope tool is used or cited for scientific context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:10+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322037+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:10+00:00'
+abstract: Memory of a sequence of distinct events requires encoding the temporal order
+  as well as the intervals that separates these events. In this study, using order-place
+  association task where the animal learns to associate the location of the food pellet
+  to the order of entry into the event arena, we probe the nature of temporal order
+  memory in mice. In our task, individual trials become distinct events, as the animal
+  is trained to form a unique association between entry order and a correct location.
+  The inter-trial intervals (> 30 min) are chosen deliberately to minimize the inputs
+  from working memory. We develop this paradigm initially using four order-place associates
+  and later extend it to five paired associates. Our results show that animals not
+  only acquire these explicit (entry order to place) associations but also higher
+  order associations that can only be inferred implicitly (temporal relation between
+  the events) from the temporal order of these events. As an indicator of such higher
+  order learning during the probe trial, the mice exhibit predominantly prospective
+  errors that decline proportionally with temporal distance. On the other hand, prior
+  to acquiring the sequence, the retrospective errors are dominant. In addition, we
+  also tested the nature of such acquisitions when temporal order CS is presented
+  along with flavored pellet as a compound stimulus comprising of order and flavor
+  both simultaneously being paired with location. Results from these experiments indicate
+  that the animal learns both order-place and flavor-place associations. Comparing
+  with pure order-place training, we find that the additional flavor stimulus in a
+  compound training paradigm did not interfere with the ability of the animals to
+  acquire the order-place associations. When tested remotely, pure order-place associations
+  could be retrieved only after a reminder training. Further higher order associations
+  representing the temporal relationship between the events is markedly absent in
+  the remote time.
+abstract_source: europepmc

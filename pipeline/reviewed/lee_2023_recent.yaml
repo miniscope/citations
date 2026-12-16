@@ -1,0 +1,84 @@
+doi: 10.1016/j.bios.2023.115638
+openalex_id: W4386170529
+pmid: null
+pmcid: null
+title: Recent strategies for neural dynamics observation at a larger scale and wider
+  scope
+authors:
+- first: Chang Hak
+  last: Lee
+- first: Young Kwon
+  last: Park
+- first: Kwang
+  last: Lee
+journal: Biosensors and Bioelectronics
+publication_year: 2023
+publication_date: '2023-08-25'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lee_2023, title={Recent strategies for neural dynamics observation
+  at a larger scale and wider scope}, volume={240}, ISSN={0956-5663}, url={http://dx.doi.org/10.1016/j.bios.2023.115638},
+  DOI={10.1016/j.bios.2023.115638}, journal={Biosensors and Bioelectronics}, publisher={Elsevier
+  BV}, author={Lee, Chang Hak and Park, Young Kwon and Lee, Kwang}, year={2023}, month=Nov,
+  pages={115638} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: review
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, we will introduce state-of-the-art neuroscience tools involving large-scale
+    neural population recording and the long-range connections spanning multiple brain
+    regions.
+  reasoning: Review of large-scale neural population recording and neuroimaging tools
+    (abstract only, no full text available). The abstract names no miniscope, UCLA
+    Miniscope or Inscopix device and does not indicate use of the tools for experiments,
+    so it appears unrelated to the tool family.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:05+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019473+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:08:05+00:00'
+abstract: The tremendous technical progress in neuroscience offers opportunities to
+  observe a more minor or/and broader dynamic picture of the brain. Moreover, the
+  large-scale neural activity of individual neurons enables the dissection of detailed
+  mechanistic links between neural populations and behaviors. To measure neural activity
+  in-vivo, multi-neuron recording, and neuroimaging techniques are employed and developed
+  to acquire more neurons. The tools introduced concurrently recorded dozens to hundreds
+  of neurons in the coordinated brain regions and elucidated the neuronal ensembles
+  from a massive population perspective of diverse neurons at cellular resolution.
+  In particular, the increasing spatiotemporal resolution of neuronal monitoring across
+  the whole brain dramatically facilitates our understanding of additional nervous
+  system functions in health and disease. Here, we will introduce state-of-the-art
+  neuroscience tools involving large-scale neural population recording and the long-range
+  connections spanning multiple brain regions. Their synergic effects provide to clarify
+  the controversial circuitry underlying neuroscience. These challenging neural tools
+  present a promising outlook for the fundamental dynamic interplay across levels
+  of synaptic cellular, circuit organization, and brain-wide. Hence, more observations
+  of neural dynamics will provide more clues to elucidate brain functions and push
+  forward innovative technology at the intersection of neural engineering disciplines.
+  We hope this review will provide insight into the use or development of recent neural
+  techniques considering spatiotemporal scales of brain observation.
+abstract_source: europepmc

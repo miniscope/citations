@@ -1,0 +1,82 @@
+doi: 10.3389/fncir.2020.00032
+openalex_id: W3034933950
+pmid: null
+pmcid: PMC7296096
+title: Common Principles in Functional Organization of VIP/Calretinin Cell-Driven
+  Disinhibitory Circuits Across Cortical Areas
+authors:
+- first: Alexandre
+  last: Guet-McCreight
+- first: Frances K.
+  last: Skinner
+- first: Lisa
+  last: Topolnik
+journal: Frontiers in Neural Circuits
+publication_year: 2020
+publication_date: '2020-06-09'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fncir.2020.00032/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Guet_McCreight_2020, title={Common Principles in Functional
+  Organization of VIP/Calretinin Cell-Driven Disinhibitory Circuits Across Cortical
+  Areas}, volume={14}, ISSN={1662-5110}, url={http://dx.doi.org/10.3389/fncir.2020.00032},
+  DOI={10.3389/fncir.2020.00032}, journal={Frontiers in Neural Circuits}, publisher={Frontiers
+  Media SA}, author={Guet-McCreight, Alexandre and Skinner, Frances K. and Topolnik,
+  Lisa}, year={2020}, month=jun }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In this review, we outline recent in vivo and in vitro studies that have been
+    performed in different cortical areas to characterize the vasoactive intestinal
+    polypeptide (VIP)- and/or calretinin (CR)-expressing cells
+  reasoning: Review of VIP/calretinin interneuron disinhibitory circuits across cortical
+    areas. The full text has no mention of miniscope, miniature microscope, Inscopix
+    or any UCLA Miniscope tool, so it does not use, extend, build software for, or
+    introduce the tools, and cites no tool for context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:13+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373512+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:13+00:00'
+abstract: In the brain, there is a vast diversity of different structures, circuitries,
+  cell types, and cellular genetic expression profiles. While this large diversity
+  can often occlude a clear understanding of how the brain works, careful analyses
+  of analogous studies performed across different brain areas can hint at commonalities
+  in neuronal organization. This in turn can yield a fundamental understanding of
+  necessary circuitry components that are crucial for how information is processed
+  across the brain. In this review, we outline recent in vivo and in vitro studies
+  that have been performed in different cortical areas to characterize the vasoactive
+  intestinal polypeptide (VIP)- and/or calretinin (CR)-expressing cells that specialize
+  in inhibiting GABAergic interneurons. In doing so, we make the case that, across
+  cortical structures, interneuron-specific cells commonly specialize in the synaptic
+  disinhibition of excitatory neurons, which can ungate the integration and plasticity
+  of external inputs onto excitatory neurons. In line with this, activation of interneuron-
+  specific cells enhances animal performance across a variety of behavioral tasks
+  that involve learning, memory formation, and sensory discrimination, and may represent
+  a key target for therapeutic interventions under different pathological conditions.
+  As such, interneuron-specific cells across different cortical structures are an
+  essential network component for information processing and normal brain function.

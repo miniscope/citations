@@ -1,0 +1,83 @@
+doi: 10.1038/s41593-018-0076-6
+openalex_id: W2789935103
+pmid: null
+pmcid: PMC5915620
+title: Memory formation depends on both synapse-specific modifications of synaptic
+  strength and cell-specific increases in excitability
+authors:
+- first: John
+  last: Lisman
+- first: Katherine M.
+  last: Cooper
+- first: Megha
+  last: Sehgal
+- first: Alcino J.
+  last: Silva
+journal: Nature Neuroscience
+publication_year: 2018
+publication_date: '2018-02-12'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lisman_2018, title={Memory formation depends on both synapse-specific
+  modifications of synaptic strength and cell-specific increases in excitability},
+  volume={21}, ISSN={1546-1726}, url={http://dx.doi.org/10.1038/s41593-018-0076-6},
+  DOI={10.1038/s41593-018-0076-6}, number={3}, journal={Nature Neuroscience}, publisher={Springer
+  Science and Business Media LLC}, author={Lisman, John and Cooper, Katherine and
+  Sehgal, Megha and Silva, Alcino J.}, year={2018}, month=Feb, pages={309–314} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: review
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - the authors used a head-mounted miniature fluorescent microscope to monitor calcium
+    transients within mouse hippocampal CA1 neurons as the mice explored different
+    contexts
+  reasoning: Nature Neuroscience review on CREB-dependent excitability and synaptic
+    mechanisms of memory. The only microscope mention is a brief description of another
+    group's head-mounted miniature fluorescent microscope study within a figure discussion;
+    the Miniscope is not named and the review does not engage with the tools or their
+    project. Cited only for scientific context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:42+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317635+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:42+00:00'
+abstract: The modification of synaptic strength produced by long-term potentiation
+  (LTP) is widely thought to underlie memory storage. Indeed, given that hippocampal
+  pyramidal neurons have >10,000 independently modifiable synapses, the potential
+  for information storage by synaptic modification is enormous. However, recent work
+  suggests that CREB-mediated global changes in neuronal excitability also play a
+  critical role in memory formation. Because these global changes have a modest capacity
+  for information storage compared with that of synaptic plasticity, their importance
+  for memory function has been unclear. Here we review the newly emerging evidence
+  for CREB-dependent control of excitability and discuss two possible mechanisms.
+  First, the CREB-dependent transient change in neuronal excitability performs a memory-allocation
+  function ensuring that memory is stored in ways that facilitate effective linking
+  of events with temporal proximity (hours). Second, these changes may promote cell-assembly
+  formation during the memory-consolidation phase. It has been unclear whether such
+  global excitability changes and local synaptic mechanisms are complementary. Here
+  we argue that the two mechanisms can work together to promote useful memory function.
+abstract_source: europepmc

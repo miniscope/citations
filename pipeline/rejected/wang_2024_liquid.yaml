@@ -1,0 +1,105 @@
+doi: 10.1038/s41377-024-01410-8
+openalex_id: W4392298148
+pmid: null
+pmcid: PMC10904790
+title: Liquid lens based holographic camera for real 3D scene hologram acquisition
+  using end-to-end physical model-driven network
+authors:
+- first: Di
+  last: Wang
+- first: Zhaosong
+  last: Li
+- first: Yi
+  last: Zheng
+- first: You‐Ran
+  last: Zhao
+- first: Chao
+  last: Liu
+- first: Jin-Bo
+  last: Xu
+- first: Yi‐Wei
+  last: Zheng
+- first: Qian
+  last: Huang
+- first: Chenliang
+  last: Chang
+- first: Dawei
+  last: Zhang
+- first: Songlin
+  last: Zhuang
+- first: Qiong‐Hua
+  last: Wang
+journal: Light Science & Applications
+publication_year: 2024
+publication_date: '2024-02-29'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41377-024-01410-8.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Wang_2024, title={Liquid lens based holographic camera for
+  real 3D scene hologram acquisition using end-to-end physical model-driven network},
+  volume={13}, ISSN={2047-7538}, url={http://dx.doi.org/10.1038/s41377-024-01410-8},
+  DOI={10.1038/s41377-024-01410-8}, number={1}, journal={Light: Science &amp; Applications},
+  publisher={Springer Science and Business Media LLC}, author={Wang, Di and Li, Zhao-Song
+  and Zheng, Yi and Zhao, You-Ran and Liu, Chao and Xu, Jin-Bo and Zheng, Yi-Wei and
+  Huang, Qian and Chang, Chen-Liang and Zhang, Da-Wei and Zhuang, Song-Lin and Wang,
+  Qiong-Hua}, year={2024}, month=Feb }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'Guo CL Miniscope-LFOV: a large-field-of-view, single-cell-resolution, miniature
+    microscope for wired and wire-free imaging of neural dynamics in freely behaving
+    animals'
+  - Here, we propose a liquid lens based holographic camera for real 3D scene hologram
+    acquisition using an end-to-end physical model-driven network (EEPMD-Net).
+  reasoning: The paper presents an electrowetting liquid lens holographic camera and
+    an end-to-end network for computer-generated holograms of 3D scenes, with no imaging
+    in animals or neural tissue. The only mention of a UCLA-lineage tool is one bibliography
+    entry for Guo et al. Miniscope-LFOV (ref. 23), with no use of the tool in the
+    text.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:48+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019004+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:48+00:00'
+abstract: With the development of artificial intelligence, neural network provides
+  unique opportunities for holography, such as high fidelity and dynamic calculation.
+  How to obtain real 3D scene and generate high fidelity hologram in real time is
+  an urgent problem. Here, we propose a liquid lens based holographic camera for real
+  3D scene hologram acquisition using an end-to-end physical model-driven network
+  (EEPMD-Net). As the core component of the liquid camera, the first 10 mm large aperture
+  electrowetting-based liquid lens is proposed by using specially fabricated solution.
+  The design of the liquid camera ensures that the multi-layers of the real 3D scene
+  can be obtained quickly and with great imaging performance. The EEPMD-Net takes
+  the information of real 3D scene as the input, and uses two new structures of encoder
+  and decoder networks to realize low-noise phase generation. By comparing the intensity
+  information between the reconstructed image after depth fusion and the target scene,
+  the composite loss function is constructed for phase optimization, and the high-fidelity
+  training of hologram with true depth of the 3D scene is realized for the first time.
+  The holographic camera achieves the high-fidelity and fast generation of the hologram
+  of the real 3D scene, and the reconstructed experiment proves that the holographic
+  image has the advantage of low noise. The proposed holographic camera is unique
+  and can be used in 3D display, measurement, encryption and other fields.

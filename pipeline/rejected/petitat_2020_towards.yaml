@@ -1,0 +1,66 @@
+doi: 10.47577/tssj.v4i1.58
+openalex_id: W3006029576
+pmid: null
+pmcid: null
+title: Towards a trans-epistemic society
+authors:
+- first: André
+  last: Petitat
+journal: Technium Social Sciences Journal
+publication_year: 2020
+publication_date: '2020-01-24'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://techniumscience.com/index.php/socialsciences/article/download/58/84
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Petitat_2020, title={Towards a trans-epistemic society}, volume={4},
+  ISSN={2668-7798}, url={http://dx.doi.org/10.47577/tssj.v4i1.58}, DOI={10.47577/tssj.v4i1.58},
+  journal={Technium Social Sciences Journal}, publisher={PLUS COMMUNICATION CONSULTING
+  SRL}, author={Petitat, Andre}, year={2020}, month=Jan, pages={107–120} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The article schematically presents four types of codes associated with four forms
+    of intelligence of the living (genomic, sensorimotor, symbolic and digital).
+  - A trans-epistemic society is emerging, which expressly includes the full depth
+    of its relations with the biosphere.
+  reasoning: Essay on genomic, sensorimotor, symbolic and digital intelligence and
+    a trans-epistemic society. No miniscope, UCLA Miniscope or other tool from the
+    family appears in the abstract. The full-text file is a bot-check page, so the
+    judgment rests on the abstract alone; the paper cites the seed Cai et al. 2016
+    at most for context, if at all.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:35+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322566+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:35+00:00'
+abstract: The article schematically presents four types of codes associated with four
+  forms of intelligence of the living (genomic, sensorimotor, symbolic and digital).
+  It is particularly interested in the feedback effects of each higher level on previous
+  levels and the sustained trend towards externalization. The human species is now
+  reshaping these various forms of intelligence. The boundaries between natural, cultural
+  and technical are in the process of blurring. A trans-epistemic society is emerging,
+  which expressly includes the full depth of its relations with the biosphere.

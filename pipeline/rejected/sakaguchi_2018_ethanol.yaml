@@ -1,0 +1,82 @@
+doi: 10.1038/s41467-018-05894-y
+openalex_id: W2888561146
+pmid: null
+pmcid: PMC6117351
+title: Ethanol facilitates socially evoked memory recall in mice by recruiting pain-sensitive
+  anterior cingulate cortical neurons
+authors:
+- first: Tetsuya
+  last: Sakaguchi
+- first: Satoshi
+  last: Iwasaki
+- first: Mami
+  last: Okada
+- first: Kazuki
+  last: Okamoto
+- first: Yuji
+  last: Ikegaya
+journal: Nature Communications
+publication_year: 2018
+publication_date: '2018-08-24'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-018-05894-y.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Sakaguchi_2018, title={Ethanol facilitates socially evoked
+  memory recall in mice by recruiting pain-sensitive anterior cingulate cortical neurons},
+  volume={9}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-018-05894-y},
+  DOI={10.1038/s41467-018-05894-y}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Sakaguchi, Tetsuya and Iwasaki, Satoshi
+  and Okada, Mami and Okamoto, Kazuki and Ikegaya, Yuji}, year={2018}, month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we recorded miniature excitatory and inhibitory postsynaptic currents (mEPSCs
+    and mIPSCs, respectively) from layer II/III ACC pyramidal neurons in acute brain
+    slices
+  - Z-stacks of 1-μm-thick optical sections were acquired with a CV1000 confocal microscope
+    using a 40× objective lens
+  reasoning: Full text (PMC6117351) describes ACC single-neuron recruitment via electrophysiology
+    (mEPSC/mIPSC in slices) and c-Fos-style histology with a confocal microscope.
+    No miniscope, UCLA Miniscope, Inscopix or other head-mounted imaging tool is mentioned,
+    so the paper does not use, modify or build any tool in the family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:32+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318754+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:32+00:00'
+abstract: Alcohol is a traditional social-bonding reinforcer; however, the neural
+  mechanism underlying ethanol-driven social behaviors remains elusive. Here, we report
+  that ethanol facilitates observational fear response. Observer mice exhibited stronger
+  defensive immobility while observing cagemates that received repetitive foot shocks
+  if the observer mice had experienced a brief priming foot shock. This enhancement
+  was associated with an observation-induced recruitment of subsets of anterior cingulate
+  cortex (ACC) neurons in the observer mouse that were responsive to its own pain.
+  The vicariously activated ACC neurons projected their axons preferentially to the
+  basolateral amygdala. Ethanol shifted the ACC neuronal balance toward inhibition,
+  facilitated the preferential ACC neuronal recruitment during observation, and enhanced
+  observational fear response, independent of an oxytocin signaling pathway. Furthermore,
+  ethanol enhanced socially evoked fear response in autism model mice.

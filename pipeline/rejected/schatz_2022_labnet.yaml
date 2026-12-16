@@ -1,0 +1,74 @@
+doi: 10.7554/elife.77973
+openalex_id: W4313357531
+pmid: null
+pmcid: PMC9803348
+title: LabNet hardware control software for the Raspberry Pi
+authors:
+- first: Alexej
+  last: Schatz
+- first: York
+  last: Winter
+journal: eLife
+publication_year: 2022
+publication_date: '2022-12-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.77973
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Schatz_2022, title={LabNet hardware control software for the
+  Raspberry Pi}, volume={11}, ISSN={2050-084X}, url={http://dx.doi.org/10.7554/elife.77973},
+  DOI={10.7554/elife.77973}, journal={eLife}, publisher={eLife Sciences Publications,
+  Ltd}, author={Schatz, Alexej and Winter, York}, year={2022}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - MiniScope [ Cai et al., 2016 ]
+  reasoning: LabNet is a Raspberry Pi hardware control software for behavioural experiments
+    and does not use, modify, or build software for any UCLA Miniscope. The only Miniscope
+    mention is a single entry in a list of open-source behaviour tools citing Cai
+    et al. 2016, which is ecosystem context without connection to the scopes.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:46+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321338+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:46+00:00'
+abstract: Single-board computers such as the Raspberry Pi make it easy to control
+  hardware setups for laboratory experiments. GPIOs and expansion boards (HATs) give
+  access to a whole range of sensor and control hardware. However, controlling such
+  hardware can be challenging, when many experimental setups run in parallel and the
+  time component is critical. LabNet is a C++ optimized control layer software to
+  give access to the Raspberry Pi connected hardware over a simple network protocol.
+  LabNet was developed to be suitable for time-critical operations, and to be simple
+  to expand. It leverages the actor model to simplify multithreading programming and
+  to increase modularity. The message protocol is implemented in Protobuf and offers
+  performance, small message size, and supports a large number of programming languages
+  on the client side. It shows good performance compared to locally executed tools
+  like Bpod, pyControl, or Autopilot and reaches sub-millisecond range in network
+  communication latencies. LabNet can monitor and react simultaneously to up to 14
+  pairs of digital inputs, without increasing latencies. LabNet itself does not provide
+  support for the design of experimental tasks. This is left to the client. LabNet
+  can be used for general automation in experimental laboratories with its control
+  PC located at some distance. LabNet is open source and under continuing development.

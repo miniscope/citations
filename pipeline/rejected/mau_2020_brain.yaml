@@ -1,0 +1,75 @@
+doi: 10.7554/elife.63550
+openalex_id: W3116228701
+pmid: null
+pmcid: PMC7771967
+title: 'The brain in motion: How ensemble fluidity drives memory-updating and flexibility'
+authors:
+- first: William
+  last: Mau
+- first: Michael E.
+  last: Hasselmo
+- first: Denise J.
+  last: Cai
+journal: eLife
+publication_year: 2020
+publication_date: '2020-12-29'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.63550
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Mau_2020, title={The brain in motion: How ensemble fluidity
+  drives memory-updating and flexibility}, volume={9}, ISSN={2050-084X}, url={http://dx.doi.org/10.7554/elife.63550},
+  DOI={10.7554/elife.63550}, journal={eLife}, publisher={eLife Sciences Publications,
+  Ltd}, author={Mau, William and Hasselmo, Michael E and Cai, Denise J}, year={2020},
+  month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Combining this with other optical techniques in freely behaving animals ( Cai
+    et al., 2016 ; Ziv et al., 2013 )
+  - Optical techniques such as calcium imaging can monitor fluorescence from calcium
+    indicators expressed in hundreds of neurons simultaneously
+  reasoning: Mau et al. 2020 is a review of memory-updating and ensemble drift in
+    neurons. The full text never names a miniscope, UCLA Miniscope, Inscopix or any
+    open-source miniature microscope; its only optical-imaging mentions are general
+    calcium imaging and a passing citation of Cai et al. 2016 in a future-direction
+    sentence. Seed-paper citation for scientific context only, so unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:24+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373338+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:24+00:00'
+abstract: While memories are often thought of as flashbacks to a previous experience,
+  they do not simply conserve veridical representations of the past but must continually
+  integrate new information to ensure survival in dynamic environments. Therefore,
+  'drift' in neural firing patterns, typically construed as disruptive 'instability'
+  or an undesirable consequence of noise, may actually be useful for updating memories.
+  In our view, continual modifications in memory representations reconcile classical
+  theories of stable memory traces with neural drift. Here we review how memory representations
+  are updated through dynamic recruitment of neuronal ensembles on the basis of excitability
+  and functional connectivity at the time of learning. Overall, we emphasize the importance
+  of considering memories not as static entities, but instead as flexible network
+  states that reactivate and evolve across time and experience.

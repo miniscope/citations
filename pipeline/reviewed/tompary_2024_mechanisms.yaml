@@ -1,0 +1,60 @@
+doi: 10.1016/b978-0-443-15754-7.00054-7
+openalex_id: W4403461952
+pmid: null
+pmcid: null
+title: Mechanisms of systems consolidation and their behavioral consequence
+authors:
+- first: Alexa
+  last: Tompary
+- first: Vishnu P.
+  last: Murty
+journal: Elsevier eBooks
+publication_year: 2024
+publication_date: '2024-10-16'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Tompary_2025, title={Mechanisms of systems consolidation and
+  their behavioral consequence}, ISBN={9780443157554}, url={http://dx.doi.org/10.1016/b978-0-443-15754-7.00054-7},
+  DOI={10.1016/b978-0-443-15754-7.00054-7}, booktitle={Learning and Memory: A Comprehensive
+  Reference}, publisher={Elsevier}, author={Tompary, Alexa and Murty, Vishnu P.},
+  year={2025}, pages={173–194} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.3
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Mechanisms of systems consolidation and their behavioral consequence
+  reasoning: 'Title-only record: no abstract and no full text are available locally.
+    The title (a Learning and Memory reference-book chapter on systems consolidation)
+    names no Miniscope, UCLA, or other tool, so it reads as scientific background
+    with no link to the tools. Confidence is low because the judgement rests on the
+    title alone.'
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:57+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326173+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:12:57+00:00'

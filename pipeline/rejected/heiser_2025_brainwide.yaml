@@ -1,0 +1,92 @@
+doi: 10.1038/s41467-025-58688-4
+openalex_id: W4409361960
+pmid: null
+pmcid: PMC11992252
+title: Brain-wide microstrokes affect the stability of memory circuits in the hippocampus
+authors:
+- first: Hendrik
+  last: Heiser
+- first: Filippo
+  last: Kiessler
+- first: Adrian
+  last: Hoffmann
+- first: Victor
+  last: Ibañez
+- first: Martin
+  last: Wieckhorst
+- first: Fritjof
+  last: Helmchen
+- first: Julijana
+  last: Gjorgjieva
+- first: Anna-Sophia
+  last: Wahl
+journal: Nature Communications
+publication_year: 2025
+publication_date: '2025-04-11'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-025-58688-4.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Heiser_2025, title={Brain-wide microstrokes affect the stability
+  of memory circuits in the hippocampus}, volume={16}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-025-58688-4},
+  DOI={10.1038/s41467-025-58688-4}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Heiser, Hendrik and Kiessler, Filippo and
+  Roggenbach, Adrian and Ibanez, Victor and Wieckhorst, Martin and Helmchen, Fritjof
+  and Gjorgjieva, Julijana and Wahl, Anna-Sophia}, year={2025}, month=Apr }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Two-Photon
+  - Hippocampus
+  - Place Cells
+  - Chronic Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we performed chronic two-photon calcium imaging of the same hippocampal network
+  - standard commercial two-photon Galvo-Resonant scanning imaging system (HyperScope,
+    Scientifica Ltd.)
+  reasoning: Chronic imaging uses a commercial Scientifica HyperScope two-photon system
+    under head fixation in VR, not any UCLA Miniscope. The full text never mentions
+    a miniscope or miniature microscope, so the paper has no connection to the tools.
+    It is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:15+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374000+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:15+00:00'
+abstract: Cognitive deficits affect over 70% of stroke survivors, yet the mechanisms
+  by which multiple small ischemic events contribute to cognitive decline remain poorly
+  understood. In this study, we employed chronic two-photon calcium imaging to longitudinally
+  track the fate of individual neurons in the hippocampus of mice navigating a virtual
+  reality environment, both before and after inducing brain-wide microstrokes. Our
+  findings reveal that, under normal conditions, hippocampal neurons exhibit varying
+  degrees of stability in their spatial memory coding. However, microstrokes disrupted
+  this functional network architecture, leading to cognitive impairments. Notably,
+  the preservation of stable coding place cells, along with the stability, precision,
+  and persistence of the hippocampal network, was strongly predictive of cognitive
+  outcomes. Mice with more synchronously active place cells near important locations
+  demonstrated recovery from cognitive impairment. This study uncovers critical cellular
+  responses and network alterations following brain injury, providing a foundation
+  for novel therapeutic strategies preventing cognitive decline.

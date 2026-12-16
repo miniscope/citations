@@ -1,0 +1,96 @@
+doi: 10.1016/j.nbd.2025.106991
+openalex_id: W4411160887
+pmid: null
+pmcid: PMC12315938
+title: Early and widespread cerebellar engagement during hippocampal seizures and
+  interictal discharges
+authors:
+- first: Martha L.
+  last: Streng
+- first: B.W.
+  last: Kottke
+- first: Evgeny
+  last: Wasserman
+- first: Lucas S.
+  last: Zecker
+- first: Le Anh
+  last: Luong
+- first: Suhasa B.
+  last: Kodandaramaiah
+- first: Timothy J.
+  last: Ebner
+- first: Esther
+  last: Krook‐Magnuson
+journal: Neurobiology of Disease
+publication_year: 2025
+publication_date: '2025-06-09'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.nbd.2025.106991
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Streng_2025, title={Early and widespread cerebellar engagement
+  during hippocampal seizures and interictal discharges}, volume={213}, ISSN={0969-9961},
+  url={http://dx.doi.org/10.1016/j.nbd.2025.106991}, DOI={10.1016/j.nbd.2025.106991},
+  journal={Neurobiology of Disease}, publisher={Elsevier BV}, author={Streng, M.L.
+  and Kottke, B.W. and Wasserman, E.M. and Zecker, L. and Luong, L. and Kodandaramaiah,
+  S. and Ebner, T.J. and Krook-Magnuson, E.}, year={2025}, month=sep, pages={106991}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: science
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Chronic Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Awake, mesoscale cerebellar imaging was performed under an epifluorescence microscope
+    (Nikon AZ100)
+  - Modified See-Shell ( Ghanbari et al., 2019 ) technology allowed chronic, widefield,
+    monitoring of the cerebellar cortex
+  reasoning: Cerebellar Purkinje cell widefield calcium imaging in epileptic mice
+    used a Nikon AZ100 epifluorescence microscope with a See-Shell approach (Ghanbari
+    et al. 2019), not a UCLA Miniscope or any other miniscope. The paper has no UCLA
+    Miniscope lineage tool, so it is unrelated and only cites the tools' field context
+    at most.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:11+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374478+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:11+00:00'
+abstract: Despite research illustrating the cerebellum may be a critical circuit element
+  in processes beyond motor control, and growing evidence for a role of the cerebellum
+  in a range of neurological disorders, including the epilepsies, remarkably little
+  is known about cerebellar changes during seizures. We therefore implemented a novel
+  method for repeated widefield calcium imaging of the cerebellum in awake, chronically
+  epileptic mice. We found widespread changes in cerebellar Purkinje cell activity
+  during temporal lobe seizures. Changes were noted in the anterior and posterior
+  cerebellum (lobules IV-VII), along the midline (vermis), and both ipsilaterally
+  and contralaterally (in the simplex and Crus I) to the seizure focus. This was true
+  for both overtly behavioral seizures and for hippocampal seizures that remained
+  electrographic only - arguing against cerebellar modulation simply reflecting motor
+  components. Moreover, even brief interictal spikes produced widespread alterations
+  in cerebellar activity. Perhaps most remarkably, changes in the cerebellum also
+  occurred prior to any noticeable change in the hippocampal electrographic recordings.
+  Together these results underscore the relevance of the cerebellum with respect to
+  seizure networks, warranting a more consistent consideration of the cerebellum in
+  epilepsy.

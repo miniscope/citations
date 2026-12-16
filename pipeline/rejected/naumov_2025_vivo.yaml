@@ -1,0 +1,87 @@
+doi: 10.1016/j.rbc.2025.100069
+openalex_id: W7116986918
+pmid: null
+pmcid: null
+title: In vivo studies of redox biochemistry in vertebrate tissues - present successes
+  and future horizons
+authors:
+- first: Lev L.
+  last: Naumov
+- first: Anastasia D.
+  last: Sergeeva
+- first: V. A.
+  last: Katrukha
+- first: Alexander I.
+  last: Kostyuk
+- first: Nadezda A.
+  last: Brazhe
+- first: Dmitry S.
+  last: Bilan
+- first: Yuliya V.
+  last: Khramova
+journal: Redox Biochemistry and Chemistry
+publication_year: 2025
+publication_date: '2025-12-23'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.rbc.2025.100069
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Naumov_2026, title={In vivo studies of redox biochemistry in
+  vertebrate tissues - present successes and future horizons}, volume={15}, ISSN={2773-1766},
+  url={http://dx.doi.org/10.1016/j.rbc.2025.100069}, DOI={10.1016/j.rbc.2025.100069},
+  journal={Redox Biochemistry and Chemistry}, publisher={Elsevier BV}, author={Naumov,
+  Lev L. and Sergeeva, Anastasia D. and Katrukha, Veronika A. and Kostyuk, Alexander
+  I. and Brazhe, Nadezda A. and Bilan, Dmitry S. and Khramova, Yulia V.}, year={2026},
+  month=Mar, pages={100069} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This review synthesizes key studies employing GEFIs to investigate redox dynamics
+    in vertebrate models
+  - we explore the constraints of traditional fluorescence imaging methodologies in
+    complex in vivo settings and consider label-free methods for detecting redox events
+    using Raman spectroscopy, FLIM
+  reasoning: Only the abstract is available (no full text). It is a review of genetically
+    encoded fluorescent indicators for redox dynamics in vertebrate models, with label-free
+    Raman and FLIM methods. It names no miniscope, UCLA Miniscope or any tool in the
+    family, so it has no connection to the tools.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:58+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019899+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:58+00:00'
+abstract: Over the past decades, the field of redox biology has witnessed a profound
+  expansion in the catalog of known redox-active compounds, revealing their critical
+  roles in cellular signaling and homeostasis. Paralleling this discovery, the toolbox
+  of genetically encoded fluorescent indicators (GEFIs) has evolved to enable real-time,
+  specific monitoring of these molecules within living cells. This review synthesizes
+  key studies employing GEFIs to investigate redox dynamics in vertebrate models,
+  covering a spectrum of physiological and pathophysiological contexts. A critical
+  analysis of the architectural designs, operational mechanisms, and performance parameters—including
+  advantages and inherent limitations—of prominent GEFIs is provided. Finally, we
+  explore the constraints of traditional fluorescence imaging methodologies in complex
+  in vivo settings and consider label-free methods for detecting redox events using
+  Raman spectroscopy, FLIM.

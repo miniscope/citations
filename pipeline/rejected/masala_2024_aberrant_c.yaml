@@ -1,0 +1,109 @@
+doi: 10.7554/elife.93804.1
+openalex_id: W4390706144
+pmid: null
+pmcid: null
+title: Aberrant hippocampal Ca2+ micro-waves following synapsin-dependent adenoviral
+  expression of Ca2+ indicators
+authors:
+- first: Nicola
+  last: Masala
+- first: Manuel
+  last: Mittag
+- first: Eleonora Ambrad
+  last: Giovannetti
+- first: Darik A.
+  last: O’Neil
+- first: Fabian
+  last: Distler
+- first: Peter
+  last: Rupprecht
+- first: Fritjof
+  last: Helmchen
+- first: Rafael
+  last: Yuste
+- first: Martin
+  last: Fuhrmann
+- first: Heinz
+  last: Beck
+- first: Michael
+  last: Wenzel
+- first: T.
+  last: Kelly
+journal: null
+publication_year: 2024
+publication_date: '2024-01-10'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/93804/v1/93804-v1.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Masala_2024, title={Aberrant hippocampal Ca2+ micro-waves following
+  synapsin-dependent adenoviral expression of Ca2+ indicators}, url={http://dx.doi.org/10.7554/elife.93804.1},
+  DOI={10.7554/elife.93804.1}, publisher={eLife Sciences Publications, Ltd}, author={Masala,
+  Nicola and Mittag, Manuel and Ambrad Giovannetti, Eleonora and O’Neil, Darik A.
+  and Distler, Fabian and Rupprecht, Peter and Helmchen, Fritjof and Yuste, Rafael
+  and Fuhrmann, Martin and Beck, Heinz and Wenzel, Michael and Kelly, Tony}, year={2024},
+  month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: copied from masala_2023_aberrant (same paper)
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'At the IEECR, University of Bonn: a commercially available two-photon microscope
+    was used (A1 MP, Nikon)'
+  - Neural population activity was recorded using a commercially available two-photon
+    microscope (Bruker; Billerica, MA)
+  reasoning: Full text uses benchtop two-photon microscopes (Nikon, Bruker, Thorlabs-based,
+    custom Zurich rig) for imaging GCaMP-expressing hippocampus; no UCLA Miniscope,
+    miniscope, or other miniature microscope appears anywhere in the text. The paper
+    is about AAV-driven indicator artefacts, so it does not use or extend the tools
+    for its experiments.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:21+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325966+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:21+00:00'
+abstract: Genetically encoded calcium indicators (GECIs) such as GCaMP are invaluable
+  tools in neuroscience to monitor neuronal activity using optical imaging. The viral
+  transduction of GECIs is commonly used to target expression to specific brain regions,
+  can be conveniently used with any mouse strain of interest without the need for
+  prior crossing with a GECI mouse line, and avoids potential hazards due to the chronic
+  expression of GECIs during development. A key requirement for monitoring neuronal
+  activity with an indicator is that the indicator itself minimally affects activity.
+  Here, using common adeno-associated viral (AAV) transduction procedures, we describe
+  spatially confined aberrant Ca2+ microwaves slowly travelling through the hippocampus
+  following expression of GCaMP6, GCaMP7, or R-CaMP1.07 driven by the synapsin promoter
+  with AAV-dependent gene transfer in a titre-dependent fashion. Ca2+ microwaves developed
+  in hippocampal CA1 and CA3, but not dentate gyrus nor neocortex, were typically
+  first observed at 4 wk after viral transduction, and persisted up to at least 8
+  wk. The phenomenon was robust and observed across laboratories with various experimenters
+  and setups. Our results indicate that aberrant hippocampal Ca2+ microwaves depend
+  on the promoter and viral titre of the GECI, density of expression, as well as the
+  targeted brain region. We used an alternative viral transduction method of GCaMP
+  which avoids this artefact. The results show that commonly used Ca2+-indicator AAV
+  transduction procedures can produce artefactual Ca2+ responses. Our aim is to raise
+  awareness in the field of these artefactual transduction-induced Ca2+ microwaves,
+  and we provide a potential solution.
+abstract_source: openalex

@@ -1,0 +1,88 @@
+doi: 10.1145/3613307.3613312
+openalex_id: W4387121790
+pmid: null
+pmcid: null
+title: Classification of A Pressing Movement by Background Removed Single- photon
+  Calcium Image Sequences
+authors:
+- first: Mingkang
+  last: Li
+- first: Ruixue
+  last: Wang
+- first: Jiawei
+  last: Han
+- first: Yuqi
+  last: Yang
+- first: Shaomin
+  last: Zhang
+journal: null
+publication_year: 2023
+publication_date: '2023-07-21'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inproceedings{Li_2023, series={ICBIP 2023}, title={Classification of
+  A Pressing Movement by Background Removed Single- photon Calcium Image Sequences},
+  url={http://dx.doi.org/10.1145/3613307.3613312}, DOI={10.1145/3613307.3613312},
+  booktitle={Proceedings of the 2023 8th International Conference on Biomedical Signal
+  and Image Processing}, publisher={ACM}, author={Li, Mingkang and Wang, Ruixue and
+  Han, Jiawei and Yang, Yuqi and Zhang, Shaomin}, year={2023}, month=jul, pages={23–27},
+  collection={ICBIP 2023} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.4
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we utilized single-photon calcium image sequences acquired during a mouse lever-pressing
+    experiment
+  - no comparable studies have been conducted on single-photon data
+  reasoning: No full text is available, so this is judged from the abstract only.
+    The abstract describes single-photon calcium imaging in a mouse lever-pressing
+    task with background removal and a 3D residual network decoder, but it never names
+    a UCLA Miniscope, an open-source scope, or any tracked tool. Ambiguous, so the
+    verdict is low-confidence and should go to the curator.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:16+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375296+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:08:16+00:00'
+abstract: Calcium imaging, with its capability to record hundreds or even thousands
+  of neurons simultaneously, has been widely applied in the fields of neuroscience
+  and neural decoding. Current neural decoding experiments utilizing calcium imaging
+  depend on offline processing algorithms to extract neuronal signals from the acquired
+  calcium imaging data for training the decoder. However, the computational speed
+  of the offline algorithms typically limits the processing efficiency of this approach.
+  While a few studies have employed two-photon calcium imaging data for neural decoding
+  with some success, no comparable studies have been conducted on single-photon data,
+  which exhibits more complex background fluorescence. In this study, we utilized
+  single-photon calcium image sequences acquired during a mouse lever-pressing experiment,
+  improved image quality through the application of a background removal algorithm,
+  and achieved successful classification of mouse lever-pressing behavior using a
+  3D residual network for decoding. Our findings demonstrate that the utilization
+  of the background removal algorithm yields higher decoding accuracy compared to
+  using raw images. Our study offers an efficient workflow for decoding tasks relying
+  on single-photon calcium images and possesses extensive applications in real-time
+  closed-loop experiments, such as those involving brain-machine interfaces.

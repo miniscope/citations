@@ -1,0 +1,135 @@
+doi: 10.1126/science.ado8316
+openalex_id: W4408704260
+pmid: null
+pmcid: PMC12233322
+title: Synaptic architecture of a memory engram in the mouse hippocampus
+authors:
+- first: Marco
+  last: Uytiepo
+- first: Yongchuan
+  last: Zhu
+- first: Eric A.
+  last: Bushong
+- first: Ken-Ching
+  last: Chou
+- first: Filip S.
+  last: Polli
+- first: Elise E.
+  last: Zhao
+- first: Keunyoung
+  last: Kim
+- first: Danielle
+  last: Luu
+- first: Lyanne
+  last: Chang
+- first: Dong Uk
+  last: Yang
+- first: Tsz
+  last: Ching
+- first: M.-J.
+  last: Kim
+- first: Yuting
+  last: Zhang
+- first: Gerald
+  last: Walton
+- first: Tam
+  last: Quach
+- first: Matthias G.
+  last: Haberl
+- first: Luca
+  last: Patapoutian
+- first: Ali
+  last: Shahbazi
+- first: Yuxuan
+  last: Zhang
+- first: Elizabeth
+  last: Beutter
+- first: Weiheng
+  last: Zhang
+- first: Bo
+  last: Dong
+- first: Aram El
+  last: Khoury
+- first: A.
+  last: Gu
+- first: Elle
+  last: McCue
+- first: Lisa
+  last: Stowers
+- first: Mark H.
+  last: Ellisman
+- first: Anton
+  last: Maximov
+journal: Science
+publication_year: 2025
+publication_date: '2025-03-20'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/12233322
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Uytiepo_2025, title={Synaptic architecture of a memory engram
+  in the mouse hippocampus}, volume={387}, ISSN={1095-9203}, url={http://dx.doi.org/10.1126/science.ado8316},
+  DOI={10.1126/science.ado8316}, number={6740}, journal={Science}, publisher={American
+  Association for the Advancement of Science (AAAS)}, author={Uytiepo, Marco and Zhu,
+  Yongchuan and Bushong, Eric and Chou, Katherine and Polli, Filip Souza and Zhao,
+  Elise and Kim, Keun-Young and Luu, Danielle and Chang, Lyanne and Yang, Dong and
+  Ma, Tsz Ching and Kim, Mingi and Zhang, Yuting and Walton, Grant and Quach, Tom
+  and Haberl, Matthias and Patapoutian, Luca and Shahbazi, Arya and Zhang, Yuxuan
+  and Beutter, Elizabeth and Zhang, Weiheng and Dong, Brian and Khoury, Aureliano
+  and Gu, Alton and McCue, Elle and Stowers, Lisa and Ellisman, Mark and Maximov,
+  Anton}, year={2025}, month=Mar }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Engrams
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using three-dimensional electron microscopy, we performed nanoscale reconstructions
+    of the hippocampal CA3-CA1 pathway after chemogenetic labeling of cellular ensembles
+    recruited during associative learning.
+  reasoning: Full text uses serial-section block-face electron microscopy (SBEM) on
+    a Zeiss Merlin microscope to reconstruct CA3-CA1 synapses after chemogenetic labeling
+    of engram ensembles. No miniscope, UCLA Miniscope, or other miniature microscope
+    is used or mentioned, and the Cai et al. 2016 seed is not tied to any tool use
+    here. Unrelated to the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:25+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319392+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:25+00:00'
+abstract: Memory engrams are formed through experience-dependent plasticity of neural
+  circuits, but their detailed architectures remain unresolved. Using three-dimensional
+  electron microscopy, we performed nanoscale reconstructions of the hippocampal CA3-CA1
+  pathway after chemogenetic labeling of cellular ensembles recruited during associative
+  learning. Neurons with a remote history of activity coinciding with memory acquisition
+  showed no strong preference for wiring with each other. Instead, their connectomes
+  expanded through multisynaptic boutons independently of the coactivation state of
+  postsynaptic partners. The rewiring of ensembles representing an initial engram
+  was accompanied by input-specific, spatially restricted upscaling of individual
+  synapses, as well as remodeling of mitochondria, smooth endoplasmic reticulum, and
+  interactions with astrocytes. Our findings elucidate the physical hallmarks of long-term
+  memory and offer a structural basis for the cellular flexibility of information
+  coding.

@@ -1,0 +1,75 @@
+doi: 10.3389/fncir.2024.1414452
+openalex_id: W4399984489
+pmid: null
+pmcid: PMC11228174
+title: Odors in space
+authors:
+- first: Olivia
+  last: McKissick
+- first: Nell
+  last: Klimpert
+- first: Jason T.
+  last: Ritt
+- first: Alexander
+  last: Fleischmann
+journal: Frontiers in Neural Circuits
+publication_year: 2024
+publication_date: '2024-06-24'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/journals/neural-circuits/articles/10.3389/fncir.2024.1414452/pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{McKissick_2024, title={Odors in space}, volume={18}, ISSN={1662-5110},
+  url={http://dx.doi.org/10.3389/fncir.2024.1414452}, DOI={10.3389/fncir.2024.1414452},
+  journal={Frontiers in Neural Circuits}, publisher={Frontiers Media SA}, author={McKissick,
+  Olivia and Klimpert, Nell and Ritt, Jason T. and Fleischmann, Alexander}, year={2024},
+  month=jun }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Spatial Navigation
+  - Hippocampus
+  - Neural Circuits
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - New indicators and better imaging technologies are rapidly being developed
+  - Electrophysiological recording and calcium imaging have been the most common methods
+    for observing neural activity during behavior.
+  reasoning: Mini review of odor-place circuits (AON, piriform, entorhinal, hippocampus)
+    that does not use, modify or review any UCLA Miniscope. Miniature microscopes
+    appear only as a passing citation in a generic sentence on imaging technologies,
+    with Miniscope-LFOV listed only in the reference list.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:42+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019262+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:42+00:00'
+abstract: As an evolutionarily ancient sense, olfaction is key to learning where to
+  find food, shelter, mates, and important landmarks in an animal's environment. Brain
+  circuitry linking odor and navigation appears to be a well conserved multi-region
+  system among mammals; the anterior olfactory nucleus, piriform cortex, entorhinal
+  cortex, and hippocampus each represent different aspects of olfactory and spatial
+  information. We review recent advances in our understanding of the neural circuits
+  underlying odor-place associations, highlighting key choices of behavioral task
+  design and neural circuit manipulations for investigating learning and memory.

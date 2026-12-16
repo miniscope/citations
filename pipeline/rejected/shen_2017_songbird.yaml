@@ -1,0 +1,91 @@
+doi: 10.1101/164228
+openalex_id: W2739414040
+pmid: null
+pmcid: null
+title: Songbird organotypic culture as an <i>in vitro</i> model for interrogating
+  sparse sequencing networks
+authors:
+- first: Jun
+  last: Shen
+- first: Todd
+  last: Blute
+- first: William A.
+  last: Liberti
+- first: William
+  last: Yen
+- first: Derek C.
+  last: Liberti
+- first: Darrell N.
+  last: Kotten
+- first: Alberto
+  last: Cruz‐Martín
+- first: Timothy J.
+  last: Gardner
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2017
+publication_date: '2017-07-17'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2017/07/17/164228.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: " @article{Shen_2017, title={Songbird organotypic culture as an\n    \
+  \              <i>in vitro</i>\n                  model for interrogating sparse\
+  \ sequencing networks}, url={http://dx.doi.org/10.1101/164228}, DOI={10.1101/164228},\
+  \ publisher={openRxiv}, author={Shen, Jun and Blute, Todd A. and Liberti, William\
+  \ A. and Yen, William and Liberti, Derek C. and Kotten, Darrell N. and Cruz-Martín,\
+  \ Alberto and Gardner, Timothy J.}, year={2017}, month=jul }\n"
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - GCaMP6 imaging was performed with two different detection systems attached to
+    the same custom microscope.
+  - Two-photon calcium imaging was performed using a stock movable objective microscope
+    (M.O.M Sutter Instruments).
+  reasoning: Organotypic zebra finch slices were imaged on a custom in vitro wide-field
+    and two-photon microscope, not a miniscope. The only miniature-microscope mention
+    is a citation to Liberti et al. 2017, a Gardner-lab open-source wireless scope
+    outside the UCLA Miniscope lineage, so the paper is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:05+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.324744+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:05+00:00'
+abstract: Sparse sequences of neuronal activity are fundamental features of neural
+  circuit computation; however, the underlying homeostatic mechanisms remain poorly
+  understood. To approach these questions, we have developed a method for cellular-resolution
+  imaging in organotypic cultures of the adult zebra finch brain, including portions
+  of the intact song circuit. These in vitro networks can survive for weeks, and display
+  mature neuron morphologies. Neurons within the organotypic slices exhibit a diversity
+  of spontaneous and pharmacologically induced activity that can be easily monitored
+  using the genetically encoded calcium indicator GCaMP6. In this study, we primarily
+  focus on the classic song sequence generator HVC and the surrounding areas. We describe
+  proof of concept experiments including physiological, optical, and pharmacological
+  manipulation of these exposed networks. This method may allow the cellular rules
+  underlying sparse, stereotyped neural sequencing to be examined with new degrees
+  of experimental control. Highlights Organotypic brain slices from adult zebra finch
+  (Taeniopygia guttata), expressing the calcium indicator GCaMP6, can be cultured
+  and maintained for at least several weeks and display spontaneous and evoked calcium
+  transients.
+published_doi: null

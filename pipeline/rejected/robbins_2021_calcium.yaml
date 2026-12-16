@@ -1,0 +1,79 @@
+doi: 10.12688/f1000research.51755.2
+openalex_id: W3149302371
+pmid: null
+pmcid: PMC8406438
+title: Calcium imaging analysis – how far have we come?
+authors:
+- first: Miranda
+  last: Robbins
+- first: Charles N.
+  last: Christensen
+- first: Clemens F.
+  last: Kaminski
+- first: Marta
+  last: Zlatic
+journal: F1000Research
+publication_year: 2021
+publication_date: '2021-08-26'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://f1000research.com/articles/10-258/v2/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Robbins_2021, title={Calcium imaging analysis – how far have
+  we come?}, volume={10}, ISSN={2046-1402}, url={http://dx.doi.org/10.12688/f1000research.51755.2},
+  DOI={10.12688/f1000research.51755.2}, journal={F1000Research}, publisher={F1000
+  Research Ltd}, author={Robbins, Miranda and Christensen, Charles N. and Kaminski,
+  Clemens F. and Zlatic, Marta}, year={2021}, month=Aug, pages={258} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - miniaturized forms of 1- or 2- photon endoscopic fluorescence microscopes (miniscopes)
+    for single-cell in vivo recordings
+  - A MathWorks® MATLAB toolbox, miniscope 1-photon imaging pipeline (MIN1PIPE), has
+    been developed to include denoising, motion correction and signal extraction
+  reasoning: General review of calcium imaging analysis methods. The only miniscope
+    mentions are a generic description of miniaturized microscopes and a third-party
+    MATLAB pipeline (MIN1PIPE); no UCLA Miniscope, Minian or other tracked tool is
+    used, built for, or reviewed in depth.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:21+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320206+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:21+00:00'
+abstract: Techniques for calcium imaging were first demonstrated in the mid-1970s,
+  whilst tools to analyse these markers of cellular activity are still being developed
+  and improved today. For image analysis, custom tools were developed within labs
+  and until relatively recently, software packages were not widely available between
+  researchers. We will discuss some of the most popular methods for calcium imaging
+  analysis that are now widely available and describe why these protocols are so effective.
+  We will also describe some of the newest innovations in the field that are likely
+  to benefit researchers, particularly as calcium imaging is often an inherently low
+  signal-to-noise method. Although calcium imaging analysis has seen recent advances,
+  particularly following the rise of machine learning, we will end by highlighting
+  the outstanding requirements and questions that hinder further progress and pose
+  the question of how far we have come in the past sixty years and what can be expected
+  for future development in the field.

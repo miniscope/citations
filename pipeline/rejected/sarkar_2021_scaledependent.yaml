@@ -1,0 +1,76 @@
+doi: 10.1007/s42113-020-00094-8
+openalex_id: W2996556565
+pmid: null
+pmcid: PMC8317965
+title: Scale-Dependent Relationships in Natural Language
+authors:
+- first: Aakash
+  last: Sarkar
+- first: Marc W.
+  last: Howard
+journal: Computational Brain & Behavior
+publication_year: 2021
+publication_date: '2021-01-04'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://arxiv.org/pdf/1912.07506
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Sarkar_2021, title={Scale-Dependent Relationships in Natural
+  Language}, volume={4}, ISSN={2522-087X}, url={http://dx.doi.org/10.1007/s42113-020-00094-8},
+  DOI={10.1007/s42113-020-00094-8}, number={2}, journal={Computational Brain &amp;
+  Behavior}, publisher={Springer Science and Business Media LLC}, author={Sarkar,
+  Aakash and Howard, Marc W.}, year={2021}, month=Jan, pages={164–177} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This paper examines the family of Word2Vec embeddings generated while systematically
+    manipulating the size of the context window.
+  reasoning: Computational linguistics paper on Word2Vec context-window scale and
+    word embeddings. The full text has no mention of miniscope, UCLA, Inscopix or
+    any calcium imaging hardware, so it has no connection to the tools. It appears
+    in the seed paper's citation list (Cai et al. 2016) only for context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:32+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.323034+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:32+00:00'
+abstract: Language, like other natural sequences, exhibits statistical dependencies
+  at a wide range of scales (Lin & Tegmark, 2016). However, many statistical learning
+  models applied to language impose a sampling scale while extracting statistical
+  structure. For instance, Word2Vec creates vector embeddings by sampling context
+  in a window around each word, the size of which defines a strong scale; relationships
+  over much larger temporal scales would be invisible to the algorithm. This paper
+  examines the family of Word2Vec embeddings generated while systematically manipulating
+  the size of the context window. The primary result is that different linguistic
+  relationships are preferentially encoded at different scales. Different scales emphasize
+  different syntactic and semantic relations between words, as assessed both by analogical
+  reasoning tasks in the Google Analogies test set and human similarity rating datasets
+  WordSim-353 and SimLex-999. Moreover, the neighborhoods of a given word in the embeddings
+  change considerably depending on the scale. These results suggest that sampling
+  at any individual scale can only identify a subset of the meaningful relationships
+  a word might have, and point toward the importance of developing scale-free models
+  of semantic meaning.
+abstract_source: europepmc

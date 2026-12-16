@@ -1,0 +1,92 @@
+doi: 10.1038/s41467-021-24269-4
+openalex_id: W3177084303
+pmid: null
+pmcid: PMC8225794
+title: Synaptic plasticity-dependent competition rule influences memory formation
+authors:
+- first: Yire
+  last: Jeong
+- first: Hye-Yeon
+  last: Cho
+- first: Mujun
+  last: Kim
+- first: Jung-Pyo
+  last: Oh
+- first: Min Soo
+  last: Kang
+- first: Miran
+  last: Yoo
+- first: Han-Sol
+  last: Lee
+- first: Jin‐Hee
+  last: Han
+journal: Nature Communications
+publication_year: 2021
+publication_date: '2021-06-24'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1038/s41467-021-24269-4
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Jeong_2021, title={Synaptic plasticity-dependent competition
+  rule influences memory formation}, volume={12}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-021-24269-4},
+  DOI={10.1038/s41467-021-24269-4}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Jeong, Yire and Cho, Hye-Yeon and Kim,
+  Mujun and Oh, Jung-Pyo and Kang, Min Soo and Yoo, Miran and Lee, Han-Sol and Han,
+  Jin-Hee}, year={2021}, month=jun }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Optogenetics
+  - Electrophysiology
+  - Memory
+  - Fear & Anxiety
+  - Amygdala
+  - Neural Circuits
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - chronically implanted an optic fiber above the LA for light delivery
+  - A customized open-source MATLAB code was used to draw raster plots.
+  reasoning: The paper uses optogenetic priming and LTP/LTD light stimulation through
+    chronically implanted optic fibers, with multiunit electrophysiology, in auditory
+    cortex/thalamus to lateral amygdala synapses. No UCLA Miniscope, Miniscope-lineage,
+    Minian or other miniscope tool appears anywhere in the full text, so the seed-paper
+    citation is for scientific context only.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:21+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318801+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:21+00:00'
+abstract: Memory is supported by a specific collection of neurons distributed in broad
+  brain areas, an engram. Despite recent advances in identifying an engram, how the
+  engram is created during memory formation remains elusive. To explore the relation
+  between a specific pattern of input activity and memory allocation, here we target
+  a sparse subset of neurons in the auditory cortex and thalamus. The synaptic inputs
+  from these neurons to the lateral amygdala (LA) are not potentiated by fear conditioning.
+  Using an optogenetic priming stimulus, we manipulate these synapses to be potentiated
+  by the learning. In this condition, fear memory is preferentially encoded in the
+  manipulated cell ensembles. This change, however, is abolished with optical long-term
+  depression (LTD) delivered shortly after training. Conversely, delivering optical
+  long-term potentiation (LTP) alone shortly after fear conditioning is sufficient
+  to induce the preferential memory encoding. These results suggest a synaptic plasticity-dependent
+  competition rule underlying memory formation.

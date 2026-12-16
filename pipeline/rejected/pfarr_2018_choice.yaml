@@ -1,0 +1,106 @@
+doi: 10.1523/jneurosci.0026-18.2018
+openalex_id: W2788278994
+pmid: null
+pmcid: PMC6596043
+title: Choice for Drug or Natural Reward Engages Largely Overlapping Neuronal Ensembles
+  in the Infralimbic Prefrontal Cortex
+authors:
+- first: Simone
+  last: Pfarr
+- first: Laura
+  last: Schaaf
+- first: Janine Kristin
+  last: Reinert
+- first: Elisabeth
+  last: Paul
+- first: Frank
+  last: Herrmannsdörfer
+- first: Martin
+  last: Roßmanith
+- first: Thomas
+  last: Kuner
+- first: Anita C.
+  last: Hansson
+- first: Rainer
+  last: Spanagel
+- first: Christoph
+  last: Körber
+- first: Wolfgang H.
+  last: Sommer
+journal: Journal of Neuroscience
+publication_year: 2018
+publication_date: '2018-02-26'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.jneurosci.org/content/jneuro/38/14/3507.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Pfarr_2018, title={Choice for Drug or Natural Reward Engages
+  Largely Overlapping Neuronal Ensembles in the Infralimbic Prefrontal Cortex}, volume={38},
+  ISSN={1529-2401}, url={http://dx.doi.org/10.1523/jneurosci.0026-18.2018}, DOI={10.1523/jneurosci.0026-18.2018},
+  number={14}, journal={The Journal of Neuroscience}, publisher={Society for Neuroscience},
+  author={Pfarr, Simone and Schaaf, Laura and Reinert, Janine K. and Paul, Elisabeth
+  and Herrmannsdörfer, Frank and Roßmanith, Martin and Kuner, Thomas and Hansson,
+  Anita C. and Spanagel, Rainer and Körber, Christoph and Sommer, Wolfgang H.}, year={2018},
+  month=Feb, pages={3507–3519} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Reward
+  - Prefrontal Cortex
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using an experimental framework that allows identification of two distinct reward-associated
+    ensembles within the same animal, we found that cue-induced seeking of either
+    alcohol or saccharin activated ensembles of similar size and organization
+  reasoning: Only the abstract and front matter are in the local text file, so the
+    full text was not checked. The abstract describes IL ensembles identified by cue-induced
+    activation in rats, with no mention of a miniscope, miniature microscope, calcium
+    imaging or any UCLA tool, so it cites no tool from the family for context only.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:43+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319746+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:43+00:00'
+abstract: Cue-reward associations form distinct memories that can drive appetitive
+  behaviors and are involved in craving for both drugs and natural rewards. Distinct
+  sets of neurons, so-called neuronal ensembles, in the infralimbic area (IL) of the
+  medial prefrontal cortex (mPFC) play a key role in alcohol seeking. Whether this
+  ensemble is specific for alcohol or controls reward seeking in general remains unclear.
+  Here, we compared IL ensembles formed upon recall of drug (alcohol) or natural reward
+  (saccharin) memories in male Wistar rats. Using an experimental framework that allows
+  identification of two distinct reward-associated ensembles within the same animal,
+  we found that cue-induced seeking of either alcohol or saccharin activated ensembles
+  of similar size and organization, whereby these ensembles consist of largely overlapping
+  neuronal populations. Thus, the IL seems to act as a general integration hub for
+  reward seeking behavior, but also contains subsets of neurons that encode for the
+  different rewards. SIGNIFICANCE STATEMENT Cue-reward associations form distinct
+  memories that can act as drivers of appetitive behaviors and are involved in craving
+  for natural rewards as well as for drugs. Distinct sets of neurons, so-called neuronal
+  ensembles, in the infralimbic area of the mPFC play a key role in cue-triggered
+  reward seeking. However, it is unclear whether these ensembles act as broadly tuned
+  controllers of approach behavior or represent the learned associations between specific
+  cues and rewards. Using an experimental framework that allows identification of
+  two distinct reward-associated ensembles within the same animal we find largely
+  overlapping neuronal populations. Repeated activation by two distinct events could
+  reflect the linking of the two memory traces within the same neuron.

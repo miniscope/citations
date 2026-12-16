@@ -1,0 +1,82 @@
+doi: 10.1016/j.pneurobio.2025.102806
+openalex_id: W4412521736
+pmid: null
+pmcid: null
+title: Astrocyte-interneuron interplay tunes neuronal excitability by enhancing the
+  slow Ca2 + -activated K+ current
+authors:
+- first: Sara
+  last: Expósito
+- first: Samuel
+  last: Alberquilla
+- first: E.
+  last: Martin
+journal: Progress in Neurobiology
+publication_year: 2025
+publication_date: '2025-07-16'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.pneurobio.2025.102806
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Exp_sito_2025, title={Astrocyte-interneuron interplay tunes
+  neuronal excitability by enhancing the slow Ca2 + -activated K+ current}, volume={251},
+  ISSN={0301-0082}, url={http://dx.doi.org/10.1016/j.pneurobio.2025.102806}, DOI={10.1016/j.pneurobio.2025.102806},
+  journal={Progress in Neurobiology}, publisher={Elsevier BV}, author={Expósito, Sara
+  and Alberquilla, Samuel and Martín, Eduardo D.}, year={2025}, month=Aug, pages={102806}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.92
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Astrocytes enhance the slow Ca2+-activated K+ current (sIAHP) in CA1 hippocampal
+    pyramidal neurons through the release of adenosine.
+  - optogenetically stimulated hippocampal interneurons were found to evoke coordinated
+    signaling between astrocytes and pyramidal neurons
+  reasoning: Full text (bioRxiv version of the tracked Progress in Neurobiology paper,
+    DOI 10.1016/j.pneurobio.2025.102806) is slice and optogenetic electrophysiology
+    on astrocyte-neuron signaling. A text search for miniscope, UCLA, Inscopix, Minian,
+    DAQ and imaging finds no mention of any Miniscope tool or open-source miniature
+    microscope. The seed paper is cited only for scientific context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:03+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.376382+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:03+00:00'
+abstract: Neurons have the unique ability to integrate synaptic information by modulating
+  the function of the voltage-gated membrane ion channels, which govern their excitability.
+  Astrocytes play active roles in synaptic function, from synapse formation and maturation
+  to plasticity processes. However, it remains elusive whether astrocytes can impact
+  the neuronal activity by regulating membrane ionic conductances that control the
+  intrinsic firing properties. Here, we found that astrocytes enhance the slow Ca2+-activated
+  K+ current (sIAHP) in CA1 hippocampal pyramidal neurons through the release of adenosine.
+  Remarkably, our results indicate that interneuron activity plays a crucial role
+  in this astrocyte-mediated modulation of sIAHP. Specifically, optogenetically stimulated
+  hippocampal interneurons were found to evoke coordinated signaling between astrocytes
+  and pyramidal neurons, relying on the activation of GABAB and adenosine A1 receptors.
+  In addition, the selective genetic ablation of GABAB receptors in CA1 astrocytes
+  prevented the potentiation of sIAHP and spike frequency adaptation in pyramidal
+  cells following interneuron activation. Therefore, our data reveal the capability
+  of astrocytes to modulate the intrinsic membrane properties that dictate neuronal
+  firing rate, which in turn governs hippocampal network activity.

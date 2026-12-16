@@ -1,0 +1,129 @@
+doi: 10.1038/s41586-024-08168-4
+openalex_id: W4404105428
+pmid: null
+pmcid: PMC11666460
+title: Offline ensemble co-reactivation links memories across days
+authors:
+- first: Yosif
+  last: Zaki
+- first: Zachary T.
+  last: Pennington
+- first: Denisse
+  last: Morales-Rodriguez
+- first: M.
+  last: Bacon
+- first: BumJin
+  last: Ko
+- first: Taylor R.
+  last: Francisco
+- first: Alexa R.
+  last: LaBanca
+- first: Patlapa
+  last: Sompolpong
+- first: Zhe
+  last: Dong
+- first: Sophia I.
+  last: Lamsifer
+- first: H. Isaac
+  last: Chen
+- first: Simon
+  last: Segura-Carrillo
+- first: Zoé Christenson
+  last: Wick
+- first: Alcino J.
+  last: Silva
+- first: Kanaka
+  last: Rajan
+- first: Matthijs A. A. van der
+  last: Meer
+- first: André A.
+  last: Fenton
+- first: Tristan
+  last: Shuman
+- first: Denise J.
+  last: Cai
+journal: Nature
+publication_year: 2024
+publication_date: '2024-11-06'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1038/s41586-024-08168-4
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zaki_2024, title={Offline ensemble co-reactivation links memories
+  across days}, volume={637}, ISSN={1476-4687}, url={http://dx.doi.org/10.1038/s41586-024-08168-4},
+  DOI={10.1038/s41586-024-08168-4}, number={8044}, journal={Nature}, publisher={Springer
+  Science and Business Media LLC}, author={Zaki, Yosif and Pennington, Zachary T.
+  and Morales-Rodriguez, Denisse and Bacon, Madeline E. and Ko, BumJin and Francisco,
+  Taylor R. and LaBanca, Alexa R. and Sompolpong, Patlapa and Dong, Zhe and Lamsifer,
+  Sophia and Chen, Hung-Tu and Carrillo Segura, Simón and Christenson Wick, Zoé and
+  Silva, Alcino J. and Rajan, Kanaka and van der Meer, Matthijs and Fenton, André
+  and Shuman, Tristan and Cai, Denise J.}, year={2024}, month=Nov, pages={145–155}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.95
+  paper_type: science
+  suggested_project: Miniscope V4, Miniscope DAQ, Minian
+  suggested_keywords:
+  - Calcium Imaging
+  - Memory
+  - Fear & Anxiety
+  - Hippocampus
+  - Freely-Behaving
+  - Chronic Imaging
+  - Open-Source
+  proposed_keywords: []
+  tools_identified:
+  - Miniscope V4
+  - Miniscope DAQ
+  - Minian
+  evidence:
+  - Open-source V4 Miniscopes ( https://github.com/Aharoni-Lab/Miniscope-v4 ) were
+    connected to a coaxial cable, which was connected to a Miniscope data acquisition
+    board (DAQ) 3.3.
+  - To extract calcium transients from the calcium imaging data, we used our previously
+    published open-source calcium imaging data processing pipeline, Minian 63 v.1.2.1.
+  - recording hippocampal CA1 calcium dynamics using the open-source UCLA Miniscope
+    29
+  reasoning: The paper records CA1 calcium dynamics in freely moving mice with open-source
+    Miniscope V4 hardware, the Miniscope DAQ board and Miniscope QT software, and
+    processes the data with Minian, which is in the family. The Methods explicitly
+    name the V4 Miniscopes and the DAQ, so this is a direct use.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:33+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319244+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:14:33+00:00'
+abstract: Memories are encoded in neural ensembles during learning1-6 and are stabilized
+  by post-learning reactivation7-17. Integrating recent experiences into existing
+  memories ensures that memories contain the most recently available information,
+  but how the brain accomplishes this critical process remains unclear. Here we show
+  that in mice, a strong aversive experience drives offline ensemble reactivation
+  of not only the recent aversive memory but also a neutral memory formed 2 days before,
+  linking fear of the recent aversive memory to the previous neutral memory. Fear
+  specifically links retrospectively, but not prospectively, to neutral memories across
+  days. Consistent with previous studies, we find that the recent aversive memory
+  ensemble is reactivated during the offline period after learning. However, a strong
+  aversive experience also increases co-reactivation of the aversive and neutral memory
+  ensembles during the offline period. Ensemble co-reactivation occurs more during
+  wake than during sleep. Finally, the expression of fear in the neutral context is
+  associated with reactivation of the shared ensemble between the aversive and neutral
+  memories. Collectively, these results demonstrate that offline ensemble co-reactivation
+  is a neural mechanism by which memories are integrated across days.

@@ -1,0 +1,105 @@
+doi: 10.1101/2024.09.13.612936
+openalex_id: W4402703533
+pmid: null
+pmcid: null
+title: Early intrinsic plasticity of neocortical engram neurons defines memory formation
+  and precision
+authors:
+- first: Senka
+  last: Hadžibegović
+- first: Liangying
+  last: Zhu
+- first: Melanie
+  last: Ginger
+- first: R. Coelho Lopes
+  last: De
+- first: Katy Le
+  last: Corf
+- first: Marcello
+  last: Costa
+- first: Yves Le
+  last: Feuvre
+- first: Olivier
+  last: Nicole
+- first: Bruno
+  last: Bontempi
+- first: Andreas
+  last: Frick
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2024
+publication_date: '2024-09-15'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1101/2024.09.13.612936
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Hadzibegovic_2024, title={Early intrinsic plasticity of neocortical
+  engram neurons defines memory formation and precision}, url={http://dx.doi.org/10.1101/2024.09.13.612936},
+  DOI={10.1101/2024.09.13.612936}, publisher={openRxiv}, author={Hadzibegovic, Senka
+  and Zhu, Liangying and Ginger, Melanie and Sa, Rafael De and le Corf, Katy and Costa,
+  Maria Gueidão and Feuvre, Yves Le and Nicole, Olivier and Bontempi, Bruno and Frick,
+  Andreas}, year={2024}, month=sep }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Memory
+  - Electrophysiology
+  - Fear & Anxiety
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using a c-fos -dependent genetic and viral system for the targeted labeling of
+    engram neurons in the anterior cingulate cortex (ACC) combined with ex vivo electrophysiology
+  - chemogenetically hyperpolarizing engram neurons during this early plastic phase
+    enhanced their maturation
+  reasoning: The full text (bioRxiv version of the Nature Communications paper) describes
+    c-fos-dependent viral targeting of ACC engram neurons, chemogenetic hyperpolarization
+    and ex vivo electrophysiology. It never mentions a miniscope, miniature microscope,
+    Inscopix or any in vivo imaging, so no UCLA Miniscope tool is used or discussed.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:24+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325084+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:24+00:00'
+published_doi: null
+abstract: Summary Neocortical memory engrams are thought to stabilize and mature via
+  enhanced interconnectivity during the so-called systems-consolidation process 1,2
+  . While synaptic plasticity of these engram connections is considered an important
+  mechanism for storing memories 3,4 , it cannot fully account for the dynamic vividness
+  of remote, cortically-based memories. Indeed, cell-intrinsic plasticity has been
+  touted as the crucial early priming mechanism that renders nascent engram neurons
+  susceptible to ongoing plastic processes while providing flexibility for later encoding
+  events 5–7 . Here, we reveal that learning-related neuron-wide intrinsic excitability
+  (IE) plasticity of nascent cortical engram neurons is a permissive mechanism for
+  the formation and specificity of remote associative memories. Using a c-fos -dependent
+  genetic and viral system for the targeted labeling of engram neurons in the anterior
+  cingulate cortex (ACC) combined with ex vivo electrophysiology, we found that contextual
+  fear learning triggered a time-dependent increase in their IE signature expressed
+  over days during the early, but not late, phase of memory formation. Remarkably,
+  chemogenetically hyperpolarizing engram neurons during this early plastic phase
+  enhanced their maturation, increasing the strength and context-precision of consolidated
+  memories and preventing memory disturbance caused by an interference event. Altogether,
+  our findings identify cell-intrinsic plasticity within nascent ACC engram neurons
+  as an essential tagging mechanism whose features determine the fate and dynamic
+  content of remote memories.
+abstract_source: crossref

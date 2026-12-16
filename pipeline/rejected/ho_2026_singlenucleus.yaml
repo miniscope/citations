@@ -1,0 +1,97 @@
+doi: 10.64898/2026.03.04.709339
+openalex_id: W7134045176
+pmid: null
+pmcid: PMC13001477
+title: Single-Nucleus Transcriptomics Reveals Cell Type-Specific Remodeling and Epilepsy-Associated
+  Microglia
+authors:
+- first: Victoria M.
+  last: Ho
+- first: Ruth
+  last: Tjondropurnomo
+- first: Jenny
+  last: Nguyen
+- first: Eszter
+  last: Balko
+- first: Samantha
+  last: Depew
+- first: Xing
+  last: Chen
+- first: Radhika
+  last: Singh
+- first: J Edward Van
+  last: Veen
+- first: Bence
+  last: Rácz
+- first: Peyman
+  last: Golshani
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2026
+publication_date: '2026-03-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.64898/2026.03.04.709339
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Ho_2026, title={Single-Nucleus Transcriptomics Reveals Cell
+  Type-Specific Remodeling and Epilepsy-Associated Microglia}, url={http://dx.doi.org/10.64898/2026.03.04.709339},
+  DOI={10.64898/2026.03.04.709339}, publisher={openRxiv}, author={Ho, Victoria and
+  Tjondropurnomo, Ruth and Nguyen, Jennifer and Balkó, Eszter and Depew, Samantha
+  and Chen, Xing and Singh, Radhika and Van Veen, J Edward and Rácz, Bence and Golshani,
+  Peyman}, year={2026}, month=Mar }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we performed single nucleus RNA sequencing on hippocampal tissue from mice at
+    3 and 6 weeks following pilocarpine-induced status epilepticus
+  - Single-nuclei libraries were prepared using the Chromium Si
+  reasoning: Single-nucleus RNA sequencing of hippocampal tissue from pilocarpine-treated
+    mice. The full text has no mention of miniscope, miniature microscope, Inscopix,
+    GRIN lens or calcium imaging, so no UCLA Miniscope tool is used or discussed.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:43+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.376495+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:43+00:00'
+abstract: Mesial temporal lobe epilepsy (TLE) is the most common form of acquired
+  epilepsy involving the hippocampus and is a frequent sequelae of head trauma. TLE
+  is associated with refractory seizures and significant cognitive deficits. Yet,
+  the gene expression patterns and cell types driving epileptogenesis and the associated
+  cognitive deficits are poorly understood. To address this, we performed single nucleus
+  RNA sequencing on hippocampal tissue from mice at 3 and 6 weeks following pilocarpine-induced
+  status epilepticus, a robust model of TLE. At these early timepoints, epilepsy samples
+  showed reductions in specific Cck and Lamp5-Lhx6 interneuron subclusters, alongside
+  increases in Cajal-Retzius cells, dentate granule (DG) cell precursors, and a mature
+  DG cell subcluster. Among glia, an astrocyte subcluster and a markedly expanded
+  microglia sublcuster were increased. We term this microglia population epilepsy-associated
+  microglia (EAM). The transcriptomic profile of EAM partially overlaps with microglia
+  described in models of Alzheimer’s disease and traumatic brain injury, with enrichment
+  of genes including Myo1e and Igf1 . EAM display amoeboid morphology, can be found
+  in dense clumps around pyramidal and granule cell body layers, and exhibit enlarged
+  vesicles and mitochondria on electron microscopy. Cell-cell interaction analysis
+  predict that DG cells are the main interaction partners of EAM. This dataset recapitulates
+  known cellular alterations in TLE while defining their underlying transcriptomic
+  programs, enabling mechanistic dissection of the key processes driving epileptogenesis.
+abstract_source: europepmc

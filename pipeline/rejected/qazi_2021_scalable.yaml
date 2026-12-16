@@ -1,0 +1,117 @@
+doi: 10.1038/s41551-021-00814-w
+openalex_id: W3215307240
+pmid: null
+pmcid: PMC10180496
+title: Scalable and modular wireless-network infrastructure for large-scale behavioural
+  neuroscience
+authors:
+- first: Raza
+  last: Qazi
+- first: Kyle E.
+  last: Parker
+- first: Choong Yeon
+  last: Kim
+- first: Ruediger
+  last: Rill
+- first: Makenzie R.
+  last: Norris
+- first: Jaeyoon
+  last: Chung
+- first: John
+  last: Bilbily
+- first: Jenny
+  last: Kim
+- first: Marie C.
+  last: Walicki
+- first: Graydon B.
+  last: Gereau
+- first: Hyoyoung
+  last: Lim
+- first: Yanyu
+  last: Xiong
+- first: Jenna R.
+  last: Lee
+- first: Melissa A.
+  last: Tapia
+- first: Alexxai V.
+  last: Kravitz
+- first: Matthew J.
+  last: Will
+- first: Sangtae
+  last: Ha
+- first: Jordan G.
+  last: McCall
+- first: Jae‐Woong
+  last: Jeong
+journal: Nature Biomedical Engineering
+publication_year: 2021
+publication_date: '2021-11-25'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41551-021-00814-w.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Qazi_2021, title={Scalable and modular wireless-network infrastructure
+  for large-scale behavioural neuroscience}, volume={6}, ISSN={2157-846X}, url={http://dx.doi.org/10.1038/s41551-021-00814-w},
+  DOI={10.1038/s41551-021-00814-w}, number={6}, journal={Nature Biomedical Engineering},
+  publisher={Springer Science and Business Media LLC}, author={Qazi, Raza and Parker,
+  Kyle E. and Kim, Choong Yeon and Rill, Ruediger and Norris, Makenzie R. and Chung,
+  Jaeyoon and Bilbily, John and Kim, Jenny R. and Walicki, Marie C. and Gereau, Graydon
+  B. and Lim, Hyoyoung and Xiong, Yanyu and Lee, Jenna R. and Tapia, Melissa A. and
+  Kravitz, Alexxai V. and Will, Matthew J. and Ha, Sangtae and McCall, Jordan G. and
+  Jeong, Jae-Woong}, year={2021}, month=Nov, pages={771–786} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Further increasing the data transmission and storage capacities of the WNBN will
+    also help integrate other technologies such as wireless neural recording 44 and
+    Ca2+ imaging data 45
+  - we designed and employed a minimalistic, yet highly customizable and rechargeable
+    wireless optogenetic probe
+  reasoning: Full text (PMC) describes a Bluetooth Low Energy wireless network for
+    remotely programmable neural devices, optogenetic probes and the FED3 feeding
+    device. No UCLA Miniscope, miniature microscope or other calcium-imaging scope
+    is used or built; Ca2+ imaging appears only as a future integration point.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:01+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374166+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:01+00:00'
+abstract: The use of rodents to acquire understanding of the function of neural circuits
+  and of the physiological, genetic and developmental underpinnings of behaviour has
+  been constrained by limitations in the scalability, automation and high-throughput
+  operation of implanted wireless neural devices. Here we report scalable and modular
+  hardware and software infrastructure for setting up and operating remotely programmable
+  miniaturized wireless networks leveraging Bluetooth Low Energy for the study of
+  the long-term behaviour of large groups of rodents. The integrated system allows
+  for automated, scheduled and real-time experimentation via the simultaneous and
+  independent use of multiple neural devices and equipment within and across laboratories.
+  By measuring the locomotion, feeding, arousal and social behaviours of groups of
+  mice or rats, we show that the system allows for bidirectional data transfer from
+  readily available hardware, and that it can be used with programmable pharmacological
+  or optogenetic stimulation. Scalable and modular wireless-network infrastructure
+  should facilitate the remote operation of fully automated large-scale and long-term
+  closed-loop experiments for the study of neural circuits and animal behaviour.
+abstract_source: europepmc

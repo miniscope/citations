@@ -1,0 +1,82 @@
+doi: 10.1101/2025.05.20.655046
+openalex_id: W4410577046
+pmid: null
+pmcid: PMC12139943
+title: Error-driven changes in hippocampal representations accompany flexible re-learning
+authors:
+- first: Phil
+  last: Rich
+- first: Stephan Y.
+  last: Thiberge
+- first: Nathaniel D.
+  last: Daw
+- first: David W.
+  last: Tank
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2025
+publication_date: '2025-05-21'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2025/05/21/2025.05.20.655046.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Rich_2025, title={Error-driven changes in hippocampal representations
+  accompany flexible re-learning}, url={http://dx.doi.org/10.1101/2025.05.20.655046},
+  DOI={10.1101/2025.05.20.655046}, publisher={openRxiv}, author={Rich, P. Dylan and
+  Thiberge, Stephan Y. and Daw, Nathaniel D. and Tank, David W.}, year={2025}, month=may
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified:
+  - none
+  evidence:
+  - Imaging system We performed imaging with a custom two-photon microscope controlled
+    with the Scan Image software (Vidrio) running in MATLAB (Mathworks).
+  - We used voluntary head-fixation and calcium imaging to record from CA1 in rats
+    during an odor-guided navigation task that required frequent re-learning.
+  reasoning: Rats were imaged with a custom two-photon microscope (ScanImage, Chameleon
+    laser), not a UCLA Miniscope; the head-fixation system is a magnetic bearing rig
+    from the authors' prior paper. No Miniscope, Minian or other tracked tool is used
+    or mentioned in the Methods.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:15+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326383+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:15+00:00'
+abstract: Flexible behavior requires both the learning of new associations, and the
+  suppression of previous ones, but how neural circuits achieve this balance remains
+  unclear. Here we show that continuous changes in hippocampal representations, known
+  as drift, may facilitate this process. We used voluntary head-fixation and calcium
+  imaging to record from CA1 in rats during an odor-guided navigation task that required
+  frequent re-learning. We found systematic representational changes over the course
+  of the multi-hour sessions that were increased following errors. A simple neural
+  network model revealed that such error-driven drift can enable flexible re-learning
+  by allowing new associations to form from new neural patterns. A consequence of
+  this is that previous associations are maintained in latent synaptic weights. These
+  findings reconcile the apparent tension between representational drift and stable
+  memory storage, demonstrating how dynamic neural codes could support both flexible
+  behavior and lasting memories.
+published_doi: null

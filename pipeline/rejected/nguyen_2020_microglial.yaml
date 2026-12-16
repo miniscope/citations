@@ -1,0 +1,92 @@
+doi: 10.1016/j.cell.2020.05.050
+openalex_id: W3039508055
+pmid: null
+pmcid: PMC7497728
+title: Microglial Remodeling of the Extracellular Matrix Promotes Synapse Plasticity
+authors:
+- first: Phi T.
+  last: Nguyen
+- first: Leah C.
+  last: Dorman
+- first: Simon
+  last: Pan
+- first: Ilia D.
+  last: Vainchtein
+- first: Rafael Taeho
+  last: Han
+- first: Hiromi
+  last: Nakao-Inoue
+- first: Sunrae E.
+  last: Taloma
+- first: Jerika J.
+  last: Barron
+- first: Ari B.
+  last: Molofsky
+- first: Mazen A.
+  last: Kheirbek
+- first: Anna V.
+  last: Molofsky
+journal: Cell
+publication_year: 2020
+publication_date: '2020-07-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S0092867420306838/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Nguyen_2020, title={Microglial Remodeling of the Extracellular
+  Matrix Promotes Synapse Plasticity}, volume={182}, ISSN={0092-8674}, url={http://dx.doi.org/10.1016/j.cell.2020.05.050},
+  DOI={10.1016/j.cell.2020.05.050}, number={2}, journal={Cell}, publisher={Elsevier
+  BV}, author={Nguyen, Phi T. and Dorman, Leah C. and Pan, Simon and Vainchtein, Ilia
+  D. and Han, Rafael T. and Nakao-Inoue, Hiromi and Taloma, Sunrae E. and Barron,
+  Jerika J. and Molofsky, Ari B. and Kheirbek, Mazen A. and Molofsky, Anna V.}, year={2020},
+  month=jul, pages={388–403.e15} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - miniature excitatory post-synaptic currents (mEPSCs) were isolated and recorded
+    for 5 minutes
+  reasoning: Full text has no miniscope, Inscopix, nVista or UCLA Miniscope mention.
+    The methods are whole-cell patch-clamp in slices, flow cytometry, qPCR and behavior,
+    with no in vivo miniature microscope imaging. The paper is unrelated to the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:10+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317555+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:10+00:00'
+abstract: Synapse remodeling is essential to encode experiences into neuronal circuits.
+  Here, we define a molecular interaction between neurons and microglia that drives
+  experience-dependent synapse remodeling in the hippocampus. We find that the cytokine
+  interleukin-33 (IL-33) is expressed by adult hippocampal neurons in an experience-dependent
+  manner and defines a neuronal subset primed for synaptic plasticity. Loss of neuronal
+  IL-33 or the microglial IL-33 receptor leads to impaired spine plasticity, reduced
+  newborn neuron integration, and diminished precision of remote fear memories. Memory
+  precision and neuronal IL-33 are decreased in aged mice, and IL-33 gain of function
+  mitigates age-related decreases in spine plasticity. We find that neuronal IL-33
+  instructs microglial engulfment of the extracellular matrix (ECM) and that its loss
+  leads to impaired ECM engulfment and a concomitant accumulation of ECM proteins
+  in contact with synapses. These data define a cellular mechanism through which microglia
+  regulate experience-dependent synapse remodeling and promote memory consolidation.
+abstract_source: europepmc

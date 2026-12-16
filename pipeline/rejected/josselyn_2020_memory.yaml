@@ -1,0 +1,71 @@
+doi: 10.1126/science.aaw4325
+openalex_id: W2998470023
+pmid: null
+pmcid: PMC7577560
+title: 'Memory engrams: Recalling the past and imagining the future'
+authors:
+- first: Sheena A.
+  last: Josselyn
+- first: Susumu
+  last: Tonegawa
+journal: Science
+publication_year: 2020
+publication_date: '2020-01-02'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://hdl.handle.net/1721.1/126261
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Josselyn_2020, title={Memory engrams: Recalling the past and
+  imagining the future}, volume={367}, ISSN={1095-9203}, url={http://dx.doi.org/10.1126/science.aaw4325},
+  DOI={10.1126/science.aaw4325}, number={6473}, journal={Science}, publisher={American
+  Association for the Advancement of Science (AAAS)}, author={Josselyn, Sheena A.
+  and Tonegawa, Susumu}, year={2020}, month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Engrams
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - new technologies that allow researchers to image and manipulate the brain at the
+    level of individual neurons has reinvigorated engram research
+  reasoning: Science review of engram research with no mention of the UCLA Miniscope,
+    miniature microscopes or any other tool in the full text; the seed paper (Cai
+    et al. 2016) is at most cited in passing for engram context. Unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:14+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317458+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:14+00:00'
+abstract: In 1904, Richard Semon introduced the term "engram" to describe the neural
+  substrate for storing memories. An experience, Semon proposed, activates a subset
+  of cells that undergo off-line, persistent chemical and/or physical changes to become
+  an engram. Subsequent reactivation of this engram induces memory retrieval. Although
+  Semon's contributions were largely ignored in his lifetime, new technologies that
+  allow researchers to image and manipulate the brain at the level of individual neurons
+  has reinvigorated engram research. We review recent progress in studying engrams,
+  including an evaluation of evidence for the existence of engrams, the importance
+  of intrinsic excitability and synaptic plasticity in engrams, and the lifetime of
+  an engram. Together, these findings are beginning to define an engram as the basic
+  unit of memory.

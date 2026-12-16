@@ -1,0 +1,83 @@
+doi: 10.1016/j.bosn.2025.04.003
+openalex_id: W4409583119
+pmid: null
+pmcid: null
+title: Aversive memory engrams in the hippocampus
+authors:
+- first: Julia
+  last: Leschik
+journal: Brain Organoid and Systems Neuroscience Journal
+publication_year: 2025
+publication_date: '2025-04-18'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.bosn.2025.04.003
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Leschik_2025, title={Aversive memory engrams in the hippocampus},
+  volume={3}, ISSN={2949-9216}, url={http://dx.doi.org/10.1016/j.bosn.2025.04.003},
+  DOI={10.1016/j.bosn.2025.04.003}, journal={Brain Organoid and Systems Neuroscience
+  Journal}, publisher={American Association for the Advancement of Science (AAAS)},
+  author={Leschik, Julia}, year={2025}, month=Dec, pages={79–88} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Memory
+  - Fear & Anxiety
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This review summarizes current knowledge about memory engrams in hippocampal (sub)regions
+    and their functional relevance regarding neuronal correlates and rodent behavior.
+  reasoning: Review of hippocampal engram research on aversive memory, judged from
+    the abstract only (no full text was fetched). The abstract discusses memory engrams
+    and fear circuits in general terms and never mentions miniscopes, UCLA Miniscope,
+    or any imaging tool, so it cites the seed-level engram literature for scientific
+    context only.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:10+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326361+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:10+00:00'
+abstract: Negative episodic memories exert important control of behavioral responses
+  during a real or anticipated threatening situation. Under pathological states, however,
+  this control can extend to non-threatening scenarios. For example, pathological
+  states of aversive memory involve fear-overgeneralization in post-traumatic stress
+  disorder (PTSD) or other anxiety disorders. Furthermore, negative bias in cognitive
+  processing and memory formation is seen in depressed individuals displaying enhanced
+  encoding and recall, less forgetting or repetition of negative memory (rumination)
+  as well as impaired recall of positive memory. Beyond pathological conditions, researchers
+  have long aimed to understand the basic biological entity of memory. This unit termed
+  "engram" is the cellular and molecular component of enduring physiological changes
+  in the brain, enabling learning and memory retrieval. Herein, the hippocampus is
+  central in the formation of context-dependent episodic memories and therefore most
+  often studied in animal experiments to elucidate complex memory traces. In addition,
+  the hippocampus is critically involved in fear-circuits and stress-related dysfunction.
+  This review summarizes current knowledge about memory engrams in hippocampal (sub)regions
+  and their functional relevance regarding neuronal correlates and rodent behavior.
+  A special focus is placed on the negative valence of a memory and the formation
+  of engrams for aversive memories, specifically induced by fear or stress. Finally,
+  limitations of current engram research and possible future directions to improve
+  our understanding of negatively valued memory and its implications in neuropathological
+  conditions will be discussed.

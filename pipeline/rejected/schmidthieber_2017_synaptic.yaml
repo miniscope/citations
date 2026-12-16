@@ -1,0 +1,70 @@
+doi: 10.1038/nn.4652
+openalex_id: W2766322380
+pmid: null
+pmcid: null
+title: Synaptic integrative mechanisms for spatial cognition
+authors:
+- first: Christoph
+  last: Schmidt‐Hieber
+- first: Matthew F.
+  last: Nolan
+journal: Nature Neuroscience
+publication_year: 2017
+publication_date: '2017-10-26'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.research.ed.ac.uk/files/42494944/Schmidt_Hieber_2017_accepted_manuscript.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Schmidt_Hieber_2017, title={Synaptic integrative mechanisms
+  for spatial cognition}, volume={20}, ISSN={1546-1726}, url={http://dx.doi.org/10.1038/nn.4652},
+  DOI={10.1038/nn.4652}, number={11}, journal={Nature Neuroscience}, publisher={Springer
+  Science and Business Media LLC}, author={Schmidt-Hieber, Christoph and Nolan, Matthew
+  F}, year={2017}, month=Nov, pages={1483–1492} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Spatial Navigation
+  - Place Cells
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here we review roles for synaptic integrative mechanisms in the selection, generation
+    and plasticity of place and grid fields, and in related temporal codes for the
+    representation of space.
+  reasoning: Review of synaptic integrative mechanisms in place and grid field selection
+    and plasticity. The abstract names no miniscope, no UCLA Miniscope, and no imaging
+    tool, so it cites no tool use or ecosystem work. No full text was fetched, so
+    the call rests on the abstract alone.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:40+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319972+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:40+00:00'
+abstract: Synaptic integrative mechanisms have profound effects on electrical signaling
+  in the brain that, although largely hidden from recording methods that observe the
+  spiking activity of neurons, may be critical for the encoding, storage and retrieval
+  of information. Here we review roles for synaptic integrative mechanisms in the
+  selection, generation and plasticity of place and grid fields, and in related temporal
+  codes for the representation of space. We outline outstanding questions and challenges
+  in the testing of hypothesized models for spatial computation and memory.
+abstract_source: europepmc

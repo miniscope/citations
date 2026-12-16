@@ -1,0 +1,108 @@
+doi: 10.1186/s13041-018-0424-1
+openalex_id: W2936486365
+pmid: null
+pmcid: PMC6323779
+title: Artificial association of memory events by optogenetic stimulation of hippocampal
+  CA3 cell ensembles
+authors:
+- first: Naoya
+  last: Oishi
+- first: Masanori
+  last: Nomoto
+- first: Noriaki
+  last: Ohkawa
+- first: Yoshito
+  last: Saitoh
+- first: Yoshitake
+  last: Sano
+- first: Shuhei
+  last: Tsujimura
+- first: Hirofumi
+  last: Nishizono
+- first: Mina
+  last: Matsuo
+- first: Shin‐ichi
+  last: Muramatsu
+- first: Kaoru
+  last: Inokuchi
+journal: Molecular Brain
+publication_year: 2019
+publication_date: '2019-01-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://molecularbrain.biomedcentral.com/track/pdf/10.1186/s13041-018-0424-1
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Oishi_2019, title={Artificial association of memory events
+  by optogenetic stimulation of hippocampal CA3 cell ensembles}, volume={12}, ISSN={1756-6606},
+  url={http://dx.doi.org/10.1186/s13041-018-0424-1}, DOI={10.1186/s13041-018-0424-1},
+  number={1}, journal={Molecular Brain}, publisher={Springer Science and Business
+  Media LLC}, author={Oishi, Naoya and Nomoto, Masanori and Ohkawa, Noriaki and Saitoh,
+  Yoshito and Sano, Yoshitake and Tsujimura, Shuhei and Nishizono, Hirofumi and Matsuo,
+  Mina and Muramatsu, Shin-ichi and Inokuchi, Kaoru}, year={2019}, month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Optogenetics
+  - Hippocampus
+  - Memory
+  - Engrams
+  - Ensemble Tagging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - the dummy cannulas were replaced with two-branch-type optical fiber units comprising
+    a plastic cannula body and a tightly connected 0.25-mm-diameter optic fiber (COME2-DF2–250;
+    Lucir, Ibaraki, Japan)
+  - the optic fiber unit was connected to an optical swivel (COME2-UFC) connected
+    to a laser (COME-LB473/200)
+  reasoning: The paper uses optogenetic stimulation of CA3 ensembles delivered through
+    Lucir optical fiber units and an optical swivel with a 473 nm laser, and fear
+    conditioning in home cages. No miniscope, UCLA Miniscope, or other tool from the
+    project family is named or used anywhere in the full text (zero matches for miniscope,
+    miniature, Inscopix, UCLA, Minian). The paper is unrelated, citing Cai et al.
+    2016 only as scientific context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:33+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319842+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:33+00:00'
+abstract: Previous gain-of-function studies using an optogenetic technique showed
+  that manipulation of the hippocampal dentate gyrus or CA1 cell ensembles is important
+  for memory reactivation and to generate synthetic or false memory. However, gain-of-function
+  study manipulating CA3 cell ensembles has not been reported. The CA3 area of the
+  hippocampus comprises a recurrent excitatory circuit, which is thought to be important
+  for the generation of associations among the stored information within one brain
+  region. We investigated whether the coincident firing of cell ensembles in one brain
+  region, hippocampal CA3, associates distinct events. CA3 cell ensembles responding
+  to context exploration and during contextual fear conditioning were labeled with
+  channelrhodopsin-2 (ChR2)-mCherry. The synchronous activation of these ensembles
+  induced freezing behavior in mice in a neutral context, in which a foot shock had
+  never been delivered. The recall of this artificial associative fear memory was
+  context specific. In vivo electrophysiological recordings showed that 20-Hz optical
+  stimulation of ChR2-mCherry-expressing CA3 neurons, which is the same stimulation
+  protocol used in behavioral experiment, induced long-term potentiation at CA3-CA3
+  synapses. Altogether, these results demonstrate that the synchronous activation
+  of ensembles in one brain region, CA3 of the hippocampus, is sufficient for the
+  association of distinct events. The results of our electrophysiology potentially
+  suggest that this artificial association of memory events might be induced by the
+  strengthening of synaptic efficacy between CA3 ensembles via recurrent circuit.

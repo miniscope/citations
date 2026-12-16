@@ -1,0 +1,90 @@
+doi: 10.1007/s11011-023-01211-9
+openalex_id: W4365136091
+pmid: null
+pmcid: null
+title: Chemical composition and anticonvulsant activities of herb pair of Gastrodia
+  elata Blume-Acorus tatarinowii Schott decoction on experimentally induced seizures
+  in mice
+authors:
+- first: Xirui
+  last: He
+- first: Yan
+  last: Yang
+- first: Xufang
+  last: Yuan
+- first: Yin
+  last: Sun
+- first: Yongsheng
+  last: Li
+journal: Metabolic Brain Disease
+publication_year: 2023
+publication_date: '2023-04-12'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{He_2023, title={Chemical composition and anticonvulsant activities
+  of herb pair of Gastrodia elata Blume-Acorus tatarinowii Schott decoction on experimentally
+  induced seizures in mice}, volume={38}, ISSN={1573-7365}, url={http://dx.doi.org/10.1007/s11011-023-01211-9},
+  DOI={10.1007/s11011-023-01211-9}, number={6}, journal={Metabolic Brain Disease},
+  publisher={Springer Science and Business Media LLC}, author={He, Xirui and Yang,
+  Yan and Yuan, Xufang and Sun, Yin and Li, Yongsheng}, year={2023}, month=Apr, pages={1877–1893}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Epilepsy is a serious public health problem in the world.
+  - The objective of this study was to mainly analyze the anticonvulsant
+  reasoning: Study of a Gastrodia elata-Acorus tatarinowii herb decoction in mouse
+    seizure models (MES, PTZ, 3-MP). Full text has no mention of miniscope, Inscopix,
+    UCLA or any microscope; no connection to the UCLA Miniscope tools, only the seed
+    paper's field of neuroscience is shared.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:31+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374284+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:31+00:00'
+abstract: Epilepsy is a serious public health problem in the world. At present, over
+  30% of affected patients remain refractory to current available treatment. Medicinal
+  plants as pharmaceuticals and healthcare treatments have been frequently used in
+  the management of epilepsy in China for many centuries. Gastrodia elata Bl.-Acorus
+  tatarinowii (GEAT), as a classic and most commonly used herb pair in in traditional
+  Chinese medicine (TCM), has been employed to control seizures for thousands of years.
+  However, the animal experiment data of its anticonvulsant effect is limited in the
+  literature. The objective of this study was to mainly analyze the anticonvulsant
+  activity of GEAT decoction in maximal electroshock (MES), pentylenetetrazole (PTZ)
+  and trimercaptopropionic acid (3-MP) induced acute seizures in mice, providing a
+  scientific basis for the treatment of convulsive disorders in traditional medicine.
+  In addition, PTZ-induced kindling models were conducted to investigate the seizure
+  severity, anxiety and cognitive profile, inflammation, and oxidative stress parameters
+  in mice. The results showed that GEAT decoction dose-dependently protected mice
+  against MES, 3-MP and PTZ induced acute seizures. Meanwhile, GEAT decoction ameliorated
+  seizure severity, decreased the accumulation of inflammatory mediators TNF-α, IL-1β,
+  and IL-6, mitigated oxidative stress, as well as alleviated anxious-like behavior
+  and cognitive deficits in PTZ-kindled mice. Our data evidenced that GEAT decoction
+  possesses certain anticonvulsant properties, which might be clinically useful as
+  a phytotherapy alone or as an adjunct therapy for the prevention and treatment of
+  seizures and epilepsy.

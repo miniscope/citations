@@ -1,0 +1,77 @@
+doi: 10.1016/j.nlm.2018.03.010
+openalex_id: W2789993355
+pmid: null
+pmcid: null
+title: Behavioral, cellular, and synaptic tagging frameworks
+authors:
+- first: Masanori
+  last: Nomoto
+- first: Kaoru
+  last: Inokuchi
+journal: Neurobiology of Learning and Memory
+publication_year: 2018
+publication_date: '2018-03-10'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Nomoto_2018, title={Behavioral, cellular, and synaptic tagging
+  frameworks}, volume={153}, ISSN={1074-7427}, url={http://dx.doi.org/10.1016/j.nlm.2018.03.010},
+  DOI={10.1016/j.nlm.2018.03.010}, journal={Neurobiology of Learning and Memory},
+  publisher={Elsevier BV}, author={Nomoto, Masanori and Inokuchi, Kaoru}, year={2018},
+  month=sep, pages={13–20} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.8
+  paper_type: review
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Ensemble Tagging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, we review the evidence for behavioral tagging and the mechanism underlying
+    memory allocation at the network level leading to the overlap of cell ensembles.
+  reasoning: Abstract-only review of behavioral tagging and synaptic tagging theory,
+    with cellular-level ensemble overlap discussed conceptually. No abstract or metadata
+    mention of any Miniscope, UCLA, or open-source miniature microscope, and no full
+    text is available to check Methods. Treated as unrelated citing for scientific
+    context.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:08+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320175+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:08+00:00'
+abstract: Behavioral tagging is the transformation of a short-term memory induced
+  by a weak experience into a long-term memory through temporal association with a
+  novel experience. This phenomenon was discovered to recapitulate synaptic tagging
+  and capture at the behavioral level. Significant progress has been made in determining
+  the molecular machinery associated with synaptic tagging and capture and behavioral
+  tagging theories. However, the tag setting and recruitment of plasticity-related
+  proteins that occur within the spatiotemporally constrained cell ensemble at the
+  network level (cellular tagging) in the brain where multimodal sensory information
+  is input are just beginning to be understood. Here, we review the evidence for behavioral
+  tagging and the mechanism underlying memory allocation at the network level leading
+  to the overlap of cell ensembles. We also discuss the functional significance of
+  overlapping cell ensembles in association of standard Pavlovian conditioning and
+  distinct memories. Finally, we describe the role of neuronal ensemble overlap in
+  behavioral tagging.
+abstract_source: europepmc

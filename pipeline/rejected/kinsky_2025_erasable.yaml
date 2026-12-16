@@ -1,0 +1,91 @@
+doi: 10.1016/j.celrep.2025.115391
+openalex_id: W4408249916
+pmid: null
+pmcid: PMC12517107
+title: Erasable hippocampal neural signatures predict memory discrimination
+authors:
+- first: Nathaniel R.
+  last: Kinsky
+- first: Daniel J.
+  last: Orlin
+- first: Evan A.
+  last: Ruesch
+- first: Brian
+  last: Kim
+- first: Siria
+  last: Coello
+- first: Kamran
+  last: Diba
+- first: Steve
+  last: Ramirez
+journal: Cell Reports
+publication_year: 2025
+publication_date: '2025-03-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.celrep.2025.115391
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kinsky_2025, title={Erasable hippocampal neural signatures
+  predict memory discrimination}, volume={44}, ISSN={2211-1247}, url={http://dx.doi.org/10.1016/j.celrep.2025.115391},
+  DOI={10.1016/j.celrep.2025.115391}, number={3}, journal={Cell Reports}, publisher={Elsevier
+  BV}, author={Kinsky, Nathaniel R. and Orlin, Daniel J. and Ruesch, Evan A. and Kim,
+  Brian and Coello, Siria and Diba, Kamran and Ramirez, Steve}, year={2025}, month=Mar,
+  pages={115391} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Hippocampus
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Brain imaging data was obtained using nVista HD (Inscopix) at 720 × 540 pixels
+    and a 20 Hz sample rate.
+  - a procedure in which the mouse was put under light anesthesia to attach a base
+    plate for easy future attachment of a miniature epifluorescence microscope 17
+    (Inscopix, Inc.)
+  reasoning: Calcium imaging in freely moving mice was done with an Inscopix nVista
+    HD system and Inscopix GRIN lens/baseplate hardware, not a UCLA Miniscope. The
+    paper uses no UCLA Miniscope, DAQ, or Minian pipeline; analysis is custom MATLAB
+    (Tenaspis) and Python code.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:42+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322814+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:42+00:00'
+abstract: 'Memories involving the hippocampus can take several days to consolidate,
+  challenging efforts to uncover the neuronal signatures underlying this process.
+  Here, we use calcium imaging in freely moving mice to track the hippocampal dynamics
+  underlying memory consolidation across a 10-day contextual fear conditioning task.
+  We find two neural signatures that emerge following learning and predict memory
+  performance: context-specific place field remapping and coordinated neural activity
+  prior to memory recall (freezing). To test whether these signatures support memory
+  consolidation, we pharmacologically induced amnesia in separate mice by administering
+  anisomycin, a protein synthesis inhibitor, immediately following learning. We find
+  that anisomycin paradoxically accelerates cell turnover. Anisomycin also arrests
+  learning-related remapping and blocks coordinated activity predictive of memory-related
+  freezing behavior, effects that are likewise absent in untreated mice that exhibit
+  poor memory expression. We conclude that context-specific place field remapping
+  and the development of coordinated ensemble activity underlie contextual memory
+  consolidation.'

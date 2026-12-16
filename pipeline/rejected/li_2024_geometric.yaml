@@ -1,0 +1,83 @@
+doi: 10.1038/s41467-024-45434-5
+openalex_id: W4391509729
+pmid: null
+pmcid: PMC10838304
+title: Geometric transformation adaptive optics (GTAO) for volumetric deep brain imaging
+  through gradient-index lenses
+authors:
+- first: Y.
+  last: Li
+- first: Zongyue
+  last: Cheng
+- first: Chenmao
+  last: Wang
+- first: Jianian
+  last: Lin
+- first: Hehai
+  last: Jiang
+- first: Meng
+  last: Cui
+journal: Nature Communications
+publication_year: 2024
+publication_date: '2024-02-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-024-45434-5.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Li_2024, title={Geometric transformation adaptive optics (GTAO)
+  for volumetric deep brain imaging through gradient-index lenses}, volume={15}, ISSN={2041-1723},
+  url={http://dx.doi.org/10.1038/s41467-024-45434-5}, DOI={10.1038/s41467-024-45434-5},
+  number={1}, journal={Nature Communications}, publisher={Springer Science and Business
+  Media LLC}, author={Li, Yuting and Cheng, Zongyue and Wang, Chenmao and Lin, Jianian
+  and Jiang, Hehai and Cui, Meng}, year={2024}, month=Feb }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - To evaluate GTAO experimentally, we set up a two-photon laser scanning microscope
+  - We demonstrate its major advances through in vivo structural and functional imaging
+    of mouse brains.
+  reasoning: GTAO paper builds a custom two-photon laser scanning microscope with
+    adaptive optics for imaging through GRIN lenses in mice. The full text has no
+    mention of the UCLA Miniscope, Miniscope V3/V4, Minian, or any open-source miniature
+    microscope; it is a benchtop two-photon system, not a miniscope lineage tool.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:32+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019110+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:32+00:00'
+abstract: The advance of genetic function indicators has enabled the observation of
+  neuronal activities at single-cell resolutions. A major challenge for the applications
+  on mammalian brains is the limited optical access depth. Currently, the method of
+  choice to access deep brain structures is to insert miniature optical components.
+  Among these validated miniature optics, the gradient-index (GRIN) lens has been
+  widely employed for its compactness and simplicity. However, due to strong fourth-order
+  astigmatism, GRIN lenses suffer from a small imaging field of view, which severely
+  limits the measurement throughput and success rate. To overcome these challenges,
+  we developed geometric transformation adaptive optics (GTAO), which enables adaptable
+  achromatic large-volume correction through GRIN lenses. We demonstrate its major
+  advances through in vivo structural and functional imaging of mouse brains. The
+  results suggest that GTAO can serve as a versatile solution to enable large-volume
+  recording of deep brain structures and activities through GRIN lenses.

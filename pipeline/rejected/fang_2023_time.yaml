@@ -1,0 +1,92 @@
+doi: 10.1371/journal.pone.0289649
+openalex_id: W4385732647
+pmid: null
+pmcid: PMC10414573
+title: Time separating spatial memories does not influence their integration in humans
+authors:
+- first: Xiaoping
+  last: Fang
+- first: Benjamin
+  last: Alsbury-Nealy
+- first: Ying
+  last: Wang
+- first: Paul W.
+  last: Frankland
+- first: Sheena A.
+  last: Josselyn
+- first: Margaret L.
+  last: Schlichting
+- first: Katherine
+  last: Duncan
+journal: PLoS ONE
+publication_year: 2023
+publication_date: '2023-08-10'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://dx.doi.org/10.1371/journal.pone.0289649
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Fang_2023, title={Time separating spatial memories does not
+  influence their integration in humans}, volume={18}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0289649},
+  DOI={10.1371/journal.pone.0289649}, number={8}, journal={PLOS ONE}, publisher={Public
+  Library of Science (PLoS)}, author={Fang, Xiaoping and Alsbury-Nealy, Benjamin and
+  Wang, Ying and Frankland, Paul W. and Josselyn, Sheena A. and Schlichting, Margaret
+  L. and Duncan, Katherine D.}, editor={King, Bradley R.}, year={2023}, month=Aug,
+  pages={e0289649} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we had 131 participants search for rewards in two similar virtual environments
+  - Rodents have been shown to integrate memories more often when they are formed
+    within 6 hours of each other
+  reasoning: Human virtual-reality study of spatial memory integration across temporal
+    delays, with no miniscope or miniature microscope use. It cites rodent memory-integration
+    work only for scientific context, so it is unrelated to the UCLA Miniscope tools.
+    The full text matched no Miniscope, Inscopix or UCLA tool terms.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:03+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325891+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:03+00:00'
+abstract: 'Humans can navigate through similar environments-like grocery stores-by
+  integrating across their memories to extract commonalities or by differentiating
+  between each to find idiosyncratic locations. Here, we investigate one factor that
+  might impact whether two related spatial memories are integrated or differentiated:
+  Namely, the temporal delay between experiences. Rodents have been shown to integrate
+  memories more often when they are formed within 6 hours of each other. To test if
+  this effect influences how humans spontaneously integrate spatial memories, we had
+  131 participants search for rewards in two similar virtual environments. We separated
+  these learning experiences by either 30 minutes, 3 hours, or 27 hours. Memory integration
+  was assessed three days later. Participants were able to integrate and simultaneously
+  differentiate related memories across experiences. However, neither memory integration
+  nor differentiation was modulated by temporal delay, in contrast to previous work.
+  We further showed that both the levels of initial memory reactivation during the
+  second experience and memory generalization to novel environments were comparable
+  across conditions. Moreover, perseveration toward the initial reward locations during
+  the second experience was related positively to integration and negatively to differentiation-but
+  again, these associations did not vary by delay. Our findings identify important
+  boundary conditions on the translation of rodent memory mechanisms to humans, motivating
+  more research to characterize how even fundamental memory mechanisms are conserved
+  and diverge across species.'

@@ -1,0 +1,84 @@
+doi: 10.1523/jneurosci.1280-20.2020
+openalex_id: W3101659541
+pmid: null
+pmcid: PMC7659449
+title: Linking Social Cognition to Learning and Memory
+authors:
+- first: Héloïse
+  last: Leblanc
+- first: Steve
+  last: Ramirez
+journal: Journal of Neuroscience
+publication_year: 2020
+publication_date: '2020-11-11'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.jneurosci.org/content/jneuro/40/46/8782.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Leblanc_2020, title={Linking Social Cognition to Learning and
+  Memory}, volume={40}, ISSN={1529-2401}, url={http://dx.doi.org/10.1523/jneurosci.1280-20.2020},
+  DOI={10.1523/jneurosci.1280-20.2020}, number={46}, journal={The Journal of Neuroscience},
+  publisher={Society for Neuroscience}, author={Leblanc, Heloise and Ramirez, Steve},
+  year={2020}, month=Nov, pages={8782–8798} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - With the integration of new technologies, such as optogenetics, chemogenetics,
+    and calcium imaging, manipulating social engrams will likely offer a novel therapeutic
+    target
+  reasoning: Short Viewpoint on social learning and engrams. The full text has no
+    mention of a miniscope, UCLA Miniscope, Inscopix or any open-source scope. Calcium
+    imaging appears only once, in the abstract, as a general technology, so the paper
+    cites the tools for context only.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:02+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318738+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:02+00:00'
+abstract: Many mammals have evolved to be social creatures. In humans, the ability
+  to learn from others' experiences is essential to survival; and from an early age,
+  individuals are surrounded by a social environment that helps them develop a variety
+  of skills, such as walking, talking, and avoiding danger. Similarly, in rodents,
+  behaviors, such as food preference, exploration of novel contexts, and social approach,
+  can be learned through social interaction. Social encounters facilitate new learning
+  and help modify preexisting memories throughout the lifespan of an organism. Moreover,
+  social encounters can help buffer stress or the effects of negative memories, as
+  well as extinguish maladaptive behaviors. Given the importance of such interactions,
+  there has been increasing work studying social learning and applying its concepts
+  in a wide range of fields, including psychotherapy and medical sociology. The process
+  of social learning, including its neural and behavioral mechanisms, has also been
+  a rapidly growing field of interest in neuroscience. However, the term "social learning"
+  has been loosely applied to a variety of psychological phenomena, often without
+  clear definition or delineations. Therefore, this review gives a definition for
+  specific aspects of social learning, provides an overview of previous work at the
+  circuit, systems, and behavioral levels, and finally, introduces new findings on
+  the social modulation of learning. We contextualize such social processes in the
+  brain both through the role of the hippocampus and its capacity to process "social
+  engrams" as well as through the brainwide realization of social experiences. With
+  the integration of new technologies, such as optogenetics, chemogenetics, and calcium
+  imaging, manipulating social engrams will likely offer a novel therapeutic target
+  to enhance the positive buffering effects of social experiences or to inhibit fear-inducing
+  social stimuli in models of anxiety and post-traumatic stress disorder.

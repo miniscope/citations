@@ -1,0 +1,103 @@
+doi: 10.1126/science.aal2690
+openalex_id: W2583072564
+pmid: null
+pmcid: null
+title: Overlapping memory trace indispensable for linking, but not recalling, individual
+  memories
+authors:
+- first: Jun
+  last: Yokose
+- first: Reiko
+  last: Okubo-Suzuki
+- first: Masanori
+  last: Nomoto
+- first: Noriaki
+  last: Ohkawa
+- first: Hirofumi
+  last: Nishizono
+- first: Akinobu
+  last: Suzuki
+- first: Mina
+  last: Matsuo
+- first: Shuhei
+  last: Tsujimura
+- first: Yukari
+  last: Takahashi
+- first: Masashi
+  last: Nagase
+- first: Ayako M.
+  last: Watabe
+- first: Masakiyo
+  last: Sasahara
+- first: Fusao
+  last: Kato
+- first: Kaoru
+  last: Inokuchi
+journal: Science
+publication_year: 2017
+publication_date: '2017-01-26'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Yokose_2017, title={Overlapping memory trace indispensable
+  for linking, but not recalling, individual memories}, volume={355}, ISSN={1095-9203},
+  url={http://dx.doi.org/10.1126/science.aal2690}, DOI={10.1126/science.aal2690},
+  number={6323}, journal={Science}, publisher={American Association for the Advancement
+  of Science (AAAS)}, author={Yokose, Jun and Okubo-Suzuki, Reiko and Nomoto, Masanori
+  and Ohkawa, Noriaki and Nishizono, Hirofumi and Suzuki, Akinobu and Matsuo, Mina
+  and Tsujimura, Shuhei and Takahashi, Yukari and Nagase, Masashi and Watabe, Ayako
+  M. and Sasahara, Masakiyo and Kato, Fusao and Inokuchi, Kaoru}, year={2017}, month=Jan,
+  pages={398–403} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.8
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Amygdala
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using two amygdala-dependent behavioral paradigms-conditioned taste aversion (CTA)
+    and auditory-cued fear conditioning (AFC)-in mice, we found that
+  - A small population of coshared neurons thus mediates the link between memories.
+  reasoning: Abstract-only check (no full text in the folder). The study uses conditioned
+    taste aversion and auditory fear conditioning in mice with overlapping amygdala
+    ensembles; no miniscope, UCLA tool or calcium imaging is mentioned. The Cai et
+    al. 2016 citation appears to be for memory-linking context, which the curation
+    rules treat as unrelated.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:17+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318076+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:17+00:00'
+abstract: Memories are not stored in isolation from other memories but are integrated
+  into associative networks. However, the mechanisms underlying memory association
+  remain elusive. Using two amygdala-dependent behavioral paradigms-conditioned taste
+  aversion (CTA) and auditory-cued fear conditioning (AFC)-in mice, we found that
+  presenting the conditioned stimulus used for the CTA task triggered the conditioned
+  response of the AFC task after natural coreactivation of the memories. This was
+  accompanied through an increase in the overlapping neuronal ensemble in the basolateral
+  amygdala. Silencing of the overlapping ensemble suppressed CTA retrieval-induced
+  freezing. However, retrieval of the original CTA or AFC memory was not affected.
+  A small population of coshared neurons thus mediates the link between memories.
+  They are not necessary for recalling individual memories.

@@ -1,0 +1,89 @@
+doi: 10.1186/s13041-019-0443-6
+openalex_id: W2927257443
+pmid: null
+pmcid: PMC6419346
+title: Prior observation of fear learning enhances subsequent self-experienced fear
+  learning with an overlapping neuronal ensemble in the dorsal hippocampus
+authors:
+- first: Hiroshi
+  last: Nomura
+- first: Chie
+  last: Teshirogi
+- first: Daisuke
+  last: Nakayama
+- first: Masabumi
+  last: Minami
+- first: Yuji
+  last: Ikegaya
+journal: Molecular Brain
+publication_year: 2019
+publication_date: '2019-03-14'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://molecularbrain.biomedcentral.com/track/pdf/10.1186/s13041-019-0443-6
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Nomura_2019, title={Prior observation of fear learning enhances
+  subsequent self-experienced fear learning with an overlapping neuronal ensemble
+  in the dorsal hippocampus}, volume={12}, ISSN={1756-6606}, url={http://dx.doi.org/10.1186/s13041-019-0443-6},
+  DOI={10.1186/s13041-019-0443-6}, number={1}, journal={Molecular Brain}, publisher={Springer
+  Science and Business Media LLC}, author={Nomura, Hiroshi and Teshirogi, Chie and
+  Nakayama, Daisuke and Minami, Masabumi and Ikegaya, Yuji}, year={2019}, month=Mar
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: science
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Images of dorsal CA1 and CA3 cells (four slices per mouse) were acquired using
+    a confocal microscope (CV1000, YOKOGAWA, Tokyo, Japan) at 20× magnification.
+  - Test mice observed demonstrator mice experiencing fear conditioning on day 1 and
+    directly experienced fear conditioning on day 2.
+  reasoning: Full text (PMC) describes contextual fear observation and dorsal CA1
+    neuronal ensemble tagging with fixed-tissue confocal imaging of brain sections.
+    No miniature microscope, UCLA Miniscope, Inscopix or other in vivo imaging tool
+    is used, and the paper does not cite the seed papers for tool use.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:24+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321582+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:24+00:00'
+abstract: Information from direct experience and observation of others is integrated
+  in the brain to enable appropriate responses to environmental stimuli. Fear memory
+  can be acquired by observing a conspecific's distress. However, it remains unclear
+  how prior fear observation affects self-experienced fear learning. In this study,
+  we tested whether prior observation of a conspecific receiving contextual fear conditioning
+  affects subsequent self-experienced fear conditioning and how neuronal ensembles
+  represent the integration of the observation and self-experience. Test mice observed
+  demonstrator mice experiencing fear conditioning on day 1 and directly experienced
+  fear conditioning on day 2. Contextual fear memory was tested on day 3. The prior
+  observation of fear conditioning promoted subsequent self-experienced fear conditioning
+  in a hippocampus-dependent manner. We visualized hippocampal neurons that were activated
+  during the observation and self-experience of fear conditioning and found that self-experienced
+  fear conditioning preferentially activated dorsal CA1 neurons that were activated
+  during the observation. When mice observed and directly experienced fear conditioning
+  in different contexts, preferential reactivation was not observed in the CA1, and
+  fear memory was not enhanced. These findings indicate that dorsal CA1 neuronal ensembles
+  that were activated during both the observation and self-experience of fear learning
+  are implicated in the integration of observation and self-experience for strengthening
+  fear memory.

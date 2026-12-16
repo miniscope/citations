@@ -1,0 +1,117 @@
+doi: 10.1016/j.jbc.2026.111325
+openalex_id: W7131406967
+pmid: null
+pmcid: PMC13049930
+title: HEXIM1/P–TEFb complex controls RNA polymerase II pause release and immediate
+  early gene induction following neuronal depolarization
+authors:
+- first: Myo
+  last: Htet
+- first: Camila
+  last: Estay-Olmos
+- first: Lan
+  last: Hu
+- first: Yiyang
+  last: Wu
+- first: Brian E.
+  last: Powers
+- first: Clorissa D.
+  last: Campbell
+- first: Aishwarya
+  last: Rameshwar
+- first: Mohamed R.
+  last: Ahmed
+- first: Timothy J.
+  last: Hohman
+- first: Yanling
+  last: Wang
+- first: Julie A.
+  last: Schneider
+- first: David A.
+  last: Bennett
+- first: Vilas
+  last: Menon
+- first: Philip L. De
+  last: Jager
+- first: Garrett A.
+  last: Kaas
+- first: G. Winder
+  last: Danny
+- first: Celeste B.
+  last: Greer
+journal: Journal of Biological Chemistry
+publication_year: 2026
+publication_date: '2026-02-25'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.jbc.2026.111325
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Htet_2026, title={HEXIM1/P–TEFb complex controls RNA polymerase
+  II pause release and immediate early gene induction following neuronal depolarization},
+  volume={302}, ISSN={0021-9258}, url={http://dx.doi.org/10.1016/j.jbc.2026.111325},
+  DOI={10.1016/j.jbc.2026.111325}, number={4}, journal={Journal of Biological Chemistry},
+  publisher={Elsevier BV}, author={Htet, Myo and Estay-Olmos, Camila and Hu, Lan and
+  Wu, Yiyang and Powers, Brian E. and Campbell, Clorissa D. and Rameshwar, Aishwarya
+  and Ahmed, Mohamed R. and Hohman, Timothy J. and Wang, Yanling and Schneider, Julie
+  A. and Bennett, David A. and Menon, Vilas and De Jager, Philip L. and Kaas, Garrett
+  A. and Colbran, Roger J. and Greer, Celeste B.}, year={2026}, month=Apr, pages={111325}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - images were acquired using a IX73 or I x 81 microscope (Olympus) and cellSens
+    standard software
+  - Cells were imaged with ZOE Florescent Cell Imager (BioRad) 1 week after transduction
+    with AAV
+  reasoning: Full text (PMC13049930) contains no mention of miniscope, miniature microscope,
+    Inscopix, Minian or any UCLA tool; the only imaging is standard Olympus widefield
+    microscopy, ZOE cell imager and LI-COR blots. The paper cites Cai et al. 2016
+    only as background for activity-dependent gene transcription in neurons, which
+    is not a tool connection.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:52+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326687+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:52+00:00'
+abstract: Cognitive processes require de novo gene transcription in neurons. Memory
+  requires the rapid and robust transcription of a class of genes called immediate
+  early genes (IEGs). IEG transcription is facilitated by the formation of a poised
+  basal state, in which RNA polymerase II (RNAP2) initiates transcription, but remains
+  paused downstream of the promoter. Upon neuronal depolarization, the paused RNAP2
+  is released to complete the synthesis of mRNA transcripts, a process stimulated
+  by positive transcription elongation factor b (P-TEFb). In many cell types, P-TEFb
+  is sequestered into a large inactive complex containing Hexamethylene bisacetamide
+  inducible 1 (HEXIM1), but the impact of this interaction on neuronal gene transcription
+  is not yet fully understood. In this study, we found that neuronal expression levels
+  of HEXIM1 mRNA are highly correlated with impaired cognition in Alzheimer's disease.
+  It is also induced in the hippocampus during memory formation, and following depolarization
+  in neurons. The role of HEXIM1 in neuronal gene transcription was then explored
+  in murine neuronal cultures where we found that calcium frees P-TEFb from the HEXIM1
+  inhibitory complex. Modulation of P-TEFb by inhibiting the activity of the CDK9
+  subunit of this complex significantly impacts IEG induction, particularly during
+  repeated depolarization. Our findings indicate that HEXIM1 in complex with P-TEFb
+  plays an important role in establishing and resetting the poised RNAP2 state, enabling
+  efficient activation of genes necessary for synaptic plasticity.

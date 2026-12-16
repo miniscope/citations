@@ -1,0 +1,87 @@
+doi: 10.1016/j.nlm.2025.108105
+openalex_id: W4415015305
+pmid: null
+pmcid: null
+title: 'The mechanisms of memory traces storage and interaction in snails: Role of
+  DNA methylation and protein synthesis'
+authors:
+- first: V. P.
+  last: Nikitin
+- first: S. V.
+  last: Solntseva
+- first: Pavel V.
+  last: Nikitin
+journal: Neurobiology of Learning and Memory
+publication_year: 2025
+publication_date: '2025-10-10'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Nikitin_2025, title={The mechanisms of memory traces storage
+  and interaction in snails: Role of DNA methylation and protein synthesis}, volume={222},
+  ISSN={1074-7427}, url={http://dx.doi.org/10.1016/j.nlm.2025.108105}, DOI={10.1016/j.nlm.2025.108105},
+  journal={Neurobiology of Learning and Memory}, publisher={Elsevier BV}, author={Nikitin,
+  Vladimir P. and Solntseva, Svetlana V. and Nikitin, Pavel V.}, year={2025}, month=Dec,
+  pages={108105} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We addressed this using grape snails trained to reject two food-conditioned stimuli
+    (CS).
+  - These findings demonstrate that independent molecular and epigenetic mechanisms
+    preserve memory traces within the same neuronal ensemble
+  reasoning: Abstract-only record (no full text on disk). The study uses grape snails
+    (Helix) trained on food-conditioned stimuli to test memory reconsolidation, DNMT
+    and protein synthesis inhibitors; no miniscope, UCLA Miniscope or any miniature
+    microscope is mentioned, so the paper has no connection to the tools.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:05+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326492+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:05+00:00'
+abstract: Understanding the molecular mechanisms underlying the storage and interaction
+  of different memory traces remains an important, yet underexplored, topic in neurobiology.
+  We addressed this using grape snails trained to reject two food-conditioned stimuli
+  (CS). Our results indicate that memory storage mechanisms for distinct CS are independent,
+  as selective impairment of memory reconsolidation with an NMDA receptor antagonist
+  affected only one CS. When both CS reconsolidations were simultaneously disrupted,
+  the snails developed amnesia, which manifested as anterograde amnesia on late amnesia
+  stage, where repeated training failed to induce long-term memory formation. Intriguingly,
+  shortened retraining in the presence of a DNA methyltransferase (DNMT) inhibitor
+  facilitated memory recovery for one CS while preserving amnesia for the other, suggesting
+  that latent memory traces are maintained via DNA methylation. Moreover, training
+  to new food type aversion under a DNMT inhibitor induced spontaneous memory recovery
+  for an old CS memory, which was tested the next day after training. This recovery
+  did not occur during new training in the absence of the DNMT inhibitor. It was also
+  found that a protein synthesis inhibitor administered before new training suppressed
+  the restoration of old memory, whereas an inhibitor administered after new training,
+  but not before it, prevented the formation of new memory. These findings demonstrate
+  that independent molecular and epigenetic mechanisms preserve memory traces within
+  the same neuronal ensemble and that new information can reactivate latent memories
+  through specific protein synthesis and DNA methylation processes, offering fresh
+  insights into memory storage and reconsolidation.
+abstract_source: europepmc

@@ -1,0 +1,96 @@
+doi: 10.1093/pnasnexus/pgae174
+openalex_id: W4396624715
+pmid: null
+pmcid: PMC11071515
+title: Activation of feedforward wiring in adult hippocampal neurons by the basic-helix-loop-helix
+  transcription factor Ascl4
+authors:
+- first: Wenshu
+  last: Luo
+- first: Matteo
+  last: Egger
+- first: Natalia
+  last: Cruz-Ochoa
+- first: Alice
+  last: Tse
+- first: Gyula
+  last: Maloveczky
+- first: Bálint
+  last: Tamás
+- first: David
+  last: Lukacsovich
+- first: Charlotte
+  last: Seng
+- first: Irmgard
+  last: Amrein
+- first: Tamás
+  last: Lukácsovich
+- first: David P
+  last: Wolfer
+- first: Csaba
+  last: Földy
+journal: PNAS Nexus
+publication_year: 2024
+publication_date: '2024-04-30'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://academic.oup.com/pnasnexus/advance-article-pdf/doi/10.1093/pnasnexus/pgae174/57393696/pgae174.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Luo_2024, title={Activation of feedforward wiring in adult
+  hippocampal neurons by the basic-helix-loop-helix transcription factor Ascl4}, volume={3},
+  ISSN={2752-6542}, url={http://dx.doi.org/10.1093/pnasnexus/pgae174}, DOI={10.1093/pnasnexus/pgae174},
+  number={5}, journal={PNAS Nexus}, publisher={Oxford University Press (OUP)}, author={Luo,
+  Wenshu and Egger, Matteo and Cruz-Ochoa, Natalia and Tse, Alice and Maloveczky,
+  Gyula and Tamás, Bálint and Lukacsovich, David and Seng, Charlotte and Amrein, Irmgard
+  and Lukacsovich, Tamás and Wolfer, David and Földy, Csaba}, editor={Klann, Eric},
+  year={2024}, month=Apr }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Our results demonstrate reprogrammed connectivity by a single transcriptional
+    factor and provide insights into the regulation of brain wiring in adults.
+  - Imaging was performed with equipment maintained by the Center for Microscopy and
+    Image Analysis, University of Zurich.
+  reasoning: Study of Ascl4-induced feedforward wiring in adult hippocampal neurons
+    using viral and histology methods. The full text has no mention of miniscope,
+    miniature microscope, Inscopix, UCLA or Minian; the only imaging is confocal/microscopy
+    equipment, so the paper does not use or build any UCLA Miniscope tool. It is at
+    most a loose citation of the seed papers for context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:07+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374764+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:07+00:00'
+abstract: Although evidence indicates that the adult brain retains a considerable
+  capacity for circuit formation, adult wiring has not been broadly considered and
+  remains poorly understood. In this study, we investigate wiring activation in adult
+  neurons. We show that the basic-helix-loop-helix transcription factor Ascl4 can
+  induce wiring in different types of hippocampal neurons of adult mice. The new axons
+  are mainly feedforward and reconfigure synaptic weights in the circuit. Mice with
+  the Ascl4-induced circuits do not display signs of pathology and solve spatial problems
+  equally well as controls. Our results demonstrate reprogrammed connectivity by a
+  single transcriptional factor and provide insights into the regulation of brain
+  wiring in adults.

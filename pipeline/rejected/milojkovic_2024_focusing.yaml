@@ -1,0 +1,92 @@
+doi: 10.1021/acsphotonics.4c01228
+openalex_id: W4402975998
+pmid: null
+pmcid: null
+title: Focusing through Scattering Media Using Integrated Photonics
+authors:
+- first: Filip
+  last: Milojković
+- first: Niels
+  last: Verellen
+- first: Roelof
+  last: Jansen
+- first: Frédéric
+  last: Peyskens
+- first: Mathias
+  last: Prost
+- first: Jon
+  last: Kjellman
+- first: Xavier
+  last: Rottenberg
+- first: Pol Van
+  last: Dorpe
+journal: ACS Photonics
+publication_year: 2024
+publication_date: '2024-09-30'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://lirias.kuleuven.be/retrieve/7f5c0512-ba1f-4c16-b80a-5538db1a487d
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Milojkovi__2024, title={Focusing through Scattering Media Using
+  Integrated Photonics}, ISSN={2330-4022}, url={http://dx.doi.org/10.1021/acsphotonics.4c01228},
+  DOI={10.1021/acsphotonics.4c01228}, journal={ACS Photonics}, publisher={American
+  Chemical Society (ACS)}, author={Milojković, Filip and Verellen, Niels and Jansen,
+  Roelof and Peyskens, Frédéric and Prost, Mathias and Kjellman, Jon Øyvind and Rottenberg,
+  Xavier and Van Dorpe, Pol}, year={2024}, month=sep }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - in vivo imaging of neural activity in a freely moving animal
+  - The device relies on a one-dimensional optical phased array consisting of 128
+    emitters placed at 2.3 μm pitch
+  reasoning: Full text is a photonic integrated wavefront shaper (imec, 128-emitter
+    optical phased array) with no use, modification or software for any UCLA Miniscope,
+    MiniLFOV, MiniXL, Minian or DAQ. The only miniscope references are in the bibliography
+    (NINscope and Barbera wireless miniScope), cited as background for freely moving
+    imaging, so the paper is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:41+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019296+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:41+00:00'
+abstract: A vast range of optical imaging techniques strive toward high-resolution
+  imaging at elevated penetration depths. However, as the light travels through biological
+  tissue, it gets scattered, leading to image deterioration with increasing imaging
+  depth. Consequentially, a number of wavefront-shaping techniques have emerged, aiming
+  to control the scattered light by tailoring the illumination wavefront. We propose
+  a novel wavefront-shaping device based on integrated photonics which, compared to
+  the conventional liquid-crystal spatial light modulators, can improve on the modulation
+  speed and pixel pitch and reduce the overall optical path length of the system.
+  These improvements are highly relevant for, e.g., in vivo imaging of neural activity
+  in a freely moving animal. The device relies on a one-dimensional optical phased
+  array consisting of 128 emitters placed at 2.3 μm pitch and operates in the near-infrared
+  spectral region (λ = 1.55 μm). Using a photonic integrated circuit to modulate the
+  wavefront phase, we demonstrate diffraction-limited focusing through static scatterers.
+  Focus intensity enhancements close to the maximum value predicted by the random
+  matrix theory are experimentally achieved. Furthermore, our one-dimensional wavefront
+  shaper can focus the scattered light over a two-dimensional grid, enabling raster
+  scanning of the spot for imaging. Characterization of the phase modulators shows
+  that the device is capable of modulation rates up to 5 kHz.

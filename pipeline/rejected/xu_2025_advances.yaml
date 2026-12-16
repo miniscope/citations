@@ -1,0 +1,80 @@
+doi: 10.1360/ssi-2024-0398
+openalex_id: W4412012326
+pmid: null
+pmcid: null
+title: Advances in the detection and applications of spatial cognitive neural information
+authors:
+- first: Zhaojie
+  last: Xu
+- first: Mingchuan
+  last: Wang
+- first: Wei
+  last: Xu
+- first: Yu
+  last: Wang
+- first: S.
+  last: Lu
+- first: Yilin
+  last: Song
+- first: Mixia
+  last: Wang
+- first: Juntao
+  last: Liu
+- first: Yu
+  last: Wang
+- first: Yirong
+  last: Wu
+- first: Xinxia
+  last: Cai
+journal: Scientia Sinica Informationis
+publication_year: 2025
+publication_date: '2025-07-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.sciengine.com/doi/pdfView/8255FEA4F2DD44FF9B0989FCD9C17ABC
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{XU_2025, title={Advances in the detection and applications
+  of spatial cognitive neural information}, volume={55}, ISSN={1674-7267}, url={http://dx.doi.org/10.1360/ssi-2024-0398},
+  DOI={10.1360/ssi-2024-0398}, number={9}, journal={SCIENTIA SINICA Informationis},
+  publisher={Science China Press., Co. Ltd.}, author={XU, Zhaojie and WANG, Mingchuan
+  and XU, Wei and WANG, Yu and LV, Shiya and SONG, Yilin and WANG, Mixia and LIU,
+  Juntao and WANG, Robert and WU, Yirong and CAI, Xinxia}, year={2025}, month=sep,
+  pages={2120–2132} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.8
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 并阐述了植入式神经微电极、荧光成像和功能成像等检测技术在脑空间认知研究中的重要作用
+  reasoning: Chinese-language review of spatial cognitive neural information detection
+    (electrodes, fluorescence and functional imaging). The abstract names no miniscope,
+    UCLA Miniscope, Inscopix or other tool, and no full text is available, so it does
+    not engage with the Miniscope project. Judged from the abstract only, so confidence
+    is moderate.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:04+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.376360+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:04+00:00'
+abstract: 空间认知是大脑对空间环境进行感知、理解并记忆的复杂认知功能。人类与许多动物依赖该功能定位自身位置与规划行动路径。大脑中的众多神经细胞会释放出编码外部环境信息的神经信号，帮助动物在大脑中构建环境的基本空间表征。对这些神经信息的探测，是揭示空间认知神经机制的重要途径。同时，这些信息的编码机制也为导航技术提供了仿生学启示。在这篇综述中，我们总结了目前报道的空间认知细胞及其协同信息编码的模型机制，并阐述了植入式神经微电极、荧光成像和功能成像等检测技术在脑空间认知研究中的重要作用。此外，我们探讨了该领域在空间导航与认知疾病等方向的创新应用，并对未来的发展前景进行了展望。

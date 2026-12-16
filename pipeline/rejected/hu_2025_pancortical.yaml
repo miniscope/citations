@@ -1,0 +1,104 @@
+doi: 10.1126/sciadv.adt3634
+openalex_id: W4415673296
+pmid: null
+pmcid: PMC12571056
+title: Pan-cortical cellular imaging in freely behaving mice using a miniaturized
+  micro-camera array microscope (mini-MCAM)
+authors:
+- first: Jia
+  last: Hu
+- first: Arun
+  last: Cherkkil
+- first: Daniel
+  last: Surinach
+- first: Ibrahim
+  last: Oladepo
+- first: Ridwan F.
+  last: Hossain
+- first: Skylar
+  last: Fausner
+- first: Kapil
+  last: Saxena
+- first: Eunsong
+  last: Ko
+- first: Ryan M.
+  last: Peters
+- first: Michael
+  last: Feldkamp
+- first: Pavan Chandra
+  last: Konda
+- first: Vinayak
+  last: Pathak
+- first: Roarke
+  last: Horstmeyer
+- first: Suhasa B.
+  last: Kodandaramaiah
+journal: Science Advances
+publication_year: 2025
+publication_date: '2025-10-29'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1126/sciadv.adt3634
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Hu_2025, title={Pan-cortical cellular imaging in freely behaving
+  mice using a miniaturized micro-camera array microscope (mini-MCAM)}, volume={11},
+  ISSN={2375-2548}, url={http://dx.doi.org/10.1126/sciadv.adt3634}, DOI={10.1126/sciadv.adt3634},
+  number={44}, journal={Science Advances}, publisher={American Association for the
+  Advancement of Science (AAAS)}, author={Hu, Jia and Cherkkil, Arun and Surinach,
+  Daniel A. and Oladepo, Ibrahim and Hossain, Ridwan and Fausner, Skylar and Saxena,
+  Kapil and Ko, Eunsong and Peters, Ryan and Feldkamp, Michael and Konda, Pavan C.
+  and Pathak, Vinayak and Horstmeyer, Roarke and Kodandaramaiah, Suhasa B.}, year={2025},
+  month=Oct }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: science
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, we present a miniaturized micro-camera array microscope (mini-MCAM) that
+    consists of four fluorescence imaging micro-cameras
+  - the micro-camera approach could be combined with GRIN lens-based miniscopes
+  - Cell extraction was performed with Inscopix’s open-sourced CNMFE implementation
+  reasoning: Presents the mini-MCAM, a multi-camera array microscope from another
+    group, not a UCLA Miniscope or any derivative. Miniscopes appear only as a future
+    combination in the Discussion and Inscopix's open-source CNMFE is used as an analysis
+    step, so no UCLA Miniscope hardware or software is used.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:54+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326507+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:54+00:00'
+abstract: Understanding how circuits in the brain simultaneously coordinate their
+  activity to mediate complex ethologically relevant behaviors requires recording
+  neural activities from distributed populations of neurons in freely behaving animals.
+  Current miniaturized imaging microscopes are typically limited to imaging a relatively
+  small field of view (FOV), precluding the measurement of neural activities across
+  multiple brain regions. Here, we present a miniaturized micro-camera array microscope
+  (mini-MCAM) that consists of four fluorescence imaging micro-cameras, each capable
+  of capturing neural activity across a 4.5 millimeter × 2.55 millimeter FOV. Cumulatively,
+  the mini-MCAM images over a 30-square millimeter area of sparsely expressed GCaMP6s
+  neurons that were distributed throughout the dorsal cortex, in regions including
+  the primary and secondary motor, somatosensory, visual, retrosplenial, and association
+  cortices across both hemispheres. We demonstrate cortex-wide cellular resolution
+  in vivo calcium (Ca2+) imaging using the mini-MCAM in both head-fixed and freely
+  behaving mice.

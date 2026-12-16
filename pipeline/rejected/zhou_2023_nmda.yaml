@@ -1,0 +1,94 @@
+doi: 10.1101/2023.01.06.523038
+openalex_id: W4313730388
+pmid: null
+pmcid: PMC9881912
+title: 'NMDA Receptors Control Activity Hierarchy in Neural Network: Loss of Control
+  in Hierarchy Leads to Learning Impairments, Dissociation, and Psychosis'
+authors:
+- first: Yuxin
+  last: Zhou
+- first: J
+  last: Wang
+- first: Liyan
+  last: Qiu
+- first: James H.
+  last: Torpey
+- first: Jemma Glenn
+  last: Wixson
+- first: Mark
+  last: Lyon
+- first: Xuanmao
+  last: Chen
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2023
+publication_date: '2023-01-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2023/02/28/2023.01.06.523038.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zhou_2023, title={NMDA Receptors Control Activity Hierarchy
+  in Neural Network: Loss of Control in Hierarchy Leads to Learning Impairments, Dissociation,
+  and Psychosis}, url={http://dx.doi.org/10.1101/2023.01.06.523038}, DOI={10.1101/2023.01.06.523038},
+  publisher={openRxiv}, author={Zhou, Yuxin and Wang, Jenn Lingshu and Qiu, Liyan
+  and Torpey, Jordan and Wixson, Jemma Glenn and Lyon, Mark and Chen, Xuanmao}, year={2023},
+  month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: europepmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We combined a deep-brain fiber-optic confocal (FOC) fluorescence endomicroscopy
+    with mouse trace fear conditioning experiment in a time-locked manner.
+  - it omits the need for GRIN lens implantation into the brain
+  reasoning: Imaging uses a deep-brain fiber-optic confocal (FOC) endomicroscope with
+    implanted cannula, not a UCLA Miniscope; the full text never mentions Miniscope,
+    Inscopix or any UCLA tool. The only open-source reference is Fiji, which is not
+    a tool in the family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:15:01+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325005+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:15:01+00:00'
+abstract: While it is known that associative memory is preferentially encoded by memory-eligible
+  "primed" neurons, in vivo neural activity hierarchy has not been quantified and
+  little is known about how such a hierarchy is established. Leveraging in vivo calcium
+  imaging of hippocampal neurons on freely behaving mice, we developed the first method
+  to quantify real-time neural activity hierarchy in the CA1 region. Neurons at the
+  top of activity hierarchy are identified as primed neurons. In cilia knockout mice
+  that exhibit severe learning deficits, the percentage of primed neurons is drastically
+  reduced. We developed a simplified neural network model that incorporates simulations
+  of linear and non-linear weighted components, modeling the synaptic ionic conductance
+  of AMPA and NMDA receptors, respectively. We found that moderate non-linear to linear
+  conductance ratios naturally leads a small fraction of neurons to be primed in the
+  simulated neural network. Removal of the non-linear component eliminates the existing
+  activity hierarchy and reinstate it to the network stochastically primes a new pool
+  of neurons. Blockade of NMDA receptors by ketamine not only decreases general neuronal
+  activity causing learning impairments, but also disrupts neural activity hierarchy.
+  Additionally, ketamine-induced super-synchronized slow oscillation during anesthesia
+  can be simulated if the non-linear NMDAR component is removed to flatten activity
+  hierarchy. Together, this study develops a unique method to measure neural activity
+  hierarchy and identifies NMDA receptors as a key factor that controls the hierarchy.
+  It presents the first evidence suggesting that hierarchy disruption by NMDAR blockade
+  causes dissociation and psychosis.
+published_doi: null

@@ -1,0 +1,80 @@
+doi: 10.1101/2021.03.17.435609
+openalex_id: W3138304436
+pmid: null
+pmcid: null
+title: Efficacy of Distributed Training Depends on the Dorso-Lateral Striatum
+authors:
+- first: Valentina
+  last: Mastrorilli
+- first: Eleonora
+  last: Centofante
+- first: Federica
+  last: Antonelli
+- first: Arianna
+  last: Rinaldi
+- first: Andrea
+  last: Mele
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2021
+publication_date: '2021-03-17'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2021/03/17/2021.03.17.435609.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Mastrorilli_2021, title={Efficacy of Distributed Training Depends
+  on the Dorso-Lateral Striatum}, url={http://dx.doi.org/10.1101/2021.03.17.435609},
+  DOI={10.1101/2021.03.17.435609}, publisher={openRxiv}, author={Mastrorilli, Valentina
+  and Centofante, Eleonora and Antonelli, Federica and Rinaldi, Arianna and Mele,
+  Andrea}, year={2021}, month=Mar }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.8
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Optogenetics
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we found that optogenetic stimulation of the dorsolateral striatum during massed
+    training enables the formation of an enduring memory
+  - First, by contrasting the medial and the lateral domains of the dorsal striatum
+    after massed and distributed training we demonstrated that neuronal activity,
+    as assessed using c-Fos expression
+  reasoning: Abstract and full text (an IRIS repository page with the published PNAS
+    2022 abstract, doi 10.1073/pnas.2120717119) describe c-Fos mapping, AMPA receptor
+    blockade and optogenetic stimulation of the striatum. No miniscope, miniature
+    microscope, Inscopix or UCLA tool appears anywhere in the text, and no Methods
+    section is included, so the verdict rests on the abstract and the absence of any
+    tool mention.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:18+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325301+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:18+00:00'
+published_doi: null
+abstract: Distributed training has long been known to lead to more robust memory formation
+  as compared to massed training. Here we demonstrate that distributed and massed
+  training differentially engage the dorsolateral and dorsomedial striatum and optogenetic
+  priming of dorsolateral striatum can artificially increase the robustness of massed
+  training to the level of distributed training, identifying a novel therapeutic avenue
+  for memory enhancement.
+abstract_source: europepmc

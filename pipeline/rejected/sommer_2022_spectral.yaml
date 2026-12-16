@@ -1,0 +1,85 @@
+doi: 10.1016/j.dcn.2022.101071
+openalex_id: W4225401153
+pmid: null
+pmcid: PMC8784303
+title: 'Spectral pattern similarity analysis: Tutorial and application in developmental
+  cognitive neuroscience'
+authors:
+- first: Verena R.
+  last: Sommer
+- first: Luzie
+  last: Mount
+- first: Sarah
+  last: Weigelt
+- first: Markus
+  last: Werkle‐Bergner
+- first: Myriam C.
+  last: Sander
+journal: Developmental Cognitive Neuroscience
+publication_year: 2022
+publication_date: '2022-01-15'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.dcn.2022.101071
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Sommer_2022, title={Spectral pattern similarity analysis: Tutorial
+  and application in developmental cognitive neuroscience}, volume={54}, ISSN={1878-9293},
+  url={http://dx.doi.org/10.1016/j.dcn.2022.101071}, DOI={10.1016/j.dcn.2022.101071},
+  journal={Developmental Cognitive Neuroscience}, publisher={Elsevier BV}, author={Sommer,
+  Verena R. and Mount, Luzie and Weigelt, Sarah and Werkle-Bergner, Markus and Sander,
+  Myriam C.}, year={2022}, month=Apr, pages={101071} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - developmental studies still rarely utilize information-based pattern similarity
+    approaches, especially in electroencephalography (EEG) research
+  reasoning: Methods tutorial on spectral pattern similarity analysis of human EEG
+    data in developmental cognitive neuroscience. The full text has no mention of
+    miniscopes, miniature microscopes, Inscopix, Minian or any UCLA Miniscope tool,
+    so there is no connection to the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:20+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320742+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:20+00:00'
+abstract: The human brain encodes information in neural activation patterns. While
+  standard approaches to analyzing neural data focus on brain (de-)activation (e.g.,
+  regarding the location, timing, or magnitude of neural responses), multivariate
+  neural pattern similarity analyses target the informational content represented
+  by neural activity. In adults, a number of representational properties have been
+  identified that are linked to cognitive performance, in particular the stability,
+  distinctiveness, and specificity of neural patterns. However, although growing cognitive
+  abilities across childhood suggest advancements in representational quality, developmental
+  studies still rarely utilize information-based pattern similarity approaches, especially
+  in electroencephalography (EEG) research. Here, we provide a comprehensive methodological
+  introduction and step-by-step tutorial for pattern similarity analysis of spectral
+  (frequency-resolved) EEG data including a publicly available pipeline and sample
+  dataset with data from children and adults. We discuss computation of single-subject
+  pattern similarities and their statistical comparison at the within-person to the
+  between-group level as well as the illustration and interpretation of the results.
+  This tutorial targets both novice and more experienced EEG researchers and aims
+  to facilitate the usage of spectral pattern similarity analyses, making these methodologies
+  more readily accessible for (developmental) cognitive neuroscientists.

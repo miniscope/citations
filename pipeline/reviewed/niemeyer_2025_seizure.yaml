@@ -1,0 +1,106 @@
+doi: 10.1117/1.nph.12.s1.s14605
+openalex_id: W4406431640
+pmid: null
+pmcid: PMC11737237
+title: Seizure network characterization by functional connectivity mapping and manipulation
+authors:
+- first: James E.
+  last: Niemeyer
+- first: Peijuan
+  last: Luo
+- first: Carmen
+  last: Pons
+- first: Shiqiang
+  last: Wu
+- first: Hongtao
+  last: Ma
+- first: Jyun-you
+  last: Liou
+- first: Daniel
+  last: Surinach
+- first: Suhasa Bangalore
+  last: Kodandaramaiah
+- first: Theodore H.
+  last: Schwartz
+journal: Neurophotonics
+publication_year: 2025
+publication_date: '2025-01-16'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1117/1.nph.12.s1.s14605
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Luo_2025, title={Seizure network characterization by functional
+  connectivity mapping and manipulation}, volume={12}, ISSN={2329-4248}, url={http://dx.doi.org/10.1117/1.nph.12.s1.s14605},
+  DOI={10.1117/1.nph.12.s1.s14605}, number={S1}, journal={Neurophotonics}, publisher={SPIE-Intl
+  Soc Optical Eng}, author={Luo, Peijuan and Pons, Carmen and Wu, Shiqiang and Ma,
+  Hongtao and Liou, Jyun-you and Surinach, Daniel and Kodandaramaiah, Suhasa B.},
+  year={2025}, month=Jan, pages={1–19} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.6
+  paper_type: science
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  proposed_keywords: []
+  tools_identified:
+  - mini-mScope (miniscope platform CMOS camera
+  - widefield)
+  evidence:
+  - this head-mounted camera uses the CMOS sensor in the miniscope platform
+  - A thorough description of the mini-mScope system can be found in Rynes et al.
+  reasoning: Widefield calcium imaging in mice used a head-mounted mini-mScope camera
+    described as using the CMOS sensor of the miniscope platform (cites Shuman 2020,
+    a seed paper, among Barbera refs). This is a derivative of the miniscope platform,
+    but the version and lineage are not stated and the Barbera citations suggest a
+    mixed origin, so the link is indirect and confidence is moderate.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:25+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374603+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:10:25+00:00'
+abstract: 'Significance: Despite the availability of various anti-seizure medications,
+  nearly 1/3 of epilepsy patients experience drug-resistant seizures. These patients
+  are left with invasive surgical options that do not guarantee seizure remission.
+  The development of novel treatment options depends on elucidating the complex biology
+  of seizures and brain networks. Aim: We aimed to develop an experimental paradigm
+  that uses anatomical network information, functional connectivity, and in vivo seizure
+  models to determine how brain networks, and their manipulation, affect seizure propagation.
+  Approach: Guided by a known anatomical network, we applied widefield calcium imaging
+  to determine how neural activity and seizures spread through the network regions,
+  focusing on the primary somatosensory cortex and secondary motor cortex. We used
+  in vivo microstimulation to induce suprathreshold excitatory activation and compared
+  this reproducible stimulus with acute pharmacologically induced spontaneous seizure
+  propagation. In a proof-of-concept experiment, we ablated a single node within this
+  bilateral network and measured the effect on propagation and recruitment. Similar
+  preliminary experiments were repeated in a chronic seizure model. Results: The microstimulation
+  of the somatosensory cortex propagated in a distinct pattern throughout the bilateral
+  network with sequential reproducible node recruitment. Seizures recapitulated this
+  same pattern, indicating a hijacking of existing pathways. Ablation of a key node
+  in the network in the secondary motor cortex changed contralateral spread. Early
+  chronic cobalt seizure data are presented. Conclusion: Here, we demonstrate a paradigm
+  for combining widefield calcium imaging with microstimulation, cortical ablation,
+  and seizure mapping to determine how anatomical networks inform the propagation
+  patterns of cortical seizures. These experiments can be extended to long-term tracking
+  of epilepsy to study epileptogenesis in other cortical networks. Our proof-of-concept
+  findings suggest that this paradigm may be useful in the development of novel therapies
+  for drug-resistant epilepsy patients and can be extended to the study of other disorders
+  involving brain networks.'

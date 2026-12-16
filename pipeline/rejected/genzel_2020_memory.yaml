@@ -1,0 +1,68 @@
+doi: 10.1016/j.cobeha.2020.02.003
+openalex_id: W3011448809
+pmid: null
+pmcid: null
+title: 'Memory and sleep: brain networks, cell dynamics and global states'
+authors:
+- first: Lisa
+  last: Genzel
+journal: Current Opinion in Behavioral Sciences
+publication_year: 2020
+publication_date: '2020-03-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.cobeha.2020.02.003
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Genzel_2020, title={Memory and sleep: brain networks, cell
+  dynamics and global states}, volume={32}, ISSN={2352-1546}, url={http://dx.doi.org/10.1016/j.cobeha.2020.02.003},
+  DOI={10.1016/j.cobeha.2020.02.003}, journal={Current Opinion in Behavioral Sciences},
+  publisher={Elsevier BV}, author={Genzel, Lisa}, year={2020}, month=Apr, pages={72–79}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Memories are encoded in whole-brain networks, and demands of the adequate behavioral
+    response as well as factors such as sleep, stress, novelty, and fear will influence
+    which hub in the brain is crucial for memory retrieval later on.
+  reasoning: Review of memory and sleep brain networks with no connection to miniscopes
+    or any UCLA Miniscope tool. Only the title and abstract were available (no full
+    text), and the abstract names no imaging tool or miniature microscope. Cited at
+    most for scientific context.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:29+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321658+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:29+00:00'
+abstract: • Memories are encoded in whole-brain networks. • The hub which is dominant
+  within the network will determine quality of recall. • Many factors such as neuromodulators,
+  stress, and sleep will influence which hub becomes dominant. • Whole-brain networks
+  are not static but can shift. Memories are encoded in whole-brain networks, and
+  demands of the adequate behavioral response as well as factors such as sleep, stress,
+  novelty, and fear will influence which hub in the brain is crucial for memory retrieval
+  later on. The hippocampal sharp-wave-ripple during sleep seems to play a special
+  role effecting cellular-level changes across the whole system. Thus, only by combining
+  cellular and systems level approaches with a good understanding of behavior, can
+  we shed light into the complex process of memory encoding, consolidation, and retrieval.

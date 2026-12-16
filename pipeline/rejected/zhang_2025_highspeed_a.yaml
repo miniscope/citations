@@ -1,0 +1,118 @@
+doi: 10.1101/2025.03.04.641573
+openalex_id: W4408293604
+pmid: null
+pmcid: null
+title: High-Speed Neural Imaging with Multiplexed Miniature Two-Photon Microscopy
+  (M-MINI2P)
+authors:
+- first: Zixiao
+  last: Zhang
+- first: Shing-Jiuan
+  last: Liu
+- first: Ben
+  last: Mattison
+- first: J.
+  last: Muir
+- first: Christina K.
+  last: Kim
+- first: Weijian
+  last: Yang
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2025
+publication_date: '2025-03-10'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2025/03/10/2025.03.04.641573.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zhang_2025, title={High-Speed Neural Imaging with Multiplexed
+  Miniature Two-Photon Microscopy (M-MINI2P)}, url={http://dx.doi.org/10.1101/2025.03.04.641573},
+  DOI={10.1101/2025.03.04.641573}, publisher={openRxiv}, author={Zhang, Zixiao and
+  Liu, Shing-Jiuan and Mattison, Ben and Muir, Jessie and Kim, Christina K. and Yang,
+  Weijian}, year={2025}, month=Mar }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Two-Photon
+  - Calcium Imaging
+  - Voltage Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - M-MINI2Ps have compact footprints and are compatible with the open-source MINI2P.
+  reasoning: Preprint of Zhang et al. (Cell Reports Methods, 10.1016/j.crmeth.2025.101221),
+    already tracked and rejected. It extends the open-source MINI2P of Zong et al.
+    (Moser lab), which is not in the UCLA Miniscope lineage.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T17:15:21+00:00'
+  history:
+  - status: done
+    related_to_project: true
+    confidence: 0.75
+    paper_type: methods
+    suggested_project: UCLA 2P Miniscope
+    suggested_keywords:
+    - Two-Photon
+    - Calcium Imaging
+    - Voltage Imaging
+    - Freely-Behaving
+    - Open-Source
+    proposed_keywords: []
+    tools_identified:
+    - UCLA 2P Miniscope (MINI2P)
+    evidence:
+    - we present two multiplexed miniature two-photon microscopes (M-MINI2Ps) to increase
+      the imaging frame rate while preserving the spatial resolution
+    - M-MINI2Ps have compact footprints and are compatible with the open-source MINI2P
+    reasoning: Abstract-only review (no full text stored). The paper presents multiplexed
+      miniature two-photon microscopes (M-MINI2Ps) that are explicitly built on and
+      compatible with the open-source MINI2P, so it modifies a tool in the UCLA 2P
+      Miniscope family for freely moving imaging. Confidence is moderate because the
+      full Methods were not checked and the MINI2P lineage was inferred from the abstract.
+    fulltext_used: false
+    evidence_basis: abstract
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T17:14:42+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019670+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:14:42+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:15:21+00:00'
+published_doi: null
+abstract: SUMMARY Head-mounted miniaturized two-photon microscopes are powerful tools
+  to record neural activity with cellular resolution deep in the mouse brain during
+  unrestrained, free-moving behavior. Two-photon microscopy, however, is traditionally
+  limited in imaging frame rate due to the necessity of raster scanning the laser
+  excitation spot over a large field-of-view (FOV). Here, we present two multiplexed
+  miniature two-photon microscopes (M-MINI2Ps) to increase the imaging frame rate
+  while preserving the spatial resolution. Two different FOVs are imaged simultaneously
+  and then demixed temporally or computationally. We demonstrate large-scale (500×500
+  µm 2 FOV) multiplane calcium imaging in visual cortex and prefrontal cortex in freely
+  moving mice for spontaneous activity and auditory stimulus evoked responses. Furthermore,
+  the increased speed of M-MINI2Ps also enables two-photon voltage imaging at 400
+  Hz over a 380×150 µm 2 FOV in freely moving mice. M-MINI2Ps have compact footprints
+  and are compatible with the open-source MINI2P. M-MINI2Ps, together with their design
+  principles, allow the capture of faster physiological dynamics and population recordings
+  over a greater volume than currently possible in freely moving mice, and will be
+  a powerful tool in systems neuroscience.
+abstract_source: europepmc

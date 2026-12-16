@@ -1,0 +1,117 @@
+doi: 10.1038/s41380-022-01684-7
+openalex_id: W4284898901
+pmid: null
+pmcid: null
+title: Dynamic tripartite construct of interregional engram circuits underlies forgetting
+  of extinction memory
+authors:
+- first: Xue
+  last: Gu
+- first: Yan‐Jiao
+  last: Wu
+- first: Zichen
+  last: Zhang
+- first: Jia‐Jie
+  last: Zhu
+- first: Xinrong
+  last: Wu
+- first: Qi
+  last: Wang
+- first: Xin
+  last: Yi
+- first: Ze-Jie
+  last: Lin
+- first: Zhi-Han
+  last: Jiao
+- first: Miao
+  last: Xu
+- first: Qin
+  last: Jiang
+- first: Ying
+  last: Li
+- first: Nan‐Jie
+  last: Xu
+- first: Michael X.
+  last: Zhu
+- first: Lu‐Yang
+  last: Wang
+- first: Fan
+  last: Jiang
+- first: Tian‐Le
+  last: Xu
+- first: Wei‐Guang
+  last: Li
+journal: Molecular Psychiatry
+publication_year: 2022
+publication_date: '2022-07-08'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Gu_2022, title={Dynamic tripartite construct of interregional
+  engram circuits underlies forgetting of extinction memory}, volume={27}, ISSN={1476-5578},
+  url={http://dx.doi.org/10.1038/s41380-022-01684-7}, DOI={10.1038/s41380-022-01684-7},
+  number={10}, journal={Molecular Psychiatry}, publisher={Springer Science and Business
+  Media LLC}, author={Gu, Xue and Wu, Yan-Jiao and Zhang, Zichen and Zhu, Jia-Jie
+  and Wu, Xin-Rong and Wang, Qi and Yi, Xin and Lin, Ze-Jie and Jiao, Zhi-Han and
+  Xu, Miao and Jiang, Qin and Li, Ying and Xu, Nan-Jie and Zhu, Michael X. and Wang,
+  Lu-Yang and Jiang, Fan and Xu, Tian-Le and Li, Wei-Guang}, year={2022}, month=jul,
+  pages={4077–4091} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: copied from gu_2022_dynamic_a (same paper)
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Fear & Anxiety
+  - Engrams
+  - Optogenetics
+  - Electrophysiology
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - All fluorescent images were collected by taking serial z-stack images through
+    10 × or 20 × objectives of a confocal microscope (Digital Eclipse A1R+, Nikon).
+  - The brain slice in the recording chamber was illuminated through a 40 × water-immersion
+    objective lens (LUMPLFLN 40XW, Olympus).
+  reasoning: Fear extinction engram study using slice electrophysiology, optogenetics
+    and confocal c-fos imaging; no miniscope or UCLA Miniscope use in the full text.
+    Cai et al. 2016 is cited only as scientific context for engram ideas, which the
+    curation rules treat as unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:12+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319236+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:12+00:00'
+abstract: Fear extinction allows for adaptive control of learned fear responses but
+  often fails, resulting in a renewal or spontaneous recovery of the extinguished
+  fear, i.e., forgetting of the extinction memory readily occurs. Using an activity-dependent
+  neuronal labeling strategy, we demonstrate that engram neurons for fear extinction
+  memory are dynamically positioned in the medial prefrontal cortex (mPFC), basolateral
+  amygdala (BLA), and ventral hippocampus (vHPC), which constitute an engram construct
+  in the term of directional engram synaptic connectivity from the BLA or vHPC to
+  mPFC, but not that in the opposite direction, for retrieval of extinction memory.
+  Fear renewal or spontaneous recovery switches the extinction engram construct from
+  an accessible to inaccessible state, whereas additional extinction learning or optogenetic
+  induction of long-term potentiation restores the directional engram connectivity
+  and prevents the return of fear. Thus, the plasticity of engram construct underlies
+  forgetting of extinction memory.
+abstract_source: europepmc

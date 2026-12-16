@@ -1,0 +1,95 @@
+doi: 10.1038/s41586-022-04560-0
+openalex_id: W4221074575
+pmid: null
+pmcid: PMC10212506
+title: A stable hippocampal code in freely flying bats
+authors:
+- first: William A.
+  last: Liberti
+- first: Tobias A.
+  last: Schmid
+- first: Angelo
+  last: Forli
+- first: Madeleine
+  last: Snyder
+- first: Michael M.
+  last: Yartsev
+journal: Nature
+publication_year: 2022
+publication_date: '2022-03-30'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10212506/pdf/nihms-1893117.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Liberti_2022, title={A stable hippocampal code in freely flying
+  bats}, volume={604}, ISSN={1476-4687}, url={http://dx.doi.org/10.1038/s41586-022-04560-0},
+  DOI={10.1038/s41586-022-04560-0}, number={7904}, journal={Nature}, publisher={Springer
+  Science and Business Media LLC}, author={Liberti, William A. and Schmid, Tobias
+  A. and Forli, Angelo and Snyder, Madeleine and Yartsev, Michael M.}, year={2022},
+  month=Mar, pages={98–103} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.8
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Wire-Free
+  - Open-Source
+  - Calcium Imaging
+  - Hippocampus
+  - Spatial Navigation
+  - Place Cells
+  - Freely-Behaving
+  - Chronic Imaging
+  proposed_keywords: []
+  tools_identified:
+  - custom open-source miniscope (Gardner lab FinchScope design
+  - not UCLA)
+  evidence:
+  - This microscope is open source and the design files, part numbers and software
+    are publicly available at GitHub ( https://github.com/gardner-lab/FinchScope and
+    https://github.com/gardner-lab/video-capture ).
+  - We used a custom miniature microscope (miniscope) made of 3D printed material
+    (black resin; Formlabs) 25 ( Fig. 1a ) similar to previously described designs
+    45 – 48 .
+  reasoning: The study images CA1 in freely flying bats with a custom 3D-printed wireless
+    miniscope from the Gardner lab (FinchScope, Liberti et al. 2017), not a UCLA Miniscope.
+    Its design is cited only as 'similar to previously described designs' alongside
+    seed papers Shuman 2020 and Cai 2016, which is not a use of UCLA tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:46+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373467+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:46+00:00'
+abstract: Neural activity in the hippocampus is known to reflect how animals move
+  through an environment 1,2 . Although navigational behaviour may show considerable
+  stability 3-6 , the tuning stability of individual hippocampal neurons remains unclear
+  7-12 . Here we used wireless calcium imaging to longitudinally monitor the activity
+  of dorsal CA1 hippocampal neurons in freely flying bats performing highly reproducible
+  flights in a familiar environment. We find that both the participation and the spatial
+  selectivity of most neurons remain stable over days and weeks. We also find that
+  apparent changes in tuning can be largely attributed to variations in the flight
+  behaviour of the bats. Finally, we show that bats navigating in the same environment
+  under different room lighting conditions (lights on versus lights off) exhibit substantial
+  changes in flight behaviour that can give the illusion of neuronal instability.
+  However, when similar flight paths are compared across conditions, the stability
+  of the hippocampal code persists. Taken together, we show that the underlying hippocampal
+  code is highly stable over days and across contexts if behaviour is taken into account.
+abstract_source: europepmc

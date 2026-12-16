@@ -1,0 +1,74 @@
+doi: 10.3389/fncom.2020.00057
+openalex_id: W3047779704
+pmid: null
+pmcid: PMC7424032
+title: Emergence of Stable Synaptic Clusters on Dendrites Through Synaptic Rewiring
+authors:
+- first: Thomas
+  last: Limbacher
+- first: Robert
+  last: Legenstein
+journal: Frontiers in Computational Neuroscience
+publication_year: 2020
+publication_date: '2020-08-06'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.3389/fncom.2020.00057
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Limbacher_2020, title={Emergence of Stable Synaptic Clusters
+  on Dendrites Through Synaptic Rewiring}, volume={14}, ISSN={1662-5188}, url={http://dx.doi.org/10.3389/fncom.2020.00057},
+  DOI={10.3389/fncom.2020.00057}, journal={Frontiers in Computational Neuroscience},
+  publisher={Frontiers Media SA}, author={Limbacher, Thomas and Legenstein, Robert},
+  year={2020}, month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The model combines a generic stochastic rewiring principle with a simple synaptic
+    plasticity rule that depends on local dendritic activity.
+  reasoning: Full text is a computational model of synaptic rewiring and clustering
+    on dendrites with no imaging, microscope or miniscope use. The paper cites the
+    seed paper (Nature 2017) only as background, so it has no connection to the UCLA
+    Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:26+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320252+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:26+00:00'
+abstract: 'The connectivity structure of neuronal networks in cortex is highly dynamic.
+  This ongoing cortical rewiring is assumed to serve important functions for learning
+  and memory. We analyze in this article a model for the self-organization of synaptic
+  inputs onto dendritic branches of pyramidal cells. The model combines a generic
+  stochastic rewiring principle with a simple synaptic plasticity rule that depends
+  on local dendritic activity. In computer simulations, we find that this synaptic
+  rewiring model leads to synaptic clustering, that is, temporally correlated inputs
+  become locally clustered on dendritic branches. This empirical finding is backed
+  up by a theoretical analysis which shows that rewiring in our model favors network
+  configurations with synaptic clustering. We propose that synaptic clustering plays
+  an important role in the organization of computation and memory in cortical circuits:
+  we find that synaptic clustering through the proposed rewiring mechanism can serve
+  as a mechanism to protect memories from subsequent modifications on a medium time
+  scale. Rewiring of synaptic connections onto specific dendritic branches may thus
+  counteract the general problem of catastrophic forgetting in neural networks.'

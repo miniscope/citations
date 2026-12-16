@@ -1,0 +1,98 @@
+doi: 10.1016/j.bpsgos.2025.100578
+openalex_id: W4412981734
+pmid: null
+pmcid: PMC12478233
+title: Recruitment of Neuronal Populations in the Paraventricular Thalamus of Alcohol-Seeking
+  Rats With Withdrawal-Related Learning Experience
+authors:
+- first: Hermina
+  last: Nedelescu
+- first: Elias
+  last: Meamari
+- first: Nami
+  last: Rajaei
+- first: Alexus
+  last: Grey
+- first: R. W.
+  last: Bullard
+- first: Nathan
+  last: O’Connor
+- first: Nobuyoshi
+  last: Suto
+- first: Friedbert
+  last: Weiss
+journal: Biological Psychiatry Global Open Science
+publication_year: 2025
+publication_date: '2025-08-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.bpsgos.2025.100578
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Nedelescu_2025, title={Recruitment of Neuronal Populations
+  in the Paraventricular Thalamus of Alcohol-Seeking Rats With Withdrawal-Related
+  Learning Experience}, volume={5}, ISSN={2667-1743}, url={http://dx.doi.org/10.1016/j.bpsgos.2025.100578},
+  DOI={10.1016/j.bpsgos.2025.100578}, number={6}, journal={Biological Psychiatry Global
+  Open Science}, publisher={Elsevier BV}, author={Nedelescu, Hermina and Meamari,
+  Elias and Rajaei, Nami and Grey, Alexus and Bullard, Ryan and O’Connor, Nathan and
+  Suto, Nobuyoshi and Weiss, Friedbert}, year={2025}, month=Nov, pages={100578} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - c-Fos-expressing neurons within contoured regions were detected automatically
+    with the cell detection function in NeuroInfo-rat (MBF Bioscience)
+  - Nuclei smaller than 7 μm were excluded from quantification via automated thresholding
+    in NeuroInfo-rat (MBF Bioscience)
+  reasoning: Full text uses c-Fos immunohistochemistry with automated cell counting
+    in NeuroInfo-rat (MBF Bioscience) and no miniature microscope or Miniscope tool
+    is used. The paper cites the seed Cai et al. 2016 only in passing, so it is unrelated
+    to the UCLA Miniscope family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:07+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321494+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:07+00:00'
+abstract: 'Background: Stimulus-reactive neuronal populations are groups of neurons
+  that become activated by environmental stimuli. These sparsely activated neuronal
+  assemblies are implicated in encoding associations between environmental contexts
+  and subjectively rewarding or aversive experiences that regulate behavior. How positive
+  or negative hedonic states are represented in brain neurocircuits is a fundamental
+  question relevant for understanding the processing of emotionally meaningful stimuli
+  that drive appropriate versus maladaptive behavior. It is well known that animals
+  avoid noxious stimuli and experiences. However, little is known about how the conditioning
+  of environmental stimuli to behavior that leads to amelioration of dysphoric states
+  establishes powerful associations that lead to compulsive maladaptive behavior.
+  Methods: Here, we sought to identify stimulus-reactive neurons that may mediate
+  the conditioned effects of environmental stimuli associated with the reversal of
+  dysphoric alcohol withdrawal states using a dependent withdrawal-related learning
+  (WDL) experimental condition (DEP-WDL) (N = 13) and 3 controls: nondependent WDL
+  (NDEP-WDL) (N = 12), dependent no-WDL (DEP-NWDL) (N = 9), NDEP-NWDL (N = 9). Results:
+  The results document a role for clusters of neurons in the paraventricular nucleus
+  of the thalamus (N = 8), the central nucleus of the amygdala (N = 8), and the dorsal
+  striatum (N = 9) in this conditioned negative reinforcement process. Conclusions:
+  These findings suggest that associations between reversal of negative hedonic states
+  and environmental contexts are encoded in distinct neuronal populations that may
+  serve as a neural substrate of compulsive alcohol seeking and vulnerability to relapse
+  associated with reward dysregulation and hedonic allostasis.'

@@ -1,0 +1,98 @@
+doi: 10.3389/fnhum.2021.772365
+openalex_id: W4200016971
+pmid: null
+pmcid: PMC8693765
+title: Decreased Intrinsic Neural Timescales in Mesial Temporal Lobe Epilepsy
+authors:
+- first: Kefan
+  last: Wang
+- first: Xiaonan
+  last: Zhang
+- first: Chengru
+  last: Song
+- first: Keran
+  last: Ma
+- first: Man
+  last: Bai
+- first: Ruiping
+  last: Zheng
+- first: Yarui
+  last: Wei
+- first: Jingli
+  last: Chen
+- first: Jingliang
+  last: Cheng
+- first: Yong
+  last: Zhang
+- first: Shaoqiang
+  last: Han
+journal: Frontiers in Human Neuroscience
+publication_year: 2021
+publication_date: '2021-12-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.3389/fnhum.2021.772365
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Wang_2021, title={Decreased Intrinsic Neural Timescales in
+  Mesial Temporal Lobe Epilepsy}, volume={15}, ISSN={1662-5161}, url={http://dx.doi.org/10.3389/fnhum.2021.772365},
+  DOI={10.3389/fnhum.2021.772365}, journal={Frontiers in Human Neuroscience}, publisher={Frontiers
+  Media SA}, author={Wang, Kefan and Zhang, Xiaonan and Song, Chengru and Ma, Keran
+  and Bai, Man and Zheng, Ruiping and Wei, Yarui and Chen, Jingli and Cheng, Jingliang
+  and Zhang, Yong and Han, Shaoqiang}, year={2021}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using resting-state-fMRI data recorded from 36 subjects with mTLE and 36 healthy
+    controls, we calculated the intrinsic neural timescales (INT)
+  reasoning: Resting-state fMRI study of intrinsic neural timescales in mesial temporal
+    lobe epilepsy patients. The full text contains no mention of miniscope, miniature
+    microscope, UCLA, Inscopix or calcium imaging, so it has no connection to the
+    UCLA Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:36+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374207+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:36+00:00'
+abstract: It is well established that epilepsy is characterized by the destruction
+  of the information capacity of brain network and the interference with information
+  processing in regions outside the epileptogenic focus. However, the potential mechanism
+  remains poorly understood. In the current study, we applied a recently proposed
+  approach on the basis of resting-state fMRI data to measure altered local neural
+  dynamics in mesial temporal lobe epilepsy (mTLE), which represents how long neural
+  information is stored in a local brain area and reflect an ability of information
+  integration. Using resting-state-fMRI data recorded from 36 subjects with mTLE and
+  36 healthy controls, we calculated the intrinsic neural timescales (INT) of neural
+  signals by summing the positive magnitude of the autocorrelation of the resting-state
+  brain activity. Compared to healthy controls, the INT values were significantly
+  lower in patients in the right orbitofrontal cortices, right insula, and right posterior
+  lobe of cerebellum. Whereas, we observed no statistically significant changes between
+  patients with long- and short-term epilepsy duration or between left-mTLE and right-mTLE.
+  Our study provides distinct insight into the brain abnormalities of mTLE from the
+  perspective of the dynamics of the brain activity, highlighting the significant
+  role of intrinsic timescale in understanding neurophysiological mechanisms. And
+  we postulate that altered intrinsic timescales of neural signals in specific cortical
+  brain areas may be the neurodynamic basis of cognitive impairment and emotional
+  comorbidities in mTLE patients.

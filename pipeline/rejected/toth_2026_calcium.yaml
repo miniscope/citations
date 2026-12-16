@@ -1,0 +1,93 @@
+doi: 10.3390/cells15040322
+openalex_id: W7128421862
+pmid: null
+pmcid: PMC12939783
+title: 'The Calcium Connection: Explaining Motor Neuron Vulnerability in ALS'
+authors:
+- first: Tristan Dellazizzo
+  last: Toth
+- first: Silvano
+  last: Bond
+- first: Smita
+  last: Saxena
+journal: Cells
+publication_year: 2026
+publication_date: '2026-02-09'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.mdpi.com/2073-4409/15/4/322/pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Dellazizzo_Toth_2026, title={The Calcium Connection: Explaining
+  Motor Neuron Vulnerability in ALS}, volume={15}, ISSN={2073-4409}, url={http://dx.doi.org/10.3390/cells15040322},
+  DOI={10.3390/cells15040322}, number={4}, journal={Cells}, publisher={MDPI AG}, author={Dellazizzo
+  Toth, Tristan and Bond, Silvano and Saxena, Smita}, year={2026}, month=Feb, pages={322}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified:
+  - none (generic miniscope mention
+  - no maker named)
+  evidence:
+  - Miniscopes containing embedded GRIN lenses can be employed, which have the advantage
+    of being light-weight and small, enabling the recording of calcium transients
+    in freely moving animals
+  - Miniscope systems have proven invaluable for interrogating neural circuit function
+    in neurodegenerative diseases
+  reasoning: Review of calcium dysregulation in ALS. Miniscopes appear only in a few
+    generic sentences within the imaging-methods discussion, with no maker or UCLA
+    lineage named and no use of a specific scope. The seed paper Miniscope-LFOV is
+    cited only as one of several references for that generic statement, so this is
+    context, not tool use.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:08+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019916+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:08+00:00'
+abstract: ALS is a severe neuromuscular disease classically characterized by the progressive
+  loss of motor neurons, leading to incremental muscle weakness and eventually death.
+  Current treatment options for ALS have proven to have limited effect, merely delaying
+  the progression of symptoms and prolonging patient survival. This motor neuron subtype-related
+  differential vulnerability has been linked to neuron excitability, metabolism, and
+  protein aggregation. Calcium dysregulation, which serves as an important second
+  messenger in neural signaling pathways, has been implicated in each of these mechanisms
+  and represents a potential target for therapeutic intervention. Armed with cutting-edge
+  tools for visualizing and recording calcium transients in vivo, ALS researchers
+  have delved deeper into the role of calcium dysregulation in disease in recent years.
+  Vulnerable motor neuron populations display an excess of calcium-permeable ion channels
+  together with reduced expression of calcium-binding proteins, generating a cellular
+  environment primed for excitotoxic stress. Loss of inhibitory synaptic input further
+  heightens susceptibility to calcium overload. Paradoxically, some evidence suggests
+  that elevated neuronal activity can exert neuroprotective effects, highlighting
+  the complexity of activity-dependent calcium signaling in ALS. Additionally, ALS-related
+  toxic protein accumulation disrupts calcium homeostasis, contributing to endoplasmic
+  reticulum stress and mitochondrial dysfunction. Emerging data indicate that calcium
+  dysregulation impairs neuron-glia communication, amplifying neuroinflammation and
+  accelerating disease progression. This review aims to synthesize current evidence
+  on how calcium imbalance contributes to motor neuron vulnerability and degeneration
+  in ALS. By exploring the cellular, synaptic, and network-level mechanisms of calcium
+  dysregulation in ALS, the review examines its interplay with mitochondrial and ER
+  stress and explores its impact on neuron-glia interactions with the aim of synthesizing
+  key mechanistic insights into the disease pathogenesis and therapeutic targets.

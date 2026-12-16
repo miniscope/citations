@@ -1,0 +1,104 @@
+doi: 10.1101/2023.06.12.544691
+openalex_id: W4380449981
+pmid: null
+pmcid: PMC10312639
+title: Microglial P2Y <sub>6</sub> calcium signaling promotes phagocytosis and shapes
+  neuroimmune responses in epileptogenesis
+authors:
+- first: Anthony D.
+  last: Umpierre
+- first: Bohan
+  last: Li
+- first: Katayoun
+  last: Ayasoufi
+- first: Shunyi
+  last: Zhao
+- first: Manling
+  last: Xie
+- first: Grace
+  last: Thyen
+- first: Benjamin
+  last: Hur
+- first: Jiaying
+  last: Zheng
+- first: Yue
+  last: Liang
+- first: Zhaofa
+  last: Wu
+- first: Xinzhu
+  last: Yu
+- first: Jaeyun
+  last: Sung
+- first: Aaron J.
+  last: Johnson
+- first: Yulong
+  last: Li
+- first: Long‐Jun
+  last: Wu
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2023
+publication_date: '2023-06-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2023/06/13/2023.06.12.544691.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: " @article{Umpierre_2023, title={Microglial P2Y\n                  <sub>6</sub>\n\
+  \                  calcium signaling promotes phagocytosis and shapes neuroimmune\
+  \ responses in epileptogenesis}, url={http://dx.doi.org/10.1101/2023.06.12.544691},\
+  \ DOI={10.1101/2023.06.12.544691}, publisher={openRxiv}, author={Umpierre, Anthony\
+  \ D. and Li, Bohan and Ayasoufi, Katayoun and Zhao, Shunyi and Xie, Manling and\
+  \ Thyen, Grace and Hur, Benjamin and Zheng, Jiaying and Liang, Yue and Wu, Zhaofa\
+  \ and Yu, Xinzhu and Sung, Jaeyun and Johnson, Aaron J. and Li, Yulong and Wu, Long-Jun},\
+  \ year={2023}, month=jun }\n"
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: science
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In vivo imaging was performed at least 4 weeks after cranial window surgery
+  - Using in vivo two-photon imaging ( Figure 3A ), we first discovered that P2Y 6
+    KO has little impact
+  reasoning: Microglial P2Y6 study imaged with two-photon microscopy through cranial
+    windows and GRAB UDP1.0 sensor; no miniscope, miniature microscope or UCLA Miniscope
+    is used. Miniscope appears nowhere in the Methods, and the only open-source tool
+    named is EZtrack for behavior tracking.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:17+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375376+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:17+00:00'
+published_doi: null
+abstract: SUMMARY Microglial calcium signaling is rare in a baseline state but shows
+  strong engagement during early epilepsy development. The mechanism and purpose behind
+  microglial calcium signaling is not known. By developing an in vivo UDP fluorescent
+  sensor, GRAB UDP1.0 , we discovered that UDP release is a conserved response to
+  seizures and excitotoxicity across brain regions. UDP signals to the microglial
+  P2Y 6 receptor for broad increases in calcium signaling during epileptogenesis.
+  UDP-P2Y 6 signaling is necessary for lysosome upregulation across limbic brain regions
+  and enhances production of pro-inflammatory cytokines—TNFα and IL-1β. Failures in
+  lysosome upregulation, observed in P2Y 6 KO mice, can also be phenocopied by attenuating
+  microglial calcium signaling in Calcium Extruder (“CalEx”) mice. In the hippocampus,
+  only microglia with P2Y 6 expression can perform full neuronal engulfment, which
+  substantially reduces CA3 neuron survival and impairs cognition. Our results demonstrate
+  that calcium activity, driven by UDP-P2Y 6 signaling, is a signature of phagocytic
+  and pro-inflammatory function in microglia during epileptogenesis.
+abstract_source: crossref

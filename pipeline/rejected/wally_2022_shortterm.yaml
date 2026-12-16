@@ -1,0 +1,80 @@
+doi: 10.1038/s42003-022-04167-1
+openalex_id: W4308485469
+pmid: null
+pmcid: PMC9633825
+title: A short-term memory trace persists for days in the mouse hippocampus
+authors:
+- first: Maha E.
+  last: Wally
+- first: Masanori
+  last: Nomoto
+- first: Kareem
+  last: Abdou
+- first: Emi
+  last: Murayama
+- first: Kaoru
+  last: Inokuchi
+journal: Communications Biology
+publication_year: 2022
+publication_date: '2022-11-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s42003-022-04167-1.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Wally_2022, title={A short-term memory trace persists for days
+  in the mouse hippocampus}, volume={5}, ISSN={2399-3642}, url={http://dx.doi.org/10.1038/s42003-022-04167-1},
+  DOI={10.1038/s42003-022-04167-1}, number={1}, journal={Communications Biology},
+  publisher={Springer Science and Business Media LLC}, author={Wally, Maha E. and
+  Nomoto, Masanori and Abdou, Kareem and Murayama, Emi and Inokuchi, Kaoru}, year={2022},
+  month=Nov }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Male c-fos::tTA/KA1::Cre double transgenic mice 39 were used in the optogenetic
+    recall experiment.
+  - to optogenetically silence the offline hippocampal CA1 neurons
+  reasoning: Full text uses optogenetic silencing (ArchT) of CA1 during sleep, EEG/EMG
+    recordings, pharmacology and confocal imaging of fixed tissue. No miniscope or
+    miniature microscope of any kind is used, and no UCLA, Inscopix or open-source
+    scope is mentioned. The paper is unrelated to the Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:44+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320869+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:44+00:00'
+abstract: Active recall of short-term memory (STM) is known to last for a few hours,
+  but whether STM has long-term functions is unknown. Here we show that STM can be
+  optogenetically retrieved at a time point during which natural recall is not possible,
+  uncovering the long-term existence of an STM engram. Moreover, re-training within
+  3 days led to natural long-term recall, indicating facilitated consolidation. Inhibiting
+  offline CA1 activity during non-rapid eye movement (NREM) sleep, N-methyl-D-aspartate
+  receptor (NMDAR) activity, or protein synthesis after first exposure to the STM-forming
+  event impaired the future re-exposure-facilitated consolidation, which highlights
+  a role of protein synthesis, NMDAR and NREM sleep in the long-term storage of an
+  STM trace. These results provide evidence that STM is not completely lost within
+  hours and demonstrates a possible two-step STM consolidation, first long-term storage
+  as a behaviorally inactive engram, then transformation into an active state by recurrence
+  within 3 days.

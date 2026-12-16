@@ -1,0 +1,90 @@
+doi: 10.1016/j.neuron.2024.02.011
+openalex_id: W4392505978
+pmid: null
+pmcid: PMC11098699
+title: Simultaneous, cortex-wide dynamics of up to 1 million neurons reveal unbounded
+  scaling of dimensionality with neuron number
+authors:
+- first: Jason
+  last: Manley
+- first: Sihao
+  last: Lu
+- first: Kevin M.
+  last: Barber
+- first: Jeffrey
+  last: Demas
+- first: Hyewon
+  last: Kim
+- first: David G.
+  last: Meyer
+- first: Francisca Martínez
+  last: Traub
+- first: Alipasha
+  last: Vaziri
+journal: Neuron
+publication_year: 2024
+publication_date: '2024-03-06'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/11098699
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Manley_2024, title={Simultaneous, cortex-wide dynamics of up
+  to 1 million neurons reveal unbounded scaling of dimensionality with neuron number},
+  volume={112}, ISSN={0896-6273}, url={http://dx.doi.org/10.1016/j.neuron.2024.02.011},
+  DOI={10.1016/j.neuron.2024.02.011}, number={10}, journal={Neuron}, publisher={Elsevier
+  BV}, author={Manley, Jason and Lu, Sihao and Barber, Kevin and Demas, Jeffrey and
+  Kim, Hyewon and Meyer, David and Traub, Francisca Martínez and Vaziri, Alipasha},
+  year={2024}, month=may, pages={1694–1709.e5} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Mice were head-fixed yet able to freely move on the treadmill
+  - Simultaneous, cortex-wide dynamics of up to 1 million neurons
+  reasoning: Large-scale cortex-wide imaging study using a custom Vaziri-lab mesoscope
+    with head-fixed mice; the full text never mentions a UCLA Miniscope, Inscopix,
+    or any miniature microscope in Methods. The only hits are references to other
+    groups' miniature two-photon microscopes and freely moving imaging, which are
+    scientific context only.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:14+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318525+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:14+00:00'
+abstract: The brain's remarkable properties arise from the collective activity of
+  millions of neurons. Widespread application of dimensionality reduction to multi-neuron
+  recordings implies that neural dynamics can be approximated by low-dimensional "latent"
+  signals reflecting neural computations. However, can such low-dimensional representations
+  truly explain the vast range of brain activity, and if not, what is the appropriate
+  resolution and scale of recording to capture them? Imaging neural activity at cellular
+  resolution and near-simultaneously across the mouse cortex, we demonstrate an unbounded
+  scaling of dimensionality with neuron number in populations up to 1 million neurons.
+  Although half of the neural variance is contained within sixteen dimensions correlated
+  with behavior, our discovered scaling of dimensionality corresponds to an ever-increasing
+  number of neuronal ensembles without immediate behavioral or sensory correlates.
+  The activity patterns underlying these higher dimensions are fine grained and cortex
+  wide, highlighting that large-scale, cellular-resolution recording is required to
+  uncover the full substrates of neuronal computations.
+abstract_source: europepmc

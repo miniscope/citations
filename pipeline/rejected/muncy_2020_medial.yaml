@@ -1,0 +1,77 @@
+doi: 10.1101/2020.04.13.039545
+openalex_id: W3015197693
+pmid: null
+pmcid: null
+title: The Medial Temporal Lobe Supports Mnemonic Discrimination For Event Duration
+authors:
+- first: Nathan M.
+  last: Muncy
+- first: C. Brock
+  last: Kirwan
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2020
+publication_date: '2020-04-14'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2020/04/26/2020.04.13.039545.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Muncy_2020, title={The Medial Temporal Lobe Supports Mnemonic
+  Discrimination For Event Duration}, url={http://dx.doi.org/10.1101/2020.04.13.039545},
+  DOI={10.1101/2020.04.13.039545}, publisher={openRxiv}, author={Muncy, Nathan M.
+  and Kirwan, C. Brock}, year={2020}, month=Apr }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - whole-brain high-resolution fMRI data were acquired during this process
+  - Thirty-five healthy, young adults completed a continuous-recognition temporal
+    discrimination task
+  reasoning: The abstract describes a human fMRI study of mnemonic discrimination
+    for event duration in 35 healthy young adults, with no miniscope, calcium imaging
+    or other UCLA Miniscope tool mentioned. The full text was not available, so this
+    verdict rests on the abstract, which describes no use of the tools.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:49+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325273+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:49+00:00'
+abstract: Time has an integral role in episodic memory and previous work has implicated
+  the medial temporal lobe in both representing time and discriminating between similar
+  memory traces. Here we developed a novel paradigm to test mnemonic discrimination
+  for temporal duration, as previous temporal work has largely focused on order or
+  maintaining information over time. Thirty-five healthy, young adults completed a
+  continuous-recognition temporal discrimination task in which participants were tasked
+  with detecting a change of stimulus duration on the order of 0.5 seconds and whole-brain
+  high-resolution fMRI data were acquired during this process. Analyses of behavioral
+  results indicate that participants were successful at detecting whether the stimulus
+  duration changed. Further, fMRI analyses revealed that successful trial performance
+  was associated with differential processes in the left entorhinal and perirhinal
+  cortices. Specifically, the left entorhinal cortex was differentially engaged during
+  encoding trials that preceded Target detection, and the left perirhinal cortex was
+  differentially engaged during successful test phase Target and Lure detections.
+  These findings suggest that the entorhinal cortex is involved in the encoding of
+  temporal context information and that the perirhinal cortex is representing the
+  conjunction of item and context during retrieval.
+published_doi: null

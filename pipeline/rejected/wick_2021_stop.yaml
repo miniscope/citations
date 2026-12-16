@@ -1,0 +1,82 @@
+doi: 10.1177/15357597211014187
+openalex_id: W3161134535
+pmid: null
+pmcid: PMC8512909
+title: 'To Stop the Seizure, You Must Become the Seizure: Closed-Loop Stimulation
+  Phase Locked to Seizure Waves Disrupts Kindled Seizures While Open-Loop Stimulation
+  Fails'
+authors:
+- first: Zoé Christenson
+  last: Wick
+- first: Tristan
+  last: Shuman
+journal: Epiliepsy currents/Epilepsy currents
+publication_year: 2021
+publication_date: '2021-05-10'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1177/15357597211014187
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Christenson_Wick_2021, title={To Stop the Seizure, You Must
+  Become the Seizure: Closed-Loop Stimulation Phase Locked to Seizure Waves Disrupts
+  Kindled Seizures While Open-Loop Stimulation Fails}, volume={21}, ISSN={1535-7511},
+  url={http://dx.doi.org/10.1177/15357597211014187}, DOI={10.1177/15357597211014187},
+  number={4}, journal={Epilepsy Currents}, publisher={SAGE Publications}, author={Christenson
+  Wick, Zoé and Shuman, Tristan}, year={2021}, month=may, pages={293–294} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In this article, Takeuchi and colleagues 3 demonstrate that medial septum electrical
+    stimulation can terminate seizures in a rodent hippocampal kindling model of refractory
+    temporal lobe epilepsy
+  - Shuman T Aharoni D Cai DJ , et al. Breakdown of spatial coding and interneuron
+    synchronization in epileptic mice
+  reasoning: Full text (PMC) is a commentary on Takeuchi et al. 2021 about closed-loop
+    electrical stimulation of the medial septum in a rat kindling model. It names
+    no miniscope, UCLA Miniscope, Inscopix or other imaging scope, and has no tie
+    to the UCLA tool family; the Shuman 2019 seed is cited only for background on
+    epileptic network desynchronization.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:47+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375105+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:47+00:00'
+abstract: Closed-Loop Stimulation of the Medial Septum Terminates Epileptic SeizuresTakeuchi
+  Y, Harangozó M, Pedraza L, Földi T, Kozák G, Li Q, Berényi A. Brain. 2021;144(3):885-908.
+  doi:10.1093/brain/awaa450Temporal lobe epilepsy with distributed hippocampal seizure
+  foci is often intractable and its secondary generalization might lead to sudden
+  death. Early termination through spatially extensive hippocampal intervention is
+  not feasible directly, because of the large size and irregular shape of the hippocampus.
+  In contrast, the medial septum is a promising target to govern hippocampal oscillations
+  through its divergent connections to both hippocampi. Combining this “proxy intervention”
+  concept and precisely timed stimulation, we report here that closed-loop medial
+  septum electrical stimulation can quickly terminate intrahippocampal seizures and
+  suppress secondary generalization in a rat kindling model. Precise stimulus timing
+  governed by internal seizure rhythms was essential. Cell type-specific stimulation
+  revealed that the precisely timed activation of medial septum GABAergic neurons
+  underlaid the effects. Our concept of time-targeted proxy stimulation for intervening
+  pathological oscillations can be extrapolated to other neurological and psychiatric
+  disorders, and has potential for clinical translation.

@@ -1,0 +1,85 @@
+doi: 10.31219/osf.io/e4cwb_v1
+openalex_id: W4412846868
+pmid: null
+pmcid: null
+title: Narrowing of the ventral CA1 excitability margin in schizophrenia, depression
+  and PTSD
+authors:
+- first: Pedro G. P.
+  last: Rosa
+journal: null
+publication_year: 2025
+publication_date: '2025-08-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://osf.io/e4cwb_v1/download
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Rosa_2025, title={Narrowing of the ventral CA1 excitability
+  margin in schizophrenia,  depression and PTSD}, url={http://dx.doi.org/10.31219/osf.io/e4cwb_v1},
+  DOI={10.31219/osf.io/e4cwb_v1}, publisher={Center for Open Science}, author={Rosa,
+  Patryk}, year={2025}, month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'We introduce the Rosa-Margin Hypothesis (RMH): when the excitability buffer in
+    ventral CA1'
+  - A pilot randomised trial (n = 30) will examine whether FAR raises PET-KCC2
+  reasoning: Abstract-only hypothesis paper on ventral CA1 excitability margins in
+    psychiatric disorders (schizophrenia, depression, PTSD), with a proposed ELF-magnetite
+    mechanism and a planned clinical trial. It never mentions miniscopes, calcium
+    imaging, or any UCLA Miniscope tool, and cites the seed papers at most for context.
+    No full text was available.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:16+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326412+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:16+00:00'
+abstract: 'We introduce the Rosa-Margin Hypothesis (RMH): when the excitability buffer
+  in ventral CA1 (ΔVmargin) narrows below ≈ 5 mV, ordinary network transients begin
+  to trigger involuntary replay of emotional engrams. A meta-analysis of chronic-restraint-stress
+  recordings shows that four convergent processes— KCC2 down-regulation, NKCC1 up-regulation,
+  loss of GIRK/TASK leak currents and reduced Na⁺/K⁺-ATPase α1—depolarise vCA1 by
+  11.3 ± 1.4 mV. Risk alleles such as CACNA1C rs1006737 A and common psychoactive
+  agents further prolong EPSPs or lower rheobase, while four forced recalls add a
+  transient +3.2 mV to ≈ 5 % of CREB-high neurons. In a realistic CRS + hot-spot +
+  CACNA1C rs1006737 A scenario the safety margin shrinks to 5.7 mV; a gain-of-function
+  SCN2A variant leaves only 2.7 mV, so theta and ripple events routinely cross threshold.
+  Once this critical buffer is breached, the content (valence) of the spontaneously
+  re-activated hot-spot steers the ensuing neuromodulatory cascade: fear-laden engrams
+  drive a dopaminecortisol loop that reproduces the circuit signature of schizophrenia,
+  sadness-laden engrams recruit a CRF-dominated loop converging on major depression,
+  whereas trauma-laden engrams engage a noradrenaline burst that evolves towards the
+  PTSD phenotype. We further hypothesise that 7–30 Hz extremely-low-frequency magnetic
+  fields, transduced by brain magnetite, phase-lock the theta generator and double
+  co-activation probability in urban settings (relative risk ≈ 2.4). A prospective
+  environment-to-clinical beta loop (β-loop) study will test this ELF–magnetite coupling.
+  RMH predicts that long-term remission requires widening ΔVmargin to ≥ 7 mV. We therefore
+  outline Four-Axis Reset (FAR): concurrent hyperpolarisation of Vrest, chloride reset,
+  restoration of PV/KCC2 with ROS reduction, and narrowing of the γ/θ integration
+  window. A pilot randomised trial (n = 30) will examine whether FAR raises PET-KCC2
+  binding ≥ 15 %, suppresses γ-band bursts ≥ 35 % and increases HRV rMSSD ≥ 5 ms.
+  Meeting ≥ 2 of these criteria would constitute the first in-vivo validation of RMH.'
+abstract_source: crossref

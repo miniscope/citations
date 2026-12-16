@@ -1,0 +1,108 @@
+doi: 10.1093/nsr/nwad294
+openalex_id: W4388925956
+pmid: null
+pmcid: PMC10824555
+title: Multi-region calcium imaging in freely behaving mice with ultra-compact head-mounted
+  fluorescence microscopes
+authors:
+- first: Xue
+  last: Feng
+- first: Fei
+  last: Li
+- first: Keming
+  last: Zhang
+- first: Lufeng
+  last: Ding
+- first: Yang
+  last: Wang
+- first: Xingtao
+  last: Zhao
+- first: Fang
+  last: Xu
+- first: Danke
+  last: Zhang
+- first: Mingzhai
+  last: Sun
+- first: Pak-Ming
+  last: Lau
+- first: Qingyuan
+  last: Zhu
+- first: Pengcheng
+  last: Zhou
+- first: Guo‐Qiang
+  last: Bi
+journal: National Science Review
+publication_year: 2023
+publication_date: '2023-11-20'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://academic.oup.com/nsr/advance-article-pdf/doi/10.1093/nsr/nwad294/53629712/nwad294.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Xue_2023, title={Multi-region calcium imaging in freely behaving
+  mice with ultra-compact head-mounted fluorescence microscopes}, volume={11}, ISSN={2053-714X},
+  url={http://dx.doi.org/10.1093/nsr/nwad294}, DOI={10.1093/nsr/nwad294}, number={1},
+  journal={National Science Review}, publisher={Oxford University Press (OUP)}, author={Xue,
+  Feng and Li, Fei and Zhang, Ke-ming and Ding, Lufeng and Wang, Yang and Zhao, Xingtao
+  and Xu, Fang and Zhang, Danke and Sun, Mingzhai and Lau, Pak-Ming and Zhu, Qingyuan
+  and Zhou, Pengcheng and Bi, Guo-Qiang}, year={2023}, month=Nov }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  - Multi-Region
+  - Hippocampus
+  - Open-Source
+  proposed_keywords: []
+  tools_identified:
+  - UCLA miniscope v4 (comparison table only)
+  evidence:
+  - open-source ultra-compact head-mounted microscope, named TINIscope, that has substantially
+    reduced size and weight
+  - The fundamental optical pathway of TINIscope is the same as that of classical
+    head-mounted microscopes
+  - UCLA miniscope v4 2.6 15.6 × 16.9 × 22.3 1 diameter of 1000 120 2
+  reasoning: Feng et al. 2023 present TINIscope, a separate open-source head-mounted
+    scope from another group. The UCLA miniscope v4 appears only as a row in a specification
+    comparison table, and the TINIscope optics are described as classical head-mounted
+    design, not a UCLA derivative. Per the other-groups rule, this is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:25+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320943+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:25+00:00'
+abstract: To investigate the circuit-level neural mechanisms of behavior, simultaneous
+  imaging of neuronal activity in multiple cortical and subcortical regions is highly
+  desired. Miniature head-mounted microscopes offer the capability of calcium imaging
+  in freely behaving animals. However, implanting multiple microscopes on a mouse
+  brain remains challenging due to space constraints and the cumbersome weight of
+  the equipment. Here, we present TINIscope, a Tightly Integrated Neuronal Imaging
+  microscope optimized for electronic and opto-mechanical design. With its compact
+  and lightweight design of 0.43 g, TINIscope enables unprecedented simultaneous imaging
+  of behavior-relevant activity in up to four brain regions in mice. Proof-of-concept
+  experiments with TINIscope recorded over 1000 neurons in four hippocampal subregions
+  and revealed concurrent activity patterns spanning across these regions. Moreover,
+  we explored potential multi-modal experimental designs by integrating additional
+  modules for optogenetics, electrical stimulation or local field potential recordings.
+  Overall, TINIscope represents a timely and indispensable tool for studying the brain-wide
+  interregional coordination that underlies unrestrained behaviors.

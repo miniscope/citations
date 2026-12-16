@@ -1,0 +1,73 @@
+doi: 10.3389/fnsys.2018.00071
+openalex_id: W2910498716
+pmid: null
+pmcid: PMC6337075
+title: 'Memory Integration as a Challenge to the Consolidation/Reconsolidation Hypothesis:
+  Similarities, Differences and Perspectives'
+authors:
+- first: Pascale
+  last: Gisquet-Verrier
+- first: David C.
+  last: Riccio
+journal: Frontiers in Systems Neuroscience
+publication_year: 2019
+publication_date: '2019-01-11'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fnsys.2018.00071/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Gisquet_Verrier_2019, title={Memory Integration as a Challenge
+  to the Consolidation/Reconsolidation Hypothesis: Similarities, Differences and Perspectives},
+  volume={12}, ISSN={1662-5137}, url={http://dx.doi.org/10.3389/fnsys.2018.00071},
+  DOI={10.3389/fnsys.2018.00071}, journal={Frontiers in Systems Neuroscience}, publisher={Frontiers
+  Media SA}, author={Gisquet-Verrier, Pascale and Riccio, David C.}, year={2019},
+  month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We recently proposed that retrograde amnesia does not result from a disruption
+    of the consolidation/reconsolidation processes but rather to the integration of
+    the internal state induced by the amnesic treatment within the initial memory.
+  reasoning: Review of consolidation/reconsolidation versus memory integration theory
+    (Gisquet-Verrier and Riccio). The full text contains no mention of miniscopes,
+    Inscopix, UCLA Miniscope or any imaging hardware, so it does not use, extend,
+    or build software for the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320435+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:38+00:00'
+abstract: 'We recently proposed that retrograde amnesia does not result from a disruption
+  of the consolidation/reconsolidation processes but rather to the integration of
+  the internal state induced by the amnesic treatment within the initial memory. Accordingly,
+  the performance disruption induced by an amnesic agent does not result from a disruption
+  of the memory fixation process, but from a difference in the internal state present
+  during the learning phase (or reactivation) and at the later retention test: a case
+  of state-dependency. In the present article, we will review similarities and differences
+  these two competing views may have on memory processing. We will also consider the
+  consequences the integration concept may have on the way memory is built, maintained
+  and retrieved, as well as future research perspectives that such a new view may
+  generate.'

@@ -1,0 +1,101 @@
+doi: 10.64898/2026.01.14.699532
+openalex_id: W7124418262
+pmid: null
+pmcid: PMC12871249
+title: Distinct CA1 inputs support shifts in neural dimensionality and memory resolution
+authors:
+- first: Cory
+  last: McKenzie
+- first: Arna
+  last: Ghosh
+- first: Adam I.
+  last: Ramsaran
+- first: B.
+  last: Wu
+- first: Sakthivel
+  last: Srinivasan
+- first: W.T.
+  last: Liu
+- first: Sheena
+  last: Josselyn
+- first: Blake
+  last: Richards
+- first: Paul W.
+  last: Frankland
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2026
+publication_date: '2026-01-15'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2026/01/15/2026.01.14.699532.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{McKenzie_2026, title={Distinct CA1 inputs support shifts in
+  neural dimensionality and memory resolution}, url={http://dx.doi.org/10.64898/2026.01.14.699532},
+  DOI={10.64898/2026.01.14.699532}, publisher={openRxiv}, author={McKenzie, Cory and
+  Ghosh, Arna and Ramsaran, Adam I. and Wu, Bozhi and Srinivasan, Sakthivel and Liu,
+  Tianwei and Josselyn, Sheena A. and Richards, Blake and Frankland, Paul W.}, year={2026},
+  month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.95
+  paper_type: science
+  suggested_project: Miniscope V4
+  suggested_keywords:
+  - Calcium Imaging
+  - Memory
+  - Hippocampus
+  - Fear & Anxiety
+  - Freely-Behaving
+  - Neural Circuits
+  proposed_keywords: []
+  tools_identified:
+  - Miniscope V4
+  evidence:
+  - We used the UCLA miniscope V4 system ( http://www.miniscope.org/ ) to study neuronal
+    dynamics associated with contextual fear memory in freely behaving mice
+  - The Miniscope (Open-source V4 Miniscopes) attached baseplate was lowered until
+    a well-exposed field of view was observed
+  reasoning: The Methods state that the authors used the UCLA miniscope V4 system
+    to record CA1 calcium activity in freely behaving mice during contextual fear
+    conditioning, and the baseplate is described as attached to the open-source V4
+    Miniscope. This is a science paper using the tool for its experiments. The preprint
+    has no tracked published version in references.bib or the pipeline, so the preprint
+    rule does not apply.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:40+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326627+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:09:40+00:00'
+abstract: Event-based memories may be encoded with high (e.g., episodic) or low (e.g.,
+  gist) mnemonic resolution. While the CA1 region of the hippocampus encodes events
+  at both scales, it is unclear how such dual coding emerges. Consistent with theoretical
+  predictions1,2, here we show that trisynaptic (from CA3) and monosynaptic (from
+  the medial entorhinal cortex) projections to CA1 encode high- and low-resolution
+  event-based memories, respectively. Recruitment of the trisynaptic pathway during
+  contextual fear conditioning promotes feedforward inhibition of CA1 via activation
+  of parvalbumin-positive (PV+) interneurons. This allows sparse encoding of event-based
+  memories in high-dimensional neural states that support high-resolution contextual
+  fear memories, where mice exhibit conditioned fear only in the training context
+  and not similar contexts. Inhibiting this input during training reduces activation
+  of CA1 PV+ interneurons and feedforward inhibition, shifting neural dynamics to
+  low-dimensional states that support low-resolution contextual fear memories where
+  mice freeze in the training context and similar contexts. These experiments identify
+  a circuit-based mechanism that causally links the dimensionality of CA1 neural dynamics
+  to mnemonic resolution.

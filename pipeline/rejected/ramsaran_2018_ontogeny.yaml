@@ -1,0 +1,76 @@
+doi: 10.1016/j.dcn.2018.09.002
+openalex_id: W2893506733
+pmid: null
+pmcid: PMC6969236
+title: The ontogeny of memory persistence and specificity
+authors:
+- first: Adam I.
+  last: Ramsaran
+- first: Margaret L.
+  last: Schlichting
+- first: Paul W.
+  last: Frankland
+journal: Developmental Cognitive Neuroscience
+publication_year: 2018
+publication_date: '2018-09-29'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.dcn.2018.09.002
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Ramsaran_2019, title={The ontogeny of memory persistence and
+  specificity}, volume={36}, ISSN={1878-9293}, url={http://dx.doi.org/10.1016/j.dcn.2018.09.002},
+  DOI={10.1016/j.dcn.2018.09.002}, journal={Developmental Cognitive Neuroscience},
+  publisher={Elsevier BV}, author={Ramsaran, Adam I. and Schlichting, Margaret L.
+  and Frankland, Paul W.}, year={2019}, month=Apr, pages={100591} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we examine the ontogeny of memory persistence and specificity in humans and nonhuman
+    animals at the levels of behavior and the brain
+  reasoning: Review of the ontogeny of memory persistence and specificity in humans
+    and animals. The full text has no mention of miniscopes, UCLA Miniscope, Inscopix
+    or any miniature microscope; it cites the seed paper only for scientific context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:56+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318533+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:56+00:00'
+abstract: Interest in the ontogeny of memory blossomed in the twentieth century following
+  the initial observations that memories from infancy and early childhood are rapidly
+  forgotten. The intense exploration of infantile amnesia in subsequent years has
+  led to a thorough characterization of its psychological determinants, although the
+  neurobiology of memory persistence has long remained elusive. By contrast, other
+  phenomena in the ontogeny of memory like infantile generalization have received
+  relatively less attention. Despite strong evidence for reduced memory specificity
+  during ontogeny, infantile generalization is poorly understood from psychological
+  and neurobiological perspectives. In this review, we examine the ontogeny of memory
+  persistence and specificity in humans and nonhuman animals at the levels of behavior
+  and the brain. To this end, we first describe the behavioral phenotypes associated
+  with each phenomenon. Looking into the brain, we then discuss neurobiological mechanisms
+  in the hippocampus that contribute to the ontogeny of memory. Hippocampal neurogenesis
+  and critical period mechanisms have recently been discovered to underlie amnesia
+  during early development, and at the same time, we speculate that similar processes
+  may contribute to the early bias towards memory generalization.

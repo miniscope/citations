@@ -1,0 +1,102 @@
+doi: 10.1111/epi.18218
+openalex_id: W4405317714
+pmid: null
+pmcid: PMC11908660
+title: Neuronal complexity tracks changes of epileptic activity and identifies epilepsy
+  patients independent of interictal epileptiform discharges
+authors:
+- first: Ricardo
+  last: Kienitz
+- first: M.
+  last: Strüber
+- first: Nina
+  last: Merkel
+- first: Annika
+  last: Süß
+- first: Andrea
+  last: Spyrantis
+- first: Adam
+  last: Strzelczyk
+- first: Felix
+  last: Rosenow
+journal: Epilepsia
+publication_year: 2024
+publication_date: '2024-12-12'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/epi.18218
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kienitz_2024, title={Neuronal complexity tracks changes of
+  epileptic activity and identifies epilepsy patients independent of interictal epileptiform
+  discharges}, volume={66}, ISSN={1528-1167}, url={http://dx.doi.org/10.1111/epi.18218},
+  DOI={10.1111/epi.18218}, number={3}, journal={Epilepsia}, publisher={Wiley}, author={Kienitz,
+  Ricardo and Strüber, Michael and Merkel, Nina and Süß, Annika and Spyrantis, Andrea
+  and Strzelczyk, Adam and Rosenow, Felix}, year={2024}, month=Dec, pages={790–801}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Neuronal complexity was quantified using sample entropy.
+  - The study included 27 patients with unilateral mesial temporal lobe epilepsy (TLE)
+    and 24 control patients
+  reasoning: Clinical epilepsy study of scalp and intracranial EEG complexity (sample
+    entropy) in patients with mesial temporal lobe epilepsy. The full text has no
+    mention of miniscope, Inscopix, nVista, Minian or any UCLA imaging tool, so it
+    has no connection to the Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:25+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374839+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:25+00:00'
+abstract: 'OBJECTIVE: To date, the identification of objective biomarkers of neural
+  epileptic activity (EA) remains challenging. We therefore investigated whether neuronal
+  complexity could serve as an interictal electroencephalographic measure of EA, independent
+  of interictal epileptiform discharges (IEDs). By tapering anti-seizure medication
+  (ASM) during video-EEG (electroencephalography) monitoring (VEM), we studied whether
+  changes in neuronal complexity could reliably indicate the increase in EA and identify
+  patients with epilepsy. METHODS: The study included 27 patients with unilateral
+  mesial temporal lobe epilepsy (TLE) and 24 control patients with non-epileptic episodes
+  (NEEs) only, each undergoing ASM reduction during VEM. Thirteen additional patients
+  undergoing intracranial recordings during VEM were included to study the relation
+  of surface EEG complexity to intracranial IED. Neuronal complexity was quantified
+  using sample entropy. Delta power served as a control parameter. Receiver-operating
+  characteristic (ROC) analysis was used to evaluate diagnostic performance. RESULTS:
+  As ASM was reduced, patients with epilepsy showed a significant decrease in neuronal
+  complexity over consecutive days (p = .0008). In contrast, patients with NEE showed
+  no significant change in neuronal complexity (p = .78). Delta power in contrast
+  increased and did not differ significantly between patients with TLE and patients
+  with NEE (p = 1). ROC analysis demonstrated that neuronal complexity effectively
+  distinguished between patients with epilepsy and patients with NEE (area under the
+  curve [AUC] = .76), whereas delta power performed at chance level (AUC = .5). Analysis
+  of simultaneously recorded surface and intracranial EEG showed that hippocampal
+  IEDs are followed by an increase in surface EEG delta power (p = 1.8 × 10-18) without
+  any significant change in complexity (p = .39). SIGNIFICANCE: An increase in EA
+  caused by ASM reduction resulted in a loss of neuronal complexity in surface EEG
+  recordings of patients with epilepsy, independent of IEDs. These findings suggest
+  that neuronal complexity could serve as a potential biomarker to differentiate between
+  epilepsy patients and those with NEEs only. This holds promise for improving the
+  clinical evaluation of EA in epilepsy, addressing the limitations of seizure frequency
+  and IED identification.'

@@ -1,0 +1,54 @@
+doi: null
+openalex_id: W3089255604
+pmid: null
+pmcid: null
+title: A Novel Digital Memory Augmentation Device to Improve Autobiographical Memory
+  in Older Adults
+authors:
+- first: Bryan
+  last: Hong
+journal: TSpace
+publication_year: 2017
+publication_date: '2017-11-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://utoronto.scholaris.ca/bitstreams/bf794b50-30a3-4df9-87a6-fa1ef65819dd/download
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: null
+bibtex_source: null
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Aging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - A Novel Digital Memory Augmentation Device to Improve Autobiographical Memory
+    in Older Adults
+  reasoning: Only the title and metadata are available (no full text companion), and
+    the title describes a digital memory augmentation device for older adults, not
+    a miniscope or any UCLA Miniscope tool. Judged unrelated from the title alone,
+    so the script will route it to a human for confirmation.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:36+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.324540+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:06:36+00:00'

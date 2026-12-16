@@ -1,0 +1,69 @@
+doi: 10.1371/journal.pbio.2004633
+openalex_id: W2792199106
+pmid: null
+pmcid: PMC5875887
+title: Memory instability as a gateway to generalization
+authors:
+- first: Edwin M.
+  last: Robertson
+journal: PLoS Biology
+publication_year: 2018
+publication_date: '2018-03-19'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.2004633&type=printable
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Robertson_2018, title={Memory instability as a gateway to generalization},
+  volume={16}, ISSN={1545-7885}, url={http://dx.doi.org/10.1371/journal.pbio.2004633},
+  DOI={10.1371/journal.pbio.2004633}, number={3}, journal={PLOS Biology}, publisher={Public
+  Library of Science (PLoS)}, author={Robertson, Edwin M.}, year={2018}, month=Mar,
+  pages={e2004633} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified:
+  - none
+  evidence:
+  - Memory instability explains many of the biological and behavioural conditions
+    necessary for generalization and offers predictions for how generalization is
+    produced.
+  reasoning: Essay on memory instability and generalization with no experiments or
+    methods. The full text has no mention of miniscope, Inscopix, UCLA or any imaging
+    tool; the seed paper Cai et al. 2016 appears only in the reference list.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:17+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319724+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:17+00:00'
+abstract: Our present frequently resembles our past. Patterns of actions and events
+  repeat throughout our lives like a motif. Identifying and exploiting these patterns
+  are fundamental to many behaviours, from creating grammar to the application of
+  skill across diverse situations. Such generalization may be dependent upon memory
+  instability. Following their formation, memories are unstable and able to interact
+  with one another, allowing, at least in principle, common features to be extracted.
+  Exploiting these common features creates generalized knowledge that can be applied
+  across varied circumstances. Memory instability explains many of the biological
+  and behavioural conditions necessary for generalization and offers predictions for
+  how generalization is produced.

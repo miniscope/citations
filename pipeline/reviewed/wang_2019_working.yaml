@@ -1,0 +1,56 @@
+doi: 10.1007/978-981-13-9501-7_7
+openalex_id: W2972370790
+pmid: null
+pmcid: null
+title: Working Principles of Associative Memory Cells
+authors:
+- first: Jinhui
+  last: Wang
+journal: null
+publication_year: 2019
+publication_date: '2019-01-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Wang_2019, title={Working Principles of Associative Memory Cells},
+  ISBN={9789811395017}, url={http://dx.doi.org/10.1007/978-981-13-9501-7_7}, DOI={10.1007/978-981-13-9501-7_7},
+  booktitle={Associative Memory Cells: Basic Units of Memory Trace}, publisher={Springer
+  Singapore}, author={Wang, Jin-Hui}, year={2019}, pages={197–227} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.3
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Working Principles of Associative Memory Cells
+  reasoning: 'Title-only record: no full text or abstract is available locally. The
+    title ''Working Principles of Associative Memory Cells'' indicates a book chapter
+    on engram-cell theory, which probably cites the seed paper (Liu et al. 2016 engram
+    work) for context rather than using any Miniscope. Unsure without the text, so
+    flagged for human review.'
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:31+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.323012+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:13:31+00:00'

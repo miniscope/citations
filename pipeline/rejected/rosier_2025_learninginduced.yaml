@@ -1,0 +1,89 @@
+doi: 10.1101/2025.01.08.631892
+openalex_id: W4406225643
+pmid: null
+pmcid: null
+title: Learning-induced plasticity decreases cortical engram cell dendritic excitability
+  during memory recall
+authors:
+- first: Marius
+  last: Rosier
+- first: George
+  last: Stuyt
+- first: Luca
+  last: Godenzini
+- first: Tomás J.
+  last: Ryan
+- first: Lucy M.
+  last: Palmer
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2025
+publication_date: '2025-01-09'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1101/2025.01.08.631892
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Rosier_2025, title={Learning-induced plasticity decreases cortical
+  engram cell dendritic excitability during memory recall}, url={http://dx.doi.org/10.1101/2025.01.08.631892},
+  DOI={10.1101/2025.01.08.631892}, publisher={openRxiv}, author={Rosier, Marius and
+  Stuyt, George and Godenzini, Luca and Ryan, Tomás J. and Palmer, Lucy M.}, year={2025},
+  month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.4
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Memory
+  - Calcium Imaging
+  - Two-Photon
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using two-photon calcium imaging, we show that tuft dendrites of engram cells
+    had dampened, but synchronous, activity during recall.
+  - To address this, we tagged engram cells in the auditory cortex during tone fear
+    conditioning and compared their dendritic and somatic properties with neighbouring
+    non-engram cells.
+  reasoning: Only the bioRxiv landing page was saved as full text, with no Methods,
+    so the judgment rests on the abstract. The abstract names two-photon calcium imaging
+    in auditory cortex engram cells and ex vivo patch-clamp, with no mention of a
+    miniscope, UCLA Miniscope, or any miniature microscope. The paper appears to cite
+    the seed papers only for engram context, so it is likely unrelated, but the confidence
+    is low because the imaging hardware is not confirmed.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:19+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326281+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:19+00:00'
+abstract: Summary The ability to associate stimuli to create a memory is one of the
+  most fundamental functions of the brain. Research from the past decade has revealed
+  that memory is encoded in sparse neuronal networks active during learning called
+  engram cells. Although the cortex is recognized as playing an important role in
+  memory, the biophysical properties of cortical engram cells are largely unknown.
+  To address this, we tagged engram cells in the auditory cortex during tone fear
+  conditioning and compared their dendritic and somatic properties with neighbouring
+  non-engram cells. Using two-photon calcium imaging, we show that tuft dendrites
+  of engram cells had dampened, but synchronous, activity during recall. Ex vivo patch-clamp
+  recordings illustrated that engram cells were preferentially connected with neighbouring
+  engram cells and had decreased excitability due to a transient increase in Ih current.
+  Together, these findings reveal Ih-driven intrinsic plasticity which leads to specific
+  information processing in engram cells.
+published_doi: null

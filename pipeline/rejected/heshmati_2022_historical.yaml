@@ -1,0 +1,73 @@
+doi: 10.1097/aln.0000000000004148
+openalex_id: W4220904358
+pmid: null
+pmcid: PMC9467375
+title: Historical and Modern Evidence for the Role of Reward Circuitry in Emergence
+authors:
+- first: Mitra
+  last: Heshmati
+- first: Michael R.
+  last: Bruchas
+journal: Anesthesiology
+publication_year: 2022
+publication_date: '2022-03-31'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/9467375
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Heshmati_2022, title={Historical and Modern Evidence for the
+  Role of Reward Circuitry in Emergence}, volume={136}, ISSN={1528-1175}, url={http://dx.doi.org/10.1097/aln.0000000000004148},
+  DOI={10.1097/aln.0000000000004148}, number={6}, journal={Anesthesiology}, publisher={Ovid
+  Technologies (Wolters Kluwer Health)}, author={Heshmati, Mitra and Bruchas, Michael
+  R.}, year={2022}, month=Mar, pages={997–1014} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - in vivo one-photon imaging after implanting a miniature microscope (GRIN lens)
+    in freely moving mice
+  reasoning: Review of reward circuitry in emergence from anesthesia. The only imaging
+    mention is one sentence on in vivo one-photon imaging with a miniature microscope
+    (GRIN lens) in freely moving mice, citing refs 194-197 among general imaging methods,
+    with no maker or UCLA Miniscope named and no engagement with the tools. This is
+    a passing citation in a review, so it is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:47+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321061+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:47+00:00'
+abstract: Increasing evidence supports a role for brain reward circuitry in modulating
+  arousal along with emergence from anesthesia. Emergence remains an important frontier
+  for investigation, since no drug exists in clinical practice to initiate rapid and
+  smooth emergence. This review discusses clinical and preclinical evidence indicating
+  a role for two brain regions classically considered integral components of the mesolimbic
+  brain reward circuitry, the ventral tegmental area and the nucleus accumbens, in
+  emergence from propofol and volatile anesthesia. Then there is a description of
+  modern systems neuroscience approaches to neural circuit investigations that will
+  help span the large gap between preclinical and clinical investigation with the
+  shared aim of developing therapies to promote rapid emergence without agitation
+  or delirium. This article proposes that neuroscientists include models of whole-brain
+  network activity in future studies to inform the translational value of preclinical
+  investigations and foster productive dialogues with clinician anesthesiologists.

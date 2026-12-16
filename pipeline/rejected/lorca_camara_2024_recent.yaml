@@ -1,0 +1,76 @@
+doi: 10.1117/1.nph.11.s1.s11508
+openalex_id: W4392122151
+pmid: null
+pmcid: PMC10885521
+title: Recent advances in light patterned optogenetic photostimulation in freely moving
+  mice
+authors:
+- first: Antonio
+  last: Lorca-Cámara
+- first: François G. C.
+  last: Blot
+- first: Nicolò
+  last: Accanto
+journal: Neurophotonics
+publication_year: 2024
+publication_date: '2024-02-23'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.spiedigitallibrary.org/journals/neurophotonics/volume-11/issue-S1/S11508/Recent-advances-in-light-patterned-optogenetic-photostimulation-in-freely-moving/10.1117/1.NPh.11.S1.S11508.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lorca_C_mara_2024, title={Recent advances in light patterned
+  optogenetic photostimulation in freely moving mice}, volume={11}, ISSN={2329-4248},
+  url={http://dx.doi.org/10.1117/1.nph.11.s1.s11508}, DOI={10.1117/1.nph.11.s1.s11508},
+  number={S1}, journal={Neurophotonics}, publisher={SPIE-Intl Soc Optical Eng}, author={Lorca-Cámara,
+  Antonio and Blot, François G. C. and Accanto, Nicolò}, year={2024}, month=Feb, pages={1–12}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.6
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Optogenetics
+  proposed_keywords: []
+  tools_identified:
+  - none (generic 1P miniscope family
+  - no UCLA Miniscope named)
+  evidence:
+  - Three main families of systems are used today.
+  - They are mainly based either on subsequent developments of the 1P miniscope architecture,
+    or on the use of fiber bundles.
+  reasoning: Review of all-optical systems for imaging and photostimulation in freely
+    moving mice. It describes 1P miniscopes only as a generic architecture among three
+    families and never names the UCLA Miniscope, its maker, or its scopes; the Aharoni
+    open-source review is cited once as a reference. Under the review rule this is
+    a passing treatment, so unrelated, with moderate confidence.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:00+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019276+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:00+00:00'
+abstract: Optogenetics opened the door to a new era of neuroscience. New optical developments
+  are under way to enable high-resolution neuronal activity imaging and selective
+  photostimulation of neuronal ensembles in freely moving animals. These advancements
+  could allow researchers to interrogate, with cellular precision, functionally relevant
+  neuronal circuits in the framework of naturalistic brain activity. We provide an
+  overview of the current state-of-the-art of imaging and photostimulation in freely
+  moving rodents and present a road map for future optical and engineering developments
+  toward miniaturized microscopes that could reach beyond the currently existing systems.

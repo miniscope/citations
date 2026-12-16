@@ -1,0 +1,71 @@
+doi: 10.1360/n052018-00292
+openalex_id: W2924999075
+pmid: null
+pmcid: null
+title: Research progress and prospect of neural activity-dependent tools
+authors:
+- first: Jihua
+  last: Wang
+- first: Hailan
+  last: Hu
+journal: Scientia Sinica Vitae
+publication_year: 2019
+publication_date: '2019-03-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://engine.scichina.com/doi/pdf/066A7D293A4544C895F20A72501D871C
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{WANG_2019, title={Research progress and prospect of neural
+  activity-dependent tools}, volume={49}, ISSN={1674-7232}, url={http://dx.doi.org/10.1360/n052018-00292},
+  DOI={10.1360/n052018-00292}, number={3}, journal={SCIENTIA SINICA Vitae}, publisher={Science
+  China Press., Co. Ltd.}, author={WANG, JiHua and HU, HaiLan}, year={2019}, month=Mar,
+  pages={202–219} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we review the principles and applications of these activity-dependent tools, including
+    LacZ-Daun02 inactivation system, CREB overexpression system, TetTag, TRAP, CANE
+  - We also discuss the future development of activity-dependent tools.
+  reasoning: Review of activity-dependent molecular tools (LacZ-Daun02, TetTag, TRAP,
+    CANE, E-SARE, RAM, Cal-light, FLARE). The full text, a Chinese-language review,
+    has no mention of miniscopes, UCLA Miniscope, Inscopix or any miniature microscope;
+    the seed paper is cited only for neuroscience context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:36+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325216+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:36+00:00'
+abstract: 'Despite existing in large numbers with great heterogeneity, neurons form
+  activity clusters in response to specific stimulus inputs. These activity clusters,
+  also called engrams, are functional units that encode information at the cell and
+  circuitry levels. Cell activation generally induces elevated CREB level, IEG expression
+  and Ca2+ influx, from which a variety of activity-dependent tools have been developed.
+  These tools are widely used in memory engram and neural ensemble research. In this
+  article, we review the principles and applications of these activity-dependent tools,
+  including LacZ-Daun02 inactivation system, CREB overexpression system, TetTag, TRAP,
+  CANE, two synthetic activity-regulated promoters: E-SARE and RAM, and two calcium-
+  and light- gated tools: Cal-light and FLARE. We also discuss the future development
+  of activity-dependent tools.'

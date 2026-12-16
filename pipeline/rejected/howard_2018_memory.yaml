@@ -1,0 +1,68 @@
+doi: 10.1016/j.tics.2017.11.004
+openalex_id: W2782821321
+pmid: null
+pmcid: PMC5881576
+title: 'Memory as Perception of the Past: Compressed Time inMind and Brain'
+authors:
+- first: Marc W.
+  last: Howard
+journal: Trends in Cognitive Sciences
+publication_year: 2018
+publication_date: '2018-01-16'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/5881576
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Howard_2018, title={Memory as Perception of the Past: Compressed
+  Time inMind and Brain}, volume={22}, ISSN={1364-6613}, url={http://dx.doi.org/10.1016/j.tics.2017.11.004},
+  DOI={10.1016/j.tics.2017.11.004}, number={2}, journal={Trends in Cognitive Sciences},
+  publisher={Elsevier BV}, author={Howard, Marc W.}, year={2018}, month=Feb, pages={124–136}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.92
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'Memory as Perception of the Past: Compressed Time in Mind and Brain'
+  - Neurophysiologically, “time cells” show receptive fields in time.
+  reasoning: Theoretical review of compressed temporal representations in memory and
+    time cells. The full text contains no mention of the UCLA Miniscope, any miniature
+    microscope, Inscopix or other imaging hardware, so it does not use, extend, build
+    software for or review the tools. Cites time cells only for scientific context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:43+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319717+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:43+00:00'
+abstract: In the visual system retinal space is compressed such that acuity decreases
+  further from the fovea. Different forms of memory may rely on a compressed representation
+  of time, manifested as decreased accuracy for events that happened further in the
+  past. Neurophysiologically, “time cells” show receptive fields in time. Analogous
+  to the compression of visual space, time cells show less acuity for events further
+  in the past. Behavioral evidence suggests memory can be accessed by scanning a compressed
+  temporal representation, analogous to visual search. This suggests a common computational
+  language for visual attention and memory retrieval. In this view, time functions
+  like a scaffolding that organizes memories in much the same way that retinal space
+  functions like a scaffolding for visual perception.
+abstract_source: semanticscholar

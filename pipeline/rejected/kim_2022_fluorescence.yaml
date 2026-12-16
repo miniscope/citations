@@ -1,0 +1,80 @@
+doi: 10.1016/j.cell.2021.12.007
+openalex_id: W4205560034
+pmid: null
+pmcid: PMC8849612
+title: Fluorescence imaging of large-scale neural ensemble dynamics
+authors:
+- first: Tony Hyun
+  last: Kim
+- first: Mark J.
+  last: Schnitzer
+journal: Cell
+publication_year: 2022
+publication_date: '2022-01-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/8849612
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kim_2022, title={Fluorescence imaging of large-scale neural
+  ensemble dynamics}, volume={185}, ISSN={0092-8674}, url={http://dx.doi.org/10.1016/j.cell.2021.12.007},
+  DOI={10.1016/j.cell.2021.12.007}, number={1}, journal={Cell}, publisher={Elsevier
+  BV}, author={Kim, Tony Hyun and Schnitzer, Mark J.}, year={2022}, month=Jan, pages={9–41}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - the integrated miniature microscope incorporate fast electronic focusing
+  - MJS is a scientific co-founder of and consults for Inscopix Inc., which manufactures
+    the integrated miniature microscope
+  - hippocampus ( Cai et al., 2016 ; Ziv et al., 2013 )
+  reasoning: Kim and Schnitzer 2022 is a Cell primer on fluorescence imaging of large
+    neural ensembles. It discusses head-mounted miniature microscopes generically
+    and the Inscopix integrated microscope, and never names the UCLA Miniscope. Cai
+    et al. 2016 appears only in a list of hippocampal one-photon imaging studies,
+    which is passing citation, not engagement with the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:35+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317938+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:35+00:00'
+abstract: Recent progress in fluorescence imaging allows neuroscientists to observe
+  the dynamics of thousands of individual neurons, identified genetically or by their
+  connectivity, across multiple brain areas and for extended durations in awake behaving
+  mammals. We discuss advances in fluorescent indicators of neural activity, viral
+  and genetic methods to express these indicators, chronic animal preparations for
+  long-term imaging studies, and microscopes to monitor and manipulate the activity
+  of large neural ensembles. Ca2+ imaging studies of neural activity can track brain
+  area interactions and distributed information processing at cellular resolution.
+  Across smaller spatial scales, high-speed voltage imaging reveals the distinctive
+  spiking patterns and coding properties of targeted neuron-types. Collectively, these
+  innovations will propel studies of brain function and dovetail with ongoing neuroscience
+  initiatives to identify new neuron-types and develop widely applicable, non-human
+  primate models. The optical toolkit’s growing sophistication also suggests that
+  ‘Brain Observatory’ facilities would be useful open resources for future brain-imaging
+  studies.
+abstract_source: semanticscholar

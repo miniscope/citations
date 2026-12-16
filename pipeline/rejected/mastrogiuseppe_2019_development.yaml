@@ -1,0 +1,80 @@
+doi: 10.1101/534743
+openalex_id: W2914708195
+pmid: null
+pmcid: null
+title: The development of spatiotemporal organization of episodic memory in children
+  and its disruption in Williams Syndrome
+authors:
+- first: Marilina
+  last: Mastrogiuseppe
+- first: Natasha
+  last: Bertelsen
+- first: Maria Francesca
+  last: Bedeschi
+- first: Sang Ah
+  last: Lee
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2019
+publication_date: '2019-01-30'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2019/02/07/534743.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Mastrogiuseppe_2019, title={The development of spatiotemporal
+  organization of episodic memory in children and its disruption in Williams Syndrome},
+  url={http://dx.doi.org/10.1101/534743}, DOI={10.1101/534743}, publisher={openRxiv},
+  author={Mastrogiuseppe, Marilina and Bertelsen, Natasha and Francesca Bedeschi,
+  Maria and Lee, Sang Ah}, year={2019}, month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We investigated the development of episodic memory in children 2–8 years of age
+  - implementing a nonverbal object-placement task that dissociates the what
+  reasoning: Full text is a nonverbal object-placement behavioral study of episodic
+    memory in children and Williams Syndrome. No miniscope, UCLA Miniscope, Inscopix
+    or other imaging tool appears anywhere in the text, so the paper has no connection
+    to the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:16+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.324768+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:16+00:00'
+published_doi: null
+abstract: Recent theories of episodic memory propose that the hippocampus provides
+  the spatiotemporal framework for episodic memories. If this is true, does the development
+  of episodic memory depend on the binding of space and time? And does this rely,
+  at least partly, on normal hippocampal function? We investigated the development
+  of episodic memory in children 2–8 years of age (Study 1) and its impairment in
+  Williams Syndrome (Study 2) by implementing a nonverbal object-placement task that
+  dissociates the what , where , and when components of episodic memory. Our results
+  indicate that the binding of space and time in memory emerges first in development
+  around the age of 3 and is impaired in Williams Syndrome. Space-time binding both
+  preceded and predicted success in full episodic memory ( what+where+when ), and
+  associating objects to spatial location seemed to mediate this developmental process.
+  Importantly, these effects were not explained by improvements in object or location
+  memory.
+abstract_source: europepmc

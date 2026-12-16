@@ -1,0 +1,94 @@
+doi: 10.1016/j.neuron.2020.08.028
+openalex_id: W3087565842
+pmid: null
+pmcid: PMC7736335
+title: Differential Emergence and Stability of Sensory and Temporal Representations
+  in Context-Specific Hippocampal Sequences
+authors:
+- first: Jiannis
+  last: Taxidis
+- first: Eftychios A.
+  last: Pnevmatikakis
+- first: Conor C.
+  last: Dorian
+- first: Apoorva L.
+  last: Mylavarapu
+- first: Jagmeet
+  last: Arora
+- first: Kian D.
+  last: Samadian
+- first: Emily A.
+  last: Hoffberg
+- first: Peyman
+  last: Golshani
+journal: Neuron
+publication_year: 2020
+publication_date: '2020-09-18'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/7736335
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Taxidis_2020, title={Differential Emergence and Stability of
+  Sensory and Temporal Representations in Context-Specific Hippocampal Sequences},
+  volume={108}, ISSN={0896-6273}, url={http://dx.doi.org/10.1016/j.neuron.2020.08.028},
+  DOI={10.1016/j.neuron.2020.08.028}, number={5}, journal={Neuron}, publisher={Elsevier
+  BV}, author={Taxidis, Jiannis and Pnevmatikakis, Eftychios A. and Dorian, Conor
+  C. and Mylavarapu, Apoorva L. and Arora, Jagmeet S. and Samadian, Kian D. and Hoffberg,
+  Emily A. and Golshani, Peyman}, year={2020}, month=Dec, pages={984–998.e9} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Two-Photon
+  - Calcium Imaging
+  - Hippocampus
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - A resonant scanning two-photon microscope (Scientifica) was used for calcium imaging,
+    recording 512×512 pixel frames
+  - CaImAn an open source tool for scalable calcium imaging data analysis
+  reasoning: Head-fixed two-photon calcium imaging in CA1 with a Scientifica resonant
+    scanning microscope; no miniature microscope, Miniscope, Minian or other UCLA
+    Miniscope tool appears in the full text. The Golshani lab citation to Cai et al.
+    2016 is not present as a tool use, so the paper is unrelated to the tool family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:54+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317992+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:54+00:00'
+abstract: Hippocampal spiking sequences encode external stimuli and spatiotemporal
+  intervals, linking sequential experiences in memory, but the dynamics controlling
+  the emergence and stability of such diverse representations remain unclear. Using
+  two-photon calcium imaging in CA1 while mice performed an olfactory working-memory
+  task, we recorded stimulus-specific sequences of "odor-cells" encoding olfactory
+  stimuli followed by "time-cells" encoding time points in the ensuing delay. Odor-cells
+  were reliably activated and retained stable fields during changes in trial structure
+  and across days. Time-cells exhibited sparse and dynamic fields that remapped in
+  both cases. During task training, but not in untrained task exposure, time-cell
+  ensembles increased in size, whereas odor-cell numbers remained stable. Over days,
+  sequences drifted to new populations with cell activity progressively converging
+  to a field and then diverging from it. Therefore, CA1 employs distinct regimes to
+  encode external cues versus their variable temporal relationships, which may be
+  necessary to construct maps of sequential experiences.
+abstract_source: europepmc

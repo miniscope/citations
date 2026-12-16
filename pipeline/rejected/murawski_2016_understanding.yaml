@@ -1,0 +1,80 @@
+doi: 10.1016/j.neulet.2016.11.046
+openalex_id: W2952590280
+pmid: null
+pmcid: PMC6836723
+title: 'Understanding the contributions of visual stimuli to contextual fear conditioning:
+  A proof-of-concept study using LCD screens'
+authors:
+- first: Nathen J.
+  last: Murawski
+- first: Arun
+  last: Asok
+journal: Neuroscience Letters
+publication_year: 2016
+publication_date: '2016-11-22'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/6836723
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Murawski_2017, title={Understanding the contributions of visual
+  stimuli to contextual fear conditioning: A proof-of-concept study using LCD screens},
+  volume={637}, ISSN={0304-3940}, url={http://dx.doi.org/10.1016/j.neulet.2016.11.046},
+  DOI={10.1016/j.neulet.2016.11.046}, journal={Neuroscience Letters}, publisher={Elsevier
+  BV}, author={Murawski, Nathen J. and Asok, Arun}, year={2017}, month=Jan, pages={80–84}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we coupled the context pre-exposure facilitation effect (CPFE) fear conditioning
+    paradigm with presentations of distinct visual scenes displayed on 4 LCD screens
+    surrounding a conditioning chamber
+  reasoning: Behavioral fear-conditioning study in rats using LCD screens as visual
+    context; the full text has no mention of miniscope, miniature microscope, Inscopix,
+    UCLA or any imaging tool. It cites the seed paper only for background, with no
+    connection to the UCLA Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:51+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322442+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:51+00:00'
+abstract: The precise contribution of visual information to contextual fear learning
+  and discrimination has remained elusive. To better understand this contribution,
+  we coupled the context pre-exposure facilitation effect (CPFE) fear conditioning
+  paradigm with presentations of distinct visual scenes displayed on 4 LCD screens
+  surrounding a conditioning chamber. Adult male Long-Evans rats received non-reinforced
+  context pre-exposure on Day 1, an immediate 1.5mA foot shock on Day 2, and a non-reinforced
+  context test on Day 3. Rats were pre-exposed to either digital Context (dCtx) A,
+  dCtx B, a distinct Ctx C, or no context on Day 1. Digital context A and B were identical
+  except for the visual image displayed on the LCD screens. Immediate shock and retention
+  testing occurred in dCtx A. Rats pre-exposed dCtx A showed the CPFE with significantly
+  higher levels of freezing compared to controls. Rats pre-exposed to Context B failed
+  to show the CPFE, with freezing that did not highly differ from controls. These
+  results suggest that visual information contributes to contextual fear learning
+  and that visual components of the context can be manipulated via LCD screens. Our
+  approach offers a simple modification to contextual fear conditioning paradigms
+  whereby the visual features of a context can be manipulated to better understand
+  the factors that contribute to contextual fear discrimination and generalization.
+abstract_source: europepmc

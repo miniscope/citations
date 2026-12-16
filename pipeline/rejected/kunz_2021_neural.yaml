@@ -1,0 +1,99 @@
+doi: 10.1016/j.neuron.2021.06.019
+openalex_id: W3182972866
+pmid: null
+pmcid: PMC8518022
+title: A neural code for egocentric spatial maps in the human medial temporal lobe
+authors:
+- first: Lukas
+  last: Kunz
+- first: Armin
+  last: Brandt
+- first: Peter C.
+  last: Reinacher
+- first: Bernhard P.
+  last: Staresina
+- first: Eric T.
+  last: Reifenstein
+- first: Christoph T.
+  last: Weidemann
+- first: Nora A.
+  last: Herweg
+- first: Ansh
+  last: Patel
+- first: Melina
+  last: Tsitsiklis
+- first: Richard
+  last: Kempter
+- first: Michael J.
+  last: Kahana
+- first: Andreas
+  last: Schulze‐Bonhage
+- first: Joshua
+  last: Jacobs
+journal: Neuron
+publication_year: 2021
+publication_date: '2021-07-14'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/8518022
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kunz_2021, title={A neural code for egocentric spatial maps
+  in the human medial temporal lobe}, volume={109}, ISSN={0896-6273}, url={http://dx.doi.org/10.1016/j.neuron.2021.06.019},
+  DOI={10.1016/j.neuron.2021.06.019}, number={17}, journal={Neuron}, publisher={Elsevier
+  BV}, author={Kunz, Lukas and Brandt, Armin and Reinacher, Peter C. and Staresina,
+  Bernhard P. and Reifenstein, Eric T. and Weidemann, Christoph T. and Herweg, Nora
+  A. and Patel, Ansh and Tsitsiklis, Melina and Kempter, Richard and Kahana, Michael
+  J. and Schulze-Bonhage, Andreas and Jacobs, Joshua}, year={2021}, month=sep, pages={2781–2796.e10}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - A neural code for egocentric spatial maps in the human medial temporal lobe
+  - we used human single-neuron recordings during virtual spatial navigation tasks
+  reasoning: Human single-neuron recordings in epilepsy patients during virtual navigation;
+    no miniscope, UCLA Miniscope, Inscopix or other miniature microscope is mentioned
+    anywhere in the full text. The paper has no connection to the tools and at most
+    cites rodent work for context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:52+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373479+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:52+00:00'
+abstract: Spatial navigation and memory rely on neural systems that encode places,
+  distances, and directions in relation to the external world or relative to the navigating
+  organism. Place, grid, and head-direction cells form key units of world-referenced,
+  allocentric cognitive maps, but the neural basis of self-centered, egocentric representations
+  remains poorly understood. Here, we used human single-neuron recordings during virtual
+  spatial navigation tasks to identify neurons providing a neural code for egocentric
+  spatial maps in the human brain. Consistent with previous observations in rodents,
+  these neurons represented egocentric bearings toward reference points positioned
+  throughout the environment. Egocentric bearing cells were abundant in the parahippocampal
+  cortex and supported vectorial representations of egocentric space by also encoding
+  distances toward reference points. Beyond navigation, the observed neurons showed
+  activity increases during spatial and episodic memory recall, suggesting that egocentric
+  bearing cells are not only relevant for navigation but also play a role in human
+  memory.
+abstract_source: europepmc

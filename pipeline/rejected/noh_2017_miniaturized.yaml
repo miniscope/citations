@@ -1,0 +1,100 @@
+doi: 10.1002/smll.201702479
+openalex_id: W2775073604
+pmid: null
+pmcid: PMC5912318
+title: Miniaturized, Battery‐Free Optofluidic Systems with Potential for Wireless
+  Pharmacology and Optogenetics
+authors:
+- first: Kyung Nim
+  last: Noh
+- first: Sung Il
+  last: Park
+- first: Raza
+  last: Qazi
+- first: Zhanan
+  last: Zou
+- first: Aaron D.
+  last: Mickle
+- first: Jose G.
+  last: Grajales‐Reyes
+- first: Kyung‐In
+  last: Jang
+- first: Robert W.
+  last: Gereau
+- first: Jianliang
+  last: Xiao
+- first: John A.
+  last: Rogers
+- first: Jae‐Woong
+  last: Jeong
+journal: Small
+publication_year: 2017
+publication_date: '2017-12-07'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/5912318
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Noh_2017, title={Miniaturized, Battery‐Free Optofluidic Systems
+  with Potential for Wireless Pharmacology and Optogenetics}, volume={14}, ISSN={1613-6829},
+  url={http://dx.doi.org/10.1002/smll.201702479}, DOI={10.1002/smll.201702479}, number={4},
+  journal={Small}, publisher={Wiley}, author={Noh, Kyung Nim and Park, Sung Il and
+  Qazi, Raza and Zou, Zhanan and Mickle, Aaron D. and Grajales‐Reyes, Jose G. and
+  Jang, Kyung‐In and Gereau, Robert W. and Xiao, Jianliang and Rogers, John A. and
+  Jeong, Jae‐Woong}, year={2017}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Optogenetics
+  - Wire-Free
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - a miniaturized, battery-free, soft optofluidic system that can provide wireless
+    drug delivery and optical stimulation
+  - The device integrates microscale inorganic light-emitting diodes and microfluidic
+    drug delivery systems
+  reasoning: Paper reports a battery-free, wireless optofluidic device built by the
+    Rogers/Jeong groups with microscale LEDs and drug delivery, not a UCLA Miniscope.
+    Full text has no mention of Miniscope, Inscopix, nVista, UCLA or any of the tool
+    aliases, so it does not use, extend, or build software for the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:09+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318037+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:09+00:00'
+abstract: Combination of optogenetics and pharmacology represents a unique approach
+  to dissect neural circuitry with high specificity and versatility. However, conventional
+  tools available to perform these experiments, such as optical fibers and metal cannula,
+  are limited due to their tethered operation and lack of biomechanical compatibility.
+  To address these issues, a miniaturized, battery-free, soft optofluidic system that
+  can provide wireless drug delivery and optical stimulation for spatiotemporal control
+  of the targeted neural circuit in freely behaving animals is reported. The device
+  integrates microscale inorganic light-emitting diodes and microfluidic drug delivery
+  systems with a tiny stretchable multichannel radiofrequency antenna, which not only
+  eliminates the need for bulky batteries but also offers fully wireless, independent
+  control of light and fluid delivery. This design enables a miniature (125 mm3 ),
+  lightweight (220 mg), soft, and flexible platform, thus facilitating seamless implantation
+  and operation in the body without causing disturbance of naturalistic behavior.
+  The proof-of-principle experiments and analytical studies validate the feasibility
+  and reliability of the fully implantable optofluidic systems for use in freely moving
+  animals, demonstrating its potential for wireless in vivo pharmacology and optogenetics.

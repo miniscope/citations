@@ -1,0 +1,152 @@
+doi: 10.1016/j.cub.2025.01.010
+openalex_id: W4407364223
+pmid: null
+pmcid: PMC11916606
+title: Transformations in prefrontal ensemble activity underlying rapid threat avoidance
+  learning
+authors:
+- first: Christopher
+  last: Gabriel
+- first: Tanya
+  last: Gupta
+- first: Asai
+  last: Sánchez-Fuentes
+- first: Zachary
+  last: Zeidler
+- first: Scott A.
+  last: Wilke
+- first: Laura A.
+  last: DeNardo
+journal: Current Biology
+publication_year: 2025
+publication_date: '2025-02-11'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.cub.2025.01.010
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Gabriel_2025, title={Transformations in prefrontal ensemble
+  activity underlying rapid threat avoidance learning}, volume={35}, ISSN={0960-9822},
+  url={http://dx.doi.org/10.1016/j.cub.2025.01.010}, DOI={10.1016/j.cub.2025.01.010},
+  number={5}, journal={Current Biology}, publisher={Elsevier BV}, author={Gabriel,
+  Christopher J. and Gupta, Tanya A. and Sánchez-Fuentes, Asai and Zeidler, Zachary
+  and Wilke, Scott A. and DeNardo, Laura A.}, year={2025}, month=Mar, pages={1128–1136.e4}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.95
+  paper_type: science
+  suggested_project: Miniscope V4, Miniscope DAQ, Minian
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  - Prefrontal Cortex
+  - Fear & Anxiety
+  proposed_keywords: []
+  tools_identified:
+  - Miniscope V4
+  - Miniscope DAQ
+  - Minian
+  evidence:
+  - On the recording day, a V4 miniscope was secured to the baseplate with a set screw
+  - Cell footprints and Ca2+ fluorescence time series were extracted from miniscope
+    recordings using a constrained non-negative matrix factorization algorithm in
+    Minian
+  - Behavior was simultaneously recorded using miniscope recording software to synchronize
+    the data streams ( https://github.com/Aharoni-Lab/Miniscope-DAQ-QT-Software )
+  reasoning: The Methods state that a V4 miniscope was used for PL calcium imaging
+    in freely behaving mice, with recordings synchronized by the Aharoni-Lab Miniscope-DAQ-QT
+    software and footprints extracted with Minian. This is direct use of the UCLA
+    Miniscope lineage across the full experiment.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:32+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321216+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:05:32+00:00'
+abstract: 'To survive, animals must rapidly learn to avoid aversive outcomes by predicting
+  threats and taking preemptive actions to avoid them. Often, this involves identifying
+  locations that are safe in the context of specific, impending threats and remaining
+  in those locations until the threat passes. Thus, animals quickly learn how threat-predicting
+  cues alter the implications of entering or leaving a safe location. The prelimbic
+  subregion (PL) of the medial prefrontal cortex (mPFC) integrates learned associations
+  to influence threat avoidance strategies. 1 1. Euston, D.R. ∙ Gruber, A.J. ∙ McNaughton,
+  B.L. The role of medial prefrontal cortex in memory and decision making Neuron.
+  2012; 76 :1057-1070 Full Text Full Text (PDF) Scopus (1061) PubMed Google Scholar
+  , 2 2. Giustino, T.F. ∙ Maren, S. The role of the medial prefrontal cortex in the
+  conditioning and extinction of fear Front. Behav. Neurosci. 2015; 9 , 298 Crossref
+  Scopus (393) PubMed Google Scholar , 3 3. Courtin, J. ∙ Chaudun, F. ∙ Rozeske, R.R.
+  ... Prefrontal parvalbumin interneurons shape neuronal activity to drive fear expression
+  Nature. 2014; 505 :92-96 Crossref Scopus (377) PubMed Google Scholar , 4 4. Dejean,
+  C. ∙ Courtin, J. ∙ Karalis, N. ... Prefrontal neuronal assemblies temporally control
+  fear behaviour Nature. 2016; 535 :420-424 Crossref Scopus (155) PubMed Google Scholar
+  , 5 5. Burgos-Robles, A. ∙ Vidal-Gonzalez, I. ∙ Quirk, G.J. Sustained conditioned
+  responses in prelimbic prefrontal neurons are correlated with fear expression and
+  extinction failure J. Neurosci. 2009; 29 :8474-8482 Crossref Scopus (407) PubMed
+  Google Scholar , 6 6. Cummings, K.A. ∙ Clem, R.L. Prefrontal somatostatin interneurons
+  encode fear memory Nat. Neurosci. 2020; 23 :61-74 Crossref Scopus (124) PubMed Google
+  Scholar , 7 7. Cummings, K.A. ∙ Bayshtok, S. ∙ Dong, T.N. ... Control of fear by
+  discrete prefrontal GABAergic populations encoding valence-specific information
+  Neuron. 2022; 110 :3036-3052.e5 Full Text Full Text (PDF) Scopus (31) PubMed Google
+  Scholar , 8 8. Zelikowsky, M. ∙ Hersman, S. ∙ Chawla, M.K. ... Neuronal ensembles
+  in amygdala, hippocampus, and prefrontal cortex track differential components of
+  contextual fear J. Neurosci. 2014; 34 :8462-8466 Crossref Scopus (174) PubMed Google
+  Scholar , 9 9. Kajs, B.L. ∙ Loewke, A.C. ∙ Dorsch, J.M. ... Divergent encoding of
+  active avoidance behavior in corticostriatal and corticolimbic projections Sci.
+  Rep. 2022; 12 , 10731 Crossref Scopus (6) PubMed Google Scholar , 10 10. Gongwer,
+  M.W. ∙ Klune, C.B. ∙ Couto, J. ... Brain-wide projections and differential encoding
+  of prefrontal neuronal classes underlying learned and innate threat avoidance J.
+  Neurosci. 2023; 43 :5810-5830 Crossref Scopus (9) PubMed Google Scholar , 11 11.
+  Ehret, B. ∙ Boehringer, R. ∙ Amadei, E.A. ... Population-level coding of avoidance
+  learning in medial prefrontal cortex Nat. Neurosci. 2024; 27 :1805-1815 Crossref
+  Scopus (2) PubMed Google Scholar , 12 12. Jercog, D. ∙ Winke, N. ∙ Sung, K. ...
+  Dynamical prefrontal population coding during defensive behaviours Nature. 2021;
+  595 :690-694 Crossref Scopus (38) PubMed Google Scholar These processes become dysfunctional
+  in mood and anxiety disorders, which are characterized by excessive avoidance. 13
+  13. Kenwood, M.M. ∙ Kalin, N.H. ∙ Barbas, H. The prefrontal cortex, pathological
+  anxiety, and anxiety disorders Neuropsychopharmacology. 2022; 47 :260-275 Crossref
+  Scopus (134) PubMed Google Scholar , 14 14. Hare, B.D. ∙ Duman, R.S. Prefrontal
+  cortex circuits in depression and anxiety: contribution of discrete neuronal populations
+  and target regions Mol. Psychiatry. 2020; 25 :2742-2758 Crossref Scopus (234) PubMed
+  Google Scholar Prior work largely focused on the role of PL activity in avoidance
+  behaviors that are fully established, 12 12. Jercog, D. ∙ Winke, N. ∙ Sung, K. ...
+  Dynamical prefrontal population coding during defensive behaviours Nature. 2021;
+  595 :690-694 Crossref Scopus (38) PubMed Google Scholar , 15 15. Bravo-Rivera, C.
+  ∙ Roman-Ortiz, C. ∙ Brignoni-Perez, E. ... Neural structures mediating expression
+  and extinction of platform-mediated avoidance J. Neurosci. 2014; 34 :9736-9742 Crossref
+  Scopus (147) PubMed Google Scholar , 16 16. Diehl, M.M. ∙ Bravo-Rivera, C. ∙ Rodriguez-Romaguera,
+  J. ... Active avoidance requires inhibitory signaling in the rodent prelimbic prefrontal
+  cortex eLife. 2018; 7 , e34657 Crossref Scopus (57) PubMed Google Scholar , 17 17.
+  Diehl, M.M. ∙ Iravedra-Garcia, J.M. ∙ Morán-Sierra, J. ... Divergent projections
+  of the prelimbic cortex bidirectionally regulate active avoidance eLife. 2020; 9
+  , e59281 Crossref Scopus (43) PubMed Google Scholar leaving the prefrontal mechanisms
+  driving avoidance learning poorly understood. To determine when and how learning-related
+  changes emerge, we recorded PL neural activity using miniscope Ca 2+ imaging 18
+  18. Ghosh, K.K. ∙ Burns, L.D. ∙ Cocker, E.D. ... Miniaturized integration of a fluorescence
+  microscope Nat. Methods. 2011; 8 :871-878 Crossref Scopus (875) PubMed Google Scholar
+  , 19 19. Cai, D.J. ∙ Aharoni, D. ∙ Shuman, T. ... A shared neural ensemble links
+  distinct contextual memories encoded close in time Nature. 2016; 534 :115-118 Crossref
+  Scopus (613) PubMed Google Scholar as mice rapidly learned to avoid a cued threat
+  by accessing a safe location. Early in learning, PL population dynamics accurately
+  predicted trial outcomes and tracked individual learning rates. Once behavioral
+  performance stabilized, neurons that encoded avoidance behaviors or risky exploration
+  were strongly modulated by the conditioned tone. Our findings reveal that, during
+  avoidance learning, the PL rapidly generates novel representations of whether mice
+  will take avoidance or exploratory actions during an impending threat. We reveal
+  the sequence of transformations that unfold in the PL and how they relate to individual
+  learning rates.'

@@ -1,0 +1,101 @@
+doi: 10.1038/s41593-019-0361-z
+openalex_id: W2935468986
+pmid: null
+pmcid: PMC6705137
+title: Distinct hippocampal engrams control extinction and relapse of fear memory
+authors:
+- first: Anthony F.
+  last: Lacagnina
+- first: Emma T.
+  last: Brockway
+- first: Chelsea R.
+  last: Crovetti
+- first: Francis
+  last: Shue
+- first: Meredith J.
+  last: McCarty
+- first: Kevin P.
+  last: Sattler
+- first: Sean C.
+  last: Lim
+- first: Sofia Leal
+  last: Santos
+- first: Christine A.
+  last: Denny
+- first: Michael R.
+  last: Drew
+journal: Nature Neuroscience
+publication_year: 2019
+publication_date: '2019-04-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/6705137
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lacagnina_2019, title={Distinct hippocampal engrams control
+  extinction and relapse of fear memory}, volume={22}, ISSN={1546-1726}, url={http://dx.doi.org/10.1038/s41593-019-0361-z},
+  DOI={10.1038/s41593-019-0361-z}, number={5}, journal={Nature Neuroscience}, publisher={Springer
+  Science and Business Media LLC}, author={Lacagnina, Anthony F. and Brockway, Emma
+  T. and Crovetti, Chelsea R. and Shue, Francis and McCarty, Meredith J. and Sattler,
+  Kevin P. and Lim, Sean C. and Santos, Sofia Leal and Denny, Christine A. and Drew,
+  Michael R.}, year={2019}, month=Apr, pages={753–761} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Memory
+  - Fear & Anxiety
+  - Hippocampus
+  - Optogenetics
+  - Ensemble Tagging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We used activity-dependent neural tagging to investigate representations of fear
+    and extinction memories in the dentate gyrus.
+  - Optogenetic inhibition of neurons that were active during extinction training
+    increased fear after extinction training
+  reasoning: Full text (PMC manuscript) uses activity-dependent neural tagging, optogenetic
+    inhibition and stimulation, and cell-reactivation histology in dentate gyrus.
+    A search of the full text finds no mention of miniscope, miniature microscope,
+    Inscopix, GRIN-lens imaging, or any UCLA tool, so the paper does not use or extend
+    the Miniscope family. It is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:10+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317644+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:10+00:00'
+abstract: Learned fear often relapses after extinction, suggesting that extinction
+  training generates a new memory that coexists with the original fear memory; however,
+  the mechanisms governing the expression of competing fear and extinction memories
+  remain unclear. We used activity-dependent neural tagging to investigate representations
+  of fear and extinction memories in the dentate gyrus. We demonstrate that extinction
+  training suppresses reactivation of contextual fear engram cells while activating
+  a second ensemble, a putative extinction engram. Optogenetic inhibition of neurons
+  that were active during extinction training increased fear after extinction training,
+  whereas silencing neurons that were active during fear training reduced spontaneous
+  recovery of fear. Optogenetic stimulation of fear acquisition neurons increased
+  fear, while stimulation of extinction neurons suppressed fear and prevented spontaneous
+  recovery. Our results indicate that the hippocampus generates a fear extinction
+  representation and that interactions between hippocampal fear and extinction representations
+  govern the suppression and relapse of fear after extinction.
+abstract_source: europepmc

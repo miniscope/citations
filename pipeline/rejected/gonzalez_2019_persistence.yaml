@@ -1,0 +1,79 @@
+doi: 10.1126/science.aav9199
+openalex_id: W2969678152
+pmid: null
+pmcid: null
+title: Persistence of neuronal representations through time and damage in the hippocampus
+authors:
+- first: Walter G.
+  last: Gonzalez
+- first: Hanwen
+  last: Zhang
+- first: Anna
+  last: Harutyunyan
+- first: Carlos
+  last: Lois
+journal: Science
+publication_year: 2019
+publication_date: '2019-08-23'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Gonzalez_2019, title={Persistence of neuronal representations
+  through time and damage in the hippocampus}, volume={365}, ISSN={1095-9203}, url={http://dx.doi.org/10.1126/science.aav9199},
+  DOI={10.1126/science.aav9199}, number={6455}, journal={Science}, publisher={American
+  Association for the Advancement of Science (AAAS)}, author={Gonzalez, Walter G.
+  and Zhang, Hanwen and Harutyunyan, Anna and Lois, Carlos}, year={2019}, month=Aug,
+  pages={821–825} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  - Calcium Imaging
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The power of the 470 nm blue LED on the miniscope was measured to produce 500-700
+  - An open source, wireless capable miniature microscope system. J. Neural Eng.
+  reasoning: Original research using GRIN-lens calcium imaging in CA1 with a miniature
+    microscope. The Methods cite Liberti et al. 2017 (the Gardner lab open-source
+    wireless miniature microscope) and Ghosh et al. 2011, not the UCLA Miniscope lineage,
+    and the paper does not use Inscopix or UCLA hardware. Cai et al. 2016 appears
+    only as context for memory-encoding ideas, so the paper is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:18+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317975+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:18+00:00'
+abstract: How do neurons encode long-term memories? Bilateral imaging of neuronal
+  activity in the mouse hippocampus reveals that, from one day to the next, ~40% of
+  neurons change their responsiveness to cues, but thereafter only 1% of cells change
+  per day. Despite these changes, neuronal responses are resilient to a lack of exposure
+  to a previously completed task or to hippocampus lesions. Unlike individual neurons,
+  the responses of which change after a few days, groups of neurons with inter- and
+  intrahemispheric synchronous activity show stable responses for several weeks. The
+  likelihood that a neuron maintains its responsiveness across days is proportional
+  to the number of neurons with which its activity is synchronous. Information stored
+  in individual neurons is relatively labile, but it can be reliably stored in networks
+  of synchronously active neurons.

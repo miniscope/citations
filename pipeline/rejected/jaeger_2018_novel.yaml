@@ -1,0 +1,99 @@
+doi: 10.1038/s41467-018-05418-8
+openalex_id: W2886578055
+pmid: null
+pmcid: PMC6079101
+title: A novel environment-evoked transcriptional signature predicts reactivity in
+  single dentate granule neurons
+authors:
+- first: Baptiste N.
+  last: Jaeger
+- first: Sara B.
+  last: Linker
+- first: Sarah
+  last: Parylak
+- first: Jerika J.
+  last: Barron
+- first: Iryna S.
+  last: Gallina
+- first: Christian D
+  last: Saavedra
+- first: Conor
+  last: Fitzpatrick
+- first: Christina
+  last: Lim
+- first: Simon T.
+  last: Schafer
+- first: Benjamin
+  last: Lacar
+- first: Sebastian
+  last: Jessberger
+- first: Fred H.
+  last: Gage
+journal: Nature Communications
+publication_year: 2018
+publication_date: '2018-07-31'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-018-05418-8.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Jaeger_2018, title={A novel environment-evoked transcriptional
+  signature predicts reactivity in single dentate granule neurons}, volume={9}, ISSN={2041-1723},
+  url={http://dx.doi.org/10.1038/s41467-018-05418-8}, DOI={10.1038/s41467-018-05418-8},
+  number={1}, journal={Nature Communications}, publisher={Springer Science and Business
+  Media LLC}, author={Jaeger, Baptiste N. and Linker, Sara B. and Parylak, Sarah L.
+  and Barron, Jerika J. and Gallina, Iryna S. and Saavedra, Christian D. and Fitzpatrick,
+  Conor and Lim, Christina K. and Schafer, Simon T. and Lacar, Benjamin and Jessberger,
+  Sebastian and Gage, Fred H.}, year={2018}, month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified:
+  - none
+  evidence:
+  - One hour after novel environment exposure, sparsely active dentate granule (DG)
+    neurons had a much stronger transcriptional response
+  - we isolated mouse hippocampal populations with different activity levels and used
+    single nucleus RNA-seq
+  reasoning: Single-nucleus RNA-seq study of activity-induced transcription in mouse
+    hippocampal neurons after novel environment exposure. The full text has no mention
+    of miniscope, miniature microscope, Inscopix, or UCLA hardware or software, so
+    the paper does not use or build any tool in the family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:05+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318372+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:05+00:00'
+abstract: Activity-induced remodeling of neuronal circuits is critical for memory
+  formation. This process relies in part on transcription, but neither the rate of
+  activity nor baseline transcription is equal across neuronal cell types. In this
+  study, we isolated mouse hippocampal populations with different activity levels
+  and used single nucleus RNA-seq to compare their transcriptional responses to activation.
+  One hour after novel environment exposure, sparsely active dentate granule (DG)
+  neurons had a much stronger transcriptional response compared to more highly active
+  CA1 pyramidal cells and vasoactive intestinal polypeptide (VIP) interneurons. Activity
+  continued to impact transcription in DG neurons up to 5 h, with increased heterogeneity.
+  By re-exposing the mice to the same environment, we identified a unique transcriptional
+  signature that selects DG neurons for reactivation upon re-exposure to the same
+  environment. These results link transcriptional heterogeneity to functional heterogeneity
+  and identify a transcriptional correlate of memory encoding in individual DG neurons.

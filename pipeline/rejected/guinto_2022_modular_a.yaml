@@ -1,0 +1,117 @@
+doi: 10.1117/1.jbo.27.2.026501
+openalex_id: W4212774892
+pmid: null
+pmcid: PMC8843356
+title: Modular head-mounted cortical imaging device for chronic monitoring of intrinsic
+  signals in mice
+authors:
+- first: Mark Christian
+  last: Guinto
+- first: Makito
+  last: Haruta
+- first: Yuki
+  last: Kurauchi
+- first: Taisuke
+  last: Saigo
+- first: Kazuki
+  last: Kurasawa
+- first: Sumika
+  last: Ryu
+- first: Yasumi
+  last: Ohta
+- first: Mamiko
+  last: Kawahara
+- first: Hironari
+  last: Takehara
+- first: Hiroyuki
+  last: Tashiro
+- first: Kiyotaka
+  last: Sasagawa
+- first: Hiroshi
+  last: Katsuki
+- first: Jun
+  last: Ohta
+journal: Journal of Biomedical Optics
+publication_year: 2022
+publication_date: '2022-02-14'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.spiedigitallibrary.org/journals/journal-of-biomedical-optics/volume-27/issue-2/026501/Modular-head-mounted-cortical-imaging-device-for-chronic-monitoring-of/10.1117/1.JBO.27.2.026501.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Guinto_2022, title={Modular head-mounted cortical imaging device
+  for chronic monitoring of intrinsic signals in mice}, volume={27}, ISSN={1560-2281},
+  url={http://dx.doi.org/10.1117/1.jbo.27.2.026501}, DOI={10.1117/1.jbo.27.2.026501},
+  number={02}, journal={Journal of Biomedical Optics}, publisher={SPIE-Intl Soc Optical
+  Eng}, author={Guinto, Mark Christian and Haruta, Makito and Kurauchi, Yuki and Saigo,
+  Taisuke and Kurasawa, Kazuki and Ryu, Sumika and Ohta, Yasumi and Kawahara, Mamiko
+  and Takehara, Hironari and Tashiro, Hiroyuki and Sasagawa, Kiyotaka and Katsuki,
+  Hiroshi and Ohta, Jun}, year={2022}, month=Feb, pages={1–20} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - UCLA miniScope V4 (pioneering open-source platform; high-resolution achromatic
+    optics and automatic focus, 2.6 g)
+  - a 0.54-g, compact, CMOS-based, head-mounted imager
+  reasoning: Describes the authors' own 0.54 g CMOS head-mounted imager for intrinsic
+    optical signal imaging in mice, not a UCLA Miniscope. The UCLA miniScope V4 appears
+    only in the introduction's list of state-of-the-art miniature microscopes, with
+    no use, modification or review of it.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:15+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374808+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:15+00:00'
+abstract: 'SIGNIFICANCE: Intrinsic optical signals (IOS) generated in the cortical
+  tissue as a result of various interacting metabolic processes are used extensively
+  to elucidate the underlying mechanisms that govern neurovascular coupling. However,
+  current IOS measurements still often rely on bulky, tabletop imaging systems, and
+  there remains a dearth of studies in freely moving subjects. Lightweight, miniature
+  head-mounted imaging devices provide unique opportunities for investigating cortical
+  dynamics in small animals under a variety of naturalistic behavioral settings. AIM:
+  The aim of this work was to monitor IOS in the somatosensory cortex of wild-type
+  mice by developing a lightweight, biocompatible imaging device that readily lends
+  itself to animal experiments in freely moving conditions. APPROACH: Herein we describe
+  a method for realizing long-term IOS imaging in mice using a 0.54-g, compact, CMOS-based,
+  head-mounted imager. The two-part module, consisting of a tethered sensor plate
+  and a base plate, allows facile assembly prior to imaging sessions and disassembly
+  when the sensor is not in use. LEDs integrated into the device were chosen to illuminate
+  the cortical mantle at two different wavelengths in the visible regime (λcenter:
+  535 and 625 nm) for monitoring volume- and oxygenation state-dependent changes in
+  the IOS, respectively. To test whether the system can detect robust cortical responses,
+  we recorded sensory-evoked IOS from mechanical stimulation of the hindlimbs (HL)
+  of anesthetized mice in both acute and long-term implantation conditions. RESULTS:
+  Cortical IOS recordings in the primary somatosensory cortex hindlimb receptive field
+  (S1HL) of anesthetized mice under green and red LED illumination revealed robust,
+  multiphasic profiles that were time-locked to the mechanical stimulation of the
+  contralateral plantar hindpaw. Similar intrinsic signal profiles observed in S1HL
+  at 40 days postimplantation demonstrated the viability of the approach for long-term
+  imaging. Immunohistochemical analysis showed that the brain tissue did not exhibit
+  appreciable immune response due to the device implantation and operation. A proof-of-principle
+  imaging session in a freely behaving mouse showed minimal locomotor impediment for
+  the animal and also enabled estimation of blood flow speed. CONCLUSIONS: We demonstrate
+  the utility of a miniature cortical imaging device for monitoring IOS and related
+  hemodynamic processes in both anesthetized and freely moving mice, cueing potential
+  for applications to some neuroscientific studies of sensation and naturalistic behavior.'

@@ -1,0 +1,110 @@
+doi: 10.1007/s12035-025-05020-2
+openalex_id: W4410519612
+pmid: null
+pmcid: null
+title: Hippocampal Interneurons Shape Spatial Coding Alterations in Neurological Disorders
+authors:
+- first: Juliane Midori
+  last: Ikebara
+- first: RAFAEL DA SILVA
+  last: JORGE
+- first: Luciana Simões Rafagnin
+  last: Marinho
+- first: Guilherme Shigueto Vilar
+  last: Higa
+- first: Avishek
+  last: Adhikari
+- first: Fernando MCV
+  last: Reis
+- first: Fernando S.
+  last: Borges
+- first: Henning
+  last: Ulrich
+- first: Silvia Honda
+  last: Takada
+- first: Roberto De
+  last: Pasquale
+- first: Alexandre Hiroaki
+  last: Kihara
+journal: Molecular Neurobiology
+publication_year: 2025
+publication_date: '2025-05-20'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Ikebara_2025, title={Hippocampal Interneurons Shape Spatial
+  Coding Alterations in Neurological Disorders}, volume={62}, ISSN={1559-1182}, url={http://dx.doi.org/10.1007/s12035-025-05020-2},
+  DOI={10.1007/s12035-025-05020-2}, number={11}, journal={Molecular Neurobiology},
+  publisher={Springer Science and Business Media LLC}, author={Ikebara, Juliane Midori
+  and Jorge, Renata Silva and Marinho, Luciana Simões Rafagnin and Higa, Guilherme
+  Shigueto Vilar and Adhikari, Avishek and Reis, Fernando M. C. V. and Borges, Fernando
+  S. and Ulrich, Henning and Takada, Silvia Honda and De Pasquale, Roberto and Kihara,
+  Alexandre Hiroaki}, year={2025}, month=may, pages={14777–14800} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.8
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  - Place Cells
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - By leveraging cutting-edge techniques such as in vivo calcium imaging and optogenetics,
+    new evidence suggests that INs encode spatial information
+  reasoning: Review of hippocampal interneuron subtypes in spatial coding and neurological
+    disorders. Only generic techniques (in vivo calcium imaging, optogenetics) are
+    named in the abstract, with no mention of UCLA Miniscope or any miniature microscope.
+    No full text was available, so this verdict rests on the abstract alone.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:54+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.376346+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:54+00:00'
+abstract: Hippocampal interneurons (INs) play a fundamental role in regulating neural
+  oscillations, modulating excitatory circuits, and shaping spatial representation.
+  While historically overshadowed by excitatory pyramidal cells in spatial coding
+  research, recent advances have demonstrated that inhibitory INs not only coordinate
+  network dynamics but also contribute directly to spatial information processing.
+  This review aims to provide a novel integrative perspective on how distinct IN subtypes
+  participate in spatial coding and how their dysfunction contributes to cognitive
+  deficits in neurological disorders such as epilepsy, Alzheimer's disease (AD), traumatic
+  brain injury (TBI), and cerebral hypoxia-ischemia. We synthesize recent findings
+  demonstrating that different IN classes-including parvalbumin (PV)-, somatostatin
+  (SST)-, cholecystokinin (CCK)-, and calretinin (CR)-expressing neurons-exhibit spatially
+  selective activity, challenging traditional views of spatial representation, and
+  influence memory consolidation through network-level interactions. By leveraging
+  cutting-edge techniques such as in vivo calcium imaging and optogenetics, new evidence
+  suggests that INs encode spatial information with a level of specificity previously
+  attributed only to pyramidal cells. Furthermore, we investigate the impact of inhibitory
+  circuit dysfunction in neurological disorders, examining how disruptions in interneuronal
+  activity lead to impaired theta-gamma coupling, altered sharp wave ripples, and
+  destabilized place cell representations, ultimately resulting in spatial memory
+  deficits. This review advances the field by shifting the focus from pyramidal-centered
+  models to a more nuanced understanding of the hippocampal network, emphasizing the
+  active role of INs in spatial coding. By highlighting the translational potential
+  of targeting inhibitory circuits for therapeutic interventions, we propose novel
+  strategies for restoring hippocampal network function in neurological conditions.
+  Readers will gain a comprehensive understanding of the emerging role of INs in spatial
+  representation and the critical implications of their dysfunction, paving the way
+  for future research on interneuron-targeted treatments for cognitive disorders.
+abstract_source: europepmc

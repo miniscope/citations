@@ -1,0 +1,80 @@
+doi: 10.1007/s00429-019-02001-9
+openalex_id: W3003991052
+pmid: null
+pmcid: PMC8663021
+title: Investigating learning-related neural circuitry with chronic in vivo optical
+  imaging
+authors:
+- first: Christian
+  last: Lee
+- first: Laleh
+  last: Najafizadeh
+- first: David J.
+  last: Margolis
+journal: Brain Structure and Function
+publication_year: 2020
+publication_date: '2020-01-31'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/8663021
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lee_2020, title={Investigating learning-related neural circuitry
+  with chronic in vivo optical imaging}, volume={225}, ISSN={1863-2661}, url={http://dx.doi.org/10.1007/s00429-019-02001-9},
+  DOI={10.1007/s00429-019-02001-9}, number={2}, journal={Brain Structure and Function},
+  publisher={Springer Science and Business Media LLC}, author={Lee, Christian R. and
+  Najafizadeh, Laleh and Margolis, David J.}, year={2020}, month=Jan, pages={467–480}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Chronic Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - miniaturized head-mounted microscopes allow chronic imaging of population activity
+    during more naturalistic behaviors
+  - In a complementary approach, miniaturized head-mounted microscopes allow chronic
+    imaging
+  reasoning: Review of chronic in vivo cellular imaging across brain regions. Miniature
+    head-mounted microscopes are mentioned only in passing as a general approach,
+    citing Cai et al. 2016 among others. No UCLA Miniscope, Minian or other tool in
+    the family is used, built or discussed in depth, so this is scientific context
+    only.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:13+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321749+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:13+00:00'
+abstract: Fundamental aspects of brain function, including development, plasticity,
+  learning, and memory, can take place over time scales of days to years. Chronic
+  in vivo imaging of neural activity with cellular resolution is a powerful method
+  for tracking the long-term activity of neural circuits. We review recent advances
+  in our understanding of neural circuit function from diverse brain regions that
+  have been enabled by chronic in vivo cellular imaging. Insight into the neural basis
+  of learning and decision-making, in particular, benefit from the ability to acquire
+  longitudinal data from genetically identified neuronal populations, deep brain areas,
+  and subcellular structures. We propose that combining chronic imaging with further
+  experimental and computational innovations will advance our understanding of the
+  neural circuit mechanisms of brain function.
+abstract_source: europepmc

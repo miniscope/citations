@@ -1,0 +1,85 @@
+doi: 10.1016/j.csbj.2022.07.052
+openalex_id: W4289526219
+pmid: null
+pmcid: PMC9379862
+title: 'Looking to the stars for answers: Strategies for determining how astrocytes
+  influence neuronal activity'
+authors:
+- first: Jacqueline E.
+  last: Paniccia
+- first: James M.
+  last: Otis
+- first: Michael D.
+  last: Scofield
+journal: Computational and Structural Biotechnology Journal
+publication_year: 2022
+publication_date: '2022-01-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.csbj.2022.07.052
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Paniccia_2022, title={Looking to the stars for answers: Strategies
+  for determining how astrocytes influence neuronal activity}, volume={20}, ISSN={2001-0370},
+  url={http://dx.doi.org/10.1016/j.csbj.2022.07.052}, DOI={10.1016/j.csbj.2022.07.052},
+  journal={Computational and Structural Biotechnology Journal}, publisher={American
+  Association for the Advancement of Science (AAAS)}, author={Paniccia, Jacqueline
+  E. and Otis, James M. and Scofield, Michael D.}, year={2022}, month=Jan, pages={4146–4156}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - While miniscopes are light-weight and allow for visualization of deep brain neuronal
+    dynamics in freely moving animals
+  reasoning: Mini review of astrocytic Ca2+ imaging strategies. The only miniscope
+    mention is a passing sentence on head-mounted miniscope imaging in freely moving
+    animals, citing generic work with no UCLA Miniscope, Minian or other tool named.
+    The review does not engage with the Miniscope project.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:33+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321838+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:33+00:00'
+abstract: Astrocytes are critical components of neural circuits positioned in close
+  proximity to the synapse, allowing them to rapidly sense and respond to neuronal
+  activity. One repeatedly observed biomarker of astroglial activation is an increase
+  in intracellular Ca2+ levels. These astroglial Ca2+ signals are often observed spreading
+  throughout various cellular compartments from perisynaptic astroglial processes,
+  to major astrocytic branches and on to the soma or cell body. Here we review recent
+  evidence demonstrating that astrocytic Ca2+ events are remarkably heterogeneous
+  in both form and function, propagate through the astroglial syncytia, and are directly
+  linked to the ability of astroglia to influence local neuronal activity. As many
+  of the cellular functions of astroglia can be linked to intracellular Ca2+ signaling,
+  and the diversity and heterogeneity of these events becomes more apparent, there
+  is an increasing need for novel experimental strategies designed to better understand
+  the how these signals evolve in parallel with neuronal activity. Here we review
+  the recent advances that enable the characterization of both subcellular and population-wide
+  astrocytic Ca2+ dynamics. Additionally, we also outline the experimental design
+  required for simultaneous in vivo Ca2+ imaging in the context of neuronal or astroglial
+  manipulation, highlighting new experimental strategies made possible by recent advances
+  in viral vector, imaging, and quantification technologies. Through combined usage
+  of these reagents and methodologies, we provide a conceptual framework to study
+  how astrocytes functionally integrate into neural circuits and to what extent they
+  influence and direct the synaptic activity underlying behavioral responses.

@@ -1,0 +1,81 @@
+doi: 10.1016/j.nlm.2020.107317
+openalex_id: W3090640644
+pmid: null
+pmcid: PMC7655622
+title: 'Generalization and the hippocampus: More than one story?'
+authors:
+- first: Dagmar
+  last: Zeithamová
+- first: Caitlin R.
+  last: Bowman
+journal: Neurobiology of Learning and Memory
+publication_year: 2020
+publication_date: '2020-09-30'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/7655622
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zeithamova_2020, title={Generalization and the hippocampus:
+  More than one story?}, volume={175}, ISSN={1074-7427}, url={http://dx.doi.org/10.1016/j.nlm.2020.107317},
+  DOI={10.1016/j.nlm.2020.107317}, journal={Neurobiology of Learning and Memory},
+  publisher={Elsevier BV}, author={Zeithamova, Dagmar and Bowman, Caitlin R.}, year={2020},
+  month=Nov, pages={107317} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The current review provides an overview of hippocampal-based generalization in
+    two lines of research-episodic inference and categorization-and discusses evidence
+    for four candidate mechanisms and representational schemes that may underpin such
+    generalization.
+  reasoning: Full-text review of hippocampal generalization (episodic inference and
+    categorization) with no mention of miniscopes, UCLA Miniscope, Minian or any miniature
+    microscope. It cites the seed Cai et al. 2016 only for scientific context, so
+    it is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:26+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318179+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:26+00:00'
+abstract: Memory-based cognition depends on both the ability to remember specific
+  details of individual experiences and the ability to combine information across
+  experiences to generalize and derive new knowledge. A hippocampal role in rapid
+  encoding of specific events is long established. More recent research also demonstrates
+  hippocampal contributions to generalization, but their nature is still debated.
+  The current review provides an overview of hippocampal-based generalization in two
+  lines of research-episodic inference and categorization-and discusses evidence for
+  four candidate mechanisms and representational schemes that may underpin such generalization.
+  We highlight evidence showing that the hippocampus contributes specific memories
+  to generalization decisions, but also forms generalized representations that integrate
+  information across experiences. Multiple views are currently plausible of how such
+  generalized representations form and relate to specific memories. Future research
+  that uses behavioral and neural indices of both generalization and specificity may
+  help resolve between the candidate generalization mechanisms, with the possibility
+  that more than one view of hippocampal-based generalization may be valid. Importantly,
+  all views share the emphasis on the broader role of the hippocampus in cognition
+  that goes beyond remembering the past.
+abstract_source: europepmc

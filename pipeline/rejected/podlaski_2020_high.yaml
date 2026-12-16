@@ -1,0 +1,91 @@
+doi: 10.1101/2020.01.08.898528
+openalex_id: W3000585534
+pmid: null
+pmcid: null
+title: High capacity and dynamic accessibility in associative memory networks with
+  context-dependent neuronal and synaptic gating
+authors:
+- first: William F.
+  last: Podlaski
+- first: Everton J.
+  last: Agnes
+- first: Tim P.
+  last: Vogels
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2020
+publication_date: '2020-01-09'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2020/01/09/2020.01.08.898528.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Podlaski_2020, title={High capacity and dynamic accessibility
+  in associative memory networks with context-dependent neuronal and synaptic gating},
+  url={http://dx.doi.org/10.1101/2020.01.08.898528}, DOI={10.1101/2020.01.08.898528},
+  publisher={openRxiv}, author={Podlaski, William F. and Agnes, Everton J. and Vogels,
+  Tim P.}, year={2020}, month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we bring this dynamic nature of memory to the fore by introducing a novel model
+    of associative memory
+  reasoning: Theoretical associative memory network paper (context-dependent neuronal
+    and synaptic gating) with no experiments and no miniscope or calcium imaging content.
+    The full text has no mention of miniscope, Inscopix, UCLA or any imaging tool,
+    so it cites the seed paper only for scientific context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:44+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.323474+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:44+00:00'
+published_doi: 10.1103/physrevx.15.011057
+abstract: Biological memory is known to be flexible — memory formation and recall
+  depend on factors such as the behavioral context of the organism. However, this
+  property is often ignored in associative memory models. Here, we bring this dynamic
+  nature of memory to the fore by introducing a novel model of associative memory,
+  which we refer to as the context-modular memory network. In our model, stored memory
+  patterns are associated to one of several background network states, or contexts.
+  Memories are accessible when their corresponding context is active, and are otherwise
+  inaccessible. Context modulates the effective network connectivity by imposing a
+  specific configuration of neuronal and synaptic gating – gated neurons (respectively
+  synapses) have their activity (respectively weights) momentarily silenced, thereby
+  reducing interference from memories belonging to other contexts. Memory patterns
+  are randomly and independently chosen, while neuronal and synaptic gates may be
+  selected randomly or optimized through a process of contextual synaptic refinement.
+  Through signal-to-noise and mean field analyses, we show that context-modular memory
+  networks can exhibit substantially increased memory capacity with random neuronal
+  gating, but not with random synaptic gating. For contextual synaptic refinement,
+  we devise a method in which synapses are gated off for a given context if they destabilize
+  the memory patterns in that context, drastically improving memory capacity. Notably,
+  synaptic refinement allows for patterns to be accessible in multiple contexts, stabilizing
+  memory patterns even for weight matrices that do not contain any information about
+  the memory patterns such as Gaussian random matrices. Lastly, we show that context
+  modulates the relative stability of accessible versus inaccessible memories, thereby
+  confirming that contextual control acts as a mechanism to temporarily hide or reveal
+  particular memories. Overall, our model integrates recent ideas about context-dependent
+  memory organization with classic associative memory models, highlights an intriguing
+  trade-off between memory capacity and accessibility, and carries important implications
+  for the understanding of biological memory storage and recall in the brain.
+abstract_source: europepmc

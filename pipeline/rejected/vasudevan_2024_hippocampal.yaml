@@ -1,0 +1,85 @@
+doi: 10.1007/978-3-031-62983-9_4
+openalex_id: W4400660217
+pmid: null
+pmcid: PMC12006847
+title: Hippocampal Engrams and Contextual Memory
+authors:
+- first: Krithika
+  last: Vasudevan
+- first: James E.
+  last: Hassell
+- first: Stephen
+  last: Maren
+journal: Advances in neurobiology
+publication_year: 2024
+publication_date: '2024-01-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12006847/pdf/nihms-2074246.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Vasudevan_2024, title={Hippocampal Engrams and Contextual Memory},
+  ISBN={9783031629839}, ISSN={2190-5223}, url={http://dx.doi.org/10.1007/978-3-031-62983-9_4},
+  DOI={10.1007/978-3-031-62983-9_4}, booktitle={Engrams}, publisher={Springer International
+  Publishing}, author={Vasudevan, Krithika and Hassell, James E. and Maren, Stephen},
+  year={2024}, pages={45–66} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Memory
+  - Fear & Anxiety
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In this chapter, we review the role of the hippocampus in contextual fear conditioning
+    in rodents and explore recent work implicating hippocampal ensembles in the encoding
+    and retrieval of aversive memories.
+  reasoning: Book chapter reviewing hippocampal engram and contextual fear memory
+    literature in rodents. Full text has no mention of miniscope, UCLA Miniscope,
+    Inscopix or any miniature microscope; the only imaging-adjacent term is a single
+    photometry mention. The seed paper Cai et al. 2016 appears only as scientific
+    context, so the paper is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:29+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319564+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:29+00:00'
+abstract: Memories are not formed in a vacuum and often include rich details about
+  the time and place in which events occur. Contextual stimuli promote the retrieval
+  of events that have previously occurred in the encoding context and limit the retrieval
+  of context-inappropriate information. Contexts that are associated with traumatic
+  or harmful events both directly elicit fear and serve as reminders of aversive events
+  associated with trauma. It has long been appreciated that the hippocampus is involved
+  in contextual learning and memory and is central to contextual fear conditioning.
+  However, little is known about the underlying neuronal mechanisms underlying the
+  encoding and retrieval of contextual fear memories. Recent advancements in neuronal
+  labeling methods, including activity-dependent tagging of cellular ensembles encoding
+  memory ("engrams"), provide unique insight into the neural substrates of memory
+  in the hippocampus. Moreover, these methods allow for the selective manipulation
+  of memory ensembles. Attenuating or erasing fear memories may have considerable
+  therapeutic value for patients with post-traumatic stress disorder or other trauma-
+  or stressor-related conditions. In this chapter, we review the role of the hippocampus
+  in contextual fear conditioning in rodents and explore recent work implicating hippocampal
+  ensembles in the encoding and retrieval of aversive memories.
+abstract_source: europepmc

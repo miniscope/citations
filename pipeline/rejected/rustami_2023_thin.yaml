@@ -1,0 +1,89 @@
+doi: 10.3390/s23073695
+openalex_id: W4362584415
+pmid: null
+pmcid: PMC10098729
+title: Thin and Scalable Hybrid Emission Filter via Plasma Etching for Low-Invasive
+  Fluorescence Detection
+authors:
+- first: Erus
+  last: Rustami
+- first: Kiyotaka
+  last: Sasagawa
+- first: Kenji
+  last: Sugie
+- first: Yasumi
+  last: Ohta
+- first: Hironari
+  last: Takehara
+- first: Makito
+  last: Haruta
+- first: Hiroyuki
+  last: Tashiro
+- first: Jun
+  last: Ohta
+journal: Sensors
+publication_year: 2023
+publication_date: '2023-04-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.mdpi.com/1424-8220/23/7/3695/pdf?version=1680500609
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Rustami_2023, title={Thin and Scalable Hybrid Emission Filter
+  via Plasma Etching for Low-Invasive Fluorescence Detection}, volume={23}, ISSN={1424-8220},
+  url={http://dx.doi.org/10.3390/s23073695}, DOI={10.3390/s23073695}, number={7},
+  journal={Sensors}, publisher={MDPI AG}, author={Rustami, Erus and Sasagawa, Kiyotaka
+  and Sugie, Kenji and Ohta, Yasumi and Takehara, Hironari and Haruta, Makito and
+  Tashiro, Hiroyuki and Ohta, Jun}, year={2023}, month=Apr, pages={3695} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Among the various imaging devices available in our laboratory, a needle-type sensor,
+    similar to that used in our previous imaging evaluation, was selected.
+  - For deep brain imaging, miniature microscopes are equipped with an optical probe,
+    such as an optical fiber or gradient-index (GRIN) lenses.
+  reasoning: The paper fabricates a thin hybrid emission filter transferred onto a
+    needle-type CMOS image sensor and a multisensor chip, from the Japanese NAIST/Kyushu
+    group. It never names the UCLA Miniscope, Minian or any tool in the family; miniature
+    microscopes are cited only as background (refs 9-11) for a different, implantable
+    imager. The Miniscope is not used, extended or cited as a tool.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:30+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322543+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:30+00:00'
+abstract: Hybrid emission filters, comprising an interference filter and an absorption
+  filter, exhibit high excitation light rejection performance and can act as lensless
+  fluorescent devices. However, it has been challenging to produce them in large batches
+  over a large area. In this study, we propose and demonstrate a method for transferring
+  a Si substrate, on which the hybrid filter is deposited, onto an image sensor by
+  attaching it to the sensor and removing the substrate via plasma etching. Through
+  this method, we can transfer uniform filters onto fine micrometer-sized needle devices
+  and millimeter-sized multisensor chips. Optical evaluation reveals that the hybrid
+  filter emits light in the 500 to 560 nm range, close to the emission region of green
+  fluorescent protein (GFP). Furthermore, by observing the fluorescence emission from
+  the microbeads, a spatial resolution of 12.11 μm is calculated. In vitro experiments
+  confirm that the fabricated device is able to discriminate GFP emission patterns
+  from brain slices.

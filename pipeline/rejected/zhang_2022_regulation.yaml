@@ -1,0 +1,81 @@
+doi: 10.3390/biom12070898
+openalex_id: W4283641489
+pmid: null
+pmcid: PMC9312763
+title: 'Regulation of Neural Circuitry under General Anesthesia: New Methods and Findings'
+authors:
+- first: Kai
+  last: Zhang
+- first: Jiacheng
+  last: Pan
+- first: Yonghao
+  last: Yu
+journal: Biomolecules
+publication_year: 2022
+publication_date: '2022-06-28'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.mdpi.com/2218-273X/12/7/898/pdf?version=1656390861
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zhang_2022, title={Regulation of Neural Circuitry under General
+  Anesthesia: New Methods and Findings}, volume={12}, ISSN={2218-273X}, url={http://dx.doi.org/10.3390/biom12070898},
+  DOI={10.3390/biom12070898}, number={7}, journal={Biomolecules}, publisher={MDPI
+  AG}, author={Zhang, Kai and Pan, Jiacheng and Yu, Yonghao}, year={2022}, month=jun,
+  pages={898} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Neural Circuits
+  proposed_keywords: []
+  tools_identified:
+  - miniscope (maker not named)
+  evidence:
+  - The development of a head-mounted miniscope combined with Gradient Index (GRIN)
+    lens-implantation technology also enables neural activities to be monitored in
+    the deep-brain regions of freely moving animals
+  - Miniscope imaging has a high spatial resolution, and individual neuronal activity
+    can be readily monitored
+  reasoning: Review of in vivo calcium imaging, chemogenetics and optogenetics in
+    general anesthesia. The miniscope is mentioned in one paragraph as a generic head-mounted
+    GRIN-lens imaging method, with no UCLA Miniscope, V3/V4 or Minian named and no
+    open-source lineage shown; optical-fiber photometry is the focus. Treated as passing
+    mention, not an engaged review of the project, so unrelated, with moderate confidence.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:49+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374349+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:49+00:00'
+abstract: General anesthesia has been widely utilized since the 1840s, but its underlying
+  neural circuits remain to be completely understood. Since both general anesthesia
+  and sleep are reversible losses of consciousness, studies on the neural-circuit
+  mechanisms affected by general anesthesia have mainly focused on the neural nuclei
+  or the pathways known to regulate sleep. Three advanced technologies commonly used
+  in neuroscience, in vivo calcium imaging, chemogenetics, and optogenetics, are used
+  to record and modulate the activity of specific neurons or neural circuits in the
+  brain areas of interest. Recently, they have successfully been used to study the
+  neural nuclei and pathways of general anesthesia. This article reviews these three
+  techniques and their applications in the brain nuclei or pathways affected by general
+  anesthesia, to serve as a reference for further and more accurate exploration of
+  other neural circuits under general anesthesia and to contribute to other research
+  fields in the future.

@@ -1,0 +1,79 @@
+doi: 10.1254/fpj.24071
+openalex_id: W4405954606
+pmid: null
+pmcid: null
+title: Deep brain imaging by using GRIN lens
+authors:
+- first: Kyosuke
+  last: Hirano
+- first: Hiroshi
+  last: Nomura
+journal: Folia Pharmacologica Japonica
+publication_year: 2024
+publication_date: '2024-12-31'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Hirano_2025, title={Deep brain imaging by using GRIN lens},
+  volume={160}, ISSN={1347-8397}, url={http://dx.doi.org/10.1254/fpj.24071}, DOI={10.1254/fpj.24071},
+  number={1}, journal={Folia Pharmacologica Japonica}, publisher={Japanese Pharmacological
+  Society}, author={Hirano, Kyosuke and Nomura, Hiroshi}, year={2025}, month=Jan,
+  pages={53–57} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.45
+  paper_type: review
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - particularly deep brain calcium imaging in freely behaving animals with miniaturized
+    head-mounted microscopes
+  reasoning: Only the abstract is available (no full text companion). It is a Japanese
+    pharmacology review of GRIN-lens deep brain imaging with miniaturized head-mounted
+    microscopes that names no maker, and it never mentions the UCLA Miniscope, Minian
+    or any tracked tool in the abstract. Unrelated unless the body shows UCLA Miniscope
+    engagement, so the curator should check the full text.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:33+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.376332+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:06:33+00:00'
+abstract: Elucidating the neural mechanisms governing changes in individual animal
+  behavior is a key goal in neuroscience. Such research has important implications
+  for behavioral pharmacology and could lead to the development of treatments for
+  psychiatric and neurological disorders. Given that the brain likely represents vast
+  amounts of information through the combined activity of multiple neurons, studying
+  these mechanisms requires the simultaneous recording of many neurons. Recent years
+  have seen significant advancements in techniques for multi-cellular activity recording.
+  Calcium imaging utilizing fluorescent sensors has emerged as a powerful method,
+  enabling the concurrent acquisition of spatial arrangements and temporal activity
+  changes in neuronal populations. This article focuses on deep brain imaging using
+  GRIN lenses, particularly deep brain calcium imaging in freely behaving animals
+  with miniaturized head-mounted microscopes. We compare the strengths and limitations
+  of this approach to other calcium imaging methods, electrophysiological techniques,
+  and fiber photometry. Finally, we discuss future developments in this field, including
+  two-photon microscopy for imaging beyond cell bodies, membrane potential imaging
+  using voltage sensors, and single-cell resolution manipulation of neural activity
+  by integrating spatial light modulators and electrically tunable lenses.

@@ -1,0 +1,93 @@
+doi: 10.3389/fnins.2018.00958
+openalex_id: W2903712864
+pmid: null
+pmcid: PMC6305314
+title: 'CAVE: An Open-Source Tool for Combined Analysis of Head-Mounted Calcium Imaging
+  and Behavior in MATLAB'
+authors:
+- first: Jennifer
+  last: Tegtmeier
+- first: Marcel
+  last: Brosch
+- first: Kathrin
+  last: Janitzky
+- first: Hans‐Jochen
+  last: Heinze
+- first: Frank W.
+  last: Ohl
+- first: M.
+  last: Lippert
+journal: Frontiers in Neuroscience
+publication_year: 2018
+publication_date: '2018-12-18'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fnins.2018.00958/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Tegtmeier_2018, title={CAVE: An Open-Source Tool for Combined
+  Analysis of Head-Mounted Calcium Imaging and Behavior in MATLAB}, volume={12}, ISSN={1662-453X},
+  url={http://dx.doi.org/10.3389/fnins.2018.00958}, DOI={10.3389/fnins.2018.00958},
+  journal={Frontiers in Neuroscience}, publisher={Frontiers Media SA}, author={Tegtmeier,
+  Jennifer and Brosch, Marcel and Janitzky, Kathrin and Heinze, Hans-Jochen and Ohl,
+  Frank W. and Lippert, Michael T.}, year={2018}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  - Open-Source
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Imaging was performed with a head-mounted calcium imaging system (deep-brain system,
+    Doric Lenses).
+  - We used DoricStudio version 4.0.4.18, Mosaic version 1.2.0, Miniscope Analysis
+    GitHub version from 17.03.2017, and Suite2P GitHub version from 17.10.2018.
+  reasoning: CAVE is a new MATLAB analysis tool for head-mounted single-photon calcium
+    imaging. The experiments used a Doric Lenses deep-brain head-mounted system, not
+    a UCLA Miniscope. The Miniscope Analysis code appears only as one of several competing
+    tools benchmarked on Doric-acquired data, so it is not a UCLA Miniscope use.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:57+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321679+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:57+00:00'
+abstract: 'Calcium imaging in freely behaving rodents using head-mounted miniature
+  microscopes is currently becoming an increasingly popular technique in neuroscience.
+  Due to the large amounts of complex data that the technique produces, user friendly
+  software is needed for quick and efficient processing. Here, we present a new tool
+  for analyzing calcium imaging data from head-mounted microscopes together with simultaneously
+  acquired behavioral data: CAVE (Calcium ActiVity Explorer). CAVE bundles a unique
+  set of algorithms specifically tailored to the analysis of single-photon imaging
+  data from awake behaving animals including efficient motion correction and automatic
+  ROI selection with manual audit and refinement. For behavioral analysis, CAVE can
+  automatically track animal position and orientation. Individual behavioral epochs
+  and external events can then be analyzed in correlation to calcium imaging and tracking
+  data. Our program is written in MATLAB, the source code is open source and particularly
+  focuses on providing a streamlined workflow for novice users while also retaining
+  detailed configuration options for advanced users. We evaluate the performance of
+  CAVE by investigating neural activity in hippocampus and somatosensory cortex. The
+  fast analysis provided by CAVE allowed us to track activity in a large set of animals
+  over the course of several months during exploration behavior, detailing the properties
+  of onset and offset of observable activity and the visible cells per imaging location.'

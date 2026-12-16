@@ -1,0 +1,102 @@
+doi: 10.7150/thno.37672
+openalex_id: W2982597893
+pmid: null
+pmcid: PMC6857055
+title: A 25 micron-thin microscope for imaging upconverting nanoparticles with NIR-I
+  and NIR-II illumination
+authors:
+- first: Hossein
+  last: Najafiaghdam
+- first: Efthymios P.
+  last: Papageorgiou
+- first: Nicole A.
+  last: Torquato
+- first: Bining
+  last: Tian
+- first: Bruce E.
+  last: Cohen
+- first: Mekhail
+  last: Anwar
+journal: Theranostics
+publication_year: 2019
+publication_date: '2019-01-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.thno.org/v09p8239.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Najafiaghdam_2019, title={A 25 micron-thin microscope for imaging
+  upconverting nanoparticles with NIR-I and NIR-II illumination}, volume={9}, ISSN={1838-7640},
+  url={http://dx.doi.org/10.7150/thno.37672}, DOI={10.7150/thno.37672}, number={26},
+  journal={Theranostics}, publisher={Ivyspring International Publisher}, author={Najafiaghdam,
+  Hossein and Papageorgiou, Efthymios and Torquato, Nicole A. and Tian, Bining and
+  Cohen, Bruce E. and Anwar, Mekhail}, year={2019}, pages={8239–8252} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - which integrates the unique optical properties of lanthanide-based alloyed upconverting
+    nanoparticles (aUCNPs) with the time-resolved imaging of a 25-micron thin CMOS-based
+    (complementary metal oxide semiconductor) imager
+  - INSITE imaging of intratumoral NaEr0.8Yb0.2F4 aUCNPs shows a signal-to-background
+    ratio of 9
+  reasoning: The paper describes INSITE, a 25-micron thin CMOS imager for upconverting
+    nanoparticles. It does not mention miniscopes, the UCLA Miniscope, Inscopix or
+    any tool in the family, and its imaging is of tumors and PDMS micro-wells rather
+    than freely behaving animals. Unrelated to the UCLA Miniscope lineage.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:57+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320717+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:57+00:00'
+abstract: 'Rationale: Intraoperative visualization in small surgical cavities and
+  hard-to-access areas are essential requirements for modern, minimally invasive surgeries
+  and demand significant miniaturization. However, current optical imagers require
+  multiple hard-to-miniaturize components including lenses, filters and optical fibers.
+  These components restrict both the form-factor and maneuverability of these imagers,
+  and imagers largely remain stand-alone devices with centimeter-scale dimensions.
+  Methods: We have engineered INSITE (Immunotargeted Nanoparticle Single-Chip Imaging
+  Technology), which integrates the unique optical properties of lanthanide-based
+  alloyed upconverting nanoparticles (aUCNPs) with the time-resolved imaging of a
+  25-micron thin CMOS-based (complementary metal oxide semiconductor) imager. We have
+  synthesized core/shell aUCNPs of different compositions and imaged their visible
+  emission with INSITE under either NIR-I and NIR-II photoexcitation. We characterized
+  aUCNP imaging with INSITE across both varying aUCNP composition and 980 nm and 1550
+  nm excitation wavelengths. To demonstrate clinical experimental validity, we also
+  conducted an intratumoral injection into LNCaP prostate tumors in a male nude mouse
+  that was subsequently excised and imaged with INSITE. Results: Under the low illumination
+  fluences compatible with live animal imaging, we measure aUCNP radiative lifetimes
+  of 600 μs - 1.3 ms, which provides strong signal for time-resolved INSITE imaging.
+  Core/shell NaEr0.6Yb0.4F4 aUCNPs show the highest INSITE signal when illuminated
+  at either 980 nm or 1550 nm, with signal from NIR-I excitation about an order of
+  magnitude brighter than from NIR-II excitation. The 55 μm spatial resolution achievable
+  with this approach is demonstrated through imaging of aUCNPs in PDMS (polydimethylsiloxane)
+  micro-wells, showing resolution of micrometer-scale targets with single-pixel precision.
+  INSITE imaging of intratumoral NaEr0.8Yb0.2F4 aUCNPs shows a signal-to-background
+  ratio of 9, limited only by photodiode dark current and electronic noise. Conclusion:
+  This work demonstrates INSITE imaging of aUCNPs in tumors, achieving an imaging
+  platform that is thinned to just a 25 μm-thin, planar form-factor, with both NIR-I
+  and NIR-II excitation. Based on a highly paralleled array structure INSITE is scalable,
+  enabling direct coupling with a wide array of surgical and robotic tools for seamless
+  integration with tissue actuation, resection or ablation.'

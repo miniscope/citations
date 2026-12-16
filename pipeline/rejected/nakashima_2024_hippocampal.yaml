@@ -1,0 +1,98 @@
+doi: 10.3389/fncom.2024.1398851
+openalex_id: W4400792432
+pmid: null
+pmcid: PMC11291353
+title: 'Hippocampal formation-inspired global self-localization: quick recovery from
+  the kidnapped robot problem from an egocentric perspective'
+authors:
+- first: Takeshi
+  last: Nakashima
+- first: Shunsuke
+  last: Otake
+- first: Akira
+  last: Taniguchi
+- first: Katsuyoshi
+  last: Maeyama
+- first: Lotfi El
+  last: Hafi
+- first: Tadahiro
+  last: Taniguchi
+- first: Hiroshi
+  last: Yamakawa
+journal: Frontiers in Computational Neuroscience
+publication_year: 2024
+publication_date: '2024-07-18'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2024.1398851/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Nakashima_2024, title={Hippocampal formation-inspired global
+  self-localization: quick recovery from the kidnapped robot problem from an egocentric
+  perspective}, volume={18}, ISSN={1662-5188}, url={http://dx.doi.org/10.3389/fncom.2024.1398851},
+  DOI={10.3389/fncom.2024.1398851}, journal={Frontiers in Computational Neuroscience},
+  publisher={Frontiers Media SA}, author={Nakashima, Takeshi and Otake, Shunsuke and
+  Taniguchi, Akira and Maeyama, Katsuyoshi and El Hafi, Lotfi and Taniguchi, Tadahiro
+  and Yamakawa, Hiroshi}, year={2024}, month=jul }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.92
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  - Place Cells
+  - Spatial Navigation
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we construct a spatial cognition model using brain reference architecture-driven
+    development
+  - demonstrated improved self-localization performance of mobile robots during teleportation
+    in a simulation environment
+  reasoning: The paper is a robotics self-localization model (recurrent state-space
+    model with Monte Carlo localization) validated in simulation; it uses no miniscope
+    or UCLA Miniscope hardware or software. It cites hippocampal place-cell neuroscience
+    (Cai et al. 2016 teleportation data) only for scientific context, which the curation
+    rules treat as unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:56+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322363+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:56+00:00'
+abstract: It remains difficult for mobile robots to continue accurate self-localization
+  when they are suddenly teleported to a location that is different from their beliefs
+  during navigation. Incorporating insights from neuroscience into developing a spatial
+  cognition model for mobile robots may make it possible to acquire the ability to
+  respond appropriately to changing situations, similar to living organisms. Recent
+  neuroscience research has shown that during teleportation in rat navigation, neural
+  populations of place cells in the cornu ammonis-3 region of the hippocampus, which
+  are sparse representations of each other, switch discretely. In this study, we construct
+  a spatial cognition model using brain reference architecture-driven development,
+  a method for developing brain-inspired software that is functionally and structurally
+  consistent with the brain. The spatial cognition model was realized by integrating
+  the recurrent state-space model, a world model, with Monte Carlo localization to
+  infer allocentric self-positions within the framework of neuro-symbol emergence
+  in the robotics toolkit. The spatial cognition model, which models the cornu ammonis-1
+  and -3 regions with each latent variable, demonstrated improved self-localization
+  performance of mobile robots during teleportation in a simulation environment. Moreover,
+  it was confirmed that sparse neural activity could be obtained for the latent variables
+  corresponding to cornu ammonis-3. These results suggest that spatial cognition models
+  incorporating neuroscience insights can contribute to improving the self-localization
+  technology for mobile robots. The project website is https://nakashimatakeshi.github.io/HF-IGL/.

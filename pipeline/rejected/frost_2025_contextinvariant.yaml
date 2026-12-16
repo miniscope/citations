@@ -1,0 +1,83 @@
+doi: 10.1038/s41467-025-59575-8
+openalex_id: W4411846073
+pmid: null
+pmcid: PMC12218259
+title: Context-invariant socioemotional encoding by prefrontal ensembles
+authors:
+- first: Nicholas A.
+  last: Frost
+- first: Kevin C.
+  last: Donohue
+- first: Damhyeon
+  last: Kwak
+- first: Vikaas S.
+  last: Sohal
+journal: Nature Communications
+publication_year: 2025
+publication_date: '2025-07-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-025-59575-8.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Frost_2025, title={Context-invariant socioemotional encoding
+  by prefrontal ensembles}, volume={16}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-025-59575-8},
+  DOI={10.1038/s41467-025-59575-8}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Frost, Nicholas A. and Donohue, Kevin C.
+  and Kwak, Damhyeon and Sohal, Vikaas S.}, year={2025}, month=jul }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Prefrontal Cortex
+  - Social Behavior
+  - Fear & Anxiety
+  proposed_keywords: []
+  tools_identified:
+  - Inscopix nVoke
+  evidence:
+  - Imaging experiments were performed by mounting a microendoscope (Inscopix nVoke)
+    at least 4 weeks after lens implantation to permit recovery.
+  - 1 mm GRIN lenses with an integrated baseplate (Inscopix, Palo Alto) were implanted
+  reasoning: Uses an Inscopix nVoke microendoscope with Inscopix GRIN lens baseplates,
+    a commercial system outside the UCLA Miniscope lineage. No UCLA Miniscope, Minian
+    or other tracked tool is used, so the paper is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:28+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322855+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:28+00:00'
+abstract: 'The prefrontal cortex plays a key role in social interactions, anxiety-related
+  avoidance, and flexible context-dependent behaviors, raising the question: How do
+  prefrontal neurons represent socioemotional information across different environments?
+  Are contextual and socioemotional representations segregated or intermixed, and
+  does this cause socioemotional encoding to remap or generalize across environments?
+  To address this, we imaged neuronal activity in the ventromedial prefrontal cortex
+  of mice engaged in social interactions or anxiety-related avoidance within different
+  environments. Neuronal ensembles representing context and social interaction overlapped
+  more than expected by chance while nevertheless remaining largely orthogonal. Anxiety-related
+  representations similarly generalized across environments while remaining largely
+  orthogonal to contextual information. This shows how the ventromedial prefrontal
+  cortex multiplexes parallel information streams using overlapping ensembles rather
+  than transmitting information through largely distinct populations, thereby achieving
+  context-invariant encoding alongside the context-specific reorganization of population-level
+  activity.'

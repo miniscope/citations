@@ -1,0 +1,75 @@
+doi: 10.21203/rs.3.rs-5731906/v2
+openalex_id: W4409696432
+pmid: null
+pmcid: null
+title: Excitability at encoding determines sparse coding of remembered episodic memories
+  in the human hippocampus
+authors:
+- first: catherine
+  last: tallman
+- first: Peter N.
+  last: Steinmetz
+- first: John T.
+  last: Wixted
+journal: Research Square
+publication_year: 2025
+publication_date: '2025-04-23'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.researchsquare.com/article/rs-5731906/latest.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Tallman_2025, title={Excitability at encoding determines sparse
+  coding of remembered episodic memories in the human hippocampus}, url={http://dx.doi.org/10.21203/rs.3.rs-5731906/v2},
+  DOI={10.21203/rs.3.rs-5731906/v2}, publisher={Springer Science and Business Media
+  LLC}, author={Tallman, Catherine W. and Steinmetz, Peter N. and Wixted, John T.},
+  year={2025}, month=Apr }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - utilizing an independent dataset of single-unit recordings from epilepsy patients
+  reasoning: Full text uses human single-unit recordings from epilepsy patients (intracranial
+    microwires), not any miniscope or miniature microscope. No mention of Miniscope,
+    Minian, Inscopix or UCLA in the text, so the paper does not use or extend the
+    tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326368+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:38+00:00'
+abstract: Neurocomputational models hold that individual episodic memories are represented
+  by a sparse, pattern-separated coding scheme in the hippocampus. In addition, recent
+  theories of neuronal allocation suggest that the assignment of individual neurons
+  to a sparse code is non-random and is associated with intrinsic neural excitability.
+  Here, utilizing an independent dataset of single-unit recordings from epilepsy patients,
+  we demonstrate that a relatively small proportion of high-firing hippocampal neurons
+  represent a single item within a recognition memory test. Critically, only items
+  that were both remembered and showed heightened excitability during encoding were
+  preferentially allocated to a sparse, pattern-separated code, one that was selectively
+  present in the hippocampus. Our findings suggest that individual episodic memories
+  are represented by a sparse distributed coding scheme and that neuronal excitability
+  guides the preferential allocation of hippocampal neurons into sparse codes, which
+  in turn supports subsequent retrieval.
+abstract_source: crossref

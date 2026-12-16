@@ -1,0 +1,73 @@
+doi: 10.1002/hipo.22803
+openalex_id: W2755405563
+pmid: null
+pmcid: PMC5856581
+title: Inhibition shapes the organization of hippocampal representations
+authors:
+- first: Sam
+  last: McKenzie
+journal: Hippocampus
+publication_year: 2017
+publication_date: '2017-09-18'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{McKenzie_2017, title={Inhibition shapes the organization of
+  hippocampal representations}, volume={28}, ISSN={1098-1063}, url={http://dx.doi.org/10.1002/hipo.22803},
+  DOI={10.1002/hipo.22803}, number={9}, journal={Hippocampus}, publisher={Wiley},
+  author={McKenzie, Sam}, year={2017}, month=sep, pages={659–671} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  - Neural Circuits
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Two-photon calcium imaging can reveal somatic calcium spikes as well as the pre-synaptic
+    calcium transients that trigger transmitter release
+  - Tanaka et al., 2014 ; Cai et al., 2016 ; Yokose et al., 2017 ). Therefore, the
+    web of such mnemonic associations, the mental schema
+  reasoning: Single-author review of hippocampal inhibition and interneuron-driven
+    input integration. The full text never mentions a miniscope, miniature microscope,
+    or any UCLA or open-source imaging tool; the only imaging mention is a general
+    statement on two-photon calcium imaging. Cai et al. 2016 is cited for context
+    on mnemonic associations, which does not make it tool use.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319849+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:38+00:00'
+abstract: Hippocampal neurons become tuned to stimuli that predict behaviorally salient
+  outcomes. This plasticity suggests that memory formation depends upon shifts in
+  how different anatomical inputs can drive hippocampal activity. Here, I present
+  evidence that inhibitory neurons can provide such a mechanism for learning-related
+  changes in the tuning of pyramidal cells. Inhibitory currents arriving on the dendrites
+  of pyramidal cells determine whether an excitatory input can drive action potential
+  output. Specificity and plasticity of this dendritic modulation allows for precise,
+  modifiable changes in how afferent inputs are integrated, a process that defines
+  a neuron's receptive field. In addition, feedback inhibition plays a fundamental
+  role in biasing which excitatory neurons may be co-active. By defining the rules
+  of synchrony and the rules of input integration, interneurons likely play an important
+  role in the organization of memory representation within the hippocampus.

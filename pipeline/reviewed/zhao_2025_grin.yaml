@@ -1,0 +1,96 @@
+doi: 10.1371/journal.pone.0323256
+openalex_id: W4410295381
+pmid: null
+pmcid: PMC12068630
+title: GRIN lens implantation strategies for in vivo calcium imaging using miniature
+  microscopy
+authors:
+- first: Pingping
+  last: Zhao
+- first: Daniel
+  last: Aharoni
+- first: Peyman
+  last: Golshani
+journal: PLoS ONE
+publication_year: 2025
+publication_date: '2025-05-12'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1371/journal.pone.0323256
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zhao_2025, title={GRIN lens implantation strategies for in
+  vivo calcium imaging using miniature microscopy}, volume={20}, ISSN={1932-6203},
+  url={http://dx.doi.org/10.1371/journal.pone.0323256}, DOI={10.1371/journal.pone.0323256},
+  number={5}, journal={PLOS One}, publisher={Public Library of Science (PLoS)}, author={Zhao,
+  Pingping and Aharoni, Daniel and Golshani, Peyman}, editor={Liang, Wenxuan}, year={2025},
+  month=may, pages={e0323256} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.95
+  paper_type: protocol
+  suggested_project: Miniscope V3, Miniscope V4, MiniXL, Minian
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  - Multi-Region
+  - Hippocampus
+  - Prefrontal Cortex
+  - Nucleus Accumbens
+  - Open-Source
+  proposed_keywords: []
+  tools_identified:
+  - Miniscope V4
+  - Miniscope V3
+  - MiniXL
+  - Minian
+  evidence:
+  - Here, we show example imaging from various brain regions including NAc, mPFC (PrL,
+    IL), DP, dCA1, vCA1and CA2 using the UCLA Miniscope V4 or V3
+  - Taking advantage of our recently developed new large field of view Miniscope,
+    MiniXL
+  - We also suggest MiniAn [ 9 ] which is an analysis pipeline and visualization tool
+    specifically for miniscope data.
+  reasoning: Protocol paper from the UCLA Miniscope lineage (Aharoni is a coauthor)
+    giving GRIN lens implantation surgery for in vivo imaging with the UCLA Miniscope
+    V3 and V4. Methods also use the MiniXL for bilateral mPFC and mPFC-NAc imaging
+    and recommend Minian for analysis.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:52+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374981+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:14:52+00:00'
+abstract: Miniature microscopy (Miniscope) has become one of the most popular and
+  valuable neuroscience tools in the last decade. Miniscope in vivo calcium imaging
+  during freely moving behavior has led to a number of transformative discoveries
+  about neural coding across a large range of behaviors. The UCLA Miniscope Project
+  is an open-source miniaturized microscopy platform that has greatly benefited the
+  neuroscience community and led to the release of a number of different miniaturized
+  microscopes with extended capabilities. While researchers can record from essentially
+  any brain region through a cranial window or a gradient index of refraction (GRIN)
+  lens, there is still a need for comprehensive protocols which describe detailed
+  surgical procedures for successful miniaturized microscopy applications across different
+  brain regions. Here, we provide step-by-step surgical procedures for implantation
+  of GRIN lenses to record from a number of different brain regions including subregions
+  in the medial prefrontal cortex (PrL, IL, DP), subregions in the hippocampus (dCA1,
+  CA2 and vCA1), and the ventral striatum (nucleus accumbens, NAc). Moreover, we also
+  provide surgical methods of new multi-brain regions imaging techniques developed
+  by our group to record bilateral medial prefrontal cortex (mPFCs) or simultaneously
+  record mPFC and NAc. Taken together, this protocol details easy and reproducible
+  techniques for GRIN lens implantation and miniaturized microscopy in multiple structures.

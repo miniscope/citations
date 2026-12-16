@@ -1,0 +1,95 @@
+doi: 10.1038/s41467-025-68010-x
+openalex_id: W7117360138
+pmid: null
+pmcid: PMC12864979
+title: High-fat diet disrupts a septal control on feeding to promote obesity in male
+  mice
+authors:
+- first: Shaolei
+  last: Jiang
+- first: Shishi
+  last: Lai
+- first: Haiyang
+  last: Jing
+- first: Xiaocong
+  last: Wu
+- first: Fengling
+  last: Li
+- first: Bo
+  last: Chen
+- first: Jin
+  last: Bao
+- first: Liping
+  last: Wang
+- first: Gaowei
+  last: Chen
+- first: Yingjie
+  last: Zhu
+journal: Nature Communications
+publication_year: 2025
+publication_date: '2025-12-27'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1038/s41467-025-68010-x
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Jiang_2025, title={High-fat diet disrupts a septal control
+  on feeding to promote obesity in male mice}, volume={17}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-025-68010-x},
+  DOI={10.1038/s41467-025-68010-x}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Jiang, Shaolei and Lai, Shishi and Jing,
+  Haiyang and Wu, Xiaocong and Li, Fengling and Chen, Bo and Bao, Jin and Wang, Liping
+  and Chen, Gaowei and Zhu, Yingjie}, year={2025}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.95
+  paper_type: science
+  suggested_project: Miniscope V4, Miniscope DAQ
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  - Neural Circuits
+  proposed_keywords: []
+  tools_identified:
+  - Miniscope V4
+  - Miniscope DAQ
+  evidence:
+  - a baseplate that matched the miniscope (UCLA Miniscope V4, Open Ephys) 67 was
+    fixed to each mouse's skull with dental cement
+  - Imaging data were acquired at a 30-Hz frame rate and collected using UCLA Miniscope-DAQ-DT-Software
+  reasoning: Head-mounted in vivo calcium imaging in freely moving mice uses the UCLA
+    Miniscope V4 in the Methods, with data collected by the UCLA Miniscope DAQ software.
+    This is a science paper that uses the tools for its experiments.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:18+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326605+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:07:18+00:00'
+abstract: The global epidemic of diet-induced obesity poses a significant health challenge.
+  Among brain regions regulating energy homeostasis, the lateral septum has emerged
+  as a critical brake on feeding behavior to prevent overeating. However, the neural
+  adaptations within the septal area under high-fat diet (HFD) and consequent contributions
+  to obesity remain unknown. Utilizing high-throughput single-nucleus RNA sequencing,
+  slice electrophysiology and in vivo calcium imaging, we identified HFD-induced alterations
+  in the transcriptional profiles and neural activity within the septal area of male
+  mice. The HFD suppresses septal neuronal activity by downregulating hyperpolarization-activated
+  cyclic nucleotide-gated channel 1 (Hcn1), and weakens inhibitory control over downstream
+  targets through reduced expression of glutamate decarboxylase 2 (Gad2). Overexpression
+  of Hcn1 and Gad2 enhances septal neuronal activity, restores GABA levels, and prevents
+  HFD-driven overeating and obesity. These findings illustrate how diet disrupts the
+  brain's feeding suppression system, leading to overeating and obesity.

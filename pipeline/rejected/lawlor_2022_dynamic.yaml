@@ -1,0 +1,94 @@
+doi: 10.1177/15357597221113436
+openalex_id: W4286210769
+pmid: null
+pmcid: PMC9661623
+title: Dynamic Fluorescence Imaging in Experimental Epilepsy
+authors:
+- first: Patrick N.
+  last: Lawlor
+- first: Ethan M.
+  last: Goldberg
+journal: Epiliepsy currents/Epilepsy currents
+publication_year: 2022
+publication_date: '2022-07-20'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1177/15357597221113436
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lawlor_2022, title={Dynamic Fluorescence Imaging in Experimental
+  Epilepsy}, volume={22}, ISSN={1535-7511}, url={http://dx.doi.org/10.1177/15357597221113436},
+  DOI={10.1177/15357597221113436}, number={6}, journal={Epilepsy Currents}, publisher={SAGE
+  Publications}, author={Lawlor, Patrick N. and Goldberg, Ethan M.}, year={2022},
+  month=jul, pages={364–371} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The equipment required for illumination and detection in epifluorescence microscopy
+    can be miniaturized and rendered portable and mounted on a freely-behaving animal
+    as in the “Miniscope,” 10 the general application of which has been reviewed extensively
+    elsewhere.
+  reasoning: General review of fluorescence imaging in epilepsy; the Miniscope is
+    mentioned only briefly as a head-mounted option and in a cited study by Shuman
+    et al. No engagement with UCLA Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T17:15:11+00:00'
+  history:
+  - status: done
+    related_to_project: false
+    confidence: 0.75
+    paper_type: review
+    suggested_project: null
+    suggested_keywords: []
+    proposed_keywords: []
+    tools_identified: []
+    evidence:
+    - the general application of which has been reviewed extensively elsewhere
+    - Shuman et al 76 investigated information encoding by studying hippocampal place
+      cells using miniscope imaging
+    reasoning: Review of experimental fluorescence imaging in epilepsy research. The
+      Miniscope appears only as one row in a comparison table and in a sentence saying
+      its application has been reviewed elsewhere, plus one cited study (Shuman et
+      al.) that used miniscope imaging. No UCLA Miniscope is named or used by the
+      authors, so the review does not engage with the tools in depth.
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T17:08:07+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374712+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:07+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:15:11+00:00'
+abstract: The ability to develop effective new treatments for epilepsy may depend
+  on improved understanding of seizure pathophysiology, about which many questions
+  remain. Dynamic fluorescence imaging of activity at single-neuron resolution with
+  fluorescent indicators in experimental model systems in vivo has revolutionized
+  basic neuroscience and has the potential to do so for epilepsy research as well.
+  Here, we review salient issues as they pertain to experimental imaging in basic
+  epilepsy research, including commonly used imaging technologies, data processing
+  and analysis, interpretation of results, and selected examples of how imaging-based
+  approaches have revealed new insight into mechanisms of seizures and epilepsy.

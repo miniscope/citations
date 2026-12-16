@@ -1,0 +1,79 @@
+doi: 10.1016/j.conb.2020.11.017
+openalex_id: W3114010816
+pmid: null
+pmcid: PMC8192335
+title: Dynamic and heterogeneous neural ensembles contribute to a memory engram
+authors:
+- first: Brian M.
+  last: Sweis
+- first: William
+  last: Mau
+- first: Sima
+  last: Rabinowitz
+- first: Denise J.
+  last: Cai
+journal: Current Opinion in Neurobiology
+publication_year: 2020
+publication_date: '2020-12-31'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/8192335
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Sweis_2021, title={Dynamic and heterogeneous neural ensembles
+  contribute to a memory engram}, volume={67}, ISSN={0959-4388}, url={http://dx.doi.org/10.1016/j.conb.2020.11.017},
+  DOI={10.1016/j.conb.2020.11.017}, journal={Current Opinion in Neurobiology}, publisher={Elsevier
+  BV}, author={Sweis, Brian M and Mau, William and Rabinowitz, Sima and Cai, Denise
+  J}, year={2021}, month=Apr, pages={199–206} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We propose that ensemble fluidity and compositional heterogeneity support memory
+    flexibility and functional diversity.
+  - A number of studies have shown that memories are stored in a sparse population
+    of neurons known as a neural ensemble or engram cells.
+  reasoning: Review of engram ensemble dynamics and heterogeneity. The full text has
+    no mention of miniscope, Inscopix, UCLA, Minian or any miniature microscope, and
+    the review does not discuss imaging tools, so it does not engage with the UCLA
+    Miniscope project. Cited only for memory science context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:42+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318863+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:42+00:00'
+abstract: In the century since the notion of the “engram” was first introduced to
+  describe the physical manifestation of memory, new technologies for identifying
+  cellular activity have enabled us to deepen our understanding of the possible physical
+  substrate of memory. A number of studies have shown that memories are stored in
+  a sparse population of neurons known as a neural ensemble or engram cells. While
+  earlier investigations highlighted that the stability of neural ensembles underlie
+  a memory representation, recent studies have found that neural ensembles are more
+  dynamic and fluid than previously understood. Additionally, a number of studies
+  have begun to dissect the cellular and molecular diversity of functionally distinct
+  sub-populations of cells contained within an engram. We propose that ensemble fluidity
+  and compositional heterogeneity support memory flexibility and functional diversity.
+abstract_source: semanticscholar

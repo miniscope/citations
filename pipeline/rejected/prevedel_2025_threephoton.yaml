@@ -1,0 +1,91 @@
+doi: 10.1038/s41583-025-00937-y
+openalex_id: W4411468685
+pmid: null
+pmcid: null
+title: 'Three-photon microscopy: an emerging technique for deep intravital brain imaging'
+authors:
+- first: Robert
+  last: Prevedel
+- first: Júlia Ferrer
+  last: Ortas
+- first: Jason N. D.
+  last: Kerr
+- first: Jack
+  last: Waters
+- first: Michael O.
+  last: Breckwoldt
+- first: Benjamin
+  last: Deneen
+- first: Michelle
+  last: Monje
+- first: Stella J
+  last: Soyka
+- first: Varun
+  last: Venkataramani
+journal: Nature reviews. Neuroscience
+publication_year: 2025
+publication_date: '2025-06-20'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Prevedel_2025, title={Three-photon microscopy: an emerging
+  technique for deep intravital brain imaging}, volume={26}, ISSN={1471-0048}, url={http://dx.doi.org/10.1038/s41583-025-00937-y},
+  DOI={10.1038/s41583-025-00937-y}, number={9}, journal={Nature Reviews Neuroscience},
+  publisher={Springer Science and Business Media LLC}, author={Prevedel, Robert and
+  Ferrer Ortas, Júlia and Kerr, Jason N. D. and Waters, Jack and Breckwoldt, Michael
+  O. and Deneen, Benjamin and Monje, Michelle and Soyka, Stella J. and Venkataramani,
+  Varun}, year={2025}, month=jun, pages={521–537} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Two-Photon
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Three-photon microscopy overcomes this constraint, enabling minimally invasive
+    yet high-resolution visualization of the deep cortical and subcortical structures
+  - We discuss current technical challenges, recent innovations and future applications
+  reasoning: Review of three-photon microscopy for deep brain imaging. No full text
+    is available, so this is judged from the abstract, which names no miniscope, UCLA
+    Miniscope, or other tool in the family and covers only three-photon microscopy
+    in general. The paper cites the tools for scientific context only, so it is unrelated.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:51+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319667+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:51+00:00'
+abstract: Understanding brain function and pathology requires observation of cellular
+  dynamics within intact neural circuits. Although two-photon microscopy revolutionized
+  mammalian in vivo brain imaging, its limitation to upper cortical layers has restricted
+  access to many important brain regions. Three-photon microscopy overcomes this constraint,
+  enabling minimally invasive yet high-resolution visualization of the deep cortical
+  and subcortical structures that are crucial for higher-order brain functions. This
+  emerging technology opens new avenues for investigating fundamental aspects of neuroscience,
+  from circuit dynamics to disease mechanisms. Here, we examine how three-photon microscopy
+  has started to transform our ability to investigate neural circuits, glial biology,
+  and oncological and neuroimmune interactions in previously inaccessible brain regions,
+  primarily in the mouse, but also in other model organisms. We discuss current technical
+  challenges, recent innovations and future applications that promise to bring us
+  greater understanding of the living brain.
+abstract_source: europepmc

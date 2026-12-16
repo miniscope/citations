@@ -1,0 +1,82 @@
+doi: 10.1093/oxfordhb/9780190917982.013.23
+openalex_id: W4400773341
+pmid: null
+pmcid: null
+title: Encoding and the Medial Temporal Lobe
+authors:
+- first: Corey
+  last: Fernandez
+- first: Kevin P.
+  last: Madore
+- first: Anthony D.
+  last: Wagner
+journal: Oxford University Press eBooks
+publication_year: 2024
+publication_date: '2024-07-18'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Fernandez_2024, title={Encoding and the Medial Temporal Lobe},
+  ISBN={9780190918019}, url={http://dx.doi.org/10.1093/oxfordhb/9780190917982.013.23},
+  DOI={10.1093/oxfordhb/9780190917982.013.23}, booktitle={The Oxford Handbook of Human
+  Memory, Two Volume Pack}, publisher={Oxford University Press}, author={Fernandez,
+  Corey and Madore, Kevin P. and Wagner, Anthony D.}, year={2024}, month=jul, pages={650–688}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This chapter reviews the gross anatomy, functional differentiation, and computations
+    and dynamics that underlie memory formation in the MTL network, with an emphasis
+    on episodic encoding.
+  - The chapter concludes with a brief discussion of open questions and directions
+    for future work.
+  reasoning: Book chapter reviewing human medial temporal lobe episodic encoding.
+    The full text has no mention of miniscope, miniature microscope, Inscopix, Minian
+    or any UCLA Miniscope term, and no use, extension or software for the tools. It
+    does not engage the tools in any way, so it is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:17+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322643+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:17+00:00'
+abstract: Episodic memory is a core cognitive ability that allows humans to remember
+  past events, act in the present, and create predictive models to inform future behaviors.
+  The medial temporal lobe (MTL) is a critical part of the neural machinery that makes
+  possible the ability to acquire and express memories for features of experiences,
+  memories for the conjunctions of event features, and memories that integrate information
+  across events. This chapter reviews the gross anatomy, functional differentiation,
+  and computations and dynamics that underlie memory formation in the MTL network,
+  with an emphasis on episodic encoding. It focuses on inputs, outputs, and circuitry
+  of MTL cortical structures and hippocampal substructures that enable sensory input
+  to be converted into durable content-based and representation-based mnemonic codes.
+  Emphasis is placed on computations that subserve the differentiation of experienced
+  events, on the one hand, and across-event integration, on the other, as well as
+  on encoding dynamics supported by neuromodulators and electrophysiological processes
+  that lead to memory persistence and generalization. The chapter concludes with a
+  brief discussion of open questions and directions for future work.

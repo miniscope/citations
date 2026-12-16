@@ -1,0 +1,104 @@
+doi: 10.1038/s41596-025-01143-x
+openalex_id: W4410629957
+pmid: null
+pmcid: PMC12329216
+title: Integrating optical neuroscience tools into touchscreen operant systems
+authors:
+- first: Patrick T.
+  last: Piantadosi
+- first: Oren
+  last: Princz‐Lebel
+- first: Miguel
+  last: Skirzewski
+- first: Julie R.
+  last: Dumont
+- first: Daniel
+  last: Palmer
+- first: Sara
+  last: Memar
+- first: Lisa M.
+  last: Saksida
+- first: Marco A. M.
+  last: Prado
+- first: Marco A. M.
+  last: Prado
+- first: Timothy J.
+  last: Bussey
+- first: Andrew
+  last: Holmes
+journal: Nature Protocols
+publication_year: 2025
+publication_date: '2025-05-23'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/12329216
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Piantadosi_2025, title={Integrating optical neuroscience tools
+  into touchscreen operant systems}, volume={20}, ISSN={1750-2799}, url={http://dx.doi.org/10.1038/s41596-025-01143-x},
+  DOI={10.1038/s41596-025-01143-x}, number={9}, journal={Nature Protocols}, publisher={Springer
+  Science and Business Media LLC}, author={Piantadosi, Patrick T. and Princz-Lebel,
+  Oren and Skirzewski, Miguel and Dumont, Julie R. and Palmer, Daniel and Memar, Sara
+  and Saksida, Lisa M. and Prado, Vania F. and Prado, Marco A. M. and Bussey, Tim
+  J. and Holmes, Andrew}, year={2025}, month=may, pages={2418–2452} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified:
+  - Inscopix nVista (used); miniscope.org (mentioned only as an alternative)
+  evidence:
+  - Reagents and procedural descriptions are based on an experiment imaging NAc neuronal
+    activity using an integrated lens (baseplate attached) connected to an Inscopix
+    nVista microendoscopic system.
+  - Open-source microendoscope options can be substantially cheaper (for example,
+    miniscope.org 63 )
+  reasoning: Protocol paper for integrating optogenetics, fiber photometry and microendoscopic
+    imaging into touchscreen operant systems. The microendoscopy procedure is built
+    on the commercial Inscopix nVista system, and the open-source UCLA miniscope appears
+    only as a cheaper alternative and a troubleshooting-group pointer, not as a tool
+    used or extended. Unrelated under the commercial-scope and passing-mention rules.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:55+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375267+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:55+00:00'
+abstract: Unlocking the neural regulation of complex behavior is a foundational goal
+  of brain science. Touchscreen-based assessments of behavior have been used extensively
+  in the pursuit of this goal, with traditional pharmacological and neurochemical
+  approaches being employed to provide key insights into underlying neural systems.
+  So far, optically based approaches to measure and manipulate neural function, which
+  have begun to revolutionize our understanding of relatively simple behaviors, have
+  been less widely adopted for more complex cognitive functions of the type assessed
+  with touchscreen-based behavioral tasks. Here we provide guidance and procedural
+  descriptions to enable researchers to integrate optically based manipulation and
+  measurement techniques into their touchscreen experimental systems. We focus primarily
+  on three techniques, optogenetic manipulation, fiber photometry and microendoscopic
+  imaging, describing experimental design adjustments that we have found to be critical
+  to the successful integration of these approaches with extant touchscreen behavior
+  pipelines. These include factors related to surgical procedures and timing, alterations
+  to touchscreen operant environments and approaches to synchronizing light delivery
+  and task design. A detailed protocol is included for each of the three techniques,
+  covering their use from implementation through data analysis. The procedures in
+  this protocol can be conducted in as short a time as a few days or over the course
+  of weeks or months.
+abstract_source: europepmc

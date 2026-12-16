@@ -1,0 +1,99 @@
+doi: 10.7554/elife.105183.1
+openalex_id: W4407029104
+pmid: null
+pmcid: null
+title: Event boundaries drive norepinephrine release and distinctive neural representations
+  of space in the rodent hippocampus
+authors:
+- first: Sam
+  last: McKenzie
+- first: Alexandra L.
+  last: Sommer
+- first: Tia N.
+  last: Donaldson
+- first: Infania
+  last: Pimentel
+- first: Meenakshi
+  last: Kakani
+- first: Irene Jungyeon
+  last: Choi
+- first: Ehren L.
+  last: Newman
+- first: Daniel F.
+  last: English
+journal: null
+publication_year: 2025
+publication_date: '2025-01-31'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.105183.1
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{McKenzie_2025, title={Event boundaries drive norepinephrine
+  release and distinctive neural representations of space in the rodent hippocampus},
+  url={http://dx.doi.org/10.7554/elife.105183.1}, DOI={10.7554/elife.105183.1}, publisher={eLife
+  Sciences Publications, Ltd}, author={McKenzie, Sam and Sommer, Alexandra L and Donaldson,
+  Tia N and Pimentel, Infania and Kakani, Meenakshi and Choi, Irene Jungyeon and Newman,
+  Ehren L and English, Daniel F}, year={2025}, month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: copied from mckenzie_2024_event (same paper)
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  - Place Cells
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - optic fibers were chronically implanted in C57BL6/J mice (N = 8 mice, N = 3 female)
+  - using high-density ASSY Int64-P32–1D or ASSY Int128- P64–1D silicon probes (Diagnostic
+    Biochips, MD USA)
+  reasoning: The paper measures norepinephrine with the GRAB NE sensor using fiber
+    photometry and records spiking with silicon probes in dorsal hippocampus. No miniscope,
+    UCLA Miniscope, Inscopix or other miniature microscope is used anywhere in the
+    Methods, so it does not use or extend the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:36+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321454+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:36+00:00'
+abstract: Episodic memories are temporally segmented around event boundaries that
+  tend to coincide with moments of environmental change. During these times, the state
+  of the brain should change rapidly, or reset, to ensure that the information encountered
+  before and after an event boundary is encoded in different neuronal populations.
+  Norepinephrine (NE) is thought to facilitate this network reorganization. However,
+  it is unknown whether event boundaries drive NE release in the hippocampus and,
+  if so, how NE release relates to changes in hippocampal firing patterns. The advent
+  of the new GRABNE sensor now allows for the measurement of NE binding with sub-second
+  resolution. Using this tool in mice, we tested whether NE is released into the dorsal
+  hippocampus during event boundaries defined by unexpected transitions between spatial
+  contexts and presentations of novel objections. We found that NE binding dynamics
+  were well explained by the time elapsed after each of these environmental changes,
+  and were not related to conditioned behaviors, exploratory bouts of movement, or
+  reward. Familiarity with a spatial context accelerated the rate in which phasic
+  NE binding decayed to baseline. Knowing when NE is elevated, we tested how hippocampal
+  coding of space differs during these moments. Immediately after context transitions
+  we observed relatively unique patterns of neural spiking which settled into a modal
+  state at a similar rate in which NE returned to baseline. These results are consistent
+  with a model wherein NE release drives hippocampal representations away from a steady-state
+  attractor. We hypothesize that the distinctive neural codes observed after each
+  event boundary may facilitate long-term memory and contribute to the neural basis
+  for the primacy effect.
+abstract_source: openalex

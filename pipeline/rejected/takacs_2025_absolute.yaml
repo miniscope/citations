@@ -1,0 +1,102 @@
+doi: 10.1523/jneurosci.0372-24.2024
+openalex_id: W4406384544
+pmid: null
+pmcid: PMC11884393
+title: Absolute Number of Three Populations of Interneurons and All GABAergic Synapses
+  in the Human Hippocampus
+authors:
+- first: Virág T.
+  last: Takács
+- first: Péter
+  last: Papp
+- first: Áron
+  last: Orosz
+- first: Zsuzsanna
+  last: Bardóczi
+- first: Tamás
+  last: Zsoldos
+- first: Krisztián
+  last: Zichó
+- first: Masahiko
+  last: Watanabe
+- first: Zsófia
+  last: Maglóczky
+- first: Péter
+  last: Gombás
+- first: Tamás F.
+  last: Freund
+- first: Gábor
+  last: Nyíri
+journal: Journal of Neuroscience
+publication_year: 2025
+publication_date: '2025-01-14'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11884393/pdf/jneuro-45-e0372242024.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Tak_cs_2025, title={Absolute Number of Three Populations of
+  Interneurons and All GABAergic Synapses in the Human Hippocampus}, volume={45},
+  ISSN={1529-2401}, url={http://dx.doi.org/10.1523/jneurosci.0372-24.2024}, DOI={10.1523/jneurosci.0372-24.2024},
+  number={10}, journal={The Journal of Neuroscience}, publisher={Society for Neuroscience},
+  author={Takács, Virág and Papp, Péter and Orosz, Áron and Bardóczi, Zsuzsanna and
+  Zsoldos, Tamás and Zichó, Krisztián and Watanabe, Masahiko and Maglóczky, Zsófia
+  and Gombás, Péter and Freund, Tamás F. and Nyiri, Gábor}, year={2025}, month=Jan,
+  pages={e0372242024} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Our findings reveal an estimated 49,400 PV-positive, 141,500 SOM-positive, and
+    250,600 CR-positive interneurons per hippocampal hemisphere.
+  - we employed unbiased stereological techniques to estimate the density and total
+    number of three major GABAergic cell types
+  reasoning: Stereological and 3D electron microscopy study of human hippocampal interneurons
+    and GABAergic synapses in post-mortem tissue. No miniature microscope, miniscope
+    or calcium imaging is used, and the paper does not cite the UCLA Miniscope lineage;
+    the full text has no mention of miniscope, Inscopix or any tool alias.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:35+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322379+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:35+00:00'
+abstract: 'The human hippocampus, essential for learning and memory, is implicated
+  in numerous neurological and psychiatric disorders, each linked to specific neuronal
+  subpopulations. Advancing our understanding of hippocampal function requires computational
+  models grounded in precise quantitative neuronal data. While extensive data exist
+  on the neuronal composition and synaptic architecture of the rodent hippocampus,
+  analogous quantitative data for the human hippocampus remain very limited. Given
+  the critical role of local GABAergic interneurons in modulating hippocampal functions,
+  we employed unbiased stereological techniques to estimate the density and total
+  number of three major GABAergic cell types in the male and female human hippocampus:
+  parvalbumin (PV)-expressing, somatostatin (SOM)-positive, and calretinin (CR)-positive
+  interneurons. Our findings reveal an estimated 49,400 PV-positive, 141,500 SOM-positive,
+  and 250,600 CR-positive interneurons per hippocampal hemisphere. Notably, CR-positive
+  interneurons, which are primarily interneuron-selective in rodents, were present
+  in humans at a higher proportion. Additionally, using three-dimensional electron
+  microscopy, we estimated ∼25 billion GABAergic synapses per hippocampal hemisphere,
+  with PV-positive boutons comprising ∼3.5 billion synapses, or 14% of the total GABAergic
+  synapses. These findings contribute crucial quantitative insights for modeling human
+  hippocampal circuits and understanding its complex regulatory dynamics.'

@@ -1,0 +1,109 @@
+doi: 10.1186/s13041-021-00885-5
+openalex_id: W4205152053
+pmid: null
+pmcid: PMC8728933
+title: The emergence of molecular systems neuroscience
+authors:
+- first: Yang
+  last: Shen
+- first: Alessandro
+  last: Luchetti
+- first: Giselle
+  last: Fernandes
+- first: Won Do
+  last: Heo
+- first: Alcino J.
+  last: Silva
+journal: Molecular Brain
+publication_year: 2022
+publication_date: '2022-01-04'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://molecularbrain.biomedcentral.com/counter/pdf/10.1186/s13041-021-00885-5
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Shen_2022, title={The emergence of molecular systems neuroscience},
+  volume={15}, ISSN={1756-6606}, url={http://dx.doi.org/10.1186/s13041-021-00885-5},
+  DOI={10.1186/s13041-021-00885-5}, number={1}, journal={Molecular Brain}, publisher={Springer
+  Science and Business Media LLC}, author={Shen, Yang and Luchetti, Alessandro and
+  Fernandes, Giselle and Do Heo, Won and Silva, Alcino J.}, year={2022}, month=Jan
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - one of the significant innovations of the last decade was the introduction of
+    miniaturized head mounted fluorescent microscopes (miniscopes)
+  reasoning: Broad review of molecular systems neuroscience; miniscopes are described
+    generically as one imaging innovation with a handful of citations, with no engagement
+    with the UCLA Miniscope project. This is a passing mention among many tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T17:15:16+00:00'
+  history:
+  - status: done
+    related_to_project: false
+    confidence: 0.6
+    paper_type: review
+    suggested_project: null
+    suggested_keywords: []
+    proposed_keywords: []
+    tools_identified: []
+    evidence:
+    - one of the significant innovations of the last decade was the introduction of
+      miniaturized head mounted fluorescent microscopes (miniscopes) that can record
+      from hundreds of neurons
+    - Constant improvements in miniscope design continue to reduce its size and weight
+      and even allow for wireless recordings.
+    reasoning: Review of molecular systems neuroscience that describes miniscopes
+      only generically as a class of head-mounted one-photon imaging tools, with no
+      UCLA Miniscope named, no showcase of the project's scopes, and no Methods. The
+      miniscope discussion is a single paragraph and the cited open-source microscope
+      papers appear only in the reference list, so this reads as passing mention rather
+      than engagement with the tools.
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T17:12:17+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321797+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:17+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:15:16+00:00'
+abstract: Systems neuroscience is focused on how ensemble properties in the brain,
+  such as the activity of neuronal circuits, gives rise to internal brain states and
+  behavior. Many of the studies in this field have traditionally involved electrophysiological
+  recordings and computational approaches that attempt to decode how the brain transforms
+  inputs into functional outputs. More recently, systems neuroscience has received
+  an infusion of approaches and techniques that allow the manipulation (e.g., optogenetics,
+  chemogenetics) and imaging (e.g., two-photon imaging, head mounted fluorescent microscopes)
+  of neurons, neurocircuits, their inputs and outputs. Here, we will review novel
+  approaches that allow the manipulation and imaging of specific molecular mechanisms
+  in specific cells (not just neurons), cell ensembles and brain regions. These molecular
+  approaches, with the specificity and temporal resolution appropriate for systems
+  studies, promise to infuse the field with novel ideas, emphases and directions,
+  and are motivating the emergence of a molecularly oriented systems neuroscience,
+  a new discipline that studies how the spatial and temporal patterns of molecular
+  systems modulate circuits and brain networks, and consequently shape the properties
+  of brain states and behavior.

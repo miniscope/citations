@@ -1,0 +1,96 @@
+doi: 10.7554/elife.92543
+openalex_id: W4389347882
+pmid: null
+pmcid: PMC11219043
+title: Systemic pharmacological suppression of neural activity reverses learning impairment
+  in a mouse model of Fragile X syndrome
+authors:
+- first: Amin Md
+  last: Shakhawat
+- first: Jacqueline G
+  last: Foltz
+- first: Adam B.
+  last: Nance
+- first: Jaydev
+  last: Bhateja
+- first: Jennifer L
+  last: Raymond
+journal: eLife
+publication_year: 2023
+publication_date: '2023-12-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://github.com/elifesciences/enhanced-preprints-data/raw/master/data/92543/v1/92543-v1.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Shakhawat_2024, title={Systemic pharmacological suppression
+  of neural activity reverses learning impairment in a mouse model of Fragile X syndrome},
+  volume={12}, ISSN={2050-084X}, url={http://dx.doi.org/10.7554/elife.92543}, DOI={10.7554/elife.92543},
+  journal={eLife}, publisher={eLife Sciences Publications, Ltd}, author={Shakhawat,
+  Amin MD and Foltz, Jacqueline G and Nance, Adam B and Bhateja, Jaydev and Raymond,
+  Jennifer L}, year={2024}, month=jul }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Mice lacking Fmr1 gene expression in cerebellar Purkinje cells (L7-Fmr1 KO) were
+    selectively impaired on two oculomotor learning tasks
+  - diazepam treatment to suppress neural activity and thereby limit the induction
+    of associative LTD during the pre-training period also eliminated the learning
+    deficits
+  reasoning: Full text has no mention of miniscope, Miniscope, Inscopix, MiniLFOV,
+    MiniXL, Minian or any UCLA imaging tool. The study uses oculomotor eyeblink-style
+    learning tasks, Purkinje-cell-specific Fmr1 knockout mice and diazepam, with no
+    miniature microscope imaging.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:50+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321373+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:50+00:00'
+abstract: The enhancement of associative synaptic plasticity often results in impaired
+  rather than enhanced learning. Previously, we proposed that such learning impairments
+  can result from saturation of the plasticity mechanism (Nguyen-Vu et al., 2017),
+  or, more generally, from a history-dependent change in the threshold for plasticity.
+  This hypothesis was based on experimental results from mice lacking two class I
+  major histocompatibility molecules, MHCI H2-Kb and H2-Db (MHCI KbDb-/-), which have
+  enhanced associative long-term depression at the parallel fiber-Purkinje cell synapses
+  in the cerebellum (PF-Purkinje cell LTD). Here, we extend this work by testing predictions
+  of the threshold metaplasticity hypothesis in a second mouse line with enhanced
+  PF-Purkinje cell LTD, the Fmr1 knockout mouse model of Fragile X syndrome (FXS).
+  Mice lacking Fmr1 gene expression in cerebellar Purkinje cells (L7-Fmr1 KO) were
+  selectively impaired on two oculomotor learning tasks in which PF-Purkinje cell
+  LTD has been implicated, with no impairment on LTD-independent oculomotor learning
+  tasks. Consistent with the threshold metaplasticity hypothesis, behavioral pre-training
+  designed to reverse LTD at the PF-Purkinje cell synapses eliminated the oculomotor
+  learning deficit in the L7-Fmr1 KO mice, as previously reported in MHCI KbDb-/-mice.
+  In addition, diazepam treatment to suppress neural activity and thereby limit the
+  induction of associative LTD during the pre-training period also eliminated the
+  learning deficits in L7-Fmr1 KO mice. These results support the hypothesis that
+  cerebellar LTD-dependent learning is governed by an experience-dependent sliding
+  threshold for plasticity. An increased threshold for LTD in response to elevated
+  neural activity would tend to oppose firing rate stability, but could serve to stabilize
+  synaptic weights and recently acquired memories. The metaplasticity perspective
+  could inform the development of new clinical approaches for addressing learning
+  impairments in autism and other disorders of the nervous system.
+abstract_source: openalex
