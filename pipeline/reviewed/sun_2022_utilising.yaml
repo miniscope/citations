@@ -59,14 +59,17 @@ analysis:
     full text is that published version). By the preprint rule it is unrelated, but
     the published version is substantively related: it builds a miniscope with modified
     optics on the UCLA design (Miniscope V3 lineage) for a real-time optical BCI,
-    and it is not yet in the pipeline, so it should be added as its own candidate.'
+    and it is not yet in the pipeline, so it should be added as its own candidate.
+    [Moved to review: the published version (10.1038/s44172-023-00144-6) is not in
+    references.bib or the pipeline, so the preprint rule does not apply. Judge it
+    on its merits and consider citing the published version.]'
   fulltext_used: true
   evidence_basis: fulltext
-  needs_human: false
+  needs_human: true
   analyzed_by: opus
   analyzed_at: '2026-12-15T04:31:42+00:00'
   label_note: run by Opus via a misconfigured batch; recorded as haiku, corrected
-stage: rejected
+stage: reviewed
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.324934+00:00'
