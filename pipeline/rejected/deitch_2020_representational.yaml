@@ -32,19 +32,33 @@ fulltext:
   source: unpaywall
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.8
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - analyzing large-scale optical and electrophysiological recordings from six visual
+    cortical areas in behaving mice that were repeatedly presented with the same natural
+    movies
+  reasoning: Abstract-only review (no full text available). Describes large-scale
+    optical and electrophysiological recordings from visual cortex of behaving head-fixed
+    mice viewing natural movies; no miniscope, UCLA Miniscope or other tool from the
+    family is mentioned. Cited for representational drift context only, so unrelated.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:02:54+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.323193+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:02:54+00:00'
 published_doi: 10.1016/j.cub.2021.07.062
 abstract: Neuronal representations in the hippocampus and related structures gradually
   change over time despite no changes in the environment or behavior. The extent to

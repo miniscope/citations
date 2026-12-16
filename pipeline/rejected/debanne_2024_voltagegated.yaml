@@ -36,19 +36,32 @@ fulltext:
   source: unpaywall
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - We review these recent studies and shed light on the bidirectional relationship
+    between epilepsy and neuronal excitability
+  - 'Voltage-gated ion channels in epilepsies: circuit dysfunctions and treatments'
+  reasoning: Review of voltage-gated ion channels in epilepsy circuits and drug treatments.
+    The full text has no mention of miniscope, Inscopix, UCLA, or any imaging tool;
+    the paper is unrelated to the UCLA Miniscope family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:02:52+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.373886+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:02:52+00:00'
 abstract: Epileptic encephalopathies are generally considered to be functional disruptions
   in the balance between neural excitation and inhibition. Excitatory and inhibitory
   voltage-gated ion channels are key targets of antiepileptic drugs, playing a critical
