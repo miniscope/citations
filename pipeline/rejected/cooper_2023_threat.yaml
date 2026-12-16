@@ -1,0 +1,88 @@
+doi: 10.31234/osf.io/c7zyh
+openalex_id: W4387670838
+pmid: null
+pmcid: null
+title: 'Threat learning by proxy: Semantic structures facilitate emotional memory
+  integration throughout the MTL and medial prefrontal cortex'
+authors:
+- first: Samuel E.
+  last: Cooper
+- first: Augustin C.
+  last: Hennings
+- first: Sophia A.
+  last: Bibb
+- first: Jarrod A.
+  last: Lewis‐Peacock
+- first: Joseph E.
+  last: Dunsmoor
+journal: null
+publication_year: 2023
+publication_date: '2023-10-15'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://osf.io/c7zyh/download
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Cooper_2023, title={Threat learning by proxy: Semantic structures
+  facilitate emotional memory integration throughout the MTL and medial prefrontal
+  cortex}, url={http://dx.doi.org/10.31234/osf.io/c7zyh}, DOI={10.31234/osf.io/c7zyh},
+  publisher={Center for Open Science}, author={Cooper, Samuel Emerson and Hennings,
+  Augustin C. and Bibb, Sophia and Lewis-Peacock, Jarrod and Dunsmoor, Joseph E.},
+  year={2023}, month=Oct }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We used an aversive sensory preconditioning paradigm in fMRI (N=35) to investigate
+    whether threat memories integrate with a pre-established category
+  reasoning: Human fMRI study (N=35) of aversive sensory preconditioning and semantic
+    memory integration. The full text names no miniscope, UCLA Miniscope, Inscopix
+    or other miniature microscope, and no calcium imaging in freely moving animals,
+    so none of the tools is used, extended, or built upon.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:17+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321943+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:17+00:00'
+abstract: Emotional experiences can profoundly impact our conceptual model of the
+  world, modifying how we represent and remember a host of information even indirectly
+  associated with that experience in the past. Yet, how a new emotional experience
+  infiltrates and spreads across pre-existing semantic categories is unknown. We used
+  an aversive sensory preconditioning paradigm in fMRI (N=35) to investigate whether
+  threat memories integrate with a pre-established category to alter the representation
+  of the entire category. We observed selective but transient changes in the representation
+  of conceptually-related items in the amygdala, medial prefrontal cortex, and occipitotemporal
+  cortex following threat conditioning to a simple cue (geometric shape) pre-associated
+  with a different, but related, set of category exemplars. These representational
+  changes persisted beyond 24-hours in the hippocampus and perirhinal cortex. During
+  threat conditioning, reactivation of the semantic category interacted with hippocampal/medial
+  prefrontal cortex activity to predict subsequent amygdala activity toward novel
+  category members at test, providing evidence for online integration promoting threat
+  generalization. Behaviorally, threat conditioning by proxy selectively and retroactively
+  enhanced recognition memory, and increased the perceived typicality of the semantic
+  category indirectly associated with threat. These findings detail a complex route
+  through which new emotional learning generalizes by modifying associative networks
+  built up over time and stored in memory as conceptual knowledge.
+abstract_source: europepmc

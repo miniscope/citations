@@ -1,0 +1,81 @@
+doi: 10.1038/s41467-024-45417-6
+openalex_id: W4391723603
+pmid: null
+pmcid: PMC10858944
+title: Mesoscopic calcium imaging in a head-unrestrained male non-human primate using
+  a lensless microscope
+authors:
+- first: Jimin
+  last: Wu
+- first: Yuzhi
+  last: Chen
+- first: Ashok
+  last: Veeraraghavan
+- first: Eyal
+  last: Seidemann
+- first: Jacob T.
+  last: Robinson
+journal: Nature Communications
+publication_year: 2024
+publication_date: '2024-02-10'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-024-45417-6.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Wu_2024, title={Mesoscopic calcium imaging in a head-unrestrained
+  male non-human primate using a lensless microscope}, volume={15}, ISSN={2041-1723},
+  url={http://dx.doi.org/10.1038/s41467-024-45417-6}, DOI={10.1038/s41467-024-45417-6},
+  number={1}, journal={Nature Communications}, publisher={Springer Science and Business
+  Media LLC}, author={Wu, Jimin and Chen, Yuzhi and Veeraraghavan, Ashok and Seidemann,
+  Eyal and Robinson, Jacob T.}, year={2024}, month=Feb }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - which cannot be observed with the small FOVs provided by the current miniscopes
+  - 'Data points (1-9) in the figure: 1. FHIRM-TPM 37 ; 2. Miniscope V4 77'
+  reasoning: Describes a new lensless mesoscale microscope built by the Rice/UT Austin
+    group for head-unrestrained macaques. The UCLA Miniscope V4 appears only as one
+    data point in a resolution comparison figure and as background on 'current miniscopes',
+    with no use, modification or software relation to the tool.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:11+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374239+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:11+00:00'
+abstract: Mesoscopic calcium imaging enables studies of cell-type specific neural
+  activity over large areas. A growing body of literature suggests that neural activity
+  can be different when animals are free to move compared to when they are restrained.
+  Unfortunately, existing systems for imaging calcium dynamics over large areas in
+  non-human primates (NHPs) are table-top devices that require restraint of the animal's
+  head. Here, we demonstrate an imaging device capable of imaging mesoscale calcium
+  activity in a head-unrestrained male non-human primate. We successfully miniaturize
+  our system by replacing lenses with an optical mask and computational algorithms.
+  The resulting lensless microscope can fit comfortably on an NHP, allowing its head
+  to move freely while imaging. We are able to measure orientation columns maps over
+  a 20 mm2 field-of-view in a head-unrestrained macaque. Our work establishes mesoscopic
+  imaging using a lensless microscope as a powerful approach for studying neural activity
+  under more naturalistic conditions.

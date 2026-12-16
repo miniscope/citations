@@ -1,0 +1,75 @@
+doi: 10.1016/j.jneumeth.2020.109046
+openalex_id: W3115080291
+pmid: null
+pmcid: PMC7987719
+title: Identification and quantification of neuronal ensembles in optical imaging
+  experiments
+authors:
+- first: Michael
+  last: Wenzel
+- first: Jordan P.
+  last: Hamm
+journal: Journal of Neuroscience Methods
+publication_year: 2020
+publication_date: '2020-12-24'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/7987719
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Wenzel_2021, title={Identification and quantification of neuronal
+  ensembles in optical imaging experiments}, volume={351}, ISSN={0165-0270}, url={http://dx.doi.org/10.1016/j.jneumeth.2020.109046},
+  DOI={10.1016/j.jneumeth.2020.109046}, journal={Journal of Neuroscience Methods},
+  publisher={Elsevier BV}, author={Wenzel, Michael and Hamm, Jordan P.}, year={2021},
+  month=Mar, pages={109046} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here we provide a comprehensive step-by-step overview of theoretical, experimental,
+    and analytical considerations for the identification and quantification of neuronal
+    ensemble dynamics in high-resolution in vivo optical imaging studies.
+  reasoning: Review of analytical methods for neuronal ensembles in optical imaging
+    (two-photon and miniscope-style data are not named). The full text has no mention
+    of Miniscope, UCLA, Inscopix, nVista or Minian, so it has no connection to the
+    UCLA Miniscope tools. Unrelated to the tool family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:46+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322142+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:46+00:00'
+abstract: Recent technical advances in molecular biology and optical imaging have
+  made it possible to record from up to thousands of densely packed neurons in superficial
+  and deep brain regions in vivo, with cellular subtype specificity and high spatiotemporal
+  fidelity. Such optical neurotechnologies are enabling increasingly fine-scaled studies
+  of neuronal circuits and reliably co-active groups of neurons, so-called ensembles.
+  Neuronal ensembles are thought to constitute the basic functional building blocks
+  of brain systems, potentially exhibiting collective computational properties. While
+  the technical framework of in vivo optical imaging and quantification of neuronal
+  activity follows certain widely held standards, analytical methods for study of
+  neuronal co-activity and ensembles lack consensus and are highly varied across the
+  field. Here we provide a comprehensive step-by-step overview of theoretical, experimental,
+  and analytical considerations for the identification and quantification of neuronal
+  ensemble dynamics in high-resolution in vivo optical imaging studies.
+abstract_source: europepmc

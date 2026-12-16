@@ -1,0 +1,86 @@
+doi: 10.1080/02699931.2025.2608124
+openalex_id: W7117588617
+pmid: null
+pmcid: null
+title: Distorted temporal position memory under negative emotional states
+authors:
+- first: Qun
+  last: Ye
+- first: Chuang
+  last: Ke
+- first: Yuanchun
+  last: Wu
+- first: Zhiwei
+  last: Cao
+journal: Cognition & Emotion
+publication_year: 2025
+publication_date: '2025-12-29'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Ye_2025, title={Distorted temporal position memory under negative
+  emotional states}, volume={40}, ISSN={1464-0600}, url={http://dx.doi.org/10.1080/02699931.2025.2608124},
+  DOI={10.1080/02699931.2025.2608124}, number={7}, journal={Cognition and Emotion},
+  publisher={Informa UK Limited}, author={Ye, Qun and Ke, Chuang and Wu, Yuanchun
+  and Cao, Zhiwei}, year={2025}, month=Dec, pages={1616–1636} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Across two experiments, we used a fine-grained timeline estimation task to test
+    how negative emotion and its spillover influence absolute temporal position memory
+  - Physiological indices were consistent with carryover of arousal from induction
+    into encoding (elevated skin conductance; cardiac deceleration).
+  reasoning: Abstract-only behavioral psychology study of emotion and temporal position
+    memory using a timeline estimation task, physiological skin conductance and cardiac
+    measures. No miniscope, UCLA Miniscope, Inscopix or other miniature microscope
+    is mentioned, and no full text is available, so there is no connection to the
+    tools. Judged from the abstract only.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:08+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322098+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:08+00:00'
+abstract: Our episodic memories often integrate emotional experiences and exhibit
+  distorted temporal accuracy, prompting the question of how emotion influences the
+  encoding and retrieval of temporal information. Across two experiments, we used
+  a fine-grained timeline estimation task to test how negative emotion and its spillover
+  influence absolute temporal position memory while minimising primacy/recency and
+  response-interference confounds. In Experiment 1, negative pictures were remembered
+  as occurring earlier than they did relative to neutral pictures (earlier-shift bias),
+  despite preserved mapping between estimated and actual positions in both conditions.
+  In Experiment 2, viewing negative videos prior to neutral pictures produced a comparable
+  earlier-shift for those neutral items, indicating affective spillover. Physiological
+  indices were consistent with carryover of arousal from induction into encoding (elevated
+  skin conductance; cardiac deceleration). Mixed-effects modeling favored condition-level
+  (state) predictors over item-level valence, indicating a state-based modulation
+  of temporal placement. The pattern aligns with encoding-centred accounts in which
+  arousal-biased competition prioritises goal-relevant sequence structure and with
+  temporal-context frameworks positing emotion-induced context shifts/boundaries;
+  reconstructive retrieval likely compounds the absolute-position bias. We conclude
+  that negative emotion does not uniformly degrade temporal memory but can systematically
+  bias absolute placement while leaving ordinal mapping largely intact.

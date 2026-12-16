@@ -1,0 +1,93 @@
+doi: 10.7554/elife.65541
+openalex_id: W3156388587
+pmid: null
+pmcid: PMC8104957
+title: Creating and controlling visual environments using BonVision
+authors:
+- first: Gonçalo
+  last: Lopes
+- first: Karolina
+  last: Farrell
+- first: Edward A. B.
+  last: Horrocks
+- first: Chi-Yu
+  last: Lee
+- first: Mai M
+  last: Morimoto
+- first: Tomaso
+  last: Muzzu
+- first: Amalia
+  last: Papanikolaou
+- first: Fabio R.
+  last: Rodrigues
+- first: Thomas
+  last: Wheatcroft
+- first: Stefano
+  last: Zucca
+- first: Samuel G.
+  last: Solomon
+- first: Aman B.
+  last: Saleem
+journal: eLife
+publication_year: 2021
+publication_date: '2021-04-21'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.65541
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lopes_2021, title={Creating and controlling visual environments
+  using BonVision}, volume={10}, ISSN={2050-084X}, url={http://dx.doi.org/10.7554/elife.65541},
+  DOI={10.7554/elife.65541}, journal={eLife}, publisher={eLife Sciences Publications,
+  Ltd}, author={Lopes, Gonçalo and Farrell, Karolina and Horrocks, Edward AB and Lee,
+  Chi-Yu and Morimoto, Mai M and Muzzu, Tomaso and Papanikolaou, Amalia and Rodrigues,
+  Fabio R and Wheatcroft, Thomas and Zucca, Stefano and Solomon, Samuel G and Saleem,
+  Aman B}, year={2021}, month=Apr }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - calcium imaging (e.g. UCLA miniscope Aharoni et al., 2019 ; Cai et al., 2016 )
+  - BonVision is an open-source software package available to use under the MIT license
+  reasoning: BonVision is open-source visual display software built on Bonsai. The
+    only miniscope mention is a passing example in the introduction listing Bonsai
+    packages for calcium imaging (UCLA miniscope and Cai et al. 2016), with no use
+    of any UCLA Miniscope in the experiments or methods. This is scientific context,
+    not tool use.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:55+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318870+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:55+00:00'
+abstract: Real-time rendering of closed-loop visual environments is important for
+  next-generation understanding of brain function and behaviour, but is often prohibitively
+  difficult for non-experts to implement and is limited to few laboratories worldwide.
+  We developed BonVision as an easy-to-use open-source software for the display of
+  virtual or augmented reality, as well as standard visual stimuli. BonVision has
+  been tested on humans and mice, and is capable of supporting new experimental designs
+  in other animal models of vision. As the architecture is based on the open-source
+  Bonsai graphical programming language, BonVision benefits from native integration
+  with experimental hardware. BonVision therefore enables easy implementation of closed-loop
+  experiments, including real-time interaction with deep neural networks, and communication
+  with behavioural and physiological measurement and manipulation devices.

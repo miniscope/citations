@@ -1,0 +1,98 @@
+doi: 10.1038/s41596-020-0318-4
+openalex_id: W3025146945
+pmid: null
+pmcid: PMC10276354
+title: Assembly and operation of an open-source, computer numerical controlled (CNC)
+  robot for performing cranial microsurgical procedures
+authors:
+- first: Mathew L.
+  last: Rynes
+- first: Leila
+  last: Ghanbari
+- first: Daniel Sousa
+  last: Schulman
+- first: Samantha
+  last: Linn
+- first: Michael C.
+  last: LaRoque
+- first: Judith
+  last: Dominguez
+- first: Zahra S.
+  last: Navabi
+- first: Peter G.
+  last: Sherman
+- first: Suhasa B.
+  last: Kodandaramaiah
+journal: Nature Protocols
+publication_year: 2020
+publication_date: '2020-05-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10276354/pdf/nihms-1904414.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Rynes_2020, title={Assembly and operation of an open-source,
+  computer numerical controlled (CNC) robot for performing cranial microsurgical procedures},
+  volume={15}, ISSN={1750-2799}, url={http://dx.doi.org/10.1038/s41596-020-0318-4},
+  DOI={10.1038/s41596-020-0318-4}, number={6}, journal={Nature Protocols}, publisher={Springer
+  Science and Business Media LLC}, author={Rynes, Mathew L. and Ghanbari, Leila and
+  Schulman, Daniel Sousa and Linn, Samantha and Laroque, Michael and Dominguez, Judith
+  and Navabi, Zahra S. and Sherman, Peter and Kodandaramaiah, Suhasa B.}, year={2020},
+  month=may, pages={1992–2023} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, we describe how to adapt, configure and use an inexpensive desktop CNC mill
+    equipped with a custom-built surface profiler for performing CNC-guided microsurgery
+    on mice.
+  - 'NINscope: a versatile miniscope for multi-region circuit investigations'
+  reasoning: Nature Protocols paper describing the open-source Craniobot CNC mill
+    for cranial microsurgery in mice. Full text mentions a miniscope only once, as
+    a reference-list title (NINscope), and no UCLA Miniscope, Minian or other tool
+    is used, built or reviewed. Unrelated to the UCLA Miniscope family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:28+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319982+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:28+00:00'
+abstract: Cranial microsurgery is an essential procedure for accessing the brain through
+  the skull that can be used to introduce neural probes that measure and manipulate
+  neural activity. Neuroscientists have typically used tools such as high-speed drills
+  adapted from dentistry to perform these procedures. As the number of technologies
+  available for neuroscientists has increased, the corresponding cranial microsurgery
+  procedures to deploy them have become more complex. Using a robotic tool that automatically
+  performs these procedures could standardize cranial microsurgeries across neuroscience
+  laboratories and democratize the more challenging procedures. We have recently engineered
+  a robotic surgery platform that utilizes principles of computer numerical control
+  (CNC) machining to perform a wide variety of automated cranial procedures. Here,
+  we describe how to adapt, configure and use an inexpensive desktop CNC mill equipped
+  with a custom-built surface profiler for performing CNC-guided microsurgery on mice.
+  Detailed instructions are provided to utilize this 'Craniobot' for performing circular
+  craniotomies for coverslip implantation, large craniotomies for implanting transparent
+  polymer skulls for cortex-wide imaging access and skull thinning for intact skull
+  imaging. The Craniobot can be set up in <2 weeks using parts that cost <$1,500,
+  and we anticipate that the Craniobot could be easily adapted for use in other small
+  animals.
+abstract_source: europepmc

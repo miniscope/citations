@@ -1,0 +1,87 @@
+doi: 10.1016/j.nlm.2020.107266
+openalex_id: W3033541914
+pmid: null
+pmcid: PMC7429265
+title: 'The role of intrinsic excitability in the evolution of memory: Significance
+  in memory allocation, consolidation, and updating'
+authors:
+- first: Lingxuan
+  last: Chen
+- first: Kirstie A.
+  last: Cummings
+- first: William
+  last: Mau
+- first: Yosif
+  last: Zaki
+- first: Zhe
+  last: Dong
+- first: Sima
+  last: Rabinowitz
+- first: Roger L.
+  last: Clem
+- first: Tristan
+  last: Shuman
+- first: Denise J.
+  last: Cai
+journal: Neurobiology of Learning and Memory
+publication_year: 2020
+publication_date: '2020-06-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/7429265
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Chen_2020, title={The role of intrinsic excitability in the
+  evolution of memory: Significance in memory allocation, consolidation, and updating},
+  volume={173}, ISSN={1074-7427}, url={http://dx.doi.org/10.1016/j.nlm.2020.107266},
+  DOI={10.1016/j.nlm.2020.107266}, journal={Neurobiology of Learning and Memory},
+  publisher={Elsevier BV}, author={Chen, Lingxuan and Cummings, Kirstie A. and Mau,
+  William and Zaki, Yosif and Dong, Zhe and Rabinowitz, Sima and Clem, Roger L. and
+  Shuman, Tristan and Cai, Denise J.}, year={2020}, month=sep, pages={107266} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In this review, we present evidence demonstrating the importance of intrinsic
+    excitability in memory allocation, consolidation, and updating.
+  reasoning: Review of intrinsic excitability in memory allocation, consolidation
+    and updating (Cai lab, Mount Sinai). The full text has no mention of miniscope,
+    UCLA Miniscope, Minian, Inscopix or any imaging tool; the Cai 2016 citation is
+    only for memory context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:56:20+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318581+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:56:20+00:00'
+abstract: Memory is a dynamic process that is continuously regulated by both synaptic
+  and intrinsic neural mechanisms. While numerous studies have shown that synaptic
+  plasticity is important in various types and phases of learning and memory, neuronal
+  intrinsic excitability has received relatively less attention, especially regarding
+  the dynamic nature of memory. In this review, we present evidence demonstrating
+  the importance of intrinsic excitability in memory allocation, consolidation, and
+  updating. We also consider the intricate interaction between intrinsic excitability
+  and synaptic plasticity in shaping memory, supporting both memory stability and
+  flexibility.
+abstract_source: semanticscholar

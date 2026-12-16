@@ -1,0 +1,88 @@
+doi: 10.1371/journal.pcbi.1012085
+openalex_id: W4396667405
+pmid: null
+pmcid: PMC11098488
+title: Differential disruptions in population coding along the dorsal-ventral axis
+  of CA1 in the APP/PS1 mouse model of Aβ pathology
+authors:
+- first: Udaysankar
+  last: Chockanathan
+- first: Krishnan
+  last: Padmanabhan
+journal: PLoS Computational Biology
+publication_year: 2024
+publication_date: '2024-05-06'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://journals.plos.org/ploscompbiol/article/file?id=10.1371/journal.pcbi.1012085&type=printable
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Chockanathan_2024, title={Differential disruptions in population
+  coding along the dorsal-ventral axis of CA1 in the APP/PS1 mouse model of Aβ pathology},
+  volume={20}, ISSN={1553-7358}, url={http://dx.doi.org/10.1371/journal.pcbi.1012085},
+  DOI={10.1371/journal.pcbi.1012085}, number={5}, journal={PLOS Computational Biology},
+  publisher={Public Library of Science (PLoS)}, author={Chockanathan, Udaysankar and
+  Padmanabhan, Krishnan}, editor={Graham, Lyle J.}, year={2024}, month=may, pages={e1012085}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Electrophysiology
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Extracellular voltage recordings were performed using an open source microfabricated
+    silicon electrode array
+  - Preprocessing and spike sorting was performed using the open-source toolbox Kilosort
+    2
+  reasoning: Full text uses silicon microelectrode arrays (Kilosort 2 spike sorting)
+    for dCA1/vCA1 recordings in APP/PS1 mice, with no UCLA Miniscope, Inscopix or
+    other miniature microscope use. The paper does not use or build any tool in the
+    Miniscope family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:57:43+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375147+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:57:43+00:00'
+abstract: Alzheimer's Disease (AD) is characterized by a range of behavioral alterations,
+  including memory loss and psychiatric symptoms. While there is evidence that molecular
+  pathologies, such as amyloid beta (Aβ), contribute to AD, it remains unclear how
+  this histopathology gives rise to such disparate behavioral deficits. One hypothesis
+  is that Aβ exerts differential effects on neuronal circuits across brain regions,
+  depending on the neurophysiology and connectivity of different areas. To test this,
+  we recorded from large neuronal populations in dorsal CA1 (dCA1) and ventral CA1
+  (vCA1), two hippocampal areas known to be structurally and functionally diverse,
+  in the APP/PS1 mouse model of amyloidosis. Despite similar levels of Aβ pathology,
+  dCA1 and vCA1 showed distinct disruptions in neuronal population activity as animals
+  navigated a virtual reality environment. In dCA1, pairwise correlations and entropy,
+  a measure of the diversity of activity patterns, were decreased in APP/PS1 mice
+  relative to age-matched C57BL/6 controls. However, in vCA1, APP/PS1 mice had increased
+  pair-wise correlations and entropy as compared to age matched controls. Finally,
+  using maximum entropy models, we connected the microscopic features of population
+  activity (correlations) to the macroscopic features of the population code (entropy).
+  We found that the models' performance increased in predicting dCA1 activity, but
+  decreased in predicting vCA1 activity, in APP/PS1 mice relative to the controls.
+  Taken together, we found that Aβ exerts distinct effects across different hippocampal
+  regions, suggesting that the various behavioral deficits of AD may reflect underlying
+  heterogeneities in neuronal circuits and the different disruptions that Aβ pathology
+  causes in those circuits.

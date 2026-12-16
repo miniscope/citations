@@ -1,0 +1,60 @@
+doi: 10.1016/b978-0-443-15754-7.00049-3
+openalex_id: W4404332119
+pmid: null
+pmcid: null
+title: Interactions between memory and reward systems
+authors:
+- first: Jia-Hou
+  last: Poh
+- first: R. Alison
+  last: Adcock
+journal: Elsevier eBooks
+publication_year: 2024
+publication_date: '2024-11-13'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Poh_2025, title={Interactions between memory and reward systems},
+  ISBN={9780443157554}, url={http://dx.doi.org/10.1016/b978-0-443-15754-7.00049-3},
+  DOI={10.1016/b978-0-443-15754-7.00049-3}, booktitle={Learning and Memory: A Comprehensive
+  Reference}, publisher={Elsevier}, author={Poh, Jia-Hou and Adcock, R. Alison}, year={2025},
+  pages={147–172} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.4
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Reward
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Interactions between memory and reward systems
+  reasoning: No full text or abstract is available, only the title of a book chapter
+    on memory and reward systems. Nothing in the title points to miniscopes or any
+    UCLA Miniscope tool, so it reads as scientific context only; the verdict is low-confidence
+    and should be checked by a human.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:45+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322800+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:10:45+00:00'

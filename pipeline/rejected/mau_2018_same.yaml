@@ -1,0 +1,84 @@
+doi: 10.1016/j.cub.2018.03.051
+openalex_id: W2800261909
+pmid: null
+pmcid: PMC5964012
+title: The Same Hippocampal CA1 Population Simultaneously Codes Temporal Information
+  over Multiple Timescales
+authors:
+- first: William
+  last: Mau
+- first: David W.
+  last: Sullivan
+- first: Nathaniel R.
+  last: Kinsky
+- first: Michael E.
+  last: Hasselmo
+- first: Marc W.
+  last: Howard
+- first: Howard
+  last: Eichenbaum
+journal: Current Biology
+publication_year: 2018
+publication_date: '2018-04-26'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S0960982218303804/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Mau_2018, title={The Same Hippocampal CA1 Population Simultaneously
+  Codes Temporal Information over Multiple Timescales}, volume={28}, ISSN={0960-9822},
+  url={http://dx.doi.org/10.1016/j.cub.2018.03.051}, DOI={10.1016/j.cub.2018.03.051},
+  number={10}, journal={Current Biology}, publisher={Elsevier BV}, author={Mau, William
+  and Sullivan, David W. and Kinsky, Nathaniel R. and Hasselmo, Michael E. and Howard,
+  Marc W. and Eichenbaum, Howard}, year={2018}, month=may, pages={1499–1508.e4} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - nVista Inscopix https://www.inscopix.com/ Mosaic 1.2 Inscopix https://www.inscopix.com/
+  - mice were implanted with a gradient index (GRIN) lens (1 mm diameter, 4 mm length;
+    Inscopix, Inc.)
+  reasoning: In vivo calcium imaging in CA1 used an Inscopix nVista miniscope with
+    Inscopix GRIN lenses and Mosaic software, not a UCLA Miniscope. Commercial Inscopix
+    hardware is unrelated under the curation rules.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:27+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317738+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:27+00:00'
+abstract: Summary It has long been hypothesized that a primary function of the hippocampus
+  is to discover and exploit temporal relationships between events. Previously, it
+  has been reported that sequences of “time cells” in the hippocampus extend for tens
+  of seconds. Other studies have shown that neuronal firing in the hippocampus fluctuates
+  over hours and days. Both of these mechanisms could enable temporal encoding of
+  events over very different timescales. However, thus far, these two classes of phenomena
+  have never been observed simultaneously, which is necessary to ascribe broad-range
+  temporal coding to the hippocampus. Using in vivo calcium imaging in unrestrained
+  mice, we observed sequences of hippocampal neurons that bridged a 10 s delay. Similar
+  sequences were observed over multiple days, but the set of neurons participating
+  in those sequences changed gradually. Thus, the same population of neurons that
+  encodes temporal information over seconds can also be used to distinguish periods
+  of time over much longer timescales. These results unify two previously separate
+  paradigms of temporal processing in the hippocampus that support episodic memory.
+abstract_source: semanticscholar

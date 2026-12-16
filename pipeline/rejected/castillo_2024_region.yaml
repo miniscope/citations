@@ -1,0 +1,99 @@
+doi: 10.1371/journal.pone.0308573
+openalex_id: W4402556771
+pmid: null
+pmcid: PMC11407621
+title: Region of interest determination algorithm of lensless calcium imaging datasets
+authors:
+- first: Virgil Christian Garcia
+  last: Castillo
+- first: Latiful
+  last: Akbar
+- first: Ronnakorn
+  last: Siwadamrongpong
+- first: Yasumi
+  last: Ohta
+- first: Mamiko
+  last: Kawahara
+- first: Yoshinori
+  last: Sunaga
+- first: Hironari
+  last: Takehara
+- first: Hiroyuki
+  last: Tashiro
+- first: Kiyotaka
+  last: Sasagawa
+- first: Jun
+  last: Ohta
+journal: PLoS ONE
+publication_year: 2024
+publication_date: '2024-09-17'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://dx.doi.org/10.1371/journal.pone.0308573
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Castillo_2024, title={Region of interest determination algorithm
+  of lensless calcium imaging datasets}, volume={19}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0308573},
+  DOI={10.1371/journal.pone.0308573}, number={9}, journal={PLOS ONE}, publisher={Public
+  Library of Science (PLoS)}, author={Castillo, Virgil Christian Garcia and Akbar,
+  Latiful and Siwadamrongpong, Ronnakorn and Ohta, Yasumi and Kawahara, Mamiko and
+  Sunaga, Yoshinori and Takehara, Hironari and Tashiro, Hiroyuki and Sasagawa, Kiyotaka
+  and Ohta, Jun}, editor={Pesce, Luca}, year={2024}, month=sep, pages={e0308573} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - our laboratory previously reported on an ultralight and compact CMOS-based microimaging
+    device that weighs only 0.02 g
+  - The device was implanted in the dorsal raphe nucleus
+  - The device is considerably lighter than miniscopes and is connected by electrical
+    wires
+  reasoning: The paper develops its own implantable CMOS-based lensless Ca2+ imaging
+    device from the NAIST group (CIS_NAIST imaging system), not a UCLA Miniscope.
+    It mentions miniscopes only as a general class in the introduction and cites Minian
+    only in the reference list, so it is unrelated to the UCLA tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:56:31+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.376301+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:56:31+00:00'
+abstract: Advances in fluorescence imaging technology have been crucial to the progress
+  of neuroscience. Whether it was specific expression of indicator proteins, detection
+  of neurotransmitters, or miniaturization of fluorescence microscopes, fluorescence
+  imaging has improved upon electrophysiology, the gold standard for monitoring brain
+  activity, and enabled novel methods to sense activity in the brain. Hence, we developed
+  a lightweight and compact implantable CMOS-based lensless Ca2+ imaging device for
+  freely moving transgenic G-CaMP mouse experiments. However, without a lens system,
+  determination of regions of interest (ROI) has proven challenging. Localization
+  of fluorescence activity and separation of signal from noise are difficult. In this
+  study, we report an ROI selection method using a series of adaptive binarizations
+  with a gaussian method and morphological image processing. The parameters for each
+  operation such as the kernel size, sigma and footprint size were optimized. We then
+  validated the utility of the algorithm with simulated data and freely moving nociception
+  experiments using the lensless devices. The device was implanted in the dorsal raphe
+  nucleus to observe pain-related brain activity following a formalin test to stimulate
+  pain. We observed significant increases in fluorescence activity after formalin
+  injection compared to the control group when using the ROI determination algorithm.

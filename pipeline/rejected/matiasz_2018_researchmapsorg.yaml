@@ -1,0 +1,85 @@
+doi: 10.1371/journal.pone.0195271
+openalex_id: W2802057120
+pmid: null
+pmcid: PMC5933701
+title: ResearchMaps.org for integrating and planning research
+authors:
+- first: Nicholas J.
+  last: Matiasz
+- first: Justin N.
+  last: Wood
+- first: Pranay
+  last: Doshi
+- first: William
+  last: Speier
+- first: Barry
+  last: Beckemeyer
+- first: Wei
+  last: Wang
+- first: William
+  last: Hsu
+- first: Alcino J.
+  last: Silva
+journal: PLoS ONE
+publication_year: 2018
+publication_date: '2018-05-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0195271&type=printable
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Matiasz_2018, title={ResearchMaps.org for integrating and planning
+  research}, volume={13}, ISSN={1932-6203}, url={http://dx.doi.org/10.1371/journal.pone.0195271},
+  DOI={10.1371/journal.pone.0195271}, number={5}, journal={PLOS ONE}, publisher={Public
+  Library of Science (PLoS)}, author={Matiasz, Nicholas J. and Wood, Justin and Doshi,
+  Pranay and Speier, William and Beckemeyer, Barry and Wang, Wei and Hsu, William
+  and Silva, Alcino J.}, editor={Merks, Roeland M.H.}, year={2018}, month=may, pages={e0195271}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - free, open-source web application that allows biologists to create research maps
+  - we operationalized principles (e.g., convergence and consistency) that biologists
+    use to test causal relations
+  reasoning: Full text is a software paper on ResearchMaps.org, a web application
+    for graph-based research maps for biologists. The text contains no miniscope,
+    Inscopix, or UCLA Miniscope mention; the only UCLA string is an affiliation email
+    and a funder. No use, extension or software for miniscope data.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:25+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321671+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:25+00:00'
+abstract: To plan experiments, a biologist needs to evaluate a growing set of empirical
+  findings and hypothetical assertions from diverse fields that use increasingly complex
+  techniques. To address this problem, we operationalized principles (e.g., convergence
+  and consistency) that biologists use to test causal relations and evaluate experimental
+  evidence. With the framework we derived, we then created a free, open-source web
+  application that allows biologists to create research maps, graph-based representations
+  of empirical evidence and hypothetical assertions found in research articles, reviews,
+  and other sources. With our ResearchMaps web application, biologists can systematically
+  reason through the research that is most important to them, as well as evaluate
+  and plan experiments with a breadth and precision that are unlikely without such
+  a tool.

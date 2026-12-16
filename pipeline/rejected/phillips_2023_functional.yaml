@@ -1,0 +1,81 @@
+doi: 10.1101/2023.12.13.571122
+openalex_id: W4389722787
+pmid: null
+pmcid: PMC10760119
+title: Functional imaging of nine distinct neuronal populations under a miniscope
+  in freely behaving animals
+authors:
+- first: Mary L.
+  last: Phillips
+- first: Nicolai T.
+  last: Urban
+- first: Taddeo
+  last: Salemi
+- first: Zhe
+  last: Dong
+- first: Ryohei
+  last: Yasuda
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2023
+publication_date: '2023-12-14'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2023/12/14/2023.12.13.571122.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Phillips_2023, title={Functional imaging of nine distinct neuronal
+  populations under a miniscope in freely behaving animals}, url={http://dx.doi.org/10.1101/2023.12.13.571122},
+  DOI={10.1101/2023.12.13.571122}, publisher={openRxiv}, author={Phillips, Mary L.
+  and Urban, Nicolai T. and Salemi, Taddeo and Dong, Zhe and Yasuda, Ryohei}, year={2023},
+  month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.92
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Custom-written MATLAB code triggered simultaneous video acquisition and nVoke2
+    (Inscopix) calcium recording, both recording at 20 Hz sampling rate.
+  - were processed in the Inscopix Data Processing Software (IDPS, Inscopix)
+  reasoning: Neuroplex pipeline uses a commercial Inscopix nVoke2 miniscope with Inscopix
+    Data Processing Software and an Inscopix 1x4 mm GRIN lens; no UCLA Miniscope,
+    Minian or other tool from the UCLA lineage is used. Miniscope references are to
+    other groups' designs (Barbera, Guo/MiniLFOV citation as background only).
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:46+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019652+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:46+00:00'
+published_doi: 10.7554/elife.110277
+abstract: Head-mounted miniscopes have enabled functional fluorescence imaging in
+  freely moving animals. However, current technology is limited to recording at most
+  two spectrally distinct fluorophores, severely restricting the number of identifiable
+  cell types. Here we introduce multiplexed neuronal imaging (Neuroplex), a pipeline
+  combining miniscope Ca 2+ recordings with in vivo multiplexed confocal spectral
+  imaging to distinguish nine projection-defined neuronal subtypes through the same
+  GRIN lens. By co-registering defined neurons with fluorophore-specific spectral
+  fingerprints via linear unmixing, we link projection-defined identities to behaviorally
+  relevant neuronal activity. This approach overcomes spectral constraints of miniscopes,
+  enabling circuit-level dissection of behavior in single animals.
+abstract_source: europepmc

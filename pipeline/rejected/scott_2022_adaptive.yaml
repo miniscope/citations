@@ -1,0 +1,81 @@
+doi: 10.1038/s41386-022-01374-6
+openalex_id: W4293434860
+pmid: null
+pmcid: PMC9700774
+title: Adaptive control of synaptic plasticity integrates micro- and macroscopic network
+  function
+authors:
+- first: Daniel N.
+  last: Scott
+- first: Michael J.
+  last: Frank
+journal: Neuropsychopharmacology
+publication_year: 2022
+publication_date: '2022-08-29'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41386-022-01374-6.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Scott_2022, title={Adaptive control of synaptic plasticity
+  integrates micro- and macroscopic network function}, volume={48}, ISSN={1740-634X},
+  url={http://dx.doi.org/10.1038/s41386-022-01374-6}, DOI={10.1038/s41386-022-01374-6},
+  number={1}, journal={Neuropsychopharmacology}, publisher={Springer Science and Business
+  Media LLC}, author={Scott, Daniel N. and Frank, Michael J.}, year={2022}, month=Aug,
+  pages={121–144} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In this review, we examine connections between these areas, asking how network
+    computations change as a function of diverse features of plasticity and vice versa.
+  - Computational neuroscience and machine learning models offer theoretically powerful
+    analyses of plasticity in neural networks
+  reasoning: Review of synaptic plasticity theory and metaplasticity across scales.
+    The full text file holds only the journal metadata and abstract, and neither mentions
+    a miniscope, Inscopix, UCLA Miniscope or any calcium imaging tool. It cites no
+    tool from the family, so the paper is unrelated to the tools.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:43+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319191+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:43+00:00'
+abstract: Synaptic plasticity configures interactions between neurons and is therefore
+  likely to be a primary driver of behavioral learning and development. How this microscopic-macroscopic
+  interaction occurs is poorly understood, as researchers frequently examine models
+  within particular ranges of abstraction and scale. Computational neuroscience and
+  machine learning models offer theoretically powerful analyses of plasticity in neural
+  networks, but results are often siloed and only coarsely linked to biology. In this
+  review, we examine connections between these areas, asking how network computations
+  change as a function of diverse features of plasticity and vice versa. We review
+  how plasticity can be controlled at synapses by calcium dynamics and neuromodulatory
+  signals, the manifestation of these changes in networks, and their impacts in specialized
+  circuits. We conclude that metaplasticity-defined broadly as the adaptive control
+  of plasticity-forges connections across scales by governing what groups of synapses
+  can and can't learn about, when, and to what ends. The metaplasticity we discuss
+  acts by co-opting Hebbian mechanisms, shifting network properties, and routing activity
+  within and across brain systems. Asking how these operations can go awry should
+  also be useful for understanding pathology, which we address in the context of autism,
+  schizophrenia and Parkinson's disease.
+abstract_source: europepmc

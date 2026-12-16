@@ -1,0 +1,76 @@
+doi: 10.1098/rstb.2019.0237
+openalex_id: W3014247659
+pmid: null
+pmcid: PMC7209923
+title: Mechanisms of neural organization and rhythmogenesis during hippocampal and
+  cortical ripples
+authors:
+- first: Sam
+  last: McKenzie
+- first: Noam
+  last: Nitzan
+- first: Daniel F.
+  last: English
+journal: Philosophical Transactions of the Royal Society B Biological Sciences
+publication_year: 2020
+publication_date: '2020-04-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://royalsocietypublishing.org/doi/pdf/10.1098/rstb.2019.0237
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{McKenzie_2020, title={Mechanisms of neural organization and
+  rhythmogenesis during hippocampal and cortical ripples}, volume={375}, ISSN={1471-2970},
+  url={http://dx.doi.org/10.1098/rstb.2019.0237}, DOI={10.1098/rstb.2019.0237}, number={1799},
+  journal={Philosophical Transactions of the Royal Society B: Biological Sciences},
+  publisher={The Royal Society}, author={McKenzie, Sam and Nitzan, Noam and English,
+  Daniel F.}, year={2020}, month=Apr, pages={20190237} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This review focuses on the mechanisms by which neurons organize during these high-frequency
+    events.
+  reasoning: Review of the cellular and network mechanisms of hippocampal and cortical
+    ripples. The abstract and the available text (only a PMC header stub, no body)
+    never mention miniscopes, UCLA Miniscope, Minian, or any imaging tool, so there
+    is no connection to the tools. Judged from the abstract since the full text is
+    not available.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:27+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320661+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:27+00:00'
+abstract: 'Neural activity during ripples has attracted great theoretical and experimental
+  attention over the last three decades. Perhaps one reason for such interest is that
+  ripples occur during quiet waking moments and during sleep, times when we reflect
+  and dream about what has just occurred and what we expect to happen next. The hope
+  is that understanding such ''offline'' activity may yield insights into reflection,
+  planning, and the purposes of sleep. This review focuses on the mechanisms by which
+  neurons organize during these high-frequency events. In studying ripples, broader
+  principles have emerged that relate intrinsic neural properties, network topology
+  and synaptic plasticity in controlling neural activity. Ripples, therefore, serve
+  as an excellent model for studying how properties of a neural network relate to
+  neural dynamics. This article is part of the Theo Murphy meeting issue ''Memory
+  reactivation: replaying events past, present and future''.'

@@ -1,0 +1,57 @@
+doi: 10.1007/978-3-319-99543-4_4
+openalex_id: W2889527621
+pmid: null
+pmcid: null
+title: How Does Memory Work?
+authors:
+- first: Christian
+  last: Lexcellent
+journal: null
+publication_year: 2018
+publication_date: '2018-09-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Lexcellent_2018, title={How Does Memory Work?}, ISBN={9783319995434},
+  url={http://dx.doi.org/10.1007/978-3-319-99543-4_4}, DOI={10.1007/978-3-319-99543-4_4},
+  booktitle={Human Memory and Material Memory}, publisher={Springer International
+  Publishing}, author={Lexcellent, Christian}, year={2018}, month=sep, pages={13–24}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.4
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - How Does Memory Work?
+  reasoning: No full text or abstract is available for this candidate, only the title,
+    a 2018 Springer book chapter in Human Memory and Material Memory. The title suggests
+    a general conceptual chapter on memory, with no sign of miniscope, UCLA Miniscope
+    or any tool use, so it is likely unrelated; confidence is low because the judgment
+    rests on the title alone.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:12+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.323005+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:08:12+00:00'

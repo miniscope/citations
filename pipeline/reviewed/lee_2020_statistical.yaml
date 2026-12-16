@@ -1,0 +1,86 @@
+doi: 10.1016/j.cell.2020.09.024
+openalex_id: W3092142510
+pmid: null
+pmcid: null
+title: The Statistical Structure of the Hippocampal Code for Space as a Function of
+  Time, Context, and Value
+authors:
+- first: Jae Sung
+  last: Lee
+- first: John J.
+  last: Briguglio
+- first: Jeremy D.
+  last: Cohen
+- first: Sandro
+  last: Romani
+- first: Albert K.
+  last: Lee
+journal: Cell
+publication_year: 2020
+publication_date: '2020-10-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S009286742031165X/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lee_2020, title={The Statistical Structure of the Hippocampal
+  Code for Space as a Function of Time, Context, and Value}, volume={183}, ISSN={0092-8674},
+  url={http://dx.doi.org/10.1016/j.cell.2020.09.024}, DOI={10.1016/j.cell.2020.09.024},
+  number={3}, journal={Cell}, publisher={Elsevier BV}, author={Lee, Jae Sung and Briguglio,
+  John J. and Cohen, Jeremy D. and Romani, Sandro and Lee, Albert K.}, year={2020},
+  month=Oct, pages={620–635.e22} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.55
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Place Cells
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using longitudinal calcium imaging in mice, multiple large virtual environments,
+    and differing reward contingencies, we derived a unified probabilistic model of
+    CA1 representations
+  reasoning: No full text was fetched, so this is judged from the abstract only. The
+    study uses longitudinal calcium imaging in mice across large virtual environments,
+    which points to head-fixed imaging, and no miniscope, UCLA Miniscope, or other
+    named tool appears in the abstract.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:01+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317958+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:08:01+00:00'
+abstract: Hippocampal activity represents many behaviorally important variables, including
+  context, an animal's location within a given environmental context, time, and reward.
+  Using longitudinal calcium imaging in mice, multiple large virtual environments,
+  and differing reward contingencies, we derived a unified probabilistic model of
+  CA1 representations centered on a single feature-the field propensity. Each cell's
+  propensity governs how many place fields it has per unit space, predicts its reward-related
+  activity, and is preserved across distinct environments and over months. Propensity
+  is broadly distributed-with many low, and some very high, propensity cells-and thus
+  strongly shapes hippocampal representations. This results in a range of spatial
+  codes, from sparse to dense. Propensity varied ∼10-fold between adjacent cells in
+  salt-and-pepper fashion, indicating substantial functional differences within a
+  presumed cell type. Intracellular recordings linked propensity to cell excitability.
+  The stability of each cell's propensity across conditions suggests this fundamental
+  property has anatomical, transcriptional, and/or developmental origins.
+abstract_source: europepmc

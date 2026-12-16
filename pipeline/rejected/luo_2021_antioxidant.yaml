@@ -1,0 +1,107 @@
+doi: 10.7150/thno.58632
+openalex_id: W3155787777
+pmid: null
+pmcid: PMC8058724
+title: Antioxidant activity of mesenchymal stem cell-derived extracellular vesicles
+  restores hippocampal neurons following seizure damage
+authors:
+- first: Qiang
+  last: Luo
+- first: Panpan
+  last: Xian
+- first: Tian
+  last: Wang
+- first: Shengxi
+  last: Wu
+- first: Tangna
+  last: Sun
+- first: Wenting
+  last: Wang
+- first: Bo
+  last: Wang
+- first: Hao
+  last: Yang
+- first: Yanping
+  last: Yang
+- first: Han
+  last: Wang
+- first: Weiping
+  last: Liu
+- first: Qianfa
+  last: Long
+journal: Theranostics
+publication_year: 2021
+publication_date: '2021-01-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7150/thno.58632
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Luo_2021, title={Antioxidant activity of mesenchymal stem cell-derived
+  extracellular vesicles restores hippocampal neurons following seizure damage}, volume={11},
+  ISSN={1838-7640}, url={http://dx.doi.org/10.7150/thno.58632}, DOI={10.7150/thno.58632},
+  number={12}, journal={Theranostics}, publisher={Ivyspring International Publisher},
+  author={Luo, Qiang and Xian, Panpan and Wang, Tian and Wu, Shengxi and Sun, Tangna
+  and Wang, Wenting and Wang, Bo and Yang, Hao and Yang, Yanping and Wang, Han and
+  Liu, Weiping and Long, Qianfa}, year={2021}, pages={5986–6005} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The calcium indicator Fluo-8 AM (ab142773, Abcam, CA, USA) was used to detect
+    the intracellular Ca 2+ oscillations in each group of primary culture c
+  - calcium imaging to investigate iron transients in the primary culture of hippocampal
+    neurons
+  reasoning: Full text has no mention of a miniscope, miniature microscope, or any
+    UCLA or open-source scope. The only calcium imaging is Fluo-8 AM dye in cultured
+    primary hippocampal neurons, and in vivo work uses seizure and AAV-Nrf2 models.
+    The paper cites the seed paper for no tool connection.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:58+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373381+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:58+00:00'
+abstract: 'Oxidative stress is a critical event in neuronal damage following seizures.
+  Mesenchymal stem cell-derived extracellular vesicles (MSC-EVs) have been shown to
+  be promising nanotherapeutic agents in neurological disorders. However, the mechanism
+  underlying MSC-EVs therapeutic efficacy for oxidative stress-induced neuronal damage
+  remains poorly understood. Methods: We investigated the antioxidant and restoration
+  activities of MSC-EVs on hippocampal neurons in response to H2O2 stimulation in
+  vitro and seizures in vivo. We also explored the potential underlying mechanism
+  by injecting adeno-associated virus (AAV)-nuclear factor erythroid-derived 2, like
+  2 (Nrf2), a key antioxidant mediator, in animal models. Results: MSC-EVs were enriched
+  in antioxidant miRNAs and exhibited remarkable antioxidant activity evident by increased
+  ferric ion-reducing antioxidant ability, catalase, superoxide dismutase, and glutathione
+  peroxidase activities and decreased reactive oxygen species (ROS) generation, DNA/lipid/protein
+  oxidation, and stress-associated molecular patterns in cultured cells and mouse
+  models. Notably, EV administration exerted restorative effects on the hippocampal
+  neuronal structure and associated functional impairments, including dendritic spine
+  alterations, electrophysiological disturbances, calcium transients, mitochondrial
+  changes, and cognitive decline after oxidative stress in vitro or in vivo. Mechanistically,
+  we found that the Nrf2 signaling pathway was involved in the restorative effect
+  of EV therapy against oxidative neuronal damage, while AAV-Nrf2 injection attenuated
+  the antioxidant activity of MSC-EVs on the seizure-induced hippocampal injury. Conclusions:
+  We have shown that MSC-EVs facilitate the reconstruction of hippocampal neurons
+  associated with the Nrf2 defense system in response to oxidative insults. Our study
+  highlights the clinical value of EV-therapy in neurological disorders such as seizures.'

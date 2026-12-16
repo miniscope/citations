@@ -61,13 +61,16 @@ analysis:
     consortium
   - Calcium images (752 × 480 pixels, V3 miniscope; 608 × 608 pixels, V4
   - 304 × 304 pixels, V4 miniscope
-  reasoning: The Methods and Results use UCLA open-source miniscopes on freely moving
+  reasoning: 'The Methods and Results use UCLA open-source miniscopes on freely moving
     rats for CA1 calcium imaging, with V3 and V4 miniscopes both named. The Fig. 1
     legend credits the UCLA open-source miniscope consortium. The paper is an original
-    science study that uses the tools for its experiments, so it is related.
+    science study that uses the tools for its experiments, so it is related. [Note:
+    this is the published version of zhou_2023_conjunctive (bioRxiv 10.1101/2023.06.02.543340),
+    which is already in references.bib. Approving it adds a second entry; you may
+    prefer to update the existing entry to this DOI instead.]'
   fulltext_used: true
   evidence_basis: fulltext
-  needs_human: false
+  needs_human: true
   analyzed_by: haiku
   analyzed_at: '2026-12-15T04:33:09+00:00'
 stage: reviewed

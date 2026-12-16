@@ -1,0 +1,77 @@
+doi: 10.1093/oxfordhb/9780190917982.013.47
+openalex_id: W4400773284
+pmid: null
+pmcid: null
+title: Schema, Inference, and Memory
+authors:
+- first: Nicole L.
+  last: Varga
+- first: Neal W
+  last: Morton
+- first: Alison R.
+  last: Preston
+journal: Oxford University Press eBooks
+publication_year: 2024
+publication_date: '2024-07-18'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Varga_2024, title={Schema, Inference, and Memory}, ISBN={9780190918019},
+  url={http://dx.doi.org/10.1093/oxfordhb/9780190917982.013.47}, DOI={10.1093/oxfordhb/9780190917982.013.47},
+  booktitle={The Oxford Handbook of Human Memory, Two Volume Pack}, publisher={Oxford
+  University Press}, author={Varga, Nicole L. and Morton, Neal W. and Preston, Alison
+  R.}, year={2024}, month=jul, pages={1400–1425} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we review recent evidence indicating that bidirectional interactions between the
+    hippocampus and medial prefrontal cortex (mPFC) mediate schema formation
+  reasoning: Book chapter for the Oxford Handbook of Human Memory reviewing hippocampus-mPFC
+    schema formation in human cognition. The full text has no mention of miniscopes,
+    Inscopix, Minian or any open-source imaging tool, so it cites the seed paper (Cai
+    et al. 2016) only for scientific context. Unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:22+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321321+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:22+00:00'
+abstract: Understanding how knowledge structures, or schemas, are formed and how they
+  influence memory and inference has posed long-standing challenges for cognitive
+  scientists. Recent neuroscientific work has helped elucidate the role of schemas
+  in cognition by quantifying their formation and expression in novel situations.
+  This chapter reviews evidence that the hippocampus and medial prefrontal cortex
+  (mPFC) mediate schema formation. This evidence suggests that bidirectional hippocampus-mPFC
+  interactions support formation of representations that integrate commonalities and
+  emphasize goal-related differences among related events. Consistent with this theory,
+  recent studies have found evidence that hippocampus supports schema formation by
+  binding current experience with reactivated memories. New data further suggest that
+  mPFC guides formation of hippocampal schemas by biasing encoding toward goal-relevant
+  information while compressing irrelevant features that differ across events. By
+  representing the commonalities and differences among previously and newly acquired
+  information, schemas extend beyond direct experience to support flexible behaviors,
+  such as inferential reasoning.

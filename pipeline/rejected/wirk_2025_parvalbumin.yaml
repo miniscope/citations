@@ -1,0 +1,69 @@
+doi: 10.3389/fncel.2025.1738489
+openalex_id: W4417479367
+pmid: null
+pmcid: PMC12757226
+title: 'Parvalbumin interneurons: the dark and bright sides of a key playmaker of
+  neural circuits and behavior'
+authors:
+- first: Eesha
+  last: Wirk
+- first: Charles
+  last: Quairiaux
+- first: Thomas
+  last: Marissal
+journal: Frontiers in Cellular Neuroscience
+publication_year: 2025
+publication_date: '2025-12-19'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://public-pages-files-2025.frontiersin.org/journals/cellular-neuroscience/articles/10.3389/fncel.2025.1738489/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Wirk_2025, title={Parvalbumin interneurons: the dark and bright
+  sides of a key playmaker of neural circuits and behavior}, volume={19}, ISSN={1662-5102},
+  url={http://dx.doi.org/10.3389/fncel.2025.1738489}, DOI={10.3389/fncel.2025.1738489},
+  journal={Frontiers in Cellular Neuroscience}, publisher={Frontiers Media SA}, author={Wirk,
+  Eesha and Quairiaux, Charles and Marissal, Thomas}, year={2025}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In this Mini Review, we present these parvalbumin interneurons, their characteristics,
+    pathophysiological roles, and propose avenues for future investigations.
+  reasoning: Mini Review of parvalbumin interneuron biology and disease roles with
+    no miniscope or UCLA Miniscope use. The full text has no matches for Miniscope,
+    Inscopix, nVista, UCLA, open-source or any tool alias.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:53+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.376436+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:53+00:00'
+abstract: With their morphological and electrophysiological properties as well as
+  exceptional connectivity, parvalbumin interneurons play a major role in the dynamics
+  of the neural circuits of the hippocampus and cortex, along with associated cognitive
+  functions. Their dysfunction, which is sometimes reversible, contributes to significant
+  disruptions in network activity and behavioral deficits related to various diseases
+  such as epilepsies or neuropsychiatric disorders. In this Mini Review, we present
+  these parvalbumin interneurons, their characteristics, pathophysiological roles,
+  and propose avenues for future investigations.

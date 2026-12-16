@@ -1,0 +1,105 @@
+doi: 10.1016/j.cell.2022.12.035
+openalex_id: W4317436091
+pmid: null
+pmcid: PMC10327443
+title: All-optical physiology resolves a synaptic basis for behavioral timescale plasticity
+authors:
+- first: Linlin Z.
+  last: Fan
+- first: Doo Kyung
+  last: Kim
+- first: Joshua H.
+  last: Jennings
+- first: He
+  last: Tian
+- first: Peter Y.
+  last: Wang
+- first: Charu
+  last: Ramakrishnan
+- first: Sawyer
+  last: Randles
+- first: Yanjun
+  last: Sun
+- first: Elina
+  last: Thadhani
+- first: Yoon Seok
+  last: Kim
+- first: Sean
+  last: Quirin
+- first: Lisa M.
+  last: Giocomo
+- first: Adam E.
+  last: Cohen
+- first: Karl
+  last: Deisseroth
+journal: Cell
+publication_year: 2023
+publication_date: '2023-01-19'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S0092867422015781/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Fan_2023, title={All-optical physiology resolves a synaptic
+  basis for behavioral timescale plasticity}, volume={186}, ISSN={0092-8674}, url={http://dx.doi.org/10.1016/j.cell.2022.12.035},
+  DOI={10.1016/j.cell.2022.12.035}, number={3}, journal={Cell}, publisher={Elsevier
+  BV}, author={Fan, Linlin Z. and Kim, Doo Kyung and Jennings, Joshua H. and Tian,
+  He and Wang, Peter Y. and Ramakrishnan, Charu and Randles, Sawyer and Sun, Yanjun
+  and Thadhani, Elina and Kim, Yoon Seok and Quirin, Sean and Giocomo, Lisa and Cohen,
+  Adam E. and Deisseroth, Karl}, year={2023}, month=Feb, pages={543–559.e19} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Voltage Imaging
+  - Hippocampus
+  - Place Cells
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The optical system combined a voltage imaging microscope 36 with a two-photon
+    microscope (Bruker, Ultima).
+  - In head-fixed mice running on a spherical treadmill, targeting optogenetic stimulation
+    to single cells while simultaneously imaging
+  reasoning: Full text describes head-fixed voltage imaging with a custom benchtop
+    optical system (Bruker two-photon body, DMD/SLM, ORCA-Fusion camera) and optogenetics
+    in mice on a VR treadmill. No miniscope, UCLA, Inscopix or Minian mention appears
+    anywhere in the text, so the paper does not use or extend any tool in the family
+    and only shares a general hippocampal topic.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:54+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317984+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:54+00:00'
+abstract: Learning has been associated with modifications of synaptic and circuit
+  properties, but the precise changes storing information in mammals have remained
+  largely unclear. We combined genetically targeted voltage imaging with targeted
+  optogenetic activation and silencing of pre- and post-synaptic neurons to study
+  the mechanisms underlying hippocampal behavioral timescale plasticity. In mice navigating
+  a virtual-reality environment, targeted optogenetic activation of individual CA1
+  cells at specific places induced stable representations of these places in the targeted
+  cells. Optical elicitation, recording, and modulation of synaptic transmission in
+  behaving mice revealed that activity in presynaptic CA2/3 cells was required for
+  the induction of plasticity in CA1 and, furthermore, that during induction of these
+  place fields in single CA1 cells, synaptic input from CA2/3 onto these same cells
+  was potentiated. These results reveal synaptic implementation of hippocampal behavioral
+  timescale plasticity and define a methodology to resolve synaptic plasticity during
+  learning and memory in behaving mammals.

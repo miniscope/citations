@@ -1,0 +1,81 @@
+doi: 10.1039/c7lc00103g
+openalex_id: W2599009501
+pmid: null
+pmcid: null
+title: 'Microfluidic neural probes: in vivo tools for advancing neuroscience'
+authors:
+- first: Joo Yong
+  last: Sim
+- first: Matthew P.
+  last: Haney
+- first: Sung Il
+  last: Park
+- first: Jordan G.
+  last: McCall
+- first: Jae‐Woong
+  last: Jeong
+journal: Lab on a Chip
+publication_year: 2017
+publication_date: '2017-01-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Sim_2017, title={Microfluidic neural probes: in vivo tools
+  for advancing neuroscience}, volume={17}, ISSN={1473-0189}, url={http://dx.doi.org/10.1039/c7lc00103g},
+  DOI={10.1039/c7lc00103g}, number={8}, journal={Lab on a Chip}, publisher={Royal
+  Society of Chemistry (RSC)}, author={Sim, Joo Yong and Haney, Matthew P. and Park,
+  Sung Il and McCall, Jordan G. and Jeong, Jae-Woong}, year={2017}, pages={1406–1435}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we discuss recent advances in microfluidic neural probe systems
+  - wireless technologies that can be integrated for the control of these microfluidic
+    probe systems
+  reasoning: Review of microfluidic neural probes (abstract only; no full text was
+    fetched). The abstract covers drug-delivery probes, electrophysiology, optogenetics
+    and wireless implants and never mentions miniscopes or the UCLA Miniscope, so
+    it is not connected to the tools.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:07+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319692+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:07+00:00'
+abstract: Microfluidic neural probes hold immense potential as in vivo tools for dissecting
+  neural circuit function in complex nervous systems. Miniaturization, integration,
+  and automation of drug delivery tools open up new opportunities for minimally invasive
+  implants. These developments provide unprecedented spatiotemporal resolution in
+  fluid delivery as well as multifunctional interrogation of neural activity using
+  combined electrical and optical modalities. Capitalizing on these unique features,
+  microfluidic technology will greatly advance in vivo pharmacology, electrophysiology,
+  optogenetics, and optopharmacology. In this review, we discuss recent advances in
+  microfluidic neural probe systems. In particular, we will highlight the materials
+  and manufacturing processes of microfluidic probes, device configurations, peripheral
+  devices for fluid handling and packaging, and wireless technologies that can be
+  integrated for the control of these microfluidic probe systems. This article summarizes
+  various microfluidic implants and discusses grand challenges and future directions
+  for further developments.

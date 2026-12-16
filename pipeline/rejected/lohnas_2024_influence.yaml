@@ -1,0 +1,70 @@
+doi: 10.1080/02699931.2024.2371075
+openalex_id: W4400650563
+pmid: null
+pmcid: PMC11733071
+title: The influence of emotion on temporal context models
+authors:
+- first: Lynn J.
+  last: Lohnas
+- first: Marc W.
+  last: Howard
+journal: Cognition & Emotion
+publication_year: 2024
+publication_date: '2024-07-15'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11733071/
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lohnas_2024, title={The influence of emotion on temporal context
+  models}, volume={39}, ISSN={1464-0600}, url={http://dx.doi.org/10.1080/02699931.2024.2371075},
+  DOI={10.1080/02699931.2024.2371075}, number={1}, journal={Cognition and Emotion},
+  publisher={Informa UK Limited}, author={Lohnas, Lynn J. and Howard, Marc W.}, year={2024},
+  month=jul, pages={18–46} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Temporal context models (TCMs) have been influential in understanding episodic
+    memory and its neural underpinnings.
+  reasoning: Review of temporal context models and emotional memory theory with no
+    mention of any UCLA Miniscope, Minian, Inscopix or other imaging tool; a full-text
+    grep for miniscope, miniature, UCLA, Inscopix, calcium imaging and related terms
+    returned no matches. It cites no tool-family work for experiments or methods.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:41+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321209+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:41+00:00'
+abstract: Temporal context models (TCMs) have been influential in understanding episodic
+  memory and its neural underpinnings. Recently, TCMs have been extended to explain
+  emotional memory effects, one of the most clinically important findings in the field
+  of memory research. This review covers recent advances in hypotheses for the neural
+  representation of spatiotemporal context through the lens of TCMs, including their
+  ability to explain the influence of emotion on episodic and temporal memory. In
+  recent years, simplifying assumptions of "classical" TCMs - with exponential trace
+  decay and the mechanism by which temporal context is recovered - have become increasingly
+  clear. The review also outlines how recent advances could be incorporated into a
+  future TCM, beyond classical assumptions, to integrate emotional modulation.

@@ -1,0 +1,80 @@
+doi: 10.3390/ijms21239318
+openalex_id: W3112729206
+pmid: null
+pmcid: PMC7730926
+title: 'Modulation of Brain Hyperexcitability: Potential New Therapeutic Approaches
+  in Alzheimer’s Disease'
+authors:
+- first: Sofia
+  last: Toniolo
+- first: Arjune
+  last: Sen
+- first: Masud
+  last: Husain
+journal: International Journal of Molecular Sciences
+publication_year: 2020
+publication_date: '2020-12-07'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.mdpi.com/1422-0067/21/23/9318/pdf?version=1607345204
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Toniolo_2020, title={Modulation of Brain Hyperexcitability:
+  Potential New Therapeutic Approaches in Alzheimer’s Disease}, volume={21}, ISSN={1422-0067},
+  url={http://dx.doi.org/10.3390/ijms21239318}, DOI={10.3390/ijms21239318}, number={23},
+  journal={International Journal of Molecular Sciences}, publisher={MDPI AG}, author={Toniolo,
+  Sofia and Sen, Arjune and Husain, Masud}, year={2020}, month=Dec, pages={9318} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Brain hyperexcitability has therefore been identified as a potential target for
+    therapeutic interventions aimed at enhancing cognition
+  reasoning: Review of brain hyperexcitability and therapeutic approaches in Alzheimer's
+    disease. The full text has no mention of miniscope, Miniscope, Inscopix, UCLA
+    or open-source imaging tools, so it has no connection to the UCLA Miniscope family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:59+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373452+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:59+00:00'
+abstract: People with Alzheimer's disease (AD) have significantly higher rates of
+  subclinical and overt epileptiform activity. In animal models, oligomeric Aβ amyloid
+  is able to induce neuronal hyperexcitability even in the early phases of the disease.
+  Such aberrant activity subsequently leads to downstream accumulation of toxic proteins,
+  and ultimately to further neurodegeneration and neuronal silencing mediated by concomitant
+  tau accumulation. Several neurotransmitters participate in the initial hyperexcitable
+  state, with increased synaptic glutamatergic tone and decreased GABAergic inhibition.
+  These changes appear to activate excitotoxic pathways and, ultimately, cause reduced
+  long-term potentiation, increased long-term depression, and increased GABAergic
+  inhibitory remodelling at the network level. Brain hyperexcitability has therefore
+  been identified as a potential target for therapeutic interventions aimed at enhancing
+  cognition, and, possibly, disease modification in the longer term. Clinical trials
+  are ongoing to evaluate the potential efficacy in targeting hyperexcitability in
+  AD, with levetiracetam showing some encouraging effects. Newer compounds and techniques,
+  such as gene editing via viral vectors or brain stimulation, also show promise.
+  Diagnostic challenges include identifying best biomarkers for measuring sub-clinical
+  epileptiform discharges. Determining the timing of any intervention is critical
+  and future trials will need to carefully stratify participants with respect to the
+  phase of disease pathology.

@@ -1,0 +1,84 @@
+doi: 10.1186/s13041-021-00798-3
+openalex_id: W3173192141
+pmid: null
+pmcid: PMC8243579
+title: In vivo imaging of immediate early gene expression dynamics segregates neuronal
+  ensemble of memories of dual events
+authors:
+- first: P.
+  last: Meenakshi
+- first: Suraj
+  last: Kumar
+- first: J.
+  last: Balaji
+journal: Molecular Brain
+publication_year: 2021
+publication_date: '2021-06-29'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://molecularbrain.biomedcentral.com/counter/pdf/10.1186/s13041-021-00798-3
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Meenakshi_2021, title={In vivo imaging of immediate early gene
+  expression dynamics segregates neuronal ensemble of memories of dual events}, volume={14},
+  ISSN={1756-6606}, url={http://dx.doi.org/10.1186/s13041-021-00798-3}, DOI={10.1186/s13041-021-00798-3},
+  number={1}, journal={Molecular Brain}, publisher={Springer Science and Business
+  Media LLC}, author={Meenakshi, P. and Kumar, S. and Balaji, J.}, year={2021}, month=jun
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Two-Photon
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In vivo imaging was performed on a custom-built two-photon setup based on a Zeiss
+    upright microscope (AxioExaminer Z1)
+  - We image the retrosplenial cortex (RSc) of cfos-GFP transgenic mice to follow
+    the dynamics of cellular changes
+  reasoning: The Methods describe a custom-built benchtop two-photon setup on a Zeiss
+    upright microscope for imaging cfos-GFP mice. No miniscope or UCLA Miniscope tool
+    is mentioned anywhere in the full text, so the paper is unrelated to the tool
+    family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:37+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320458+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:37+00:00'
+abstract: Identification of neurons undergoing plasticity in response to external
+  stimuli is one of the pertinent problems in neuroscience. Immediate early genes
+  (IEGs) are widely used as a marker for neuronal plasticity. Here, we model the dynamics
+  of IEG expression as a consecutive, irreversible first-order reaction with a limiting
+  substrate. First, we develop an analytical framework to show that such a model,
+  together with two-photon in vivo imaging of IEG expression, can be used to identify
+  distinct neuronal subsets representing multiple memories. Using the above combination,
+  we show that the expression kinetics, rather than intensity threshold, can be used
+  to identify neuronal ensembles responding to the presentation of two events in vivo.
+  The analytical expression allowed us to segregate the neurons based on their temporal
+  response to one specific behavioural event, thereby improving the ability to detect
+  plasticity related neurons. We image the retrosplenial cortex (RSc) of cfos-GFP
+  transgenic mice to follow the dynamics of cellular changes resulting from contextual
+  fear conditioning behaviour, enabling us to establish a representation of context
+  in RSc at the cellular scale following memory acquisition. Thus, we obtain a general
+  method that distinguishes neurons that took part in multiple temporally separated
+  events by measuring fluorescence of individual neurons in live mice.

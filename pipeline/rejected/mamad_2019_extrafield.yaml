@@ -1,0 +1,91 @@
+doi: 10.1523/eneuro.0423-17.2019
+openalex_id: W2920427930
+pmid: null
+pmcid: PMC6437659
+title: Extrafield Activity Shifts the Place Field Center of Mass to Encode Aversive
+  Experience
+authors:
+- first: Omar
+  last: Mamad
+- first: Beshoy
+  last: Agayby
+- first: Lars
+  last: Stumpp
+- first: Richard B.
+  last: Reilly
+- first: Marian
+  last: Tsanov
+journal: eNeuro
+publication_year: 2019
+publication_date: '2019-03-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.eneuro.org/content/eneuro/6/2/ENEURO.0423-17.2019.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Mamad_2019, title={Extrafield Activity Shifts the Place Field
+  Center of Mass to Encode Aversive Experience}, volume={6}, ISSN={2373-2822}, url={http://dx.doi.org/10.1523/eneuro.0423-17.2019},
+  DOI={10.1523/eneuro.0423-17.2019}, number={2}, journal={eneuro}, publisher={Society
+  for Neuroscience}, author={Mamad, Omar and Agayby, Beshoy and Stumpp, Lars and Reilly,
+  Richard B. and Tsanov, Marian}, year={2019}, month=Mar, pages={ENEURO.0423–17.2019}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Place Cells
+  - Hippocampus
+  - Amygdala
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Eight tetrodes and optic fiber were implanted in hippocampal CA1
+  - tetrodes were implanted unilaterally in BLA
+  reasoning: The study recorded CA1 place cells with tetrodes and optic fibers in
+    freely behaving rats and never mentions a miniature microscope, miniscope, or
+    any UCLA Miniscope tool. The seed paper (Cai et al. 2016) is cited only for scientific
+    context on place cell remapping, which the curation rules treat as unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:11+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320749+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:11+00:00'
+abstract: Hippocampal place cells are known to have a key role in encoding spatial
+  information. Aversive stimuli, such as predator odor, evoke place field remapping
+  and a change in preferred firing locations. However, it remains unclear how place
+  cells use positive or negative experiences to remap. We investigated whether CA1
+  place cells, recorded from behaving rats, remap randomly or whether their reconfiguration
+  depends on the perceived location of the aversive stimulus. Exposure to trimethylthiazoline
+  (TMT; an innately aversive odor), increased the amplitude of hippocampal β oscillations
+  in the two arms of the maze in which TMT exposure occurred. We found that a population
+  of place cells with fields located outside the TMT arms increased their activity
+  (extrafield spiking) in the TMT arms during the aversive episodes. Moreover, in
+  the subsequent post-TMT recording, these cells exhibited a significant shift in
+  their center of mass (COM) towards the TMT arms. The induction of extrafield plasticity
+  was mediated by the basolateral amygdala complex (BLA). Photostimulation of the
+  BLA triggered aversive behavior, synchronized hippocampal local field oscillations,
+  and increased the extrafield spiking of the hippocampal place cells for the first
+  100 ms after light delivery. Optogenetic BLA activation triggered an increase in
+  extrafield spiking activity that was correlated with the degree of place field plasticity.
+  Furthermore, BLA-mediated increase of the extrafield activity predicts the degree
+  of subsequent field plasticity. Our findings demonstrate that that the remapping
+  of hippocampal place cells during aversive episodes is not random but it depends
+  on the location of the aversive stimulus.

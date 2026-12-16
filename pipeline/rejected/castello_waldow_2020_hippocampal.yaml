@@ -1,0 +1,97 @@
+doi: 10.1371/journal.pbio.3000928
+openalex_id: W3097315636
+pmid: null
+pmcid: PMC7665705
+title: Hippocampal neurons with stable excitatory connectivity become part of neuronal
+  representations
+authors:
+- first: Tim P.
+  last: Castello-Waldow
+- first: Ghabiba
+  last: Weston
+- first: A.F.
+  last: Ulivi
+- first: Alireza
+  last: Chenani
+- first: Yonatan
+  last: Loewenstein
+- first: Alon
+  last: Chen
+- first: Alessio
+  last: Attardo
+journal: PLoS Biology
+publication_year: 2020
+publication_date: '2020-11-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://journals.plos.org/plosbiology/article/file?id=10.1371/journal.pbio.3000928&type=printable
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Castello_Waldow_2020, title={Hippocampal neurons with stable
+  excitatory connectivity become part of neuronal representations}, volume={18}, ISSN={1545-7885},
+  url={http://dx.doi.org/10.1371/journal.pbio.3000928}, DOI={10.1371/journal.pbio.3000928},
+  number={11}, journal={PLOS Biology}, publisher={Public Library of Science (PLoS)},
+  author={Castello-Waldow, Tim P. and Weston, Ghabiba and Ulivi, Alessandro F. and
+  Chenani, Alireza and Loewenstein, Yonatan and Chen, Alon and Attardo, Alessio},
+  editor={Csicsvari, Jozsef}, year={2020}, month=Nov, pages={e3000928} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Two-Photon
+  - Hippocampus
+  - Engrams
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 2-photon (2P) time-lapse imaging [ 30 ] to track dendritic spine dynamics
+  - deep-brain 2-photon (2P) time-lapse imaging in transgenic mice
+  reasoning: Full text has no mention of the Miniscope, miniature microscopes, Inscopix
+    or any UCLA tool. The study uses deep-brain two-photon time-lapse imaging of dendritic
+    spines in Arc-labeled CA1 neurons, a different imaging setup, so the seed papers
+    are not used. Full text checked; the PLoS Biology article is the published version.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:55:21+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320047+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:55:21+00:00'
+abstract: Experiences are represented in the brain by patterns of neuronal activity.
+  Ensembles of neurons representing experience undergo activity-dependent plasticity
+  and are important for learning and recall. They are thus considered cellular engrams
+  of memory. Yet, the cellular events that bias neurons to become part of a neuronal
+  representation are largely unknown. In rodents, turnover of structural connectivity
+  has been proposed to underlie the turnover of neuronal representations and also
+  to be a cellular mechanism defining the time duration for which memories are stored
+  in the hippocampus. If these hypotheses are true, structural dynamics of connectivity
+  should be involved in the formation of neuronal representations and concurrently
+  important for learning and recall. To tackle these questions, we used deep-brain
+  2-photon (2P) time-lapse imaging in transgenic mice in which neurons expressing
+  the Immediate Early Gene (IEG) Arc (activity-regulated cytoskeleton-associated protein)
+  could be permanently labeled during a specific time window. This enabled us to investigate
+  the dynamics of excitatory synaptic connectivity-using dendritic spines as proxies-of
+  hippocampal CA1 (cornu ammonis 1) pyramidal neurons (PNs) becoming part of neuronal
+  representations exploiting Arc as an indicator of being part of neuronal representations.
+  We discovered that neurons that will prospectively express Arc have slower turnover
+  of synaptic connectivity, thus suggesting that synaptic stability prior to experience
+  can bias neurons to become part of representations or possibly engrams. We also
+  found a negative correlation between stability of structural synaptic connectivity
+  and the ability to recall features of a hippocampal-dependent memory, which suggests
+  that faster structural turnover in hippocampal CA1 might be functional for memory.

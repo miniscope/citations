@@ -1,0 +1,85 @@
+doi: 10.1038/s41386-022-01407-0
+openalex_id: W4290648348
+pmid: null
+pmcid: PMC9485238
+title: Hippocampus and amygdala fear memory engrams re-emerge after contextual fear
+  relapse
+authors:
+- first: Yosif
+  last: Zaki
+- first: William
+  last: Mau
+- first: Christine
+  last: Cincotta
+- first: Amy
+  last: Monasterio
+- first: Emmanuel I.
+  last: Odom
+- first: Emily
+  last: Doucette
+- first: Stephanie L.
+  last: Grella
+- first: Emily
+  last: Merfeld
+- first: Monika
+  last: Shpokayte
+- first: Steve
+  last: Ramirez
+journal: Neuropsychopharmacology
+publication_year: 2022
+publication_date: '2022-08-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41386-022-01407-0.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zaki_2022, title={Hippocampus and amygdala fear memory engrams
+  re-emerge after contextual fear relapse}, volume={47}, ISSN={1740-634X}, url={http://dx.doi.org/10.1038/s41386-022-01407-0},
+  DOI={10.1038/s41386-022-01407-0}, number={11}, journal={Neuropsychopharmacology},
+  publisher={Springer Science and Business Media LLC}, author={Zaki, Yosif and Mau,
+  William and Cincotta, Christine and Monasterio, Amy and Odom, Emma and Doucette,
+  Emily and Grella, Stephanie L. and Merfeld, Emily and Shpokayte, Monika and Ramirez,
+  Steve}, year={2022}, month=Aug, pages={1992–2001} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.3
+  paper_type: science
+  suggested_project: null
+  suggested_keywords:
+  - Fear & Anxiety
+  - Memory
+  - Engrams
+  - Hippocampus
+  - Amygdala
+  - Calcium Imaging
+  - Optogenetics
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In vivo calcium imaging reveals that relapse drives population dynamics in the
+    basolateral amygdala
+  reasoning: Only the abstract is available; the companion text file holds PMC metadata
+    and the abstract, not Methods. The abstract reports in vivo calcium imaging in
+    the basolateral amygdala but names no microscope, maker or UCLA Miniscope, so
+    tool use cannot be confirmed. Recorded as unsure for curator review.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:22+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319104+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:14:22+00:00'

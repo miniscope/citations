@@ -1,0 +1,96 @@
+doi: 10.1088/1741-2552/ad5c03
+openalex_id: W4400028016
+pmid: null
+pmcid: null
+title: Brain-implantable needle-type CMOS imaging device enables multi-layer dissection
+  of seizure calcium dynamics in the hippocampus
+authors:
+- first: Joshua Philippe
+  last: Olorocisimo
+- first: Yasumi
+  last: Ohta
+- first: Paul R
+  last: Regonia
+- first: Virgil C G
+  last: Castillo
+- first: Junichiro
+  last: Yoshimoto
+- first: Hironari
+  last: Takehara
+- first: Kiyotaka
+  last: Sasagawa
+- first: Jun
+  last: Ohta
+journal: Journal of Neural Engineering
+publication_year: 2024
+publication_date: '2024-06-26'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://iopscience.iop.org/article/10.1088/1741-2552/ad5c03/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Olorocisimo_2024, title={Brain-implantable needle-type CMOS
+  imaging device enables multi-layer dissection of seizure calcium dynamics in the
+  hippocampus}, volume={21}, ISSN={1741-2552}, url={http://dx.doi.org/10.1088/1741-2552/ad5c03},
+  DOI={10.1088/1741-2552/ad5c03}, number={4}, journal={Journal of Neural Engineering},
+  publisher={IOP Publishing}, author={Olorocisimo, Joshua Philippe and Ohta, Yasumi
+  and Regonia, Paul R and Castillo, Virgil C G and Yoshimoto, Junichiro and Takehara,
+  Hironari and Sasagawa, Kiyotaka and Ohta, Jun}, year={2024}, month=jul, pages={046022}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Wire-Free
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we have developed a new imaging device that is lightweight, lensless, and allows
+    horizontal sectioning of the brain tissue layers
+  - 2.6 g (UCLA v4) [10]
+  reasoning: The paper develops and uses its own lensless CMOS device (CIS-NAIST)
+    for seizure calcium imaging. The UCLA Miniscope appears only as a weight entry
+    in a comparison table of freely-moving imaging devices, with no use, modification
+    or software connection to the Miniscope.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:29+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375085+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:29+00:00'
+abstract: 'Objective: Current neuronal imaging methods mostly use bulky lenses that
+  either impede animal behavior or prohibit multi-depth imaging. To overcome these
+  limitations, we developed a lightweight lensless biophotonic system for neuronal
+  imaging, enabling compact and simultaneous visualization of multiple brain layers.
+  Approach: Our developed ''CIS-NAIST'' device integrates a micro-CMOS image sensor,
+  thin-film fluorescence filter, micro-LEDs, and a needle-shaped flexible printed
+  circuit. With this device, we monitored neuronal calcium dynamics during seizures
+  across the different layers of the hippocampus and employed machine learning techniques
+  for seizure classification and prediction. Main results: The CIS-NAIST device revealed
+  distinct calcium activity patterns across the CA1, molecular interlayer, and dentate
+  gyrus. Our findings indicated an elevated calcium amplitude activity specifically
+  in the dentate gyrus compared to other layers. Then, leveraging the multi-layer
+  data obtained from the device, we successfully classified seizure calcium activity
+  and predicted seizure behavior using Long Short-Term Memory and Hidden Markov models.
+  Significance: Taken together, our ''CIS-NAIST'' device offers an effective and minimally
+  invasive method of seizure monitoring that can help elucidate the mechanisms of
+  temporal lobe epilepsy.'

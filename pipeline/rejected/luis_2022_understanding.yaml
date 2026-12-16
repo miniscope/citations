@@ -1,0 +1,80 @@
+doi: 10.1016/j.jbc.2022.101866
+openalex_id: W4221134347
+pmid: null
+pmcid: PMC9065729
+title: 'Understanding the physical basis of memory: Molecular mechanisms of the engram'
+authors:
+- first: Clara Ortega‐de San
+  last: Luis
+- first: Tomás J.
+  last: Ryan
+journal: Journal of Biological Chemistry
+publication_year: 2022
+publication_date: '2022-03-26'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.jbc.2022.101866
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Ortega_de_San_Luis_2022, title={Understanding the physical
+  basis of memory: Molecular mechanisms of the engram}, volume={298}, ISSN={0021-9258},
+  url={http://dx.doi.org/10.1016/j.jbc.2022.101866}, DOI={10.1016/j.jbc.2022.101866},
+  number={5}, journal={Journal of Biological Chemistry}, publisher={Elsevier BV},
+  author={Ortega-de San Luis, Clara and Ryan, Tomás J.}, year={2022}, month=may, pages={101866}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.92
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Engrams
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - They can be imaged with several techniques such as two-photon or head-mounted
+    miniature microscopes (miniscopes).
+  - Cai et al. ( 137 ) recorded neuronal activity while the animals explored different
+    contexts using in vivo calcium imaging
+  reasoning: Molecular/cellular engram review in JBC that mentions head-mounted miniature
+    microscopes (miniscopes) only in passing as one of several imaging techniques.
+    No UCLA Miniscope or other tool is used, built or reviewed in depth, so it is
+    unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:00+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318437+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:00+00:00'
+abstract: 'Memory, defined as the storage and use of learned information in the brain,
+  is necessary to modulate behavior and critical for animals to adapt to their environments
+  and survive. Despite being a cornerstone of brain function, questions surrounding
+  the molecular and cellular mechanisms of how information is encoded, stored, and
+  recalled remain largely unanswered. One widely held theory is that an engram is
+  formed by a group of neurons that are active during learning, which undergoes biochemical
+  and physical changes to store information in a stable state, and that are later
+  reactivated during recall of the memory. In the past decade, the development of
+  engram labeling methodologies has proven useful to investigate the biology of memory
+  at the molecular and cellular levels. Engram technology allows the study of individual
+  memories associated with particular experiences and their evolution over time, with
+  enough experimental resolution to discriminate between different memory processes:
+  learning (encoding), consolidation (the passage from short-term to long-term memories),
+  and storage (the maintenance of memory in the brain). Here, we review the current
+  understanding of memory formation at a molecular and cellular level by focusing
+  on insights provided using engram technology.'

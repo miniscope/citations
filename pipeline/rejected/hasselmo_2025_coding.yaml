@@ -1,0 +1,91 @@
+doi: 10.1093/oso/9780192882547.003.0008
+openalex_id: W4413383845
+pmid: null
+pmcid: null
+title: Coding of Space and Time for Memory Function
+authors:
+- first: Michael E.
+  last: Hasselmo
+- first: Jennifer C.
+  last: Robinson
+- first: Patrick A.
+  last: LaChance
+- first: Jacob H.
+  last: Wilmot
+- first: Lucius K.
+  last: Wilmerding
+- first: Samantha
+  last: Malmberg
+- first: Mahir
+  last: Patel
+- first: Quan
+  last: Do
+- first: G. William
+  last: Chapman
+journal: null
+publication_year: 2025
+publication_date: '2025-05-29'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Hasselmo_2025, title={Coding of Space and Time for Memory Function},
+  ISBN={9780191976810}, url={http://dx.doi.org/10.1093/oso/9780192882547.003.0008},
+  DOI={10.1093/oso/9780192882547.003.0008}, booktitle={Space, Time, and Memory}, publisher={Oxford
+  University PressOxford}, author={Hasselmo, Michael E. and Robinson, Jennifer C.
+  and LaChance, Patrick A. and Wilmot, Jacob H. and Wilmerding, L. Kelton and Malmberg,
+  Samantha and Patel, Mahir and Do, Quan and Chapman, G. William}, year={2025}, month=may,
+  pages={161–193} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This slow drift in ensemble membership could provide a differential coding of
+    memories on different days (Howard et al. 2014; Mankin et al. 2015; Rubin et al.
+    2015; Cai et al. 2016
+  - Calcium imaging of the same population of hippocampal neurons over several days
+    (Mau et al. 2018)
+  reasoning: Book chapter review of time and space coding in entorhinal cortex and
+    hippocampus. The full text has no mention of miniscope, UCLA Miniscope, Inscopix
+    or any tool; Cai et al. 2016 appears only as a passing citation for slow ensemble
+    drift, not as tool use.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:36+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326425+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:36+00:00'
+abstract: Physiological recordings in brain structures implicated in episodic memory
+  reveal activity of neurons that code spatial location and time intervals, relevant
+  to modelling of episodic memories as spatiotemporal trajectories. Neurons also disambiguate
+  overlapping spatiotemporal trajectories, and change firing rate and rhythmicity
+  based on running speed and head direction. These data support a model of episodic
+  memory as a trajectory that includes speed and direction, in contrast to Tulving’s
+  definition of episodic memory as a series of snapshots. Recent data also shows neural
+  coding of environmental boundaries in egocentric coordinates, supporting a model
+  of neural coding of transformations between egocentric input and memory mediated
+  by neurons coding allocentric location. Egocentric input can be used both for coding
+  the location along spatiotemporal trajectories and for retrieving specific viewpoints
+  of the environment. The chapter will also include a brief discussion of the importance
+  of mathematical models to move beyond verbal definitions.

@@ -1,0 +1,90 @@
+doi: 10.1038/s41467-026-70659-x
+openalex_id: W7135408181
+pmid: null
+pmcid: PMC7618954
+title: Noradrenaline causes a spread of association in the hippocampal cognitive map
+authors:
+- first: Renée S.
+  last: Koolschijn
+- first: Prakriti
+  last: Parthasarathy
+- first: Michael
+  last: Browning
+- first: Xenia
+  last: Przygodda
+- first: Liliana
+  last: Capitão
+- first: William T.
+  last: Clarke
+- first: Tim P.
+  last: Vogels
+- first: Jill X.
+  last: O’Reilly
+- first: Helen C.
+  last: Barron
+journal: Nature Communications
+publication_year: 2026
+publication_date: '2026-03-14'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1038/s41467-026-70659-x
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Koolschijn_2026, title={Noradrenaline causes a spread of association
+  in the hippocampal cognitive map}, volume={17}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-026-70659-x},
+  DOI={10.1038/s41467-026-70659-x}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Koolschijn, Renée S. and Parthasarathy,
+  Prakriti and Browning, Michael and Przygodda, Xenia and Capitão, Liliana P. and
+  Clarke, William T. and Vogels, Tim P. and O’Reilly, Jill X. and Barron, Helen C.},
+  year={2026}, month=Mar }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - human participants who undergo an fMRI scan with a double-blind pharmacological
+    intervention
+  - participants were given either a single dose of the noradrenergic reuptake inhibitor
+    atomoxetine
+  reasoning: Human fMRI study with an atomoxetine pharmacological manipulation plus
+    a computational network model. The full text has no mention of the UCLA Miniscope,
+    miniature microscopes, Minian, Inscopix or any other tool in the family; the only
+    hit for 'calcium' is a model equation. Its only link to the field is scientific
+    context on hippocampal cognitive maps.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:43+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326723+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:43+00:00'
+abstract: The mammalian brain organises knowledge about entities in the world and
+  relationships between them using cognitive maps. When forming a cognitive map, there
+  is a necessary trade-off between extending the map to make novel inferences, and
+  storing a veridical copy of past experience. However, the neural mechanisms that
+  control this trade-off remain unknown. Using a cross-scale approach that combines
+  a pharmacological intervention in humans with neural network modelling, we show
+  that the neuromodulator noradrenaline elicits a significant 'spread of association'
+  across hippocampal cognitive maps. This neural spread of association can be explained
+  by changes in synaptic plasticity that predict overgeneralisation in behaviour.
+  Thus, elevated noradrenaline during learning increases the 'smoothing kernel' for
+  plasticity across the cognitive map, allowing disparate memories to become linked
+  and distorted.

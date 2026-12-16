@@ -1,0 +1,70 @@
+doi: 10.1016/j.conb.2018.11.005
+openalex_id: W2903604081
+pmid: null
+pmcid: null
+title: Computational processing of neural recordings from calcium imaging data
+authors:
+- first: Carsen
+  last: Stringer
+- first: Marius
+  last: Pachitariu
+journal: Current Opinion in Neurobiology
+publication_year: 2018
+publication_date: '2018-12-07'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.conb.2018.11.005
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Stringer_2019, title={Computational processing of neural recordings
+  from calcium imaging data}, volume={55}, ISSN={0959-4388}, url={http://dx.doi.org/10.1016/j.conb.2018.11.005},
+  DOI={10.1016/j.conb.2018.11.005}, journal={Current Opinion in Neurobiology}, publisher={Elsevier
+  BV}, author={Stringer, Carsen and Pachitariu, Marius}, year={2019}, month=Apr, pages={22–31}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: review
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here we review the computational methods that convert raw calcium movies to estimates
+    of single neuron spike times with minimal human supervision.
+  reasoning: Review of computational methods that convert raw calcium movies to spike
+    estimates, with no mention of miniscopes or any UCLA Miniscope tool in the abstract;
+    no full text was available to check Methods. It is a general calcium-imaging methods
+    review that does not engage the Miniscope tools, so it is unrelated.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:22+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318045+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:22+00:00'
+abstract: Electrophysiology has long been the workhorse of neuroscience, allowing
+  scientists to record with millisecond precision the action potentials generated
+  by neurons in vivo. Recently, calcium imaging of fluorescent indicators has emerged
+  as a powerful alternative. This technique has its own strengths and weaknesses and
+  unique data processing problems and interpretation confounds. Here we review the
+  computational methods that convert raw calcium movies to estimates of single neuron
+  spike times with minimal human supervision. By computationally addressing the weaknesses
+  of calcium imaging, these methods hold the promise of significantly improving data
+  quality. We also introduce a new metric to evaluate the output of these processing
+  pipelines, which is based on the cluster isolation distance routinely used in electrophysiology.

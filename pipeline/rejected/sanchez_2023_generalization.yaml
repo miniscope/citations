@@ -1,0 +1,86 @@
+doi: 10.1016/j.cognition.2023.105385
+openalex_id: W4319069652
+pmid: null
+pmcid: PMC9992276
+title: Generalization and false memory in acquired equivalence
+authors:
+- first: Maria Alejandra de Araujo
+  last: Sanchez
+- first: Dagmar
+  last: Zeithamová
+journal: Cognition
+publication_year: 2023
+publication_date: '2023-02-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.cognition.2023.105385
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{de_Araujo_Sanchez_2023, title={Generalization and false memory
+  in acquired equivalence}, volume={234}, ISSN={0010-0277}, url={http://dx.doi.org/10.1016/j.cognition.2023.105385},
+  DOI={10.1016/j.cognition.2023.105385}, journal={Cognition}, publisher={Elsevier
+  BV}, author={de Araujo Sanchez, Maria Alejandra and Zeithamova, Dagmar}, year={2023},
+  month=may, pages={105385} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Results showed a statistically reliable but numerically small tendency to generalize
+    preferences across faces
+  - we tested these predictions of the integrative encoding hypothesis across five
+    datasets collected using variations of the acquired equivalence paradigm
+  reasoning: Human behavioral study of generalization and false memory in the acquired
+    equivalence paradigm (five datasets, face preference task). The full text has
+    no mention of miniscope, miniature microscope, Inscopix, UCLA or any calcium imaging
+    hardware, so there is no tool use or connection to the UCLA Miniscope.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:29+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320400+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:29+00:00'
+abstract: Memory allows us to remember specific events but also combine information
+  across events to infer new information. New inferences are thought to stem from
+  integrating memories of related events during encoding but can be also generated
+  on-demand, based on separate memories of individual events. Integrative encoding
+  has been argued as dominant in the acquired equivalence paradigm, where people have
+  a tendency to assume that when two faces share one preference, they also share another.
+  A downside may be a loss of source memory, where inferred preferences are mistaken
+  for observed ones. Here, we tested these predictions of the integrative encoding
+  hypothesis across five datasets collected using variations of the acquired equivalence
+  paradigm. Results showed a statistically reliable but numerically small tendency
+  to generalize preferences across faces, with stronger evidence for on-demand inferences
+  at retrieval rather than spontaneous integration during encoding. A newly included
+  explicit source memory test showed that participants differentiated learned from
+  inferred preferences to a high degree, irrespective of whether they generalized
+  preferences across faces. False memory was however increased in participants who
+  made generalization decisions faster, which could be consistent with integrative
+  encoding and/or source monitoring frameworks. The results suggest that generalization
+  in acquired equivalence may result from integrated representations that facilitate
+  new inferences at the expense of source memory, but also demonstrate that on-demand
+  retrieval-based processes may play a larger role in this paradigm than previously
+  thought. Finally, the results indicate that reaction times may be more sensitive
+  than performance as a means to assess representations underlying behavior. More
+  broadly, the study informs current theories of generalization and knowledge representation
+  and provides new insights into how memory biases decisions.

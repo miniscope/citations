@@ -1,0 +1,73 @@
+doi: 10.1177/1535759720934787
+openalex_id: W3038137078
+pmid: null
+pmcid: PMC7427163
+title: Network Dysfunction in Comorbid Psychiatric Illnesses and Epilepsy
+authors:
+- first: Phillip L.W.
+  last: Colmers
+- first: Jamie
+  last: Maguire
+journal: Epiliepsy currents/Epilepsy currents
+publication_year: 2020
+publication_date: '2020-07-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1177/1535759720934787
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Colmers_2020, title={Network Dysfunction in Comorbid Psychiatric
+  Illnesses and Epilepsy}, volume={20}, ISSN={1535-7511}, url={http://dx.doi.org/10.1177/1535759720934787},
+  DOI={10.1177/1535759720934787}, number={4}, journal={Epilepsy Currents}, publisher={SAGE
+  Publications}, author={Colmers, Phillip L. W. and Maguire, Jamie}, year={2020},
+  month=jul, pages={205–210} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This review will highlight evidence supporting aberrant network activity associated
+    with epilepsy and the contribution to cognitive impairments and comorbid psychiatric
+    illnesses.
+  reasoning: Epilepsy Currents review of network dysfunction in epilepsy and psychiatric
+    comorbidities. The full text has no mention of miniscope, Inscopix, UCLA Miniscope,
+    Minian or any other tool alias, so it has no connection to the UCLA Miniscope
+    family. Judged from the full text.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:12+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374065+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:12+00:00'
+abstract: The episodic nature of both epilepsy and psychiatric illnesses suggests
+  that the brain switches between healthy and pathological states. The most obvious
+  example of transitions between network states related to epilepsy is the manifestation
+  of ictal events. In addition to seizures, there are more subtle changes in network
+  communication within and between brain regions, which we propose may contribute
+  to psychiatric illnesses associated with the epilepsies. This review will highlight
+  evidence supporting aberrant network activity associated with epilepsy and the contribution
+  to cognitive impairments and comorbid psychiatric illnesses. Further, we discuss
+  potential mechanisms mediating the network dysfunction associated with comorbidities
+  in epilepsy, including interneuron loss and hypothalamic-pituitary-adrenal axis
+  dysfunction. Conceptually, it is necessary to think beyond ictal activity to appreciate
+  the breadth of network dysfunction contributing to the spectrum of symptoms associated
+  with epilepsy, including psychiatric comorbidities.

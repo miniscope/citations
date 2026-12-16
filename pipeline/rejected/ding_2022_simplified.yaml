@@ -1,0 +1,90 @@
+doi: 10.3389/fncom.2021.798418
+openalex_id: W4211126310
+pmid: null
+pmcid: PMC8873158
+title: 'A Simplified Plasticity Model Based on Synaptic Tagging and Capture Theory:
+  Simplified STC'
+authors:
+- first: Yiwen
+  last: Ding
+- first: Ye
+  last: Wang
+- first: Lihong
+  last: Cao
+journal: Frontiers in Computational Neuroscience
+publication_year: 2022
+publication_date: '2022-02-11'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fncom.2021.798418/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Ding_2022, title={A Simplified Plasticity Model Based on Synaptic
+  Tagging and Capture Theory: Simplified STC}, volume={15}, ISSN={1662-5188}, url={http://dx.doi.org/10.3389/fncom.2021.798418},
+  DOI={10.3389/fncom.2021.798418}, journal={Frontiers in Computational Neuroscience},
+  publisher={Frontiers Media SA}, author={Ding, Yiwen and Wang, Ye and Cao, Lihong},
+  year={2022}, month=Feb }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we propose a simplified STC (SM-STC) model to address this issue
+  - We simulated the Schaffer collaterals pathway of the hippocampus targeting a multicompartment
+    CA1 neuron
+  reasoning: Computational model of synaptic tagging and capture (simplified STC)
+    simulated in a multicompartment CA1 neuron. The full text has no miniscope, UCLA
+    Miniscope, Inscopix or other microscope mentions, so the seed paper is cited only
+    for scientific context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:04:32+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321709+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:04:32+00:00'
+abstract: The formation and consolidation of memory play a vital role for survival
+  in an ever-changing environment. In the brain, the change and stabilization of potentiated
+  and depressed synapses are the neural basis of memory formation and maintenance.
+  These changes can be induced by rather short stimuli (only a few seconds or even
+  less) but should then be stable for months or years. Recently, the neural mechanism
+  of conversion from rapid change during the early phase of synaptic plasticity into
+  a stable memory trace in the late phase of synaptic plasticity is more and more
+  clear at the protein and molecular levels, among which synaptic tagging and capture
+  (STC) theory is one of the most popular theories. According to the STC theory, the
+  change and stabilization of synaptic efficiency mainly depend on three processes
+  related to calcium concentration, including synaptic tagging, synthesis of plasticity-related
+  product (PRP), and the capture of PRP by tagged synapse. Based on the STC theory,
+  several computational models are proposed. However, these models hardly take simplicity
+  and biological interpretability into account simultaneously. Here, we propose a
+  simplified STC (SM-STC) model to address this issue. In the SM-STC model, the concentration
+  of calcium ion in each neuronal compartment and synapse is first calculated, and
+  then the tag state of synapse and PRP are updated, and the coupling effect of tagged
+  synapse and PRP is further considered to determine the plasticity state of the synapse,
+  either potentiation or depression. We simulated the Schaffer collaterals pathway
+  of the hippocampus targeting a multicompartment CA1 neuron for several hours of
+  biological time. The results show that the SM-STC model can produce a broad range
+  of experimental phenomena known in the physiological experiments, including long-term
+  potentiation induced by high-frequency stimuli, long-term depression induced by
+  low-frequency stimuli, and cross-capture with two stimuli separated by a delay.
+  Thus, the SM-STC model proposed in this study provides an effective learning rule
+  for brain-like computation on the premise of ensuring biological plausibility and
+  computational efficiency.

@@ -1,0 +1,74 @@
+doi: 10.1146/annurev-neuro-080317-061956
+openalex_id: W2801352368
+pmid: null
+pmcid: PMC9623596
+title: 'Memory Allocation: Mechanisms and Function'
+authors:
+- first: Sheena A.
+  last: Josselyn
+- first: Paul W.
+  last: Frankland
+journal: Annual Review of Neuroscience
+publication_year: 2018
+publication_date: '2018-04-30'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/9623596
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Josselyn_2018, title={Memory Allocation: Mechanisms and Function},
+  volume={41}, ISSN={1545-4126}, url={http://dx.doi.org/10.1146/annurev-neuro-080317-061956},
+  DOI={10.1146/annurev-neuro-080317-061956}, number={1}, journal={Annual Review of
+  Neuroscience}, publisher={Annual Reviews}, author={Josselyn, Sheena A. and Frankland,
+  Paul W.}, year={2018}, month=jul, pages={389–413} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Engrams
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The authors exploited implantable miniature endoscopes to image GCaMP6 calcium
+    transients (as a proxy for neuronal activity) in dorsal hippocampal CA1 PNs in
+    freely moving mice
+  reasoning: Narrative review of neuronal allocation in engrams. The only imaging
+    mention is a brief description of Cai et al. 2016 implantable miniature endoscopes
+    as scientific context, with no use, modification or discussion of UCLA Miniscope
+    tools. The review does not engage with the project.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:09+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317729+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:09+00:00'
+abstract: Memories for events are thought to be represented in sparse, distributed
+  neuronal ensembles (or engrams). In this article, we review how neurons are chosen
+  to become part of a particular engram, via a process of neuronal allocation. Experiments
+  in rodents indicate that eligible neurons compete for allocation to a given engram,
+  with more excitable neurons winning this competition. Moreover, fluctuations in
+  neuronal excitability determine how engrams interact, promoting either memory integration
+  (via coallocation to overlapping engrams) or separation (via disallocation to nonoverlapping
+  engrams). In parallel with rodent studies, recent findings in humans verify the
+  importance of this memory integration process for linking memories that occur close
+  in time or share related content. A deeper understanding of allocation promises
+  to provide insights into the logic underlying how knowledge is normally organized
+  in the brain and the disorders in which this process has gone awry.

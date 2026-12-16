@@ -1,0 +1,58 @@
+doi: 10.3917/cerpsy.091.0026
+openalex_id: W4205840970
+pmid: null
+pmcid: null
+title: L’anatomie du souvenir
+authors:
+- first: Alcino J.
+  last: Silva
+journal: Cerveau & Psycho
+publication_year: 2017
+publication_date: '2017-01-08'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Silva_2017, title={L’anatomie du souvenir}, volume={N° 91},
+  ISSN={1639-6936}, url={http://dx.doi.org/10.3917/cerpsy.091.0026}, DOI={10.3917/cerpsy.091.0026},
+  number={8}, journal={Cerveau &amp; Psycho}, publisher={CAIRN}, author={Silva, Alcino
+  J.}, year={2017}, month=Jan, pages={26–34} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.5
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Engrams
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - L’anatomie du souvenir
+  reasoning: 'Only the title is available: no abstract and no full text was fetched
+    (no companion .txt). The title, L''anatomie du souvenir, suggests a French popular-science
+    article by Alcino Silva on memory anatomy, with no sign of UCLA Miniscope use.
+    Confidence is capped at 0.5 because the judgment rests on the title alone, so
+    the curator should check it.'
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:07+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325561+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:12:07+00:00'

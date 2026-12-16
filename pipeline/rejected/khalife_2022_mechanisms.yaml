@@ -1,0 +1,71 @@
+doi: 10.3389/fneur.2022.878991
+openalex_id: W4280489915
+pmid: null
+pmcid: PMC9135108
+title: 'Mechanisms for Cognitive Impairment in Epilepsy: Moving Beyond Seizures'
+authors:
+- first: Mohamed R.
+  last: Khalife
+- first: Rod C.
+  last: Scott
+- first: Amanda E.
+  last: Hernan
+journal: Frontiers in Neurology
+publication_year: 2022
+publication_date: '2022-05-12'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fneur.2022.878991/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Khalife_2022, title={Mechanisms for Cognitive Impairment in
+  Epilepsy: Moving Beyond Seizures}, volume={13}, ISSN={1664-2295}, url={http://dx.doi.org/10.3389/fneur.2022.878991},
+  DOI={10.3389/fneur.2022.878991}, journal={Frontiers in Neurology}, publisher={Frontiers
+  Media SA}, author={Khalife, Mohamed R. and Scott, Rod C. and Hernan, Amanda E.},
+  year={2022}, month=may }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This review shows the importance of moving beyond seizures and approaching the
+    deficits from a system-level perspective with the guidance of network neuroscience.
+  reasoning: Review of cognitive impairment in epilepsy covering rate, temporal and
+    population coding. Full text has no mention of miniscope, miniature microscope,
+    Inscopix or any UCLA tool, so there is no connection to the tools. Unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:23+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373727+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:23+00:00'
+abstract: There has been a major emphasis on defining the role of seizures in the
+  causation of cognitive impairments like memory deficits in epilepsy. Here we focus
+  on an alternative hypothesis behind these deficits, emphasizing the mechanisms of
+  information processing underlying healthy cognition characterized as rate, temporal
+  and population coding. We discuss the role of the underlying etiology of epilepsy
+  in altering neural networks thereby leading to both the propensity for seizures
+  and the associated cognitive impairments. In addition, we address potential treatments
+  that can recover the network function in the context of a diseased brain, thereby
+  improving both seizure and cognitive outcomes simultaneously. This review shows
+  the importance of moving beyond seizures and approaching the deficits from a system-level
+  perspective with the guidance of network neuroscience.

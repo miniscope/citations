@@ -1,0 +1,90 @@
+doi: 10.1002/hipo.23132
+openalex_id: W2964141362
+pmid: null
+pmcid: null
+title: 'Episodic memory: Neuronal codes for what, where, and when'
+authors:
+- first: Jørgen
+  last: Sugar
+- first: May‐Britt
+  last: Moser
+journal: Hippocampus
+publication_year: 2019
+publication_date: '2019-07-23'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/hipo.23132
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Sugar_2019, title={Episodic memory: Neuronal codes for what,
+  where, and when}, volume={29}, ISSN={1098-1063}, url={http://dx.doi.org/10.1002/hipo.23132},
+  DOI={10.1002/hipo.23132}, number={12}, journal={Hippocampus}, publisher={Wiley},
+  author={Sugar, Jørgen and Moser, May‐Britt}, year={2019}, month=jul, pages={1190–1205}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We review how neuronal codes in entorhinal cortex and hippocampus follow these
+    requirements and argue that during formation of episodic memories entorhinal cortex
+    provides hippocampus with instant information about ongoing experience.
+  - Episodic memory is defined as the ability to recall events in a spatiotemporal
+    context.
+  reasoning: Abstract-only conceptual review of neuronal codes for what, where and
+    when in entorhinal cortex and hippocampus. It names no miniscope, UCLA Miniscope,
+    Minian or other tool in the family, and no full text was fetched, so it cites
+    the field for context only.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:25+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317793+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:25+00:00'
+abstract: Episodic memory is defined as the ability to recall events in a spatiotemporal
+  context. Formation of such memories is critically dependent on the hippocampal formation
+  and its inputs from the entorhinal cortex. To be able to support the formation of
+  episodic memories, entorhinal cortex and hippocampal formation should contain a
+  neuronal code that follows several requirements. First, the code should include
+  information about position of the agent ("where"), sequence of events ("when"),
+  and the content of the experience itself ("what"). Second, the code should arise
+  instantly thereby being able to support memory formation of one-shot experiences.
+  For successful encoding and to avoid interference between memories during recall,
+  variations in location, time, or in content of experience should result in unique
+  ensemble activity. Finally, the code should capture several different resolutions
+  of experience so that the necessary details relevant for future memory-based predictions
+  will be stored. We review how neuronal codes in entorhinal cortex and hippocampus
+  follow these requirements and argue that during formation of episodic memories entorhinal
+  cortex provides hippocampus with instant information about ongoing experience. Such
+  information originates from (a) spatially modulated neurons in medial entorhinal
+  cortex, including grid cells, which provide a stable and universal positional metric
+  of the environment; (b) a continuously varying signal in lateral entorhinal cortex
+  providing a code for the temporal progression of events; and (c) entorhinal neurons
+  coding the content of experiences exemplified by object-coding and odor-selective
+  neurons. During formation of episodic memories, information from these systems are
+  thought to be encoded as unique sequential ensemble activity in hippocampus, thereby
+  encoding associations between the content of an event and its spatial and temporal
+  contexts. Upon exposure to parts of the encoded stimuli, activity in these ensembles
+  can be reinstated, leading to reactivation of the encoded activity pattern and memory
+  recollection.

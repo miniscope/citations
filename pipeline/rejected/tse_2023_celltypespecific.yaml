@@ -1,0 +1,96 @@
+doi: 10.1073/pnas.2307275120
+openalex_id: W4388406901
+pmid: null
+pmcid: PMC10655220
+title: Cell-type-specific optogenetic stimulation of the locus coeruleus induces slow-onset
+  potentiation and enhances everyday memory in rats
+authors:
+- first: Dorothy
+  last: Tse
+- first: Lucia
+  last: Privitera
+- first: Anna C.
+  last: Norton
+- first: Francesco
+  last: Gobbo
+- first: Patrick A.
+  last: Spooner
+- first: Tomonori
+  last: Takeuchi
+- first: Stephen J.
+  last: Martin
+- first: Richard
+  last: Morris
+journal: Proceedings of the National Academy of Sciences
+publication_year: 2023
+publication_date: '2023-11-06'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1073/pnas.2307275120
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Tse_2023, title={Cell-type-specific optogenetic stimulation
+  of the locus coeruleus induces slow-onset potentiation and enhances everyday memory
+  in rats}, volume={120}, ISSN={1091-6490}, url={http://dx.doi.org/10.1073/pnas.2307275120},
+  DOI={10.1073/pnas.2307275120}, number={46}, journal={Proceedings of the National
+  Academy of Sciences}, publisher={National Academy of Sciences}, author={Tse, Dorothy
+  and Privitera, Lucia and Norton, Anna C. and Gobbo, Francesco and Spooner, Patrick
+  and Takeuchi, Tomonori and Martin, Stephen J. and Morris, Richard G. M.}, year={2023},
+  month=Nov }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.92
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Optogenetics
+  - Memory
+  - Locus Coeruleus
+  - Hippocampus
+  - Dopamine
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Optogenetic activation of the locus coeruleus also induced a slow-onset potentiation
+    of field potentials in area CA1 of the hippocampus evoked by CA3 stimulation.
+  - Cell-type-specific optogenetic stimulation of the locus coeruleus induces slow-onset
+    potentiation and enhances everyday memory in rats
+  reasoning: Full text uses optogenetic stimulation of the locus coeruleus with field
+    recordings and behavior in rats. No miniscope, Inscopix, UCLA or other miniature
+    microscope is mentioned; the only imaging-adjacent term is 'calcium'. The paper
+    does not use or extend any tracked tool and cites none of the seed papers for
+    tool use.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:15+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320417+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:15+00:00'
+abstract: Memory formation is typically divided into phases associated with encoding,
+  storage, consolidation, and retrieval. The neural determinants of these phases are
+  thought to differ. This study first investigated the impact of the experience of
+  novelty in rats incurred at a different time, before or after, the precise moment
+  of memory encoding. Memory retention was enhanced. Optogenetic activation of the
+  locus coeruleus mimicked this enhancement induced by novelty, both when given before
+  and after the moment of encoding. Optogenetic activation of the locus coeruleus
+  also induced a slow-onset potentiation of field potentials in area CA1 of the hippocampus
+  evoked by CA3 stimulation. Despite the locus coeruleus being considered a primarily
+  noradrenergic area, both effects of such stimulation were blocked by the dopamine
+  D1/D5 receptor antagonist SCH 23390. These findings substantiate and enrich the
+  evidence implicating the locus coeruleus in cellular aspects of memory consolidation
+  in hippocampus.

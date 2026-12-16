@@ -1,0 +1,113 @@
+doi: 10.1073/pnas.1714248114
+openalex_id: W2765830037
+pmid: null
+pmcid: PMC5699085
+title: Silent memory engrams as the basis for retrograde amnesia
+authors:
+- first: Dheeraj S.
+  last: Roy
+- first: Shruti
+  last: Muralidhar
+- first: Lillian M.
+  last: Smith
+- first: Susumu
+  last: Tonegawa
+journal: Proceedings of the National Academy of Sciences
+publication_year: 2017
+publication_date: '2017-10-23'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.pnas.org/content/pnas/114/46/E9972.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Roy_2017, title={Silent memory engrams as the basis for retrograde
+  amnesia}, volume={114}, ISSN={1091-6490}, url={http://dx.doi.org/10.1073/pnas.1714248114},
+  DOI={10.1073/pnas.1714248114}, number={46}, journal={Proceedings of the National
+  Academy of Sciences}, publisher={National Academy of Sciences}, author={Roy, Dheeraj
+  S. and Muralidhar, Shruti and Smith, Lillian M. and Tonegawa, Susumu}, year={2017},
+  month=Oct }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Silent memory engrams as the basis for retrograde amnesia
+  reasoning: Engram/retrograde amnesia study using optogenetics and behavior in mice
+    (Tonegawa lab); no miniscope or calcium imaging mentioned. Cites seed paper only
+    for memory context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T17:15:11+00:00'
+  history:
+  - status: done
+    related_to_project: false
+    confidence: 0.5
+    paper_type: unrelated
+    suggested_project: null
+    suggested_keywords:
+    - Memory
+    - Engrams
+    - Optogenetics
+    - Hippocampus
+    proposed_keywords: []
+    tools_identified: []
+    evidence:
+    - These engram cells can be activated by optogenetic stimulation for full-fledged
+      recall, but not by stimulation using natural recall cues
+    reasoning: The full-text companion holds only the PMC metadata and abstract, with
+      no Methods, and no miniscope, UCLA, Inscopix or Minian mention. The abstract
+      describes optogenetic recall of silent engram cells under protein synthesis
+      inhibition, which is cell-biology and optogenetics work with no tie to the UCLA
+      Miniscope tools, so it is unrelated. Confidence is capped at 0.5 because the
+      Methods are unavailable and the verdict rests on the abstract.
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T17:11:24+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318068+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:24+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:15:11+00:00'
+abstract: Recent studies identified neuronal ensembles and circuits that hold specific
+  memory information (memory engrams). Memory engrams are retained under protein synthesis
+  inhibition-induced retrograde amnesia. These engram cells can be activated by optogenetic
+  stimulation for full-fledged recall, but not by stimulation using natural recall
+  cues (thus, amnesia). We call this state of engrams "silent engrams" and the cells
+  bearing them "silent engram cells." The retention of memory information under amnesia
+  suggests that the time-limited protein synthesis following learning is dispensable
+  for memory storage, but may be necessary for effective memory retrieval processes.
+  Here, we show that the full-fledged optogenetic recall persists at least 8 d after
+  learning under protein synthesis inhibition-induced amnesia. This long-term retention
+  of memory information correlates with equally persistent retention of functional
+  engram cell-to-engram cell connectivity. Furthermore, inactivation of the connectivity
+  of engram cell ensembles with its downstream counterparts, but not upstream ones,
+  prevents optogenetic memory recall. Consistent with the previously reported lack
+  of retention of augmented synaptic strength and reduced spine density in silent
+  engram cells, optogenetic memory recall under amnesia is stimulation strength-dependent,
+  with low-power stimulation eliciting only partial recall. Finally, the silent engram
+  cells can be converted to active engram cells by overexpression of α-p-21-activated
+  kinase 1, which increases spine density in engram cells. These results indicate
+  that memory information is retained in a form of silent engram under protein synthesis
+  inhibition-induced retrograde amnesia and support the hypothesis that memory is
+  stored as the specific connectivity between engram cells.

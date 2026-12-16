@@ -1,0 +1,108 @@
+doi: 10.1038/s41380-023-02244-3
+openalex_id: W4386845342
+pmid: null
+pmcid: PMC10914616
+title: Perceptual learning deficits mediated by somatostatin releasing inhibitory
+  interneurons of olfactory bulb in an early life stress mouse model
+authors:
+- first: Meenakshi
+  last: Pardasani
+- first: Anantha Maharasi
+  last: Ramakrishnan
+- first: Sarang
+  last: Mahajan
+- first: Meher
+  last: Kantroo
+- first: Eleanor B.
+  last: McGowan
+- first: Susobhan
+  last: Das
+- first: Priyadharshini
+  last: Srikanth
+- first: Sanyukta
+  last: Pandey
+- first: Nixon M.
+  last: Abraham
+journal: Molecular Psychiatry
+publication_year: 2023
+publication_date: '2023-09-19'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41380-023-02244-3.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Pardasani_2023, title={Perceptual learning deficits mediated
+  by somatostatin releasing inhibitory interneurons of olfactory bulb in an early
+  life stress mouse model}, volume={28}, ISSN={1476-5578}, url={http://dx.doi.org/10.1038/s41380-023-02244-3},
+  DOI={10.1038/s41380-023-02244-3}, number={11}, journal={Molecular Psychiatry}, publisher={Springer
+  Science and Business Media LLC}, author={Pardasani, Meenakshi and Ramakrishnan,
+  Anantha Maharasi and Mahajan, Sarang and Kantroo, Meher and McGowan, Eleanor and
+  Das, Susobhan and Srikanth, Priyadharshini and Pandey, Sanyukta and Abraham, Nixon
+  M.}, year={2023}, month=sep, pages={4693–4706} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Optogenetics
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - A snap-in fluorescence microscope body (465 nm from the LED source, OSFM Model
+    L, Doric Lens Inc.) was mounted on the imaging cannula during the recordings
+  - Imaging cannula (GRIN lens assembly, Doric Lens Inc.) was inserted into the craniotomy
+    hole drilled in the centre of the right OB
+  - single-cell Ca 2+ imaging by utilising newer open-source large-FOV miniscopes
+    or large scale miniaturised two-photon microscopes are needed
+  reasoning: The paper uses a Doric Lens commercial miniscope (OSFM Model L fluorescence
+    body on a Doric GRIN lens assembly) for in vivo GCaMP imaging of SOM interneurons,
+    not a UCLA Miniscope. The authors also call for 'open-source large-FOV miniscopes'
+    as a future need, which indicates they did not use the UCLA lineage. Per the curation
+    rule, other groups' scopes are unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:45+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019382+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:45+00:00'
+abstract: Early life adversity (ELA) causes aberrant functioning of neural circuits
+  affecting the health of an individual. While ELA-induced behavioural disorders resulting
+  from sensory and cognitive disabilities can be assessed clinically, the neural mechanisms
+  need to be probed using animal models by employing multi-pronged experimental approaches.
+  As ELA can alter sensory perception, we investigated the effect of early weaning
+  on murine olfaction. By implementing go/no-go odour discrimination paradigm, we
+  observed olfactory learning and memory impairments in early life stressed (ELS)
+  male mice. As olfactory bulb (OB) circuitry plays a critical role in odour learning,
+  we studied the plausible changes in the OB of ELS mice. Lowered c-Fos activity in
+  the external plexiform layer and a reduction in the number of dendritic processes
+  of somatostatin-releasing, GABAergic interneurons (SOM-INs) in the ELS mice led
+  us to hypothesise the underlying circuit. We recorded reduced synaptic inhibitory
+  feedback on mitral/tufted (M/T) cells, in the OB slices from ELS mice, explaining
+  the learning deficiency caused by compromised refinement of OB output. The reduction
+  in synaptic inhibition was nullified by the photo-activation of ChR2-expressing
+  SOM-INs in ELS mice. The role of SOM-INs was revealed by learning-dependent refinement
+  of Ca2+dynamics quantified by GCaMP6f signals, which was absent in ELS mice. Further,
+  the causal role of SOM-INs involving circuitry was investigated by optogenetic modulation
+  during the odour discrimination learning. Photo-activating these neurons rescued
+  the ELA-induced learning deficits. Conversely, photo-inhibition caused learning
+  deficiency in control animals, while it completely abolished the learning in ELS
+  mice, confirming the adverse effects mediated by SOM-INs. Our results thus establish
+  the role of specific inhibitory circuit in pre-cortical sensory area in orchestrating
+  ELA-dependent changes.

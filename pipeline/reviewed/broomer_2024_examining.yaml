@@ -1,0 +1,117 @@
+doi: 10.1016/j.addicn.2024.100154
+openalex_id: W4394858495
+pmid: null
+pmcid: PMC11044849
+title: Examining a punishment-related brain circuit with miniature fluorescence microscopes
+  and deep learning
+authors:
+- first: Matthew C.
+  last: Broomer
+- first: Nicholas J.
+  last: Beacher
+- first: Michael W.
+  last: Wang
+- first: Da‐Ting
+  last: Lin
+journal: Addiction Neuroscience
+publication_year: 2024
+publication_date: '2024-04-16'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.addicn.2024.100154
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Broomer_2024, title={Examining a punishment-related brain circuit
+  with miniature fluorescence microscopes and deep learning}, volume={11}, ISSN={2772-3925},
+  url={http://dx.doi.org/10.1016/j.addicn.2024.100154}, DOI={10.1016/j.addicn.2024.100154},
+  journal={Addiction Neuroscience}, publisher={Elsevier BV}, author={Broomer, Matthew
+  C. and Beacher, Nicholas J. and Wang, Michael W. and Lin, Da-Ting}, year={2024},
+  month=jun, pages={100154} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.6
+  paper_type: review
+  suggested_project: MiniLFOV
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified:
+  - UCLA Miniscope
+  - MiniLFOV
+  evidence:
+  - The UCLA miniscope has also been used to image from rat hippocampus
+  - adapted the UCLA miniscope to provide a larger (~2.54 mm 2 ) FOV, and used this
+    “MiniLFOV” to record from hippocampal place cells in freely moving rats running
+    on a track
+  reasoning: Review of miniscope imaging plus deep-learning behavior analysis for
+    punishment circuits, with a section on miniscope advances that discusses UCLA
+    miniscope use in rats and the MiniLFOV adaptation. Engagement is moderate and
+    mixed with Inscopix and Barbera scopes, so borderline.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T16:56:15+00:00'
+  history:
+  - status: done
+    related_to_project: true
+    confidence: 0.7
+    paper_type: review
+    suggested_project: MiniLFOV
+    suggested_keywords:
+    - Calcium Imaging
+    - Freely-Behaving
+    - Reward
+    - Nucleus Accumbens
+    - Neural Circuits
+    proposed_keywords: []
+    tools_identified:
+    - UCLA Miniscope
+    - MiniLFOV
+    evidence:
+    - Guo et al. [ 41 ] adapted the UCLA miniscope to provide a larger (~2.54 mm 2
+      ) FOV, and used this “MiniLFOV” to record from hippocampal place cells in freely
+      moving rats running on a track.
+    - The UCLA miniscope has also been used to image from rat hippocampus
+    reasoning: 'Review of miniscope technology and deep learning for punishment-learning
+      circuits. It goes beyond passing mention: it describes the UCLA miniscope in
+      Hart et al. and Wirtshafter and Disterhoft, and gives a paragraph on Guo et
+      al.''s MiniLFOV (seed paper). Engagement is moderate and the version is not
+      named, so confidence is 0.7 and the project is left at MiniLFOV only; a curator
+      should check the review-engagement call.'
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T16:55:22+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019508+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T16:55:22+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T16:56:15+00:00'
+abstract: 'In humans experiencing substance use disorder (SUD), abstinence from drug
+  use is often motivated by a desire to avoid some undesirable consequence of further
+  use: health effects, legal ramifications, etc. This process can be experimentally
+  modeled in rodents by training and subsequently punishing an operant response in
+  a context-induced reinstatement procedure. Understanding the biobehavioral mechanisms
+  underlying punishment learning is critical to understanding both abstinence and
+  relapse in individuals with SUD. To date, most investigations into the neural mechanisms
+  of context-induced reinstatement following punishment have utilized discrete loss-of-function
+  manipulations that do not capture ongoing changes in neural circuitry related to
+  punishment-induced behavior change. Here, we describe a two-pronged approach to
+  analyzing the biobehavioral mechanisms of punishment learning using miniature fluorescence
+  microscopes and deep learning algorithms. We review recent advancements in both
+  techniques and consider a target neural circuit.'

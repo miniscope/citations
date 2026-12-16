@@ -1,0 +1,91 @@
+doi: 10.1117/1.nph.11.s1.s11513
+openalex_id: W4401420583
+pmid: null
+pmcid: PMC11309004
+title: Potential of plasmonics and nanoscale light–matter interactions for the next
+  generation of optical neural interfaces
+authors:
+- first: Filippo
+  last: Pisano
+- first: Liam
+  last: Collard
+- first: Di
+  last: Zheng
+- first: Muhammad Fayyaz
+  last: Kashif
+- first: Mohammadrahim
+  last: Kazemzadeh
+- first: Antonio
+  last: Balena
+- first: Linda
+  last: Piscopo
+- first: Maria Samuela
+  last: Andriani
+- first: Massimo De
+  last: Vittorio
+- first: Ferruccio
+  last: Pisanello
+journal: Neurophotonics
+publication_year: 2024
+publication_date: '2024-08-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.spiedigitallibrary.org/journals/neurophotonics/volume-11/issue-S1/S11513/Potential-of-plasmonics-and-nanoscale-lightmatter-interactions-for-the-next/10.1117/1.NPh.11.S1.S11513.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Collard_2024, title={Potential of plasmonics and nanoscale
+  light–matter interactions for the next generation of optical neural interfaces},
+  volume={11}, ISSN={2329-4248}, url={http://dx.doi.org/10.1117/1.nph.11.s1.s11513},
+  DOI={10.1117/1.nph.11.s1.s11513}, number={S1}, journal={Neurophotonics}, publisher={SPIE-Intl
+  Soc Optical Eng}, author={Collard, Liam and Zheng, Di and Kashif, Muhammad Fayyaz
+  and Kazemzadeh, Mohammadrahim and Balena, Antonio and Piscopo, Linda and Andriani,
+  Maria Samuela and De Vittorio, Massimo and Pisanello, Ferruccio}, year={2024}, month=Aug,
+  pages={1–7} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - to generate microscopy and endoscopic methods to target hundreds of neurons simultaneously,
+    1 , 2
+  - 'Guo C. et al. , “ Miniscope-LFOV: a large-field-of-view, single-cell-resolution,
+    miniature microscope for wired and wire-free imaging of neural dynamics in freely
+    behaving animals'
+  reasoning: Perspective on plasmonic and fiber-based optical neural implants. The
+    only mention of a miniature microscope is a single citation of Guo et al. 2023
+    (Miniscope-LFOV) in a list of microscopy methods in the introduction; the Miniscope
+    is not used, extended or discussed. Not a review engaging with the UCLA Miniscope
+    project.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:50+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019410+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:50+00:00'
+abstract: Within the realm of optical neural interfaces, the exploration of plasmonic
+  resonances to interact with neural cells has captured increasing attention among
+  the neuroscience community. The interplay of light with conduction electrons in
+  nanometer-sized metallic nanostructures can induce plasmonic resonances, showcasing
+  a versatile capability to both sense and trigger cellular events. We describe the
+  perspective of generating propagating or localized surface plasmon polaritons on
+  the tip of an optical neural implant, widening the possibility for neuroscience
+  labs to explore the potential of plasmonic neural interfaces.

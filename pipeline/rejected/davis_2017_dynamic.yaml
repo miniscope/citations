@@ -1,0 +1,85 @@
+doi: 10.1016/j.brainresbull.2017.12.004
+openalex_id: W2777781671
+pmid: null
+pmcid: PMC6005719
+title: The dynamic nature of fear engrams in the basolateral amygdala
+authors:
+- first: Patrick
+  last: Davis
+- first: Leon G.
+  last: Reijmers
+journal: Brain Research Bulletin
+publication_year: 2017
+publication_date: '2017-12-18'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Davis_2018, title={The dynamic nature of fear engrams in the
+  basolateral amygdala}, volume={141}, ISSN={0361-9230}, url={http://dx.doi.org/10.1016/j.brainresbull.2017.12.004},
+  DOI={10.1016/j.brainresbull.2017.12.004}, journal={Brain Research Bulletin}, publisher={Elsevier
+  BV}, author={Davis, Patrick and Reijmers, Leon G.}, year={2018}, month=jul, pages={44–49}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Amygdala
+  - Engrams
+  - Memory
+  - Fear & Anxiety
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - These miniscopes have recently been used for the longitudinal imaging of neural
+    activity patterns in the BLA during cued fear memory encoding, extinction, and
+    retrieval
+  - This limitation has now been resolved with the development of miniaturized microscopes
+    that can be implanted in deeper brain structures
+  reasoning: Narrative review of fear engrams in the basolateral amygdala. The only
+    mention of miniaturized microscopes is one sentence summarizing Grewe et al. 2017,
+    with no UCLA Miniscope, Inscopix or other named scope, and the review does not
+    discuss any tool project in depth. It cites the miniscope work for scientific
+    context only, so it is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:19+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319060+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:19+00:00'
+abstract: Great progress has been made in our understanding of how so-called memory
+  engrams in the brain enable the storage and retrieval of memories. This has led
+  to the realization that across the lifetime of an animal, the spatial and temporal
+  properties of a memory engram are not fixed, but instead are subjected to dynamic
+  modifications that can be both dependent and independent on additional experiences.
+  The dynamic nature of engrams is especially relevant in the case of fear memories,
+  whose contributions to an animal's evolutionary fitness depend on a delicate balance
+  of stability and flexibility. Though fear memories have the potential to last a
+  lifetime, their expression also needs to be properly tuned to prevent maladaptive
+  behavior, such as seen in patients with post-traumatic stress disorder. To achieve
+  this balance, fear engrams are subjected to complex spatiotemporal dynamics, making
+  them informative examples of the "dynamic engram". In this review, we discuss the
+  current understanding of the dynamic nature of fear engrams in the basolateral amygdala,
+  a brain region that plays a central role in fear memory encoding and expression.
+  We propose that this understanding can be further advanced by studying how fast
+  dynamics, such as oscillatory circuit activity, support the storage and retrieval
+  of fear engrams that can be stable over long time intervals.
+abstract_source: europepmc

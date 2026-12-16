@@ -1,0 +1,95 @@
+doi: 10.1155/2016/5648390
+openalex_id: W2566533886
+pmid: null
+pmcid: PMC5192352
+title: Coordinated Plasticity between Barrel Cortical Glutamatergic and GABAergic
+  Neurons during Associative Memory
+authors:
+- first: Fenxia
+  last: Yan
+- first: Zilong
+  last: Gao
+- first: Chen
+  last: Pin
+- first: Li
+  last: Huang
+- first: Dangui
+  last: Wang
+- first: Na
+  last: Chen
+- first: Ruixiang
+  last: Wu
+- first: Jing
+  last: Feng
+- first: Shan
+  last: Cui
+- first: Wei
+  last: Lü
+- first: Jin-Hui
+  last: Wang
+journal: Neural Plasticity
+publication_year: 2016
+publication_date: '2016-01-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://downloads.hindawi.com/journals/np/2016/5648390.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Yan_2016, title={Coordinated Plasticity between Barrel Cortical
+  Glutamatergic and GABAergic Neurons during Associative Memory}, volume={2016}, ISSN={1687-5443},
+  url={http://dx.doi.org/10.1155/2016/5648390}, DOI={10.1155/2016/5648390}, journal={Neural
+  Plasticity}, publisher={Wiley}, author={Yan, Fenxia and Gao, Zilong and Chen, Pin
+  and Huang, Li and Wang, Dangui and Chen, Na and Wu, Ruixiang and Feng, Jing and
+  Cui, Shan and Lu, Wei and Wang, Jin-Hui}, year={2016}, pages={1–20} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Ca 2+ imaging was done one hour after dye injections under a two-photon microscope
+    (Olympus FV-1000, Tokyo, Japan)
+  - Cellular activities were detected by imaging Ca 2+ signals under a two-photon
+    microscope in control ( n = 7) and CR-formation mice ( n = 7)
+  reasoning: Mouse barrel cortex associative-learning study that imaged neurons with
+    a tabletop two-photon microscope (Olympus FV-1000) and used confocal imaging and
+    slice electrophysiology. No UCLA Miniscope, Inscopix or other miniature microscope
+    is used, and the paper does not cite the seed papers for tool work.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:16+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319052+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:16+00:00'
+abstract: Neural plasticity is associated with memory formation. The coordinated refinement
+  and interaction between cortical glutamatergic and GABAergic neurons remain elusive
+  in associative memory, which we examine in a mouse model of associative learning.
+  In the mice that show odorant-induced whisker motion after pairing whisker and odor
+  stimulations, the barrel cortical glutamatergic and GABAergic neurons are recruited
+  to encode the newly learnt odor signal alongside the innate whisker signal. These
+  glutamatergic neurons are functionally upregulated, and GABAergic neurons are refined
+  in a homeostatic manner. The mutual innervations between these glutamatergic and
+  GABAergic neurons are upregulated. The analyses by high throughput sequencing show
+  that certain microRNAs related to regulating synapses and neurons are involved in
+  this cross-modal reflex. Thus, the coactivation of the sensory cortices through
+  epigenetic processes recruits their glutamatergic and GABAergic neurons to be the
+  associative memory cells as well as drive their coordinated refinements toward the
+  optimal state for the storage of the associated signals.

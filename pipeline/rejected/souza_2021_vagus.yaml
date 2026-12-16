@@ -1,0 +1,95 @@
+doi: 10.1016/j.nlm.2021.107425
+openalex_id: W3137258688
+pmid: null
+pmcid: PMC12060723
+title: Vagus nerve stimulation promotes extinction generalization across sensory modalities
+authors:
+- first: Rimenez R.
+  last: Souza
+- first: Cecily R.
+  last: Oleksiak
+- first: Michel N.
+  last: Tabet
+- first: Robert L.
+  last: Rennaker
+- first: Seth A.
+  last: Hays
+- first: Michael P.
+  last: Kilgard
+- first: Christa K.
+  last: McIntyre
+journal: Neurobiology of Learning and Memory
+publication_year: 2021
+publication_date: '2021-03-23'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/12060723
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Souza_2021, title={Vagus nerve stimulation promotes extinction
+  generalization across sensory modalities}, volume={181}, ISSN={1074-7427}, url={http://dx.doi.org/10.1016/j.nlm.2021.107425},
+  DOI={10.1016/j.nlm.2021.107425}, journal={Neurobiology of Learning and Memory},
+  publisher={Elsevier BV}, author={Souza, Rimenez R. and Oleksiak, Cecily R. and Tabet,
+  Michel N. and Rennaker, Robert L. and Hays, Seth A. and Kilgard, Michael P. and
+  McIntyre, Christa K.}, year={2021}, month=may, pages={107425} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Vagus nerve stimulation promotes extinction generalization across sensory modalities
+  - Male Sprague Dawley rats were implanted with a stimulating cuff on the cervical
+    vagus nerve.
+  reasoning: Full text is the Souza et al. 2021 vagus nerve stimulation extinction
+    study in rats (cuff electrodes, fear conditioning). A grep of the full text for
+    miniscope, miniature, Inscopix, nVista, UCLA, open-source and microscope terms
+    found no matches, so no UCLA Miniscope is used or discussed.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:21+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321665+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:21+00:00'
+abstract: Traumatic experiences involve complex sensory information, and individuals
+  with trauma-related psychological disorders, such as posttraumatic stress disorder
+  (PTSD), can exhibit abnormal fear to numerous different stimuli that remind them
+  of the trauma. Vagus nerve stimulation (VNS) enhances extinction of auditory fear
+  conditioning in rat models for PTSD. We recently found that VNS-paired extinction
+  can also promote extinction generalization across different auditory cues. Here
+  we tested whether VNS can enhance extinction of olfactory fear and promote extinction
+  generalization across auditory and olfactory sensory modalities. Male Sprague Dawley
+  rats were implanted with a stimulating cuff on the cervical vagus nerve. Rats then
+  received two days of fear conditioning where olfactory (amyl acetate odor) and auditory
+  (9 kHz tones) stimuli were concomitantly paired with footshock. Twenty-four hours
+  later, the rats were given three days of sham or VNS-paired extinction (5 stimulations,
+  30-sec trains at 0.4 mA) overlapping with presentation of either the olfactory or
+  the auditory stimulus. Two days later, rats were given an extinction retention test
+  where avoidance of the olfactory stimulus or freezing to the auditory stimulus were
+  measured. VNS-paired with exposure to the olfactory stimulus during extinction reduced
+  avoidance of the odor in the retention test. VNS-paired with exposure to the auditory
+  stimulus during extinction also decreased avoidance of the olfactory cue, and VNS
+  paired with exposure to the olfactory stimulus during extinction reduced freezing
+  when the auditory stimulus was presented in the retention test. These results indicate
+  that VNS enhances extinction of olfactory fear and promotes extinction generalization
+  across different sensory modalities. Extinction generalization induced by VNS may
+  therefore improve outcomes of exposure-based therapies.
+abstract_source: semanticscholar

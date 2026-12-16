@@ -1,0 +1,98 @@
+doi: 10.3389/fncel.2017.00221
+openalex_id: W2737827551
+pmid: null
+pmcid: PMC5526921
+title: Coordinated Plasticity among Glutamatergic and GABAergic Neurons and Synapses
+  in the Barrel Cortex Is Correlated to Learning Efficiency
+authors:
+- first: Xin
+  last: Zhao
+- first: Li
+  last: Huang
+- first: Rui
+  last: Guo
+- first: Yulong
+  last: Liu
+- first: Shidi
+  last: Zhao
+- first: Sudong
+  last: Guan
+- first: Rongjing
+  last: Ge
+- first: Shan
+  last: Cui
+- first: Shirlene
+  last: Wang
+- first: Jinhui
+  last: Wang
+journal: Frontiers in Cellular Neuroscience
+publication_year: 2017
+publication_date: '2017-07-26'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fncel.2017.00221/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zhao_2017, title={Coordinated Plasticity among Glutamatergic
+  and GABAergic Neurons and Synapses in the Barrel Cortex Is Correlated to Learning
+  Efficiency}, volume={11}, ISSN={1662-5102}, url={http://dx.doi.org/10.3389/fncel.2017.00221},
+  DOI={10.3389/fncel.2017.00221}, journal={Frontiers in Cellular Neuroscience}, publisher={Frontiers
+  Media SA}, author={Zhao, Xin and Huang, Li and Guo, Rui and Liu, Yulong and Zhao,
+  Shidi and Guan, Sudong and Ge, Rongjing and Cui, Shan and Wang, Shirlene and Wang,
+  Jin-Hui}, year={2017}, month=jul }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - as seen by two-photon Ca 2+ imaging
+  - ACSF to record miniature postsynaptic currents since
+  reasoning: Barrel cortex plasticity study using in vivo whisker-odor associative
+    learning, slice electrophysiology and two-photon Ca imaging. No miniscope or UCLA
+    Miniscope tool is named or used; the only imaging mentioned is two-photon, and
+    miniature postsynaptic currents refer to electrophysiology. Not related to the
+    seed paper's tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:47+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320308+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:47+00:00'
+abstract: Functional plasticity at cortical synapses and neurons is presumably associated
+  with learning and memory. Additionally, coordinated refinement between glutamatergic
+  and GABAergic neurons occurs in associative memory. If these assumptions are present,
+  neuronal plasticity strength and learning efficiency should be correlated. We have
+  examined whether neuronal plasticity strength and learning efficiency are quantitatively
+  correlated in a mouse model of associative learning. Paired whisker and odor stimulations
+  in mice induce odorant-induced whisker motions. The fully establishment of this
+  associative memory appears fast and slow, which are termed as high learning efficiency
+  and low learning efficiency, respectively. In the study of cellular mechanisms underlying
+  this differential learning efficiency, we have compared the strength of neuronal
+  plasticity in the barrel cortices that store associative signals from the mice with
+  high vs. low learning efficiencies. Our results indicate that the levels of learning
+  efficiency are linearly correlated with the upregulated strengths of excitatory
+  synaptic transmission on glutamatergic neurons and their excitability, as well as
+  the downregulated strengths of GABAergic neurons' excitability, their excitatory
+  synaptic inputs and inhibitory synaptic outputs in layers II~III of barrel cortices.
+  The correlations between learning efficiency in associative memory formation and
+  coordinated plasticity at cortical glutamatergic and GABAergic neurons support the
+  notion that the plasticity of associative memory cells is a basis for memory strength.

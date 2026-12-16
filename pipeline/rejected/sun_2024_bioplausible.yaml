@@ -1,0 +1,92 @@
+doi: 10.1002/advs.202406242
+openalex_id: W4402456884
+pmid: null
+pmcid: PMC11615814
+title: Bio‐Plausible Multimodal Learning with Emerging Neuromorphic Devices
+authors:
+- first: Haonan
+  last: Sun
+- first: Haoxiang
+  last: Tian
+- first: Yihao
+  last: Hu
+- first: Yi
+  last: Cui
+- first: Xinrui
+  last: Chen
+- first: Minyi
+  last: Xu
+- first: Xianfu
+  last: Wang
+- first: Tao
+  last: Zhou
+journal: Advanced Science
+publication_year: 2024
+publication_date: '2024-09-11'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/advs.202406242
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Sun_2024, title={Bio‐Plausible Multimodal Learning with Emerging
+  Neuromorphic Devices}, volume={11}, ISSN={2198-3844}, url={http://dx.doi.org/10.1002/advs.202406242},
+  DOI={10.1002/advs.202406242}, number={45}, journal={Advanced Science}, publisher={Wiley},
+  author={Sun, Haonan and Tian, Haoxiang and Hu, Yihao and Cui, Yi and Chen, Xinrui
+  and Xu, Minyi and Wang, Xianfu and Zhou, Tao}, year={2024}, month=sep }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, this work conducts a comparison between the expression of multimodal machine
+    learning and multimodal neuromorphic computing
+  - Multimodal neuromorphic devices have the capability to preprocess spatio-temporal
+    information from various physical signals into unified electrical signals
+  reasoning: Review of bio-plausible multimodal learning with neuromorphic devices
+    (memristors and similar emerging electronics). The full text has no mention of
+    miniscope, miniature microscope, Inscopix, nVista, UCLA, or Minian, and does not
+    use or discuss the UCLA Miniscope tools or their data. The seed paper Cai et al.
+    2016 is not cited in the text.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:32+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319525+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:32+00:00'
+abstract: Multimodal machine learning, as a prospective advancement in artificial
+  intelligence, endeavors to emulate the brain's multimodal learning abilities with
+  the objective to enhance interactions with humans. However, this approach requires
+  simultaneous processing of diverse types of data, leading to increased model complexity,
+  longer training times, and higher energy consumption. Multimodal neuromorphic devices
+  have the capability to preprocess spatio-temporal information from various physical
+  signals into unified electrical signals with high information density, thereby enabling
+  more biologically plausible multimodal learning with low complexity and high energy-efficiency.
+  Here, this work conducts a comparison between the expression of multimodal machine
+  learning and multimodal neuromorphic computing, followed by an overview of the key
+  characteristics associated with multimodal neuromorphic devices. The bio-plausible
+  operational principles and the multimodal learning abilities of emerging devices
+  are examined, which are classified into heterogeneous and homogeneous multimodal
+  neuromorphic devices. Subsequently, this work provides a detailed description of
+  the multimodal learning capabilities demonstrated by neuromorphic circuits and their
+  respective applications. Finally, this work highlights the limitations and challenges
+  of multimodal neuromorphic computing in order to hopefully provide insight into
+  potential future research directions.

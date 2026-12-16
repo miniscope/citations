@@ -1,0 +1,105 @@
+doi: 10.1038/s42003-022-03906-8
+openalex_id: W4297237828
+pmid: null
+pmcid: PMC9512908
+title: Hippocampal cells segregate positive and negative engrams
+authors:
+- first: Monika
+  last: Shpokayte
+- first: Olivia
+  last: McKissick
+- first: Xiaonan
+  last: Guan
+- first: Bingbing
+  last: Yuan
+- first: Bahar
+  last: Rahsepar
+- first: Fernando R.
+  last: Fernandez
+- first: Evan A.
+  last: Ruesch
+- first: Stephanie L.
+  last: Grella
+- first: John A.
+  last: White
+- first: X. Shawn
+  last: Liu
+- first: Steve
+  last: Ramirez
+journal: Communications Biology
+publication_year: 2022
+publication_date: '2022-09-26'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s42003-022-03906-8.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Shpokayte_2022, title={Hippocampal cells segregate positive
+  and negative engrams}, volume={5}, ISSN={2399-3642}, url={http://dx.doi.org/10.1038/s42003-022-03906-8},
+  DOI={10.1038/s42003-022-03906-8}, number={1}, journal={Communications Biology},
+  publisher={Springer Science and Business Media LLC}, author={Shpokayte, Monika and
+  McKissick, Olivia and Guan, Xiaonan and Yuan, Bingbing and Rahsepar, Bahar and Fernandez,
+  Fernando R. and Ruesch, Evan and Grella, Stephanie L. and White, John A. and Liu,
+  X. Shawn and Ramirez, Steve}, year={2022}, month=sep }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Hippocampus
+  - Ensemble Tagging
+  - Optogenetics
+  - Reward
+  - Fear & Anxiety
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we combine transgenic and all-virus based activity-dependent tagging strategies
+    to visualize multiple valence-specific engrams in the vHPC
+  - optogenetic manipulation of tagged cell bodies in vHPC is not sufficient to drive
+    appetitive or aversive behavior in real-time place preference
+  reasoning: The paper uses transgenic and viral activity-dependent tagging, RNA and
+    DNA methylation sequencing, and optogenetic place preference. Its full text has
+    no miniscope, microendoscope, GRIN lens or calcium imaging mention, so it does
+    not use or modify any UCLA Miniscope tool. It is unrelated to the tool family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:11+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318730+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:11+00:00'
+abstract: The hippocampus is involved in processing a variety of mnemonic computations
+  specifically the spatiotemporal components and emotional dimensions of contextual
+  memory. Recent studies have demonstrated cellular heterogeneity along the hippocampal
+  axis. The ventral hippocampus has been shown to be important in the processing of
+  emotion and valence. Here, we combine transgenic and all-virus based activity-dependent
+  tagging strategies to visualize multiple valence-specific engrams in the vHPC and
+  demonstrate two partially segregated cell populations and projections that respond
+  to appetitive and aversive experiences. Next, using RNA sequencing and DNA methylation
+  sequencing approaches, we find that vHPC appetitive and aversive engram cells display
+  different transcriptional programs and DNA methylation landscapes compared to a
+  neutral engram population. Additionally, optogenetic manipulation of tagged cell
+  bodies in vHPC is not sufficient to drive appetitive or aversive behavior in real-time
+  place preference, stimulation of tagged vHPC terminals projecting to the amygdala
+  and nucleus accumbens (NAc), but not the prefrontal cortex (PFC), showed the capacity
+  drive preference and avoidance. These terminals also were able to change their capacity
+  to drive behavior. We conclude that the vHPC contains genetically, cellularly, and
+  behaviorally segregated populations of cells processing appetitive and aversive
+  memory engrams.

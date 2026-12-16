@@ -1,0 +1,61 @@
+doi: 10.1016/j.neuroscience.2017.06.005
+openalex_id: W2622489469
+pmid: null
+pmcid: null
+title: 'A stable brain from unstable components: Emerging concepts and implications
+  for neural computation'
+authors:
+- first: Anna R.
+  last: Chambers
+- first: Simon
+  last: Rumpel
+journal: Neuroscience
+publication_year: 2017
+publication_date: '2017-06-08'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Chambers_2017, title={A stable brain from unstable components:
+  Emerging concepts and implications for neural computation}, volume={357}, ISSN={0306-4522},
+  url={http://dx.doi.org/10.1016/j.neuroscience.2017.06.005}, DOI={10.1016/j.neuroscience.2017.06.005},
+  journal={Neuroscience}, publisher={Elsevier BV}, author={Chambers, Anna R. and Rumpel,
+  Simon}, year={2017}, month=Aug, pages={172–184} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.5
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'A stable brain from unstable components: Emerging concepts and implications for
+    neural computation'
+  reasoning: No full text is available (fulltext source null, no .txt companion),
+    so this is judged from the title only. The title is a general review of neural
+    stability and neural computation concepts in Neuroscience 2017, with no sign of
+    miniscope, UCLA Miniscope, or any seed-tool use, so it is likely unrelated; the
+    title-only judgment is left to the curator.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:56:11+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318389+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T16:56:11+00:00'

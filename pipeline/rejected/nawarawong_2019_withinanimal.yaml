@@ -1,0 +1,81 @@
+doi: 10.1016/j.bbr.2019.112275
+openalex_id: W2980311779
+pmid: null
+pmcid: PMC7937550
+title: Within-animal comparisons of novelty and cocaine neuronal ensemble overlap
+  in the nucleus accumbens and prefrontal cortex
+authors:
+- first: Natalie N.
+  last: Nawarawong
+- first: Christopher M.
+  last: Olsen
+journal: Behavioural Brain Research
+publication_year: 2019
+publication_date: '2019-10-12'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/7937550
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Nawarawong_2020, title={Within-animal comparisons of novelty
+  and cocaine neuronal ensemble overlap in the nucleus accumbens and prefrontal cortex},
+  volume={379}, ISSN={0166-4328}, url={http://dx.doi.org/10.1016/j.bbr.2019.112275},
+  DOI={10.1016/j.bbr.2019.112275}, journal={Behavioural Brain Research}, publisher={Elsevier
+  BV}, author={Nawarawong, Natalie N. and Olsen, Christopher M.}, year={2020}, month=Feb,
+  pages={112275} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using the TetTag mouse model and Fos immunohistochemistry, we measured neurons
+    engaged by novelty and acute cocaine exposure
+  reasoning: Full text (PMC7937550) is a TetTag mouse and Fos immunohistochemistry
+    study of novelty and cocaine ensemble overlap in NAc and PFC. No miniscope, miniature
+    microscope, GRIN lens or in vivo imaging appears in the text, so the paper does
+    not use or relate to the UCLA Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:01+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322165+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:01+00:00'
+abstract: Novelty seeking is a personality trait associated with an increased vulnerability
+  for substance abuse. In rodents, elevated novelty seeking has been shown to be a
+  predictor for elevated drug self-administration and compulsive use. While previous
+  studies have shown that both novelty and drugs of abuse have actions within similar
+  mesocorticolimbic regions, little is known as to whether the same neural ensembles
+  are engaged by these two stimuli. Using the TetTag mouse model and Fos immunohistochemistry,
+  we measured neurons engaged by novelty and acute cocaine exposure, respectively
+  in the prefrontal cortex (PFC) and nucleus accumbens (NAc). While there was no significant
+  impact of novelty exposure on the size of the EGFP+ ensemble, we found that cocaine
+  engaged significantly more Fos+ neurons in the NAc, while stress increased the size
+  of the Fos+ ensemble in the PFC. Analysis of ensemble reactivation was specific
+  to the emotional valence of the second stimuli. We found that a greater proportion
+  of the EGFP+ ensemble was reactivated in the groups that paired novelty with a positive
+  (cocaine) or neutral (saline) experience in the NAc. While the novelty/stress paired
+  groups exhibited significantly less ensemble overlap in the PFC. However, only in
+  the NAc shell was this increase in ensemble overlap specific to those exposed to
+  both novelty and cocaine. This suggests that the NAc shell, but not the NAc core
+  or PFC may play an important role in general reward processing by engaging a similar
+  network of neurons.
+abstract_source: semanticscholar

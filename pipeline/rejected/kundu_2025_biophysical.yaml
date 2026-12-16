@@ -1,0 +1,88 @@
+doi: 10.1101/2025.08.12.670009
+openalex_id: W4413376596
+pmid: null
+pmcid: null
+title: BIOPHYSICAL MECHANISMS UNDERLYING THE GENERATION AND MAINTENANCE OF RULE-LEARNING
+  ENGRAM
+authors:
+- first: Sankhanava
+  last: Kundu
+- first: D.
+  last: Keren
+- first: Samma
+  last: Zidan
+- first: Amit
+  last: Kumar
+- first: Jackie
+  last: Schiller
+- first: Edi
+  last: Barkai
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2025
+publication_date: '2025-08-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2025/08/13/2025.08.12.670009.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kundu_2025, title={BIOPHYSICAL MECHANISMS UNDERLYING THE GENERATION
+  AND MAINTENANCE OF RULE-LEARNING ENGRAM}, url={http://dx.doi.org/10.1101/2025.08.12.670009},
+  DOI={10.1101/2025.08.12.670009}, publisher={openRxiv}, author={Kundu, Sankhanava
+  and keren, Daniel and Zidan, Samma and Kumar, Amit and Schiller, Jackie and Barkai,
+  Edi}, year={2025}, month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Electrophysiology
+  - Engrams
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using whole-cell patch-clamp recordings in the piriform cortex of Fos2A-iCreER/TRAP2
+    mice
+  - Silencing TRAP-expressing neurons using DREADDs leads to a complete loss of rule
+    memory
+  reasoning: Full text uses whole-cell patch-clamp in piriform cortex slices and TRAP2
+    labeling with DREADDs; no miniscope, miniature microscope, Inscopix or UCLA Miniscope
+    is used. The only 'mini' hit is MiniAnalysis software for miniature synaptic currents,
+    which is unrelated to Minian.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:50+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326419+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:50+00:00'
+published_doi: 10.1038/s42003-026-10243-7
+abstract: Training rodents in a particularly difficult olfactory-discrimination task
+  results with acquisition of high skill to perform the task superbly, termed ‘rule-learning’.
+  We show that rule-learning occurs abruptly, in a “light bulb moment”. Using whole-cell
+  patch-clamp recordings in the piriform cortex of Fos2A-iCreER/TRAP2 mice, we targeted
+  activated neurons, expressing immediate early genes (IEG). From the onset of training,
+  IEG-positive neurons from trained animals display enhanced intrinsic excitability.
+  Subsequently, synaptic excitation and inhibition is enhanced in these neurons, in
+  a coordinated, cell-wide process. In parallel, the density of IEG-expressing neurons
+  sharply declines. Double labeling with TRAP and c-Fos reveals that nearly two-thirds
+  of the rule-memory engram neurons were engaged from the beginning of training. Silencing
+  TRAP-expressing neurons using DREADDs leads to a complete loss of rule memory. We
+  propose that rule learning occurs at a discrete moment, and is developed through
+  a gradual process that stabilizes the memory of the rule.
+abstract_source: europepmc

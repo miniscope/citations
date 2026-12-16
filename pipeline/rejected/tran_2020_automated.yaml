@@ -1,0 +1,89 @@
+doi: 10.3389/fncir.2020.00042
+openalex_id: W3043303392
+pmid: null
+pmcid: PMC7384547
+title: Automated Curation of CNMF-E-Extracted ROI Spatial Footprints and Calcium Traces
+  Using Open-Source AutoML Tools
+authors:
+- first: Lina
+  last: Tran
+- first: Andrew J.
+  last: Mocle
+- first: Adam I.
+  last: Ramsaran
+- first: Alexander D.
+  last: Jacob
+- first: Paul W.
+  last: Frankland
+- first: Sheena A.
+  last: Josselyn
+journal: Frontiers in Neural Circuits
+publication_year: 2020
+publication_date: '2020-07-15'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fncir.2020.00042/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Tran_2020, title={Automated Curation of CNMF-E-Extracted ROI
+  Spatial Footprints and Calcium Traces Using Open-Source AutoML Tools}, volume={14},
+  ISSN={1662-5110}, url={http://dx.doi.org/10.3389/fncir.2020.00042}, DOI={10.3389/fncir.2020.00042},
+  journal={Frontiers in Neural Circuits}, publisher={Frontiers Media SA}, author={Tran,
+  Lina M. and Mocle, Andrew J. and Ramsaran, Adam I. and Jacob, Alexander D. and Frankland,
+  Paul W. and Josselyn, Sheena A.}, year={2020}, month=jul }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified:
+  - none (CHEndoscope from the Toronto lab
+  - not a UCLA Miniscope)
+  evidence:
+  - Our lab has successfully applied CNMF-E to recordings from our open-source Compact
+    Head-mounted Endoscope (CHEndoscope)
+  - While our AutoML-based curation pipeline was primarily developed to be used with
+    CHEndoscope data, our model takes the output of CNMF-E and as a result, allows
+    this method to be readily applied to data acquired using other 1p miniature microscopes.
+  reasoning: The paper builds AutoML curation of CNMF-E ROIs and uses the authors'
+    own open-source CHEndoscope, a head-mounted scope from the Toronto (Josselyn/Frankland)
+    lab, not the UCLA Miniscope lineage. It does not use, extend or demonstrate on
+    UCLA Miniscope data, so it is unrelated under the other-groups rule.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:19+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321613+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:19+00:00'
+abstract: In vivo 1-photon (1p) calcium imaging is an increasingly prevalent method
+  in behavioral neuroscience. Numerous analysis pipelines have been developed to improve
+  the reliability and scalability of pre-processing and ROI extraction for these large
+  calcium imaging datasets. Despite these advancements in pre-processing methods,
+  manual curation of the extracted spatial footprints and calcium traces of neurons
+  remains important for quality control. Here, we propose an additional semi-automated
+  curation step for sorting spatial footprints and calcium traces from putative neurons
+  extracted using the popular constrained non-negative matrixfactorization for microendoscopic
+  data (CNMF-E) algorithm. We used the automated machine learning (AutoML) tools TPOT
+  and AutoSklearn to generate classifiers to curate the extracted ROIs trained on
+  a subset of human-labeled data. AutoSklearn produced the best performing classifier,
+  achieving an F1 score >92% on the ground truth test dataset. This automated approach
+  is a useful strategy for filtering ROIs with relatively few labeled data points
+  and can be easily added to pre-existing pipelines currently using CNMF-E for ROI
+  extraction.

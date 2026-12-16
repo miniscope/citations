@@ -1,0 +1,88 @@
+doi: 10.1016/j.celrep.2023.113592
+openalex_id: W4389818283
+pmid: null
+pmcid: PMC10842737
+title: Examining memory linking and generalization using scFLARE2, a temporally precise
+  neuronal activity tagging system
+authors:
+- first: Jung Hoon
+  last: Jung
+- first: Ying
+  last: Wang
+- first: Asim J.
+  last: Rashid
+- first: Tao
+  last: Zhang
+- first: Paul W.
+  last: Frankland
+- first: Sheena A.
+  last: Josselyn
+journal: Cell Reports
+publication_year: 2023
+publication_date: '2023-12-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S2211124723016042/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Jung_2023, title={Examining memory linking and generalization
+  using scFLARE2, a temporally precise neuronal activity tagging system}, volume={42},
+  ISSN={2211-1247}, url={http://dx.doi.org/10.1016/j.celrep.2023.113592}, DOI={10.1016/j.celrep.2023.113592},
+  number={12}, journal={Cell Reports}, publisher={Elsevier BV}, author={Jung, Jung
+  Hoon and Wang, Ying and Rashid, Asim J. and Zhang, Tao and Frankland, Paul W. and
+  Josselyn, Sheena A.}, year={2023}, month=Dec, pages={113592} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Engrams
+  - Amygdala
+  - Ensemble Tagging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we used a dual calcium- and light-activity dependent tagging system, scFLARE2
+  - more direct, real-time methods such as in vivo calcium imaging or electro-physiological
+    recordings should be conducted
+  reasoning: Paper uses scFLARE2, a genetically encoded activity-tagging system, in
+    mouse lateral amygdala. No UCLA Miniscope, other miniscope, or any miniature microscope
+    appears in the full text; calcium imaging is mentioned only as a suggested future
+    method. Unrelated to the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:17+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320530+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:17+00:00'
+abstract: How memories are organized in the brain influences whether they are remembered
+  discretely versus linked with other experiences or whether generalized information
+  is applied to entirely novel situations. Here, we used scFLARE2 (single-chain fast
+  light- and activity-regulated expression 2), a temporally precise tagging system,
+  to manipulate mouse lateral amygdala neurons active during one of two 3 min threat
+  experiences occurring close (3 h) or further apart (27 h) in time. Silencing scFLARE2-tagged
+  neurons showed that two threat experiences occurring at distal times are dis-allocated
+  to orthogonal engram ensembles and remembered discretely, whereas the same two threat
+  experiences occurring in close temporal proximity are linked via co-allocation to
+  overlapping engram ensembles. Moreover, we found that co-allocation mediates memory
+  generalization applied to a completely novel stimulus. These results indicate that
+  endogenous temporal evolution of engram ensemble neuronal excitability determines
+  how memories are organized and remembered and that this would not be possible using
+  conventional immediate-early gene-based tagging methods.

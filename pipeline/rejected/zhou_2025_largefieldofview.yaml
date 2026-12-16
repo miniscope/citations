@@ -1,0 +1,81 @@
+doi: 10.1364/ao.571628
+openalex_id: W4414058257
+pmid: null
+pmcid: null
+title: Large-field-of-view narrowband light collection enabled by metasurfaces
+authors:
+- first: Zhihao
+  last: Zhou
+- first: Alan
+  last: Zhan
+- first: Shane
+  last: Colburn
+- first: M. J.
+  last: Lee
+- first: Arka
+  last: Majumdar
+- first: Johannes
+  last: Froech
+journal: Applied Optics
+publication_year: 2025
+publication_date: '2025-09-08'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zhou_2025, title={Large-field-of-view narrowband light collection
+  enabled by metasurfaces}, volume={64}, ISSN={2155-3165}, url={http://dx.doi.org/10.1364/ao.571628},
+  DOI={10.1364/ao.571628}, number={28}, journal={Applied Optics}, publisher={Optica
+  Publishing Group}, author={Zhou, Zhihao and Zhan, Alan and Colburn, Shane and Lee,
+  Myunghoo and Majumdar, Arka and Fröch, Johannes E.}, year={2025}, month=sep, pages={8479}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'Zhou et al. abstract: ''we augment such thin-film filters with engineered metasurfaces
+    that provide flexible capabilities for wavefront manipulation.'''
+  reasoning: Applied Optics paper on metasurface-augmented narrowband thin-film filters
+    for wide field of view. It has no miniscope or UCLA Miniscope content and does
+    not use, modify, or build software for the tools. The only link is the shared
+    phrase 'large field of view' with the MiniLFOV seed paper, which is a coincidence
+    of wording.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:57+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019809+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:57+00:00'
+abstract: The narrow bandpass filters are essential in a wide range of applications
+  and systems, including Raman spectroscopy, fluorescence imaging, microscopy, LiDAR,
+  and optical communications. However, strong angular dispersion of thin-film filters
+  typically causes a blue shift in the transmission spectrum at oblique incidence,
+  thereby limiting the usable field of view (FOV). To mitigate this limitation, we
+  augment such thin-film filters with engineered metasurfaces that provide flexible
+  capabilities for wavefront manipulation. We demonstrate that integrating gradient-phase
+  metasurfaces with a narrowband filter significantly enhances angular tolerance and
+  broadens the effective FOV (∼120∘), while preserving the filter's narrow spectral
+  bandwidth (fractional bandwidth of ∼1% at green). Moreover, thanks to the ultrathin
+  form factor of the metasurface, the proposed configuration achieves a significantly
+  smaller device footprint compared to conventional refractive solutions.

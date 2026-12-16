@@ -1,0 +1,82 @@
+doi: 10.1016/j.celrep.2022.111962
+openalex_id: W4313491496
+pmid: null
+pmcid: PMC10337264
+title: Lateral entorhinal cortex inputs modulate hippocampal dendritic excitability
+  by recruiting a local disinhibitory microcircuit
+authors:
+- first: Olesia M.
+  last: Bilash
+- first: Spyridon
+  last: Chavlis
+- first: Cara D.
+  last: Johnson
+- first: Panayiota
+  last: Poirazi
+- first: Jayeeta
+  last: Basu
+journal: Cell Reports
+publication_year: 2023
+publication_date: '2023-01-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S2211124722018666/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Bilash_2023, title={Lateral entorhinal cortex inputs modulate
+  hippocampal dendritic excitability by recruiting a local disinhibitory microcircuit},
+  volume={42}, ISSN={2211-1247}, url={http://dx.doi.org/10.1016/j.celrep.2022.111962},
+  DOI={10.1016/j.celrep.2022.111962}, number={1}, journal={Cell Reports}, publisher={Elsevier
+  BV}, author={Bilash, Olesia M. and Chavlis, Spyridon and Johnson, Cara D. and Poirazi,
+  Panayiota and Basu, Jayeeta}, year={2023}, month=Jan, pages={111962} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.92
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We combine functional circuit mapping and computational modeling to examine how
+    long-range glutamatergic LEC projections modulate compartment-specific excitation-inhibition
+    dynamics in hippocampal area CA1.
+  reasoning: Electrophysiology and circuit-mapping study of LEC inputs to CA1 dendrites
+    with computational modeling; no miniscope, Miniscope V3/V4, Minian, or other tool
+    from the UCLA lineage appears in the full text. The only hit for two-photon is
+    a reference to another group's work.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:54:09+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373811+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:54:09+00:00'
+abstract: The lateral entorhinal cortex (LEC) provides multisensory information to
+  the hippocampus, directly to the distal dendrites of CA1 pyramidal neurons. LEC
+  neurons perform important functions for episodic memory processing, coding for contextually
+  salient elements of an environment or experience. However, we know little about
+  the functional circuit interactions between the LEC and the hippocampus. We combine
+  functional circuit mapping and computational modeling to examine how long-range
+  glutamatergic LEC projections modulate compartment-specific excitation-inhibition
+  dynamics in hippocampal area CA1. We demonstrate that glutamatergic LEC inputs can
+  drive local dendritic spikes in CA1 pyramidal neurons, aided by the recruitment
+  of a disinhibitory VIP interneuron microcircuit. Our circuit mapping and modeling
+  further reveal that LEC inputs also recruit CCK interneurons that may act as strong
+  suppressors of dendritic spikes. These results highlight a cortically driven GABAergic
+  microcircuit mechanism that gates nonlinear dendritic computations, which may support
+  compartment-specific coding of multisensory contextual features within the hippocampus.

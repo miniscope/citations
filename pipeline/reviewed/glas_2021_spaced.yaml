@@ -1,0 +1,82 @@
+doi: 10.1016/j.cub.2021.06.085
+openalex_id: W3186528391
+pmid: null
+pmcid: null
+title: Spaced training enhances memory and prefrontal ensemble stability in mice
+authors:
+- first: Annet
+  last: Glas
+- first: Mark
+  last: Hübener
+- first: Tobias
+  last: Bonhoeffer
+- first: Pieter M.
+  last: Goltstein
+journal: Current Biology
+publication_year: 2021
+publication_date: '2021-07-28'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S0960982221009143/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Glas_2021, title={Spaced training enhances memory and prefrontal
+  ensemble stability in mice}, volume={31}, ISSN={0960-9822}, url={http://dx.doi.org/10.1016/j.cub.2021.06.085},
+  DOI={10.1016/j.cub.2021.06.085}, number={18}, journal={Current Biology}, publisher={Elsevier
+  BV}, author={Glas, Annet and Hübener, Mark and Bonhoeffer, Tobias and Goltstein,
+  Pieter M.}, year={2021}, month=sep, pages={4052–4061.e6} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.3
+  paper_type: science
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Memory
+  - Prefrontal Cortex
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In vivo calcium imaging of excitatory dmPFC neurons revealed that longer trial
+    spacing increased the similarity of the population activity pattern on subsequent
+    encoding trials
+  reasoning: Abstract only; no full text was fetched, so no tool is named. The abstract
+    reports in vivo calcium imaging of dmPFC neurons in mice during a behavioral task,
+    which could involve a UCLA Miniscope, but the imaging system is not identified.
+    Unrelated is the default, but confidence is low, so the curator should check Methods.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:44+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320351+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:05:44+00:00'
+abstract: It is commonly acknowledged that memory is substantially improved when learning
+  is distributed over time, an effect called the "spacing effect". So far it has not
+  been studied how spaced learning affects the neuronal ensembles presumably underlying
+  memory. In the present study, we investigate whether trial spacing increases the
+  stability or size of neuronal ensembles. Mice were trained in the "everyday memory"
+  task, an appetitive, naturalistic, delayed matching-to-place task. Spacing trials
+  by 60 min produced more robust memories than training with shorter or longer intervals.
+  c-Fos labeling and chemogenetic inactivation established the involvement of the
+  dorsomedial prefrontal cortex (dmPFC) in successful memory storage. In vivo calcium
+  imaging of excitatory dmPFC neurons revealed that longer trial spacing increased
+  the similarity of the population activity pattern on subsequent encoding trials
+  and upon retrieval. Conversely, trial spacing did not affect the size of the total
+  neuronal ensemble or the size of subpopulations dedicated to specific task-related
+  behaviors and events. Thus, spaced learning promotes reactivation of prefrontal
+  neuronal ensembles processing episodic-like memories.

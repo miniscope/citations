@@ -1,0 +1,122 @@
+doi: 10.1117/1.nph.8.2.025003
+openalex_id: W3155753297
+pmid: null
+pmcid: PMC8059764
+title: Implantable photonic neural probes for light-sheet fluorescence brain imaging
+authors:
+- first: Wesley D.
+  last: Sacher
+- first: Fu‐Der
+  last: Chen
+- first: Homeira
+  last: Moradi‐Chameh
+- first: Prajay
+  last: Shah
+- first: Ilan Felts
+  last: Almog
+- first: Y.
+  last: Jun
+- first: Ting
+  last: Hu
+- first: Junho
+  last: Jeong
+- first: Andrés M.
+  last: Lozano
+- first: Taufik A.
+  last: Valiante
+- first: Laurent
+  last: Moreaux
+- first: Joyce K. S.
+  last: Poon
+- first: M. L.
+  last: Roukes
+- first: Xianshu
+  last: Luo
+- first: Anton
+  last: Fomenko
+- first: Thomas
+  last: Lordello
+- first: Xinyu
+  last: Liu
+- first: John N.
+  last: Straguzzi
+- first: Trevor M.
+  last: Fowler
+- first: Patrick
+  last: Lo
+journal: Neurophotonics
+publication_year: 2021
+publication_date: '2021-04-19'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.spiedigitallibrary.org/journals/neurophotonics/volume-8/issue-2/025003/Implantable-photonic-neural-probes-for-light-sheet-fluorescence-brain-imaging/10.1117/1.NPh.8.2.025003.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Sacher_2021, title={Implantable photonic neural probes for
+  light-sheet fluorescence brain imaging}, volume={8}, ISSN={2329-4248}, url={http://dx.doi.org/10.1117/1.nph.8.2.025003},
+  DOI={10.1117/1.nph.8.2.025003}, number={02}, journal={Neurophotonics}, publisher={SPIE-Intl
+  Soc Optical Eng}, author={Sacher, Wesley D. and Chen, Fu-Der and Moradi-Chameh,
+  Homeira and Shah, Prajay and Felts Almog, Ilan and Jung, Youngho and Hu, Ting and
+  Jeong, Junho and Lozano, Andres M. and Valiante, Taufik A. and Moreaux, Laurent
+  C. and Poon, Joyce K. and Roukes, Michael L. and Luo, Xianshu and Fomenko, Anton
+  and Lordello, Thomas and Liu, Xinyu and Straguzzi, John N. and Fowler, Trevor M.
+  and Lo, Patrick G.}, year={2021}, month=Apr, pages={1–26} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.92
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - the results here focus on a simpler imaging configuration where light-sheet probe
+    illuminated samples are directly imaged with a fluorescence microscope without
+    a GRIN lens
+  - the form factor and illumination geometry of the probes open an avenue toward
+    their integration with GRIN lens endoscopes and miniature microscopes, as shown
+    conceptually in Fig. 2(b)
+  reasoning: Full text describes silicon photonic light-sheet neural probes and a
+    GRIN-lens endoscope concept. No UCLA Miniscope, Inscopix or other head-mounted
+    miniscope is used; the miniature microscope appears only as a future-configuration
+    illustration (Fig. 2b) and in references to other groups' designs (NINscope, Barbera).
+    Not a use, extension or software for the UCLA tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:31+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373738+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:31+00:00'
+abstract: 'Significance: Light-sheet fluorescence microscopy (LSFM) is a powerful
+  technique for high-speed volumetric functional imaging. However, in typical light-sheet
+  microscopes, the illumination and collection optics impose significant constraints
+  upon the imaging of non-transparent brain tissues. We demonstrate that these constraints
+  can be surmounted using a new class of implantable photonic neural probes. Aim:
+  Mass manufacturable, silicon-based light-sheet photonic neural probes can generate
+  planar patterned illumination at arbitrary depths in brain tissues without any additional
+  micro-optic components. Approach: We develop implantable photonic neural probes
+  that generate light sheets in tissue. The probes were fabricated in a photonics
+  foundry on 200-mm-diameter silicon wafers. The light sheets were characterized in
+  fluorescein and in free space. The probe-enabled imaging approach was tested in
+  fixed, in vitro, and in vivo mouse brain tissues. Imaging tests were also performed
+  using fluorescent beads suspended in agarose. Results: The probes had 5 to 10 addressable
+  sheets and average sheet thicknesses < 16 μ m for propagation distances up to 300
+  μ m in free space. Imaging areas were as large as ≈ 240 μ m × 490 μ m in brain tissue.
+  Image contrast was enhanced relative to epifluorescence microscopy. Conclusions:
+  The neural probes can lead to new variants of LSFM for deep brain imaging and experiments
+  in freely moving animals.'

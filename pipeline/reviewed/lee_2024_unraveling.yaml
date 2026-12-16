@@ -1,0 +1,64 @@
+doi: 10.1016/b978-0-443-15754-7.00040-7
+openalex_id: W4403086367
+pmid: null
+pmcid: null
+title: 'Unraveling engrams: Tracing memories through time'
+authors:
+- first: Joseph
+  last: Lee
+- first: Meeraal
+  last: Zaheer
+- first: Sofiya
+  last: Zbaranska
+- first: Sheena A.
+  last: Josselyn
+journal: Elsevier eBooks
+publication_year: 2024
+publication_date: '2024-10-03'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Lee_2025, title={Unraveling engrams: Tracing memories through
+  time}, ISBN={9780443157554}, url={http://dx.doi.org/10.1016/b978-0-443-15754-7.00040-7},
+  DOI={10.1016/b978-0-443-15754-7.00040-7}, booktitle={Learning and Memory: A Comprehensive
+  Reference}, publisher={Elsevier}, author={Lee, Joseph J. and Zaheer, Meeraal and
+  Zbaranska, Sofiya and Josselyn, Sheena A.}, year={2025}, pages={86–101} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.4
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'Unraveling engrams: Tracing memories through time'
+  reasoning: 'Only the title is available: no abstract and no full text in the candidate
+    folder, so the chapter''s use of miniscope tools cannot be checked. A book chapter
+    on engram tracing could cover the UCLA Miniscope in a review, but nothing confirms
+    that, so this is an unsure verdict for curator review.'
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:07+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326158+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:08:07+00:00'

@@ -1,0 +1,74 @@
+doi: 10.1038/s41467-018-06516-3
+openalex_id: W2895630969
+pmid: null
+pmcid: PMC6175937
+title: Time units for learning involving maintenance of system-wide cFos expression
+  in neuronal assemblies
+authors:
+- first: Ananya
+  last: Chowdhury
+- first: Pico
+  last: Caroni
+journal: Nature Communications
+publication_year: 2018
+publication_date: '2018-10-02'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-018-06516-3.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Chowdhury_2018, title={Time units for learning involving maintenance
+  of system-wide cFos expression in neuronal assemblies}, volume={9}, ISSN={2041-1723},
+  url={http://dx.doi.org/10.1038/s41467-018-06516-3}, DOI={10.1038/s41467-018-06516-3},
+  number={1}, journal={Nature Communications}, publisher={Springer Science and Business
+  Media LLC}, author={Chowdhury, Ananya and Caroni, Pico}, year={2018}, month=Oct
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - on an LSM700 confocal microscope (Zeiss) using an EC Plan-Neofluar 40×/1.3 oil-immersion
+  - Brain Research Institute, UCLA, Los Angeles, CA, 90095 USA
+  reasoning: Cai-lineage citation for cFos/memory context in a mouse learning study.
+    Full text has no miniscope, Inscopix, or UCLA Miniscope mention; imaging is fixed-tissue
+    cFos immunostaining on a Zeiss LSM700 confocal, and the only UCLA reference is
+    an author affiliation.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:57:42+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320031+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:57:42+00:00'
+abstract: Repeated experiences may be integrated in succession during a learning process,
+  or they may be combined as a whole within dedicated time windows to possibly promote
+  quality control. Here we show that in Pavlovian, incremental and incidental learning,
+  related information acquired within time windows of 5 h is combined to determine
+  what mice learn. Trials required for learning had to occur within 5 h, when learning-related
+  shared cues could produce association and interference. Upon acquisition, cFos expression
+  was elevated during 5 h throughout specific system-wide neuronal assemblies. Time
+  window function depended on network activity and cFos expression. Local cFos activity
+  was required for distant assembly recruitment through network activity and distant
+  BDNF. Activation of learning-related cFos assemblies was sufficient and necessary
+  for time window function. Therefore, learning processes consist of dedicated 5 h
+  time windows (time units for learning), involving maintenance of system-wide neuronal
+  assemblies through network activity and cFos expression.

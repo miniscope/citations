@@ -1,0 +1,87 @@
+doi: 10.1038/s41467-020-17270-w
+openalex_id: W3041554416
+pmid: null
+pmcid: PMC7359370
+title: Contextual fear memory retrieval by correlated ensembles of ventral CA1 neurons
+authors:
+- first: Jessica
+  last: Jimenez
+- first: Jack
+  last: Berry
+- first: Sean C.
+  last: Lim
+- first: Samantha
+  last: Ong
+- first: Mazen A.
+  last: Kheirbek
+- first: René
+  last: Hen
+journal: Nature Communications
+publication_year: 2020
+publication_date: '2020-07-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-020-17270-w.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Jimenez_2020, title={Contextual fear memory retrieval by correlated
+  ensembles of ventral CA1 neurons}, volume={11}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-020-17270-w},
+  DOI={10.1038/s41467-020-17270-w}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Jimenez, Jessica C. and Berry, Jack E.
+  and Lim, Sean C. and Ong, Samantha K. and Kheirbek, Mazen A. and Hen, Rene}, year={2020},
+  month=jul }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Hippocampus
+  - Memory
+  - Fear & Anxiety
+  proposed_keywords: []
+  tools_identified:
+  - none (Inscopix nVista/nVoke used)
+  evidence:
+  - GRIN lenses for GCaMP expression with a miniaturized microscope (Inscopix, Palo
+    Alto, CA)
+  - nVista and nVoke acquisition software (Inscopix, Palo Alto, CA)
+  reasoning: In vivo Ca2+ imaging of vCA1 ensembles uses the commercial Inscopix miniaturized
+    microscope with nVista/nVoke acquisition, not a UCLA Miniscope. No UCLA Miniscope,
+    V3/V4, Minian or DAQ mention appears in the full text, so the paper is unrelated
+    to the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:10+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317849+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:10+00:00'
+abstract: Ventral hippocampal CA1 (vCA1) projections to the amygdala are necessary
+  for contextual fear memory. Here we used in vivo Ca2+ imaging in mice to assess
+  the temporal dynamics by which ensembles of vCA1 neurons mediate encoding and retrieval
+  of contextual fear memories. We found that a subset of vCA1 neurons were responsive
+  to the aversive shock during context conditioning, their activity was necessary
+  for memory encoding, and these shock-responsive neurons were enriched in the vCA1
+  projection to the amygdala. During memory retrieval, a population of vCA1 neurons
+  became correlated with shock-encoding neurons, and the magnitude of synchronized
+  activity within this population was proportional to memory strength. The emergence
+  of these correlated networks was disrupted by inhibiting vCA1 shock responses during
+  memory encoding. Thus, our findings suggest that networks of cells that become correlated
+  with shock-responsive neurons in vCA1 are essential components of contextual fear
+  memory ensembles.

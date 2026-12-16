@@ -1,0 +1,99 @@
+doi: 10.1111/epi.17326
+openalex_id: W4282836414
+pmid: null
+pmcid: null
+title: Evidence supporting deep brain stimulation of the medial septum in the treatment
+  of temporal lobe epilepsy
+authors:
+- first: Eric R.
+  last: Cole
+- first: Dayton
+  last: Grogan
+- first: Nealen G.
+  last: Laxpati
+- first: Alejandra M.
+  last: Fernandez
+- first: Henry M.
+  last: Skelton
+- first: Faiçal
+  last: Isbaine
+- first: Claire‐Anne
+  last: Gutekunst
+- first: Robert E.
+  last: Gross
+journal: Epilepsia
+publication_year: 2022
+publication_date: '2022-06-14'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Cole_2022, title={Evidence supporting deep brain stimulation
+  of the medial septum in the treatment of temporal lobe epilepsy}, volume={63}, ISSN={1528-1167},
+  url={http://dx.doi.org/10.1111/epi.17326}, DOI={10.1111/epi.17326}, number={9},
+  journal={Epilepsia}, publisher={Wiley}, author={Cole, Eric R. and Grogan, Dayton
+  P. and Laxpati, Nealen G. and Fernandez, Alejandra M. and Skelton, Henry M. and
+  Isbaine, Faical and Gutekunst, Claire‐Anne and Gross, Robert E.}, year={2022}, month=jun,
+  pages={2192–2213} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.8
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, we review the anatomical and physiological function of the septohippocampal
+    network
+  - Multiple studies have investigated the medial septal nucleus (i.e., medial septum)
+    as such a target
+  reasoning: Abstract-only review of deep brain stimulation of the medial septum for
+    epilepsy. No miniscope, UCLA Miniscope, or other tool is mentioned, and the seed-paper
+    link (Shuman 2019 on septohippocampal theta) is scientific context only. No full
+    text was available.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:11+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374115+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:11+00:00'
+abstract: Electrical brain stimulation has become an essential treatment option for
+  more than one third of epilepsy patients who are resistant to pharmacological therapy
+  and are not candidates for surgical resection. However, currently approved stimulation
+  paradigms achieve only moderate success, on average providing approximately 75%
+  reduction in seizure frequency and extended periods of seizure freedom in nearly
+  20% of patients. Outcomes from electrical stimulation may be improved through the
+  identification of novel anatomical targets, particularly those with significant
+  anatomical and functional connectivity to the epileptogenic zone. Multiple studies
+  have investigated the medial septal nucleus (i.e., medial septum) as such a target
+  for the treatment of mesial temporal lobe epilepsy. The medial septum is a small
+  midline nucleus that provides a critical functional role in modulating the hippocampal
+  theta rhythm, a 4-7-Hz electrophysiological oscillation mechanistically associated
+  with memory and higher order cognition in both rodents and humans. Elevated theta
+  oscillations are thought to represent a seizure-resistant network activity state,
+  suggesting that electrical neuromodulation of the medial septum and restoration
+  of theta-rhythmic physiology may not only reduce seizure frequency, but also restore
+  cognitive comorbidities associated with mesial temporal lobe epilepsy. Here, we
+  review the anatomical and physiological function of the septohippocampal network,
+  evidence for seizure-resistant effects of the theta rhythm, and the results of stimulation
+  experiments across both rodent and human studies, to argue that deep brain stimulation
+  of the medial septum holds potential to provide an effective neuromodulation treatment
+  for mesial temporal lobe epilepsy. We conclude by discussing the considerations
+  necessary for further evaluating this treatment paradigm with a clinical trial.

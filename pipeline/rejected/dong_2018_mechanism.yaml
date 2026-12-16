@@ -1,0 +1,84 @@
+doi: 10.7554/elife.33417
+openalex_id: W2795153441
+pmid: null
+pmcid: PMC5902163
+title: Mechanism and consequence of abnormal calcium homeostasis in Rett syndrome
+  astrocytes
+authors:
+- first: Qiping
+  last: Dong
+- first: Qing
+  last: Liu
+- first: Ronghui
+  last: Li
+- first: Anxin
+  last: Wang
+- first: Qian
+  last: Bu
+- first: Kuan Hong
+  last: Wang
+- first: Qiang
+  last: Chang
+journal: eLife
+publication_year: 2018
+publication_date: '2018-03-29'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.33417
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Dong_2018, title={Mechanism and consequence of abnormal calcium
+  homeostasis in Rett syndrome astrocytes}, volume={7}, ISSN={2050-084X}, url={http://dx.doi.org/10.7554/elife.33417},
+  DOI={10.7554/elife.33417}, journal={eLife}, publisher={eLife Sciences Publications,
+  Ltd}, author={Dong, Qiping and Liu, Qing and Li, Ronghui and Wang, Anxin and Bu,
+  Qian and Wang, Kuan Hong and Chang, Qiang}, year={2018}, month=Mar }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The excitation wavelength of the two-photon laser was set at 900 nm
+  - under the 25x water immersion lens (NA = 1.05) of a multi-photon microscope (FV1000MPE,
+    Olympus)
+  reasoning: Methods describe in vivo and in situ calcium imaging with a multi-photon
+    microscope (Olympus FV1000MPE, 900 nm two-photon laser). No miniscope, miniature
+    microscope, or UCLA Miniscope tool is mentioned anywhere in the full text, so
+    the paper does not use any tracked tool.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:04:50+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320006+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:04:50+00:00'
+abstract: Astrocytes play an important role in Rett syndrome (RTT) disease progression.
+  Although the non-cell-autonomous effect of RTT astrocytes on neurons was documented,
+  cell-autonomous phenotypes and mechanisms within RTT astrocytes are not well understood.
+  We report that spontaneous calcium activity is abnormal in RTT astrocytes in vitro,
+  in situ, and in vivo. Such abnormal calcium activity is mediated by calcium overload
+  in the endoplasmic reticulum caused by abnormal store operated calcium entry, which
+  is in part dependent on elevated expression of TRPC4. Furthermore, the abnormal
+  calcium activity leads to excessive activation of extrasynaptic NMDA receptors (eNMDARs)
+  on neighboring neurons and increased network excitability in Mecp2 knockout mice.
+  Finally, both the abnormal astrocytic calcium activity and the excessive activation
+  of eNMDARs are caused by Mecp2 deletion in astrocytes in vivo. Our findings provide
+  evidence that abnormal calcium homeostasis is a key cell-autonomous phenotype in
+  RTT astrocytes, and reveal its mechanism and consequence.

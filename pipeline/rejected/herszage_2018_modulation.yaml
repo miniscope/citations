@@ -1,0 +1,72 @@
+doi: 10.1016/j.neuroscience.2018.08.006
+openalex_id: W2886538903
+pmid: null
+pmcid: null
+title: 'Modulation of Learning and Memory: A Shared Framework for Interference and
+  Generalization'
+authors:
+- first: Jasmine
+  last: Herszage
+- first: Nitzan
+  last: Censor
+journal: Neuroscience
+publication_year: 2018
+publication_date: '2018-08-18'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Herszage_2018, title={Modulation of Learning and Memory: A
+  Shared Framework for Interference and Generalization}, volume={392}, ISSN={0306-4522},
+  url={http://dx.doi.org/10.1016/j.neuroscience.2018.08.006}, DOI={10.1016/j.neuroscience.2018.08.006},
+  journal={Neuroscience}, publisher={Elsevier BV}, author={Herszage, Jasmine and Censor,
+  Nitzan}, year={2018}, month=Nov, pages={270–280} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we review recent evidence primarily in perceptual and motor skill memory, spanning
+    synaptic, neural systems-level, and behavioral research
+  reasoning: Review of interference and generalization in perceptual and motor skill
+    memory in humans, based on the abstract only; no full text is available. The abstract
+    names no miniscope, calcium imaging or UCLA tool, so there is no link to the tools.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:30+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319948+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:30+00:00'
+abstract: The human brain is known by its ability to modify and update existing memories,
+  mediated by underlying neuronal plasticity. This ability is facilitated by two main
+  phenomena, interference and generalization. Interference occurs when a new memory
+  harms, or is being harmed by, a different memory that was acquired in temporal proximity
+  to it. Generalization on the other hand, refers to the case in which a learned memory
+  is expanded beyond its specific properties. While each of these two phenomena may
+  be well known separately, we review recent evidence primarily in perceptual and
+  motor skill memory, spanning synaptic, neural systems-level, and behavioral research,
+  suggesting that although the outcomes are different, the underlying neural and behavioral
+  processes responsible for their inducements share numerous commonalities. The reviewed
+  literature may imply a common mechanism underlying these two phenomena, and suggests
+  a unified framework of memory and learning in the human brain.
+abstract_source: europepmc

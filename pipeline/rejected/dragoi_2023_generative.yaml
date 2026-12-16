@@ -1,0 +1,77 @@
+doi: 10.1038/s41583-023-00763-0
+openalex_id: W4389167278
+pmid: null
+pmcid: PMC11878217
+title: 'The generative grammar of the brain: a critique of internally generated representations'
+authors:
+- first: George
+  last: Drăgoi
+journal: Nature reviews. Neuroscience
+publication_year: 2023
+publication_date: '2023-11-30'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11878217/pdf/nihms-2060176.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Dragoi_2023, title={The generative grammar of the brain: a
+  critique of internally generated representations}, volume={25}, ISSN={1471-0048},
+  url={http://dx.doi.org/10.1038/s41583-023-00763-0}, DOI={10.1038/s41583-023-00763-0},
+  number={1}, journal={Nature Reviews Neuroscience}, publisher={Springer Science and
+  Business Media LLC}, author={Dragoi, George}, year={2023}, month=Nov, pages={60–75}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In this Perspective, I discuss the competence of the hippocampal neural network
+    to generically express temporally compressed sequences
+  reasoning: Perspective review on the generative grammar of hippocampal network activity
+    and memory. The full text has no mention of miniscope, miniature microscope, Inscopix,
+    or any UCLA Miniscope tool; it cites the seed Cai et al. 2016 only for scientific
+    context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:04:33+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320426+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:04:33+00:00'
+abstract: The past decade of progress in neurobiology has uncovered important organizational
+  principles for network preconfiguration and neuronal selection that suggest a generative
+  grammar exists in the brain. In this Perspective, I discuss the competence of the
+  hippocampal neural network to generically express temporally compressed sequences
+  of neuronal firing that represent novel experiences, which is envisioned as a form
+  of generative neural syntax supporting a neurobiological perspective on brain function.
+  I compare this neural competence with the hippocampal network performance that represents
+  specific experiences with higher fidelity after new learning during replay, which
+  is envisioned as a form of neural semantic that supports a complementary neuropsychological
+  perspective. I also demonstrate how the syntax of network competence emerges a priori
+  during early postnatal life and is followed by the later development of network
+  performance that enables rapid encoding and memory consolidation. Thus, I propose
+  that this generative grammar of the brain is essential for internally generated
+  representations, which are crucial for the cognitive processes underlying learning
+  and memory, prospection, and inference, which ultimately underlie our reason and
+  representation of the world.
+abstract_source: europepmc

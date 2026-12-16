@@ -1,0 +1,91 @@
+doi: 10.1098/rstb.2016.0161
+openalex_id: W2577948325
+pmid: null
+pmcid: PMC5247593
+title: Variance and invariance of neuronal long-term representations
+authors:
+- first: Claudia
+  last: Clopath
+- first: Tobias
+  last: Bonhoeffer
+- first: Mark
+  last: Hübener
+- first: Tobias
+  last: Rose
+journal: Philosophical Transactions of the Royal Society B Biological Sciences
+publication_year: 2017
+publication_date: '2017-01-17'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://royalsocietypublishing.org/doi/pdf/10.1098/rstb.2016.0161
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Clopath_2017, title={Variance and invariance of neuronal long-term
+  representations}, volume={372}, ISSN={1471-2970}, url={http://dx.doi.org/10.1098/rstb.2016.0161},
+  DOI={10.1098/rstb.2016.0161}, number={1715}, journal={Philosophical Transactions
+  of the Royal Society B: Biological Sciences}, publisher={The Royal Society}, author={Clopath,
+  Claudia and Bonhoeffer, Tobias and Hübener, Mark and Rose, Tobias}, year={2017},
+  month=Mar, pages={20160161} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Two-Photon
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - two-photon imaging of freely moving animals, a standard electrophysiological approach,
+    has not been widely adopted owing to the technically challenging miniaturization
+    necessary to achieve head-mounting
+  - First and foremost, two-photon microscopy [ 30 ] of genetically encoded Ca 2+
+    indicators (GeCIs) now permits the recording of activity-evoked neuronal Ca 2+
+    influx
+  reasoning: Review of long-term neuronal representation stability (electrophysiology
+    and two-photon imaging). No UCLA Miniscope, miniscope or other open-source miniature
+    scope is used, extended or discussed; Cai et al. 2016 appears only as one entry
+    in a reference list of chronic imaging studies, which is scientific context only.
+    Full text was checked, so no abstract cap applies.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:16+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317903+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:16+00:00'
+abstract: The brain extracts behaviourally relevant sensory input to produce appropriate
+  motor output. On the one hand, our constantly changing environment requires this
+  transformation to be plastic. On the other hand, plasticity is thought to be balanced
+  by mechanisms ensuring constancy of neuronal representations in order to achieve
+  stable behavioural performance. Yet, prominent changes in synaptic strength and
+  connectivity also occur during normal sensory experience, indicating a certain degree
+  of constitutive plasticity. This raises the question of how stable neuronal representations
+  are on the population level and also on the single neuron level. Here, we review
+  recent data from longitudinal electrophysiological and optical recordings of single-cell
+  activity that assess the long-term stability of neuronal stimulus selectivities
+  under conditions of constant sensory experience, during learning, and after reversible
+  modification of sensory input. The emerging picture is that neuronal representations
+  are stabilized by behavioural relevance and that the degree of long-term tuning
+  stability and perturbation resistance directly relates to the functional role of
+  the respective neurons, cell types and circuits. Using a 'toy' model, we show that
+  stable baseline representations and precise recovery from perturbations in visual
+  cortex could arise from a 'backbone' of strong recurrent connectivity between similarly
+  tuned cells together with a small number of 'anchor' neurons exempt from plastic
+  changes. This article is part of the themed issue 'Integrating Hebbian and homeostatic
+  plasticity'.

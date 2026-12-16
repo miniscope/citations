@@ -1,0 +1,88 @@
+doi: 10.1016/j.celrep.2024.114151
+openalex_id: W4395063183
+pmid: null
+pmcid: null
+title: Hippocampus-to-amygdala pathway drives the separation of remote memories of
+  related events
+authors:
+- first: Giulia
+  last: Concina
+- first: Luisella
+  last: Milano
+- first: Annamaria
+  last: Renna
+- first: Eugenio
+  last: Manassero
+- first: Francesca
+  last: Stabile
+- first: Benedetto
+  last: Sacchetti
+journal: Cell Reports
+publication_year: 2024
+publication_date: '2024-04-23'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S2211124724004790/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Concina_2024, title={Hippocampus-to-amygdala pathway drives
+  the separation of remote memories of related events}, volume={43}, ISSN={2211-1247},
+  url={http://dx.doi.org/10.1016/j.celrep.2024.114151}, DOI={10.1016/j.celrep.2024.114151},
+  number={5}, journal={Cell Reports}, publisher={Elsevier BV}, author={Concina, Giulia
+  and Milano, Luisella and Renna, Annamaria and Manassero, Eugenio and Stabile, Francesca
+  and Sacchetti, Benedetto}, year={2024}, month=may, pages={114151} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Fear & Anxiety
+  - Amygdala
+  - Hippocampus
+  - Engrams
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Fos-lacZ transgenic rats carry a transgene in which the c-Fos promoter drives
+    lacZ
+  - Chemogenetic blockade of PV preserves individual remote memories but prevents
+    their segregation
+  reasoning: Rat fear-memory study using Fos-lacZ transgenic rats, chemogenetic (DREADD)
+    blockade of PV interneurons and Daun02 ablation. The full text has no miniscope,
+    miniature microscope, Inscopix or UCLA Miniscope mention and no in vivo imaging,
+    so the UCLA tools are not used and the paper is not a tool or review paper.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:28+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321201+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:28+00:00'
+abstract: The mammalian brain can store and retrieve memories of related events as
+  distinct memories and remember common features of those experiences. How it computes
+  this function remains elusive. Here, we show in rats that recent memories of two
+  closely timed auditory fear events share overlapping neuronal ensembles in the basolateral
+  amygdala (BLA) and are functionally linked. However, remote memories have reduced
+  neuronal overlap and are functionally independent. The activity of parvalbumin (PV)-expressing
+  neurons in the BLA plays a crucial role in forming separate remote memories. Chemogenetic
+  blockade of PV preserves individual remote memories but prevents their segregation,
+  resulting in reciprocal associations. The hippocampus drives this process through
+  specific excitatory connections with BLA GABAergic interneurons. These findings
+  provide insights into the neuronal mechanisms that minimize the overlap between
+  distinct remote memories and enable the retrieval of related memories separately.

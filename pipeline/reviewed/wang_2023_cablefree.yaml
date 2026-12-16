@@ -1,0 +1,125 @@
+doi: 10.1117/1.jbo.28.2.026503
+openalex_id: W4319879867
+pmid: null
+pmcid: PMC9917720
+title: Cable-free brain imaging for multiple free-moving animals with miniature wireless
+  microscopes
+authors:
+- first: Yangzhen
+  last: Wang
+- first: Zhongtian
+  last: Ma
+- first: Wenzhao
+  last: Li
+- first: Feng
+  last: Su
+- first: Chong
+  last: Wang
+- first: Wei
+  last: Xiong
+- first: Changhui
+  last: Li
+- first: Chen
+  last: Zhang
+journal: Journal of Biomedical Optics
+publication_year: 2023
+publication_date: '2023-02-10'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.spiedigitallibrary.org/journals/journal-of-biomedical-optics/volume-28/issue-2/026503/Cable-free-brain-imaging-for-multiple-free-moving-animals-with/10.1117/1.JBO.28.2.026503.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Wang_2023, title={Cable-free brain imaging for multiple free-moving
+  animals with miniature wireless microscopes}, volume={28}, ISSN={1560-2281}, url={http://dx.doi.org/10.1117/1.jbo.28.2.026503},
+  DOI={10.1117/1.jbo.28.2.026503}, number={02}, journal={Journal of Biomedical Optics},
+  publisher={SPIE-Intl Soc Optical Eng}, author={Wang, Yangzhen and Ma, Zhongtian
+  and Li, Wenzhao and Su, Feng and Wang, Chong and Xiong, Wei and Li, Changhui and
+  Zhang, Chen}, year={2023}, month=Feb, pages={1–11} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.9
+  paper_type: methods
+  suggested_project: Miniscope V3
+  suggested_keywords: []
+  proposed_keywords:
+  - wireless
+  tools_identified:
+  - UCLA Miniscope (modified)
+  evidence:
+  - The overall shell and optics of our system are based on the open-source, mini-microscope
+    system developed at UCLA, 2 with our specially designed new electrical circuit
+    part.
+  reasoning: Develops a wireless miniscope (wScope) whose shell and optics are based
+    on the open-source UCLA miniscope with a new electronics design; a hardware extension
+    of the UCLA lineage. Likely V3-based given design era, but version not stated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T17:15:19+00:00'
+  history:
+  - status: done
+    related_to_project: true
+    confidence: 0.85
+    paper_type: methods
+    suggested_project: Miniscope V3
+    suggested_keywords:
+    - Wire-Free
+    - Open-Source
+    - Calcium Imaging
+    - Freely-Behaving
+    proposed_keywords: []
+    tools_identified:
+    - Miniscope V3
+    evidence:
+    - The overall shell and optics of our system are based on the open-source, mini-microscope
+      system developed at UCLA
+    - we developed a lightweight, wireless mini-scope, named wScope, for brain imaging
+      in freely behaving mice
+    - our circuit board also reserved the wired connection ports to make the mini-scope
+      can work as a wired version
+    reasoning: 'The wScope is a wire-free variant of the UCLA Miniscope: the paper
+      says its shell and optics are based on the open-source UCLA mini-microscope
+      and adds a new wireless circuit, which makes this an extension of the tool.
+      The UCLA platform it builds on is the Cai et al. 2016 design, so the V3 era
+      applies; the Methods do not name V4. A tracked preprint (wang_2022_cablefree,
+      Miniscope V3) covers the same work.'
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T17:13:53+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374798+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:13:53+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:15:19+00:00'
+abstract: 'Significance: Although several miniature microscope systems have been developed
+  to allow researchers to image brain neuron activities of free moving rodents, they
+  generally require a long cable connecting to the miniature microscope. It not only
+  limits the behavior of the animal, but also makes it challenging to study multiple
+  animals simultaneously. Aim: The aim of this work is to develop a fully wireless
+  miniature microscope that would break constraints from the connecting cables so
+  that the animals could move completely freely, allowing neuroscience researchers
+  to study more of animals'' behaviors simultaneously, such as social behavior. Approach:
+  We present a wireless mini-microscope (wScope) that enables simultaneously real-time
+  brain imaging preview from multiple free-moving animals. The wScope has a mass of
+  2.7 g and a maximum frame rate of 25 Hz at 750 μ m × 450 μ m field of view with
+  1.8 - μ m resolution. Results: The performance of the wScope is validated via real-time
+  imaging of the cerebral blood flow and the activity of neurons in the primary visual
+  cortex (V1) of different mice. Conclusions: The wScope provides a powerful tool
+  for brain imaging of multiple free moving animals in their much larger spaces and
+  more naturalistic environments.'

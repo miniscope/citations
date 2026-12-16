@@ -1,0 +1,112 @@
+doi: 10.18632/oncotarget.19918
+openalex_id: W2743499639
+pmid: null
+pmcid: PMC5762519
+title: Activity strengths of cortical glutamatergic and GABAergic neurons are correlated
+  with transgenerational inheritance of learning ability
+authors:
+- first: Yulong
+  last: Liu
+- first: Rongjing
+  last: Ge
+- first: Xin
+  last: Zhao
+- first: Rui
+  last: Guo
+- first: Li
+  last: Huang
+- first: Shidi
+  last: Zhao
+- first: Sudong
+  last: Guan
+- first: Wei
+  last: Lü
+- first: Shan
+  last: Cui
+- first: Shirlene
+  last: Wang
+- first: Jinhui
+  last: Wang
+journal: Oncotarget
+publication_year: 2017
+publication_date: '2017-08-04'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.oncotarget.com/index.php?journal=oncotarget&page=article&op=download&path%5B%5D=19918&path%5B%5D=63571
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Liu_2017, title={Activity strengths of cortical glutamatergic
+  and GABAergic neurons are correlated with transgenerational inheritance of learning
+  ability}, volume={8}, ISSN={1949-2553}, url={http://dx.doi.org/10.18632/oncotarget.19918},
+  DOI={10.18632/oncotarget.19918}, number={68}, journal={Oncotarget}, publisher={Impact
+  Journals, LLC}, author={Liu, Yulong and Ge, Rongjing and Zhao, Xin and Guo, Rui
+  and Huang, Li and Zhao, Shidi and Guan, Sudong and Lu, Wei and Cui, Shan and Wang,
+  Shirlene and Wang, Jin-Hui}, year={2017}, month=Aug, pages={112401–112416} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Electrophysiological recordings on barrel cortical neurons in layers II-III were
+    done under
+  - Sequential spikes were induced by depolarization pulses under current-clamp recording
+    on YFP-labeled glutamatergic neurons in cortical slices.
+  reasoning: Mouse whisker-odor associative learning study using whole-cell slice
+    electrophysiology and YFP/GAD67-GFP reporter mice; no miniature microscope or
+    calcium imaging appears in the text. The seed Cai et al. 2016 is at most cited
+    for context, so the paper does not use or modify any UCLA Miniscope tool.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:31+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320708+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:31+00:00'
+abstract: '// Yulong Liu 1, * , Rongjing Ge 1, * , Xin Zhao 1, * , Rui Guo 1, * ,
+  Li Huang 1 , Shidi Zhao 1 , Sudong Guan 1 , Wei Lu 3 , Shan Cui 2 , Shirlene Wang
+  4 and Jin-Hui Wang 1, 2, 3 1 Department of Pathophysiology, Bengbu Medical College,
+  Anhui 233000, China 2 Institute of Biophysics and University of Chinese Academy
+  of Sciences, Beijing 100101, China 3 Qingdao University, School of Pharmacy, Shandong
+  266021, China 4 Department of Psychiatry, Northwestern University, Feinberg School
+  of Medicine, Chicago, IL 60091, USA * These authors contributed equally to this
+  work Correspondence to: Jin-Hui Wang, email: jhw@sun5.ibp.ac.cn Keywords: learning,
+  memory, glutamate, GABA, neuron Received: May 30, 2017 Accepted: July 26, 2017 Published:
+  August 04, 2017 ABSTRACT The capabilities of learning and memory in parents are
+  presumably transmitted to their offsprings, in which genetic codes and epigenetic
+  regulations are thought as molecular bases. As neural plasticity occurs during memory
+  formation as cellular mechanism, we aim to examine the correlation of activity strengths
+  at cortical glutamatergic and GABAergic neurons to the transgenerational inheritance
+  of learning ability. In a mouse model of associative learning, paired whisker and
+  odor stimulations led to odorant-induced whisker motion, whose onset appeared fast
+  (high learning efficiency, HLE) or slow (low learning efficiency, LLE). HLE male
+  and female mice, HLE female and LLE male mice as well as HLE male and LLE female
+  mice were cross-mated to have their first generation of offsprings, filials (F1).
+  The onset of odorant-induced whisker motion appeared a sequence of high-to-low efficiency
+  in three groups of F1 mice that were from HLE male and female mice, HLE female and
+  LLE male mice as well as HLE male and LLE female mice. Activities related to glutamatergic
+  neurons in barrel cortices appeared a sequence of high-to-low strength in these
+  F1 mice from HLE male and female mice, HLE female and LLE male mice as well as HLE
+  male and LLE female mice. Activities related to GABAergic neurons in barrel cortices
+  appeared a sequence of low-to-high strength in these F1 mice from HLE male and female
+  mice, HLE female and LLE male mice as well as HLE male and LLE female mice. Neuronal
+  activity strength was linearly correlated to learning efficiency among three groups.
+  Thus, the coordinated activities at glutamatergic and GABAergic neurons may constitute
+  the cellular basis for the transgenerational inheritance of learning ability.'

@@ -1,0 +1,64 @@
+doi: 10.1007/978-1-0716-2026-7_13
+openalex_id: W4205904328
+pmid: null
+pmcid: null
+title: Imaging Neuronal Activity in Cerebellar Cortex of Behaving Mice
+authors:
+- first: Mikhail
+  last: Kislin
+- first: Gerard Joey
+  last: Broussard
+- first: Ben
+  last: Deverett
+- first: Samuel S.‐H.
+  last: Wang
+journal: Neuromethods
+publication_year: 2022
+publication_date: '2022-01-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Kislin_2022, title={Imaging Neuronal Activity in Cerebellar
+  Cortex of Behaving Mice}, ISBN={9781071620267}, ISSN={1940-6045}, url={http://dx.doi.org/10.1007/978-1-0716-2026-7_13},
+  DOI={10.1007/978-1-0716-2026-7_13}, booktitle={Measuring Cerebellar Function}, publisher={Springer
+  US}, author={Kislin, Mikhail and Broussard, Gerard Joey and Deverett, Ben and Wang,
+  Samuel S.-H}, year={2022}, pages={245–269} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.3
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Imaging Neuronal Activity in Cerebellar Cortex of Behaving Mice
+  reasoning: No full text or abstract is available locally, only the title and bibliographic
+    record of a Neuromethods book chapter on imaging neuronal activity in cerebellar
+    cortex of behaving mice. Nothing in the title names a UCLA Miniscope, Minian or
+    other tool in the family, so the verdict is unsure and needs a human check of
+    the chapter.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:29+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375286+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:07:29+00:00'

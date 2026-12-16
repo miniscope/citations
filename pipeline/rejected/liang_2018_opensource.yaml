@@ -1,0 +1,93 @@
+doi: 10.1016/j.jneumeth.2018.10.013
+openalex_id: W2896167509
+pmid: null
+pmcid: PMC6258328
+title: An open-source automated surgical instrument for microendoscope implantation
+authors:
+- first: Bo
+  last: Liang
+- first: Lifeng
+  last: Zhang
+- first: Casey
+  last: Moffitt
+- first: Yun
+  last: Li
+- first: Da‐Ting
+  last: Lin
+journal: Journal of Neuroscience Methods
+publication_year: 2018
+publication_date: '2018-10-13'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Liang_2019, title={An open-source automated surgical instrument
+  for microendoscope implantation}, volume={311}, ISSN={0165-0270}, url={http://dx.doi.org/10.1016/j.jneumeth.2018.10.013},
+  DOI={10.1016/j.jneumeth.2018.10.013}, journal={Journal of Neuroscience Methods},
+  publisher={Elsevier BV}, author={Liang, Bo and Zhang, Lifeng and Moffitt, Casey
+  and Li, Yun and Lin, Da-Ting}, year={2019}, month=Jan, pages={83–88} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - With the growing popularity of the miniScope and GRIN lens imaging toolset, our
+    open-source surgical solution will also be highly beneficial to the neuroscience
+    community.
+  - It will be useful for neuroscientists performing in vivo deep brain imaging using
+    miniature microscope or two-photon microscope combined with microendoscopes.
+  reasoning: Paper describes a robotic surgical instrument for brain tissue aspiration
+    before GRIN lens implantation, built on a commercial stereotaxic frame. It never
+    names a UCLA Miniscope or any tool from the lineage; 'miniScope' appears only
+    generically in the Discussion with no maker or citation, and the miniature microscope
+    references (Barbera 2016, Cai 2016, Ghosh 2011) are cited for scientific context.
+    Ambiguous enough that confidence is moderate.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:38+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320549+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:38+00:00'
+abstract: Background Gradient index (GRIN) lenses can be used to image deep brain
+  regions otherwise inaccessible via standard optical imaging methods. Brain tissue
+  aspiration before GRIN lens implantation is a widely adopted approach. However,
+  typical brain tissue aspiration methods still rely on a handheld vacuum needle,
+  which is subject to human error and low reproducibility. Therefore, a high-precision
+  automated surgical instrument for brain tissue aspiration is desirable. New method
+  We developed a robotic surgical instrument that utilizes robotic control of a needle
+  connected to a vacuum pump to aspirate brain tissue. The system was based on a commercial
+  stereotaxic instrument, and the additional parts can be purchased off-the-shelf
+  or Computer Numerical Control (CNC) machined. A MATLAB-based user-friendly graphical
+  user interface (GUI) was developed to control the instrument. Results We demonstrated
+  the GRIN lens implantation procedure in the dorsal striatum utilizing our proposed
+  surgical instrument and confirmed the surgical results by microscope after the implantation.
+  Compare with existing method(s) Compared to the traditional handheld method, the
+  automatic tissue aspiration can be performed by interacting with GUI. The instrument
+  was designed specifically for microendoscope implantation, but it can also be easily
+  adapted for robotic craniotomy. This robotic surgical instrument can minimize human
+  error, reduce training time, and greatly increase surgical precision. Conclusions
+  Our robotic surgical instrument is an ideal solution for brain tissue aspiration
+  prior to GRIN lens implantation. It will be useful for neuroscientists performing
+  in vivo deep brain imaging using miniature microscope or two-photon microscope combined
+  with microendoscopes.
+abstract_source: europepmc

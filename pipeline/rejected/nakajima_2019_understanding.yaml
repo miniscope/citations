@@ -1,0 +1,71 @@
+doi: 10.1016/j.neures.2019.12.009
+openalex_id: W2996352620
+pmid: null
+pmcid: null
+title: Understanding the circuit basis of cognitive functions using mouse models
+authors:
+- first: Miho
+  last: Nakajima
+- first: Lukas Ian
+  last: Schmitt
+journal: Neuroscience Research
+publication_year: 2019
+publication_date: '2019-12-16'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.neures.2019.12.009
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Nakajima_2020, title={Understanding the circuit basis of cognitive
+  functions using mouse models}, volume={152}, ISSN={0168-0102}, url={http://dx.doi.org/10.1016/j.neures.2019.12.009},
+  DOI={10.1016/j.neures.2019.12.009}, journal={Neuroscience Research}, publisher={Elsevier
+  BV}, author={Nakajima, Miho and Schmitt, L. Ian}, year={2020}, month=Mar, pages={44–58}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we focus on how to design behavioral experiments that leverage the ever-growing
+    arsenal of technologies for controlling and measuring neural activity
+  reasoning: No full text is available (only the abstract). The abstract is a general
+    review of behavioral designs for controlling and measuring neural activity, with
+    no mention of miniscopes, UCLA Miniscope, or any tool in the family. The citation
+    to Cai et al. 2016 is for general context only.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:56+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320725+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:56+00:00'
+abstract: Understanding how cognitive functions arise from computations occurring
+  in the brain requires the ability to measure and perturb neural activity while the
+  relevant circuits are engaged for specific cognitive processes. Rapid technical
+  advances have led to the development of new approaches to transiently activate and
+  suppress neuronal activity as well as to record simultaneously from hundreds to
+  thousands of neurons across multiple brain regions during behavior. To realize the
+  full potential of these approaches for understanding cognition, however, it is critical
+  that behavioral conditions and stimuli are effectively designed to engage the relevant
+  brain networks. Here, we highlight recent innovations that enable this combined
+  approach. In particular, we focus on how to design behavioral experiments that leverage
+  the ever-growing arsenal of technologies for controlling and measuring neural activity
+  in order to understand cognitive functions.

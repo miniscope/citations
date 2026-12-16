@@ -1,0 +1,83 @@
+doi: 10.1523/jneurosci.2312-17.2018
+openalex_id: W2795822810
+pmid: null
+pmcid: PMC5963851
+title: Human Episodic Memory Retrieval Is Accompanied by a Neural Contiguity Effect
+authors:
+- first: Sarah
+  last: Folkerts
+- first: Ueli
+  last: Rutishauser
+- first: Marc W.
+  last: Howard
+journal: Journal of Neuroscience
+publication_year: 2018
+publication_date: '2018-04-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.jneurosci.org/content/jneuro/38/17/4200.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Folkerts_2018, title={Human Episodic Memory Retrieval Is Accompanied
+  by a Neural Contiguity Effect}, volume={38}, ISSN={1529-2401}, url={http://dx.doi.org/10.1523/jneurosci.2312-17.2018},
+  DOI={10.1523/jneurosci.2312-17.2018}, number={17}, journal={The Journal of Neuroscience},
+  publisher={Society for Neuroscience}, author={Folkerts, Sarah and Rutishauser, Ueli
+  and Howard, Marc W.}, year={2018}, month=Apr, pages={4200–4211} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We recorded from single units in the medial temporal lobe of epilepsy patients
+    performing an item recognition task.
+  reasoning: Human single-unit recordings in medial temporal lobe of epilepsy patients;
+    no miniscope, Inscopix, or UCLA Miniscope mention in the full text, which is only
+    a short stub. The paper is not connected to the tools.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:12+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318165+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:12+00:00'
+abstract: Cognitive psychologists have long hypothesized that experiences are encoded
+  in a temporal context that changes gradually over time. When an episodic memory
+  is retrieved, the state of context is recovered-a jump back in time. We recorded
+  from single units in the medial temporal lobe of epilepsy patients performing an
+  item recognition task. The population vector changed gradually over minutes during
+  presentation of the list. When a probe from the list was remembered with high confidence,
+  the population vector reinstated the temporal context of the original presentation
+  of that probe during study, a neural contiguity effect that provides a possible
+  mechanism for behavioral contiguity effects. This pattern was only observed for
+  well remembered probes; old probes that were not well remembered showed an anti-contiguity
+  effect. These results constitute the first direct evidence that recovery of an episodic
+  memory in humans is associated with retrieval of a gradually changing state of temporal
+  context, a neural "jump back in time" that parallels the act of remembering. SIGNIFICANCE
+  STATEMENT Episodic memory is the ability to relive a specific experience from one's
+  life. For decades, researchers have hypothesized that, unlike other forms of memory
+  that can be described as simple associations between stimuli, episodic memory depends
+  on the recovery of a neural representation of spatiotemporal context. During study
+  of a sequence of stimuli, the brain state of epilepsy patients changed slowly over
+  at least a minute. When the participant remembered a particular event from the list,
+  this gradually changing state was recovered. This provides direct confirmation of
+  the prediction from computational models of episodic memory. The resolution of this
+  point means that the study of episodic memory can focus on the mechanisms by which
+  this representation of spatiotemporal context is maintained and sometimes recovered.

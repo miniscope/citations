@@ -1,0 +1,149 @@
+doi: 10.1016/j.neuron.2020.05.029
+openalex_id: W3037807978
+pmid: null
+pmcid: PMC7415598
+title: Precision Calcium Imaging of Dense Neural Populations via a Cell-Body-Targeted
+  Calcium Indicator
+authors:
+- first: Or A.
+  last: Shemesh
+- first: Changyang
+  last: Linghu
+- first: Kiryl D.
+  last: Piatkevich
+- first: Daniel
+  last: Goodwin
+- first: Orhan T.
+  last: Celiker
+- first: Howard J.
+  last: Gritton
+- first: Michael F.
+  last: Romano
+- first: Ruixuan
+  last: Gao
+- first: Chih-Chieh
+  last: Yu
+- first: Hua-an
+  last: Tseng
+- first: Seth
+  last: Bensussen
+- first: Sujatha
+  last: Narayan
+- first: Chao-Tsung
+  last: Yang
+- first: Limor
+  last: Freifeld
+- first: Cody A.
+  last: Siciliano
+- first: Ishan
+  last: Gupta
+- first: Joyce
+  last: Wang
+- first: Nikita
+  last: Pak
+- first: Young-Gyu
+  last: Yoon
+- first: Jeremy F.P.
+  last: Ullmann
+- first: Burcu
+  last: Guner‐Ataman
+- first: Habiba
+  last: Noamany
+- first: Zoe R.
+  last: Sheinkopf
+- first: Won Min
+  last: Park
+- first: Shoh
+  last: Asano
+- first: Amy E.
+  last: Keating
+- first: James S.
+  last: Trimmer
+- first: Jacob
+  last: Reimer
+- first: Andreas S.
+  last: Tolias
+- first: Mark F.
+  last: Bear
+- first: Kay M.
+  last: Tye
+- first: Xue
+  last: Han
+- first: Misha B.
+  last: Ahrens
+- first: Edward S.
+  last: Boyden
+journal: Neuron
+publication_year: 2020
+publication_date: '2020-06-26'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S0896627320303986/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Shemesh_2020, title={Precision Calcium Imaging of Dense Neural
+  Populations via a Cell-Body-Targeted Calcium Indicator}, volume={107}, ISSN={0896-6273},
+  url={http://dx.doi.org/10.1016/j.neuron.2020.05.029}, DOI={10.1016/j.neuron.2020.05.029},
+  number={3}, journal={Neuron}, publisher={Elsevier BV}, author={Shemesh, Or A. and
+  Linghu, Changyang and Piatkevich, Kiryl D. and Goodwin, Daniel and Celiker, Orhan
+  Tunc and Gritton, Howard J. and Romano, Michael F. and Gao, Ruixuan and Yu, Chih-Chieh
+  (Jay) and Tseng, Hua-An and Bensussen, Seth and Narayan, Sujatha and Yang, Chao-Tsung
+  and Freifeld, Limor and Siciliano, Cody A. and Gupta, Ishan and Wang, Joyce and
+  Pak, Nikita and Yoon, Young-Gyu and Ullmann, Jeremy F.P. and Guner-Ataman, Burcu
+  and Noamany, Habiba and Sheinkopf, Zoe R. and Park, Won Min and Asano, Shoh and
+  Keating, Amy E. and Trimmer, James S. and Reimer, Jacob and Tolias, Andreas S. and
+  Bear, Mark F. and Tye, Kay M. and Han, Xue and Ahrens, Misha B. and Boyden, Edward
+  S.}, year={2020}, month=Aug, pages={470–486.e11} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: science
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Grayscale images were collected at 20 frames per second on an Inscopix miniaturized
+    microscope (nVista HD V2).
+  - baseplates (Inscopix) were cemented around the lens to support the connection
+    of the miniaturized microscope for freely moving imaging
+  reasoning: The paper engineers soma-targeted GCaMP indicators and its in vivo freely
+    moving imaging uses a commercial Inscopix nVista miniaturized microscope, not
+    a UCLA Miniscope. No UCLA, Miniscope, Minian or other tracked tool is named in
+    the full text, so the tool-usage criterion is not met.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:06+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318009+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:06+00:00'
+abstract: Methods for one-photon fluorescent imaging of calcium dynamics can capture
+  the activity of hundreds of neurons across large fields of view at a low equipment
+  complexity and cost. In contrast to two-photon methods, however, one-photon methods
+  suffer from higher levels of crosstalk from neuropil, resulting in a decreased signal-to-noise
+  ratio and artifactual correlations of neural activity. We address this problem by
+  engineering cell-body-targeted variants of the fluorescent calcium indicators GCaMP6f
+  and GCaMP7f. We screened fusions of GCaMP to natural, as well as artificial, peptides
+  and identified fusions that localized GCaMP to within 50 μm of the cell body of
+  neurons in mice and larval zebrafish. One-photon imaging of soma-targeted GCaMP
+  in dense neural circuits reported fewer artifactual spikes from neuropil, an increased
+  signal-to-noise ratio, and decreased artifactual correlation across neurons. Thus,
+  soma-targeting of fluorescent calcium indicators facilitates usage of simple, powerful,
+  one-photon methods for imaging neural calcium dynamics.
+abstract_source: europepmc

@@ -1,0 +1,96 @@
+doi: 10.1101/2023.02.21.529420
+openalex_id: W4321482335
+pmid: null
+pmcid: PMC9980125
+title: 'Manipulating single-unit theta phase-locking with PhaSER: An open-source tool
+  for real-time phase estimation and manipulation'
+authors:
+- first: Zoé Christenson
+  last: Wick
+- first: Paul A.
+  last: Philipsberg
+- first: Sophia I.
+  last: Lamsifer
+- first: Cassidy
+  last: Kohler
+- first: Elizabeth
+  last: Katanov
+- first: Yu
+  last: Feng
+- first: Corin
+  last: Humphrey
+- first: Tristan
+  last: Shuman
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2023
+publication_date: '2023-02-22'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2023/02/22/2023.02.21.529420.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Christenson_Wick_2023, title={Manipulating single-unit theta
+  phase-locking with PhaSER: An open-source tool for real-time phase estimation and
+  manipulation}, url={http://dx.doi.org/10.1101/2023.02.21.529420}, DOI={10.1101/2023.02.21.529420},
+  publisher={openRxiv}, author={Christenson Wick, Zoé and Philipsberg, Paul A and
+  Lamsifer, Sophia I and Kohler, Cassidy and Katanov, Elizabeth and Feng, Yu and Humphrey,
+  Corin and Shuman, Tristan}, year={2023}, month=Feb }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Electrophysiology
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'Manipulating single-unit theta phase-locking with PhaSER: An open-source tool
+    for real-time phase estimation and manipulation'
+  reasoning: PhaSER is an open-source real-time phase estimation tool for single-unit
+    electrophysiology in rodents. The full text contains no mention of miniscope,
+    Inscopix or any UCLA Miniscope tool, so the paper does not use, extend, or build
+    software for the tools. It is not connected to the seed papers beyond general
+    theta-phase context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:50+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375502+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:50+00:00'
+abstract: The precise timing of neuronal spiking relative to the brain's endogenous
+  oscillations (i.e., phase-locking or spike-phase coupling) has long been hypothesized
+  to coordinate cognitive processes and maintain excitatory-inhibitory homeostasis.
+  Indeed, disruptions in theta phase-locking have been described in models of neurological
+  diseases with associated cognitive deficits and seizures, such as Alzheimer's disease,
+  temporal lobe epilepsy, and autism spectrum disorders. However, due to technical
+  limitations, determining if phase-locking causally contributes to these disease
+  phenotypes has not been possible until recently. To fill this gap and allow for
+  the flexible manipulation of single-unit phase-locking to on-going endogenous oscillations,
+  we developed PhaSER, an open-source tool that allows for phase-specific manipulations.
+  PhaSER can deliver optogenetic stimulation at defined phases of theta in order to
+  shift the preferred firing phase of neurons relative to theta in real-time. Here,
+  we describe and validate this tool in a subpopulation of inhibitory neurons that
+  express somatostatin (SOM) in the CA1 and dentate gyrus (DG) regions of the dorsal
+  hippocampus. We show that PhaSER is able to accurately deliver a photo-manipulation
+  that activates opsin+ SOM neurons at specified phases of theta in real-time in awake,
+  behaving mice. Further, we show that this manipulation is sufficient to alter the
+  preferred firing phase of opsin+ SOM neurons without altering the referenced theta
+  power or phase. All software and hardware requirements to implement real-time phase
+  manipulations during behavior are available online (https://github.com/ShumanLab/PhaSER).
+published_doi: null

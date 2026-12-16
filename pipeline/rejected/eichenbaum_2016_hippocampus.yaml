@@ -1,0 +1,103 @@
+doi: 10.1002/hipo.22616
+openalex_id: W2464730063
+pmid: null
+pmcid: PMC5367855
+title: Hippocampus at 25
+authors:
+- first: Howard
+  last: Eichenbaum
+- first: David G.
+  last: Amaral
+- first: Elizabeth A.
+  last: Buffalo
+- first: György
+  last: Buzsáki
+- first: Neal J.
+  last: Cohen
+- first: Lila
+  last: Davachi
+- first: Loren M.
+  last: Frank
+- first: Stephan
+  last: Heckers
+- first: Richard
+  last: Morris
+- first: Edvard I
+  last: Moser
+- first: Lynn
+  last: Nadel
+- first: John
+  last: O’Keefe
+- first: Alison R.
+  last: Preston
+- first: Charan
+  last: Ranganath
+- first: Alcino J.
+  last: Silva
+- first: Menno P.
+  last: Witter
+journal: Hippocampus
+publication_year: 2016
+publication_date: '2016-07-11'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.research.ed.ac.uk/en/publications/9d929bcd-037d-4b5e-b27d-2bfd89f8141e
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Eichenbaum_2016, title={Hippocampus at 25}, volume={26}, ISSN={1098-1063},
+  url={http://dx.doi.org/10.1002/hipo.22616}, DOI={10.1002/hipo.22616}, number={10},
+  journal={Hippocampus}, publisher={Wiley}, author={Eichenbaum, Howard and Amaral,
+  David G. and Buffalo, Elizabeth A. and Buzsáki, György and Cohen, Neal and Davachi,
+  Lila and Frank, Loren and Heckers, Stephan and Morris, Richard G. M. and Moser,
+  Edvard I. and Nadel, Lynn and O’Keefe, John and Preston, Alison and Ranganath, Charan
+  and Silva, Alcino and Witter, Menno}, year={2016}, month=jul, pages={1238–1249}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The journal Hippocampus has passed the milestone of 25 years of publications on
+    the topic of a highly studied brain structure
+  - understanding the role of temporal organization in spatial and memory processing
+    by the hippocampus
+  reasoning: Full text is a multi-author progress review of hippocampal research with
+    no mention of any miniscope, miniature microscope, or UCLA tool. The Miniscope
+    lineage is not referenced anywhere in the text, so it is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:04:51+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318884+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:04:51+00:00'
+abstract: 'The journal Hippocampus has passed the milestone of 25 years of publications
+  on the topic of a highly studied brain structure, and its closely associated brain
+  areas. In a recent celebration of this event, a Boston memory group invited 16 speakers
+  to address the question of progress in understanding the hippocampus that has been
+  achieved. Here we present a summary of these talks organized as progress on four
+  main themes: (1) Understanding the hippocampus in terms of its interactions with
+  multiple cortical areas within the medial temporal lobe memory system, (2) understanding
+  the relationship between memory and spatial information processing functions of
+  the hippocampal region, (3) understanding the role of temporal organization in spatial
+  and memory processing by the hippocampus, and (4) understanding how the hippocampus
+  integrates related events into networks of memories. © 2016 Wiley Periodicals, Inc.'

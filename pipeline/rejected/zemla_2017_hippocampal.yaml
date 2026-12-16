@@ -1,0 +1,73 @@
+doi: 10.1016/j.conb.2017.04.005
+openalex_id: W2610279851
+pmid: null
+pmcid: PMC5690575
+title: Hippocampal function in rodents
+authors:
+- first: Roland
+  last: Zemla
+- first: Jayeeta
+  last: Basu
+journal: Current Opinion in Neurobiology
+publication_year: 2017
+publication_date: '2017-04-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zemla_2017, title={Hippocampal function in rodents}, volume={43},
+  ISSN={0959-4388}, url={http://dx.doi.org/10.1016/j.conb.2017.04.005}, DOI={10.1016/j.conb.2017.04.005},
+  journal={Current Opinion in Neurobiology}, publisher={Elsevier BV}, author={Zemla,
+  Roland and Basu, Jayeeta}, year={2017}, month=Apr, pages={187–197} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Capitalizing on high-resolution microscopy, in vivo electrophysiology, and genetic
+    manipulation, recent research in rodents provides evidence for hippocampal ensemble
+    coding
+  - In vivo two-photon calcium imaging as well as identified neuronal populations
+  reasoning: Review of hippocampal function in rodents that discusses ensemble coding,
+    long-range connections and E/I dynamics. The full text never mentions the UCLA
+    Miniscope, Inscopix or any miniature microscope; imaging is discussed only generically
+    as two-photon calcium imaging. No tool use or tool-related content, so unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:37+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318723+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:37+00:00'
+abstract: The hippocampus is crucial for the formation and recall of long-term memories
+  about people, places, objects, and events. Capitalizing on high-resolution microscopy,
+  in vivo electrophysiology, and genetic manipulation, recent research in rodents
+  provides evidence for hippocampal ensemble coding on the spatial, episodic, and
+  contextual dimensions. Here we highlight the functional contribution of newly described
+  long-range connections between hippocampus and cortical areas, and the relative
+  impact of inhibitory and excitatory dynamics in generating behaviorally relevant
+  population activity. Our goal is to provide an integrated view of hippocampal circuit
+  function to understand mnemonic computations at the systems and cellular levels
+  that underlie adaptive learned behaviors.
+abstract_source: europepmc

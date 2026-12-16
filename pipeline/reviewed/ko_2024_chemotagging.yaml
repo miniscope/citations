@@ -1,0 +1,117 @@
+doi: 10.1101/2024.11.27.625756
+openalex_id: W4404775994
+pmid: null
+pmcid: PMC11623656
+title: 'Chemotagging: a chemogenetic approach for identifying cell types with <i>in
+  vivo</i> calcium imaging'
+authors:
+- first: BumJin
+  last: Ko
+- first: Madeline E.
+  last: Bacon
+- first: Yosif
+  last: Zaki
+- first: Denise J.
+  last: Cai
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2024
+publication_date: '2024-11-27'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2024/11/27/2024.11.27.625756.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: " @article{Ko_2024, title={Chemotagging: a chemogenetic approach for identifying\
+  \ cell types with\n                  <i>in vivo</i>\n                  calcium imaging},\
+  \ url={http://dx.doi.org/10.1101/2024.11.27.625756}, DOI={10.1101/2024.11.27.625756},\
+  \ publisher={openRxiv}, author={Ko, BumJin and Bacon, Madeline E. and Zaki, Yosif\
+  \ and Cai, Denise J.}, year={2024}, month=Nov }\n"
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.8
+  paper_type: protocol
+  suggested_project: Minian
+  suggested_keywords:
+  - Calcium Imaging
+  - Chronic Imaging
+  - Freely-Behaving
+  - Neural Circuits
+  - Open-Source
+  proposed_keywords: []
+  tools_identified:
+  - Minian
+  - miniscope
+  evidence:
+  - we used Minian, an open-source interactive calcium imaging processing pipeline
+    developed by our lab
+  - To enable the simultaneous imaging of multiple cell types with miniscopes, we
+    propose a novel technique termed “chemotagging”
+  reasoning: Protocol from the Cai lab for chemogenetic cell-type identification in
+    single-photon miniscope calcium imaging; the processing step uses Minian, the
+    lab's open-source pipeline. Miniscope make is unnamed, but it cites the Cai/Aharoni
+    miniscope protocol and Minian. Preprint, published version not tracked.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T17:15:12+00:00'
+  history:
+  - status: done
+    related_to_project: true
+    confidence: 0.75
+    paper_type: protocol
+    suggested_project: Minian
+    suggested_keywords:
+    - Calcium Imaging
+    - Freely-Behaving
+    - Ensemble Tagging
+    proposed_keywords: []
+    tools_identified:
+    - Minian
+    - miniscope (maker not named)
+    evidence:
+    - For this, we used Minian, an open-source interactive calcium imaging processing
+      pipeline developed by our lab
+    - The miniscope will later attach to this baseplate to perform calcium imaging.
+    reasoning: Chemotagging protocol for single-photon miniscope calcium imaging in
+      freely moving mice. The Methods process the recordings with Minian, a pipeline
+      the authors describe as developed by their lab, so the paper uses a tool in
+      the family. The miniscope maker is not named in the text, so the link to UCLA
+      hardware is indirect.
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T17:07:47+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326202+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:07:47+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:15:12+00:00'
+abstract: The ability to monitor the activity of specific cell types in vivo is critical
+  for understanding the complex interplay between various neuronal populations driving
+  freely moving behavior. Existing methods, such as optogenetic tagging (i.e., Optotagging1),
+  have proven useful for identifying cell types in in vivo electrophysiological recordings
+  during freely moving behavior. However, electrophysiological recordings are limited
+  in their capacity to track the same neuronal populations across long periods of
+  time (days to weeks). Single-photon miniscope imaging offers the advantage of tracking
+  the same cells across weeks to months; however, it is difficult to distinguish different
+  cell types within the recorded population. Here, we present "chemotagging," a technique
+  that allows for the identification of specific cell types in in vivo calcium imaging
+  recordings. This protocol offers a method for tagging cell types with chemogenetic
+  tools like Designer Receptors Exclusively Activated by Designer Drugs (DREADDs)2,
+  while simultaneously recording calcium activity from a pan-neuronal population with
+  calcium indicators. We highlight the key advantages and limitations of chemotagging
+  and its potential implications for neuroscience research.
+published_doi: null

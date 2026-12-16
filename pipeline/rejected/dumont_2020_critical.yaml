@@ -1,0 +1,82 @@
+doi: 10.1111/gbb.12650
+openalex_id: W3009350153
+pmid: null
+pmcid: null
+title: 'Critical mass: The rise of a touchscreen technology community for rodent cognitive
+  testing'
+authors:
+- first: Julie R.
+  last: Dumont
+- first: Ryan P.
+  last: Salewski
+- first: Flávio H.
+  last: Beraldo
+journal: Genes Brain & Behavior
+publication_year: 2020
+publication_date: '2020-03-06'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/gbb.12650
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Dumont_2020, title={Critical mass: The rise of a touchscreen
+  technology community for rodent cognitive testing}, volume={20}, ISSN={1601-183X},
+  url={http://dx.doi.org/10.1111/gbb.12650}, DOI={10.1111/gbb.12650}, number={1},
+  journal={Genes, Brain and Behavior}, publisher={Wiley}, author={Dumont, Julie R.
+  and Salewski, Ryan and Beraldo, Flavio}, year={2020}, month=Apr }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - neurotechnology such as optogenetics and miniscopes, etc.
+  - neurotechnology (from fiber photometry data to miniscopes)
+  reasoning: Symposium and community report on rodent touchscreen cognitive testing.
+    Miniscopes are mentioned only in passing as neurotechnology in general, with no
+    use, modification or review of any UCLA Miniscope tool. Unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:04:51+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320023+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:04:51+00:00'
+abstract: 'The rise in the number of users and institutions utilizing the rodent touchscreen
+  technology for cognitive testing over the past decade has prompted the need for
+  knowledge mobilization and community building. To address the needs of the growing
+  touchscreen community, the first international touchscreen symposium was hosted
+  at Western University. Attendees from around the world attended talks from expert
+  neuroscientists using touchscreens to examine a vast array of questions regarding
+  cognition and the nervous system. In addition to the symposium, a subset of attendees
+  was invited to partake in a hands-on training course where they received touchscreen
+  training covering both hardware and software components. Beyond the two touchscreen
+  events, virtual platforms have been developed to further support touchscreen users:
+  (a) Mousebytes.ca, which includes a data repository of rodent touchscreen tasks,
+  and (b) Touchscreencognition.org, an online community with numerous training and
+  community resources, perhaps most notably a forum where members can ask and answer
+  questions. The advantages of the rodent touchscreen technology for cognitive neuroscience
+  research has allowed neuroscientists from diverse backgrounds to test specific cognitive
+  processes using well-validated and standardized apparatus, contributing to its rise
+  in popularity and its relevance to modern neuroscience research. The commitment
+  of the touchscreen community to data, task development and information sharing not
+  only ensures an expansive future of the use of rodent touchscreen technology but
+  additionally, quality research that will increase translation from preclinical studies
+  to clinical successes.'

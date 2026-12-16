@@ -1,0 +1,86 @@
+doi: 10.1038/s41467-024-50218-y
+openalex_id: W4400609453
+pmid: null
+pmcid: PMC11246488
+title: Kdm4a is an activity downregulated barrier to generate engrams for memory separation
+authors:
+- first: Xiuxian
+  last: Guo
+- first: Pengfei
+  last: Hong
+- first: Songhai
+  last: Xiong
+- first: Yuze
+  last: Yan
+- first: Hong
+  last: Xie
+- first: Ji‐Song
+  last: Guan
+journal: Nature Communications
+publication_year: 2024
+publication_date: '2024-07-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-024-50218-y.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Guo_2024, title={Kdm4a is an activity downregulated barrier
+  to generate engrams for memory separation}, volume={15}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-024-50218-y},
+  DOI={10.1038/s41467-024-50218-y}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Guo, Xiuxian and Hong, Pengfei and Xiong,
+  Songhai and Yan, Yuze and Xie, Hong and Guan, Ji-Song}, year={2024}, month=jul }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Memory
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Images were taken with a spinning disk confocal microscope (Nikon, CSU-W1 SoRa).
+  - A shared neural ensemble links distinct contextual memories encoded close in time
+  reasoning: Kdm4a engram paper using CRISPR screening, ex vivo confocal imaging and
+    behavior in mice with no miniature microscope or UCLA Miniscope mentioned anywhere
+    in the full text. Cai et al. 2016 (seed) is cited only as background for the engram
+    concept, which is scientific context and not tool use.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:24+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321967+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:24+00:00'
+abstract: Memory engrams are a subset of learning activated neurons critical for memory
+  recall, consolidation, extinction and separation. While the transcriptional profile
+  of engrams after learning suggests profound neural changes underlying plasticity
+  and memory formation, little is known about how memory engrams are selected and
+  allocated. As epigenetic factors suppress memory formation, we developed a CRISPR
+  screening in the hippocampus to search for factors controlling engram formation.
+  We identified histone lysine-specific demethylase 4a (Kdm4a) as a negative regulator
+  for engram formation. Kdm4a is downregulated after neural activation and controls
+  the volume of mossy fiber boutons. Mechanistically, Kdm4a anchors to the exonic
+  region of Trpm7 gene loci, causing the stalling of nascent RNAs and allowing burst
+  transcription of Trpm7 upon the dismissal of Kdm4a. Furthermore, the YTH domain
+  containing protein 2 (Ythdc2) recruits Kdm4a to the Trpm7 gene and stabilizes nascent
+  RNAs. Reducing the expression of Kdm4a in the hippocampus via genetic manipulation
+  or artificial neural activation facilitated the ability of pattern separation in
+  rodents. Our work indicates that Kdm4a is a negative regulator of engram formation
+  and suggests a priming state to generate a separate memory.

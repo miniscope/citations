@@ -1,0 +1,76 @@
+doi: 10.3390/biom14060669
+openalex_id: W4399429380
+pmid: null
+pmcid: PMC11202058
+title: Molecular Genetics of Acquired Temporal Lobe Epilepsy
+authors:
+- first: Anne‐Marie
+  last: Neumann
+- first: Stefan
+  last: Britsch
+journal: Biomolecules
+publication_year: 2024
+publication_date: '2024-06-07'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.mdpi.com/2218-273X/14/6/669/pdf?version=1717771807
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Neumann_2024, title={Molecular Genetics of Acquired Temporal
+  Lobe Epilepsy}, volume={14}, ISSN={2218-273X}, url={http://dx.doi.org/10.3390/biom14060669},
+  DOI={10.3390/biom14060669}, number={6}, journal={Biomolecules}, publisher={MDPI
+  AG}, author={Neumann, Anne-Marie and Britsch, Stefan}, year={2024}, month=jun, pages={669}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In this review, we briefly summarize the current literature predominately based
+    on data from excitotoxic rodent models on the cellular events proposed to drive
+    epileptogenesis
+  reasoning: Review of the molecular genetics of acquired temporal lobe epilepsy,
+    based on excitotoxic rodent models and neurodevelopmental gene variants. The full
+    text has no mention of miniscope, Inscopix, UCLA or any open-source imaging tool,
+    so it does not use, extend, build software for, or review the UCLA Miniscope family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:03+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374731+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:03+00:00'
+abstract: An epilepsy diagnosis reduces a patient's quality of life tremendously,
+  and it is a fate shared by over 50 million people worldwide. Temporal lobe epilepsy
+  (TLE) is largely considered a nongenetic or acquired form of epilepsy that develops
+  in consequence of neuronal trauma by injury, malformations, inflammation, or a prolonged
+  (febrile) seizure. Although extensive research has been conducted to understand
+  the process of epileptogenesis, a therapeutic approach to stop its manifestation
+  or to reliably cure the disease has yet to be developed. In this review, we briefly
+  summarize the current literature predominately based on data from excitotoxic rodent
+  models on the cellular events proposed to drive epileptogenesis and thoroughly discuss
+  the major molecular pathways involved, with a focus on neurogenesis-related processes
+  and transcription factors. Furthermore, recent investigations emphasized the role
+  of the genetic background for the acquisition of epilepsy, including variants of
+  neurodevelopmental genes. Mutations in associated transcription factors may have
+  the potential to innately increase the vulnerability of the hippocampus to develop
+  epilepsy following an injury-an emerging perspective on the epileptogenic process
+  in acquired forms of epilepsy.

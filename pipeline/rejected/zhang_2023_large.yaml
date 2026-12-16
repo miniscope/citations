@@ -1,0 +1,102 @@
+doi: 10.1038/s41467-023-39860-0
+openalex_id: W4383887996
+pmid: null
+pmcid: PMC10336131
+title: Large depth-of-field ultra-compact microscope by progressive optimization and
+  deep learning
+authors:
+- first: Yuanlong
+  last: Zhang
+- first: Xiaofei
+  last: Song
+- first: Jiachen
+  last: Xie
+- first: Jing
+  last: Hu
+- first: Jiawei
+  last: Chen
+- first: Xiang
+  last: Li
+- first: Haiyu
+  last: Zhang
+- first: Qiqun
+  last: Zhou
+- first: Lekang
+  last: Yuan
+- first: Chui
+  last: Kong
+- first: Yibing
+  last: Shen
+- first: Jiamin
+  last: Wu
+- first: Lu
+  last: Fang
+- first: Qionghai
+  last: Dai
+journal: Nature Communications
+publication_year: 2023
+publication_date: '2023-07-11'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-023-39860-0.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zhang_2023, title={Large depth-of-field ultra-compact microscope
+  by progressive optimization and deep learning}, volume={14}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-023-39860-0},
+  DOI={10.1038/s41467-023-39860-0}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Zhang, Yuanlong and Song, Xiaofei and Xie,
+  Jiachen and Hu, Jing and Chen, Jiawei and Li, Xiang and Zhang, Haiyu and Zhou, Qiqun
+  and Yuan, Lekang and Kong, Chui and Shen, Yibing and Wu, Jiamin and Fang, Lu and
+  Dai, Qionghai}, year={2023}, month=jul }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - To show the unique advantages, the integrated microscope is equipped in a cell
+    phone without any accessories for the application of portable diagnostics.
+  - We further open source the design of the proposed integrated microscope
+  reasoning: Describes an integrated aspherical-plus-diffractive ultra-compact microscope
+    designed by a Tsinghua/OPPO team and mounted on a cell phone. It does not use
+    or extend any UCLA Miniscope or related tool; miniscope appears only in the reference
+    list (e.g. Guo et al. Miniscope-LFOV cited as background).
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:49+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318906+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:49+00:00'
+abstract: The optical microscope is customarily an instrument of substantial size
+  and expense but limited performance. Here we report an integrated microscope that
+  achieves optical performance beyond a commercial microscope with a 5×, NA 0.1 objective
+  but only at 0.15 cm3 and 0.5 g, whose size is five orders of magnitude smaller than
+  that of a conventional microscope. To achieve this, a progressive optimization pipeline
+  is proposed which systematically optimizes both aspherical lenses and diffractive
+  optical elements with over 30 times memory reduction compared to the end-to-end
+  optimization. By designing a simulation-supervision deep neural network for spatially
+  varying deconvolution during optical design, we accomplish over 10 times improvement
+  in the depth-of-field compared to traditional microscopes with great generalization
+  in a wide variety of samples. To show the unique advantages, the integrated microscope
+  is equipped in a cell phone without any accessories for the application of portable
+  diagnostics. We believe our method provides a new framework for the design of miniaturized
+  high-performance imaging systems by integrating aspherical optics, computational
+  optics, and deep learning.

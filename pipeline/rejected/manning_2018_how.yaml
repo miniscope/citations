@@ -1,0 +1,84 @@
+doi: 10.1177/2398212818783896
+openalex_id: W2810882860
+pmid: null
+pmcid: PMC7058260
+title: How can preclinical mouse models be used to gain insight into prefrontal cortex
+  dysfunction in obsessive-compulsive disorder?
+authors:
+- first: Elizabeth E.
+  last: Manning
+- first: Susanne E.
+  last: Ahmari
+journal: Brain and Neuroscience Advances
+publication_year: 2018
+publication_date: '2018-01-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://journals.sagepub.com/doi/pdf/10.1177/2398212818783896
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Manning_2018, title={How can preclinical mouse models be used
+  to gain insight into prefrontal cortex dysfunction in obsessive-compulsive disorder?},
+  volume={2}, ISSN={2398-2128}, url={http://dx.doi.org/10.1177/2398212818783896},
+  DOI={10.1177/2398212818783896}, journal={Brain and Neuroscience Advances}, publisher={SAGE
+  Publications}, author={Manning, Elizabeth E. and Ahmari, Susanne E.}, year={2018},
+  month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - using in vivo methods that assess neural activity underlying behaviour (e.g. electrophysiology
+    and calcium imaging)
+  - because simultaneous assessment of multiple subregions is not always feasible
+    (e.g. using calcium imaging)
+  reasoning: Review of preclinical mouse models of prefrontal cortex dysfunction in
+    OCD. Full text names no miniscope, UCLA Miniscope, Inscopix or other miniature
+    microscope; calcium imaging is mentioned only generically as one in vivo method.
+    No connection to the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:18+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322205+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:18+00:00'
+abstract: Obsessive-compulsive disorder is a debilitating psychiatric disorder that
+  is characterised by perseverative thoughts and behaviours. Cognitive and affective
+  disturbances play a central role in this illness, and it is therefore not surprising
+  that clinical neuroimaging studies have demonstrated widespread alterations in prefrontal
+  cortex functioning in patients. Preclinical mouse experimental systems provide the
+  opportunity to gain mechanistic insight into the neurobiological changes underlying
+  prefrontal cortex dysfunction through new technologies that allow measurement and
+  manipulation of activity in discrete neural populations in awake, behaving mice.
+  However, recent preclinical research has focused on striatal dysfunction, and has
+  therefore provided relatively little insight regarding the role of the prefrontal
+  cortex in obsessive-compulsive disorder-relevant behaviours. Here, we will discuss
+  a number of translational prefrontal cortex-dependent paradigms, including obsessive-compulsive
+  disorder-relevant tasks that produce compulsive responding, and how they can be
+  leveraged in this context. Drawing on recent examples that have led to mechanistic
+  insight about specific genes, cell types and circuits that mediate prefrontal cortex
+  contributions to distinct aspects of cognition, we will provide a framework for
+  applying similar strategies to identify neural mechanisms underlying obsessive-compulsive
+  disorder-relevant behavioural domains. We propose that research using clinically
+  relevant paradigms will accelerate translation of findings from preclinical mouse
+  models, thus supporting the development of novel therapeutics targeted to specific
+  pathophysiological mechanisms.

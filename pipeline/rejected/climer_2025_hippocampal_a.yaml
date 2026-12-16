@@ -1,0 +1,71 @@
+doi: 10.1101/2025.04.14.648740
+openalex_id: W4409727366
+pmid: null
+pmcid: null
+title: Hippocampal Representational Drift Persists in a Stable Multisensory Virtual
+  Environment
+authors:
+- first: Jason R.
+  last: Climer
+- first: Heydar
+  last: Davoudi
+- first: Jun Young
+  last: Oh
+- first: Daniel A.
+  last: Dombeck
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2025
+publication_date: '2025-04-19'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2025/04/19/2025.04.14.648740.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Climer_2025, title={Hippocampal Representational Drift Persists
+  in a Stable Multisensory Virtual Environment}, url={http://dx.doi.org/10.1101/2025.04.14.648740},
+  DOI={10.1101/2025.04.14.648740}, publisher={openRxiv}, author={Climer, Jason R.
+  and Davoudi, Heydar and Oh, Jun Young and Dombeck, Daniel A.}, year={2025}, month=Apr
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: in-progress/climer_2025_hippocampal.yaml
+  reasoning: Same paper as in-progress/climer_2025_hippocampal.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-16T16:59:36+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325117+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:59:36+00:00'
+published_doi: null
+abstract: Experiments tracking hippocampal place cells in mice navigating the same
+  real environment have found significant changes in neural representations over days.
+  However, there is currently a debate over whether such “representational drift”
+  serves an intrinsic function, such as distinguishing similar experiences occurring
+  at different times, or is instead observed due to subtle differences in the sensory
+  environment or behavior. Here, we used the experimental control offered by a multisensory
+  virtual reality (VR) system to determine that differences in sensory environment
+  or behavior do not detectably change drift rate. We also found that the excitability
+  of individual place cells was most predictive of their representational drift over
+  subsequent days, with more excitable cells exhibiting less drift. These findings
+  establish that representational drift occurs in mice even with highly reproducible
+  environments and behavior and highlight neuronal excitability as a key factor of
+  long-term representational stability.
+abstract_source: europepmc

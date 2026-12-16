@@ -1,0 +1,78 @@
+doi: 10.3389/fneur.2024.1465232
+openalex_id: W4402016972
+pmid: null
+pmcid: PMC11390408
+title: Epilepsy insights revealed by intravital functional optical imaging
+authors:
+- first: Matthew
+  last: Stern
+- first: Raymond
+  last: Dingledine
+- first: Robert A.
+  last: Gross
+- first: Ken
+  last: Berglund
+journal: Frontiers in Neurology
+publication_year: 2024
+publication_date: '2024-08-29'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2024.1465232/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Stern_2024, title={Epilepsy insights revealed by intravital
+  functional optical imaging}, volume={15}, ISSN={1664-2295}, url={http://dx.doi.org/10.3389/fneur.2024.1465232},
+  DOI={10.3389/fneur.2024.1465232}, journal={Frontiers in Neurology}, publisher={Frontiers
+  Media SA}, author={Stern, Matthew A. and Dingledine, Raymond and Gross, Robert E.
+  and Berglund, Ken}, year={2024}, month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: review
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - head mounted microscopes [1P ( 69 ) and 2P ( 70 , 71 )] can be used in freely
+    moving mice
+  - Shuman ( 94 ) 2020 Nat Neurosci 1P-Miniscope Mouse Pilo (I.P.) CA1 (Hipp) Pan-neuronal
+    Ca
+  reasoning: Mini review of in vivo optical imaging in vertebrate seizure models.
+    The Miniscope appears only as a generic '1P-Miniscope' or '2P-Miniscope' row in
+    a large study-tabulation table, with no maker, UCLA lineage, or use by the authors,
+    and the freely-moving head-mounted scope is mentioned in one sentence with non-UCLA
+    citations. The review does not engage the UCLA Miniscope project, so it is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:40+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375093+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:40+00:00'
+abstract: Despite an abundance of pharmacologic and surgical epilepsy treatments,
+  there remain millions of patients suffering from poorly controlled seizures. One
+  approach to closing this treatment gap may be found through a deeper mechanistic
+  understanding of the network alterations that underly this aberrant activity. Functional
+  optical imaging in vertebrate models provides powerful advantages to this end, enabling
+  the spatiotemporal acquisition of individual neuron activity patterns across multiple
+  seizures. This coupled with the advent of genetically encoded indicators, be them
+  for specific ions, neurotransmitters or voltage, grants researchers unparalleled
+  access to the intact nervous system. Here, we will review how in vivo functional
+  optical imaging in various vertebrate seizure models has advanced our knowledge
+  of seizure dynamics, principally seizure initiation, propagation and termination.

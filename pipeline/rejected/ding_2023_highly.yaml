@@ -1,0 +1,130 @@
+doi: 10.1172/jci166408
+openalex_id: W4313544526
+pmid: null
+pmcid: PMC9974100
+title: Highly synchronized cortical circuit dynamics mediate spontaneous pain in mice
+authors:
+- first: Weihua
+  last: Ding
+- first: Lukas
+  last: Fischer
+- first: Qian
+  last: Chen
+- first: Ziyi
+  last: Li
+- first: Liuyue
+  last: Yang
+- first: Zerong
+  last: You
+- first: Kun
+  last: Hu
+- first: Xinbo
+  last: Wu
+- first: Xue
+  last: Zhou
+- first: Wei
+  last: Chao
+- first: Peter
+  last: Hu
+- first: Tewodros Mulugeta
+  last: Dagnew
+- first: D
+  last: Dubreuil
+- first: Shiyu
+  last: Wang
+- first: Suyun
+  last: Xia
+- first: Caroline
+  last: Bao
+- first: Shengmei
+  last: Zhu
+- first: Lucy
+  last: Chen
+- first: Changning
+  last: Wang
+- first: Brian J.
+  last: Wainger
+- first: Peng
+  last: Jin
+- first: Jianren
+  last: Mao
+- first: Guoping
+  last: Feng
+- first: Mark T.
+  last: Harnett
+- first: Shiqian
+  last: Shen
+journal: Journal of Clinical Investigation
+publication_year: 2023
+publication_date: '2023-01-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.jci.org/articles/view/166408/files/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Ding_2023, title={Highly synchronized cortical circuit dynamics
+  mediate spontaneous pain in mice}, volume={133}, ISSN={1558-8238}, url={http://dx.doi.org/10.1172/jci166408},
+  DOI={10.1172/jci166408}, number={5}, journal={Journal of Clinical Investigation},
+  publisher={American Society for Clinical Investigation}, author={Ding, Weihua and
+  Fischer, Lukas and Chen, Qian and Li, Ziyi and Yang, Liuyue and You, Zerong and
+  Hu, Kun and Wu, Xinbo and Zhou, Xue and Chao, Wei and Hu, Peter and Dagnew, Tewodros
+  Mulugeta and Dubreuil, Daniel M. and Wang, Shiyu and Xia, Suyun and Bao, Caroline
+  and Zhu, Shengmei and Chen, Lucy and Wang, Changning and Wainger, Brian and Jin,
+  Peng and Mao, Jianren and Feng, Guoping and Harnett, Mark T. and Shen, Shiqian},
+  year={2023}, month=Mar }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In vivo two-photon imaging was performed with a two-photon system (Ultima, Bruker)
+  - Mice were head-fixed without the use of anesthesia
+  reasoning: Full text uses a head-fixed in vivo two-photon system (Bruker Ultima)
+    for calcium imaging of S1 neurons, not a UCLA Miniscope. No miniscope, Inscopix
+    or other miniature-microscope mention appears in the text, so the paper has no
+    connection to the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:04:41+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374197+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:04:41+00:00'
+abstract: Cortical neural dynamics mediate information processing for the cerebral
+  cortex, which is implicated in fundamental biological processes such as vision and
+  olfaction, in addition to neurological and psychiatric diseases. Spontaneous pain
+  is a key feature of human neuropathic pain. Whether spontaneous pain pushes the
+  cortical network into an aberrant state and, if so, whether it can be brought back
+  to a "normal" operating range to ameliorate pain are unknown. Using a clinically
+  relevant mouse model of neuropathic pain with spontaneous pain-like behavior, we
+  report that orofacial spontaneous pain activated a specific area within the primary
+  somatosensory cortex (S1), displaying synchronized neural dynamics revealed by intravital
+  two-photon calcium imaging. This synchronization was underpinned by local GABAergic
+  interneuron hypoactivity. Pain-induced cortical synchronization could be attenuated
+  by manipulating local S1 networks or clinically effective pain therapies. Specifically,
+  both chemogenetic inhibition of pain-related c-Fos-expressing neurons and selective
+  activation of GABAergic interneurons significantly attenuated S1 synchronization.
+  Clinically effective pain therapies including carbamazepine and nerve root decompression
+  could also dampen S1 synchronization. More important, restoring a "normal" range
+  of neural dynamics through attenuation of pain-induced S1 synchronization alleviated
+  pain-like behavior. These results suggest that spontaneous pain pushed the S1 regional
+  network into a synchronized state, whereas reversal of this synchronization alleviated
+  pain.

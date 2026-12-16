@@ -1,0 +1,80 @@
+doi: 10.7554/elife.94167
+openalex_id: W4391130870
+pmid: null
+pmcid: PMC11136495
+title: Pan-cortical 2-photon mesoscopic imaging and neurobehavioral alignment in awake,
+  behaving mice
+authors:
+- first: Evan D.
+  last: Vickers
+- first: David A.
+  last: McCormick
+journal: eLife
+publication_year: 2024
+publication_date: '2024-01-23'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.94167
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Vickers_2024, title={Pan-cortical 2-photon mesoscopic imaging
+  and neurobehavioral alignment in awake, behaving mice}, volume={13}, ISSN={2050-084X},
+  url={http://dx.doi.org/10.7554/elife.94167}, DOI={10.7554/elife.94167}, journal={eLife},
+  publisher={eLife Sciences Publications, Ltd}, author={Vickers, Evan D and McCormick,
+  David A}, year={2024}, month=may }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Two-Photon
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - These methods include miniscopes (Cai et al., 2016), multi-camera arrays (Hope
+    et al., 2023), and spinning disks (Xie et al., 2023).
+  - we developed procedures to record mesoscale 2-photon Ca2+ imaging data from two
+    novel in vivo preparations
+  reasoning: Pan-cortical mesoscale 2-photon imaging paper using a tabletop 2P system
+    in head-fixed mice; the only miniscope mention is a background citation of Cai
+    et al. 2016 among one-photon methods. No UCLA Miniscope or other miniscope is
+    used, built, or reviewed.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:27+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322335+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:27+00:00'
+abstract: The flow of neural activity across the neocortex during active sensory discrimination
+  is constrained by task-specific cognitive demands, movements, and internal states.
+  During behavior, the brain appears to sample from a broad repertoire of activation
+  motifs. Understanding how these patterns of local and global activity are selected
+  in relation to both spontaneous and task-dependent behavior requires in-depth study
+  of densely sampled activity at single neuron resolution across large regions of
+  cortex. In a significant advance toward this goal, we developed procedures to record
+  mesoscale 2-photon Ca2+ imaging data from two novel in vivo preparations that, between
+  them, allow for simultaneous access to nearly all 0f the mouse dorsal and lateral
+  neocortex. As a proof of principle, we aligned neural activity with both behavioral
+  primitives and high-level motifs to reveal the existence of large populations of
+  neurons that coordinated their activity across cortical areas with spontaneous changes
+  in movement and/or arousal. The methods we detail here facilitate the identification
+  and exploration of widespread, spatially heterogeneous neural ensembles whose activity
+  is related to diverse aspects of behavior.
+abstract_source: openalex

@@ -1,0 +1,108 @@
+doi: 10.1016/j.brainres.2019.146333
+openalex_id: W2959668605
+pmid: null
+pmcid: null
+title: Coactivations of barrel and piriform cortices induce their mutual synapse innervations
+  and recruit associative memory cells
+authors:
+- first: Zilong
+  last: Gao
+- first: Ruixiang
+  last: Wu
+- first: Changfeng
+  last: Chen
+- first: Bo
+  last: Wen
+- first: Yahui
+  last: Liu
+- first: Wei
+  last: Lü
+- first: Na
+  last: Chen
+- first: Jing
+  last: Feng
+- first: Ruichen
+  last: Fan
+- first: Dangui
+  last: Wang
+- first: Shan
+  last: Cui
+- first: Jinhui
+  last: Wang
+journal: Brain Research
+publication_year: 2019
+publication_date: '2019-07-11'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Gao_2019, title={Coactivations of barrel and piriform cortices
+  induce their mutual synapse innervations and recruit associative memory cells},
+  volume={1721}, ISSN={0006-8993}, url={http://dx.doi.org/10.1016/j.brainres.2019.146333},
+  DOI={10.1016/j.brainres.2019.146333}, journal={Brain Research}, publisher={Elsevier
+  BV}, author={Gao, Zilong and Wu, Ruixiang and Chen, Changfeng and Wen, Bo and Liu,
+  Yahui and Lu, Wei and Chen, Na and Feng, Jing and Fan, Ruichen and Wang, Dangui
+  and Cui, Shan and Wang, Jin-Hui}, year={2019}, month=Oct, pages={146333} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.5
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Neural Circuits
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - the paired whisker and olfaction stimulations led to an odorant-induced whisker
+    motion and a whisker-induced olfaction response
+  - their barrel and piriform cortical neurons became mutually innervated through
+    their axon projection and new synapse formation
+  reasoning: No full text is available, so this is judged from the abstract alone.
+    The abstract describes paired whisker and olfaction stimulation and barrel and
+    piriform cortex synapse formation, with no mention of miniscopes, UCLA Miniscope,
+    or any miniature microscope. The paper does not appear to use the tools.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:26+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320757+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:05:26+00:00'
+abstract: After associative learning, a signal induces the recall of its associated
+  signal, or the other way around. This reciprocal retrieval of associated signals
+  is essential for associative thinking and logical reasoning. For the cellular mechanism
+  underlying this associative memory, we hypothesized that the formation of synapse
+  innervations among coactivated sensory cortices and the recruitment of associative
+  memory cells were involved in the integrative storage and reciprocal retrieval of
+  associated signals. Our study indicated that the paired whisker and olfaction stimulations
+  led to an odorant-induced whisker motion and a whisker-induced olfaction response,
+  a reciprocal form of associative memory retrieval. In mice that showed the reciprocal
+  retrieval of associated signals, their barrel and piriform cortical neurons became
+  mutually innervated through their axon projection and new synapse formation. These
+  piriform and barrel cortical neurons gained the ability to encode both whisker and
+  olfaction signals based on synapse innervations from the innate input and the newly
+  formed input. Therefore, the associated activation of sensory cortices by pairing
+  input signals initiates their mutual synapse innervations, and the neurons innervated
+  by new and innate synapses are recruited to be associative memory cells that encode
+  these associated signals. Mutual synapse innervations among sensory cortices to
+  recruit associative memory cells may compose the primary foundation for the integrative
+  storage and reciprocal retrieval of associated signals. Our study also reveals that
+  new synapses onto the neurons enable these neurons to encode memories to new specific
+  signals.
+abstract_source: europepmc

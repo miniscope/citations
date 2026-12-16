@@ -1,0 +1,99 @@
+doi: 10.1101/2024.12.23.628672
+openalex_id: W4405756836
+pmid: null
+pmcid: null
+title: Reactivation of reward representations associated with the reinforcement of
+  behavior
+authors:
+- first: Ai Phuong
+  last: Tong
+- first: Vishnu
+  last: Sreekumar
+- first: Sara K.
+  last: Inati
+- first: Kareem A.
+  last: Zaghloul
+- first: Mark W.
+  last: Woolrich
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2024
+publication_date: '2024-12-24'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1101/2024.12.23.628672
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Tong_2024, title={Reactivation of reward representations associated
+  with the reinforcement of behavior}, url={http://dx.doi.org/10.1101/2024.12.23.628672},
+  DOI={10.1101/2024.12.23.628672}, publisher={openRxiv}, author={Tong, Ai Phuong S.
+  and Sreekumar, Vishnu and Inati, Sara K. and Zaghloul, Kareem A. and Woolrich, Mark
+  W.}, year={2024}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we recorded from the temporal lobe and prefrontal cortex with intracranial electrocorticography
+    while human subjects learnt two-choice decisions across two different scenes
+  - This work presents a novel framework for measuring the reinforcement, or reactivation,
+    of representations from human electrophysiology during the reinforcement of behavior.
+  reasoning: Human intracranial electrocorticography study of reward reactivation
+    in epilepsy patients; no miniscope, UCLA Miniscope, Minian or other tool from
+    the discovery config appears in the full text, which is only the bioRxiv landing
+    page with abstract. The seed paper Cai et al. 2016 is not used for any tool connection.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:59+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325097+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:59+00:00'
+abstract: Reward-related representations are found distributed throughout many human
+  subcortical and neocortical regions that support different neural processes. These
+  representations get reinstated for different but related tasks. There is rising
+  evidence that representations reactivate during learning to reinforce prior rewarding
+  choices. However, there remains a critical lack of understanding for whether and
+  how reactivations in humans can facilitate behavioral reinforcement. To investigate
+  this, we recorded from the temporal lobe and prefrontal cortex with intracranial
+  electrocorticography while human subjects learnt two-choice decisions across two
+  different scenes. Crucially, subjects were able to straightforwardly reactivate
+  knowledge gained in a prior scene to make decisions in the current scene, but only
+  when the reward contingencies stayed the same between the two scenes. Using a Bayesian
+  learner, we inferred reward expectation from choice behavior, and measured representations
+  of these reward expectations in electrocorticography data. We found that the representations
+  of reward expectation in the medial temporal lobe and orbitofrontal cortex were
+  reactivated, only when the subjects could straightforwardly transfer knowledge between
+  the two scenes. In the anterior temporal lobe, the reactivation of reward representations
+  increased as learning increased, suggesting an area of plasticity during learning.
+  This work presents a novel framework for measuring the reinforcement, or reactivation,
+  of representations from human electrophysiology during the reinforcement of behavior.
+  Significance statement This study provides a framework for how the brain processes
+  and reinstates reward-related information during the reinforcement of behavior.
+  Using intracranial electrocorticography, the researchers found that reward information
+  is encoded in distant brain regions, the medial temporal lobe and orbitofrontal
+  cortex. These representations are dynamically reinstated across scenes when reward
+  contingencies align and when knowledge can be transferred. Additionally, reward-related
+  representations in the anterior temporal lobe become increasingly reinforced or
+  reinstated as learning progresses, revealing an area of plasticity during learning.
+  These findings offer new insights into the neural mechanisms underlying decision-making
+  and highlight potential avenues for addressing conditions like addiction or depression,
+  where reward processing and decision-making are disrupted.
+published_doi: null

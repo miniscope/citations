@@ -1,0 +1,81 @@
+doi: 10.1113/jp282750
+openalex_id: W4294921173
+pmid: null
+pmcid: null
+title: Formation and computational implications of assemblies in neural circuits
+authors:
+- first: Christoph
+  last: Miehl
+- first: Sebastian
+  last: Onasch
+- first: Dylan
+  last: Festa
+- first: Julijana
+  last: Gjorgjieva
+journal: The Journal of Physiology
+publication_year: 2022
+publication_date: '2022-09-07'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1113/jp282750
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Miehl_2022, title={Formation and computational implications
+  of assemblies in neural circuits}, volume={601}, ISSN={1469-7793}, url={http://dx.doi.org/10.1113/jp282750},
+  DOI={10.1113/jp282750}, number={15}, journal={The Journal of Physiology}, publisher={Wiley},
+  author={Miehl, Christoph and Onasch, Sebastian and Festa, Dylan and Gjorgjieva,
+  Julijana}, year={2022}, month=sep, pages={3071–3090} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Neural Circuits
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'Here, we review the recent theoretical literature on assembly formation by categorising
+    the involved mechanisms into four components: synaptic plasticity, symmetry breaking,
+    competition and stability.'
+  - theoretical work has vastly contributed to the understanding of various interacting
+    mechanisms in this process
+  reasoning: Theoretical review of assembly formation mechanisms (synaptic plasticity,
+    symmetry breaking, competition, stability) with no experiments and no mention
+    of miniscopes or any UCLA Miniscope tool. Only a passing link to neural circuits,
+    so it is unrelated to the tool family. Judged from the abstract; no full text
+    was fetched.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:31+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319163+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:31+00:00'
+abstract: 'In the brain, patterns of neural activity represent sensory information
+  and store it in non-random synaptic connectivity. A prominent theoretical hypothesis
+  states that assemblies, groups of neurons that are strongly connected to each other,
+  are the key computational units underlying perception and memory formation. Compatible
+  with these hypothesised assemblies, experiments have revealed groups of neurons
+  that display synchronous activity, either spontaneously or upon stimulus presentation,
+  and exhibit behavioural relevance. While it remains unclear how assemblies form
+  in the brain, theoretical work has vastly contributed to the understanding of various
+  interacting mechanisms in this process. Here, we review the recent theoretical literature
+  on assembly formation by categorising the involved mechanisms into four components:
+  synaptic plasticity, symmetry breaking, competition and stability. We highlight
+  different approaches and assumptions behind assembly formation and discuss recent
+  ideas of assemblies as the key computational unit in the brain.'

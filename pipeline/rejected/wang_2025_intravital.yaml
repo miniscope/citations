@@ -1,0 +1,78 @@
+doi: 10.52601/bpr.2025.250015
+openalex_id: W4409961944
+pmid: null
+pmcid: PMC12979932
+title: 'Intravital mesoscale optical imaging: challenges, techniques, and future perspectives'
+authors:
+- first: Mingrui
+  last: Wang
+- first: Jiamin
+  last: Wu
+- first: Qionghai
+  last: Dai
+journal: Biophysics Reports
+publication_year: 2025
+publication_date: '2025-04-30'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.biophysics-reports.org/en/article/pdf/preview/10.52601/bpr.2025.250015.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Wang_2026, title={Intravital mesoscale optical imaging: challenges,
+  techniques, and future perspectives}, volume={12}, ISSN={2364-3420}, url={http://dx.doi.org/10.52601/bpr.2025.250015},
+  DOI={10.52601/bpr.2025.250015}, number={1}, journal={Biophysics Reports}, publisher={Biophysical
+  Society of China}, author={Wang, Mingrui and Wu, Jiamin and Dai, Qionghai}, year={2026},
+  pages={34} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: review
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - adapted for miniaturized devices, such as head-mounted microscopes (de Groot et
+    al. 2020 ; Guo et al. 2023 ; Rynes et al. 2021 ; Zhang et al. 2024b ), enabling
+    large FOV imaging in freely behaving animals
+  - This review summarizes key challenges in achieving high-performance intravital
+    mesoscale optical imaging
+  reasoning: Review of intravital mesoscale optical imaging techniques that does not
+    discuss the UCLA Miniscope project. The only tie is one reference to Guo et al.
+    2023 (Miniscope-LFOV, with Aharoni as coauthor) in a list of head-mounted microscopes,
+    a passing citation among many, so the paper is unrelated under the review rule.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:51+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019782+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:51+00:00'
+abstract: Intravital mesoscale imaging plays a crucial role in bridging the gap between
+  cellular and organ-level investigations by enabling high-resolution visualization
+  across large fields of view. Continuous advancements in optical microscopy have
+  significantly improved imaging performance, yet fundamental challenges remain. Effective
+  intravital mesoscale imaging requires a balance between spatial resolution, imaging
+  speed, field of view, and while overcoming limitations such as scattering, aberrations,
+  phototoxicity and photobleaching. This review summarizes key challenges in achieving
+  high-performance intravital mesoscale optical imaging and provides an overview of
+  advanced optical imaging techniques, including wide field, laser scanning, as well
+  as computational imaging approaches. Despite these advancements, further improvements
+  are necessary to address existing limitations and unlock new possibilities. Future
+  developments will focus on enhancing imaging depth, further improving space bandwidth
+  products, and integrating computational methods for real-time processing and large-scale
+  data analysis, further advancing mesoscale imaging for biological research.

@@ -1,0 +1,93 @@
+doi: 10.21203/rs.3.rs-4241372/v1
+openalex_id: W4403617077
+pmid: null
+pmcid: PMC11577250
+title: Prefrontal projections to the bed nuclei of the stria terminalis modulate the
+  specificity of aversive memories
+authors:
+- first: Jason J.
+  last: Radley
+- first: Ryan T.
+  last: Lingg
+- first: Shane B.
+  last: Johnson
+- first: Dalton C.
+  last: Hinz
+- first: Timothy D
+  last: Skog
+- first: Manuela
+  last: Lizarazu
+- first: Sara A.
+  last: Romig‐Martin
+- first: Ryan T.
+  last: LaLumiere
+- first: Nandakumar S.
+  last: Narayanan
+journal: Research Square
+publication_year: 2024
+publication_date: '2024-10-21'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.researchsquare.com/article/rs-4241372/latest.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Radley_2024, title={Prefrontal projections to the bed nuclei
+  of the stria terminalis modulate the specificity of aversive memories}, url={http://dx.doi.org/10.21203/rs.3.rs-4241372/v1},
+  DOI={10.21203/rs.3.rs-4241372/v1}, publisher={Springer Science and Business Media
+  LLC}, author={Radley, Jason and Lingg, Ryan and Johnson, Shane and Hinz, Dalton
+  and Skog, Timothy and Lizarazu, Manuela and Romig-Martin, Sara and LaLumiere, Ryan
+  and Narayanan, Nandakumar}, year={2024}, month=Oct }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we evaluated avBST activity in the IA discrimination task utilizing fiber photometry
+    to measure neuronal activity via calcium (Ca 2+ ) levels
+  - Rats received virus injections in the avBST to express the genetically encoded
+    Ca 2+ reporter, GCaMP8s
+  reasoning: Full text (PMC11577250) uses rat fiber photometry with GCaMP8s for avBST
+    calcium recording and optogenetics/chemogenetics; no UCLA Miniscope, Inscopix
+    or other miniature microscope is used. The seed papers are not used as tools,
+    so the paper is unrelated to the UCLA Miniscope lineage.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:04+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326180+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:04+00:00'
+abstract: Generalizing aversive memories helps organisms avoid danger, whereas discriminating
+  between dissimilar situations promotes opportunistic behaviors. We identified a
+  novel pathway that controls the contextual specificity of memory consolidation of
+  inhibitory avoidance learning. Optogenetic inhibition of the rostral medial prefrontal
+  cortex (mPFC)-to-anteroventral bed nuclei of the stria terminalis (avBST) pathway
+  after a single footshock exacerbated stress hormonal output, and 2 d later promoted
+  generalization to a novel context. Rostral mPFC–avBST influences were directly mnemonic
+  rather than associated with stress hormone increases, as adrenalectomy did not prevent
+  such influences on generalization. We next observed that fear discrimination between
+  novel and aversive contexts engaged activity along the rostral mPFC and avBST pathway.
+  Finally, post-footshock optogenetic pathway excitation enhanced 2-d discrimination.
+  These findings highlight a prefrontal pathway in which activity immediately after
+  aversive experiences promotes mnemonic discrimination between threatening and non-threatening
+  contexts and may be importance for understanding trauma generalization in psychiatric
+  illnesses.
+abstract_source: europepmc

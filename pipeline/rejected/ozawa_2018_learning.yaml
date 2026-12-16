@@ -1,0 +1,77 @@
+doi: 10.1016/j.conb.2018.02.010
+openalex_id: W2791205340
+pmid: null
+pmcid: null
+title: Learning rules for aversive associative memory formation
+authors:
+- first: Takaaki
+  last: Ozawa
+- first: Joshua P.
+  last: Johansen
+journal: Current Opinion in Neurobiology
+publication_year: 2018
+publication_date: '2018-03-05'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Ozawa_2018, title={Learning rules for aversive associative
+  memory formation}, volume={49}, ISSN={0959-4388}, url={http://dx.doi.org/10.1016/j.conb.2018.02.010},
+  DOI={10.1016/j.conb.2018.02.010}, journal={Current Opinion in Neurobiology}, publisher={Elsevier
+  BV}, author={Ozawa, Takaaki and Johansen, Joshua P}, year={2018}, month=Apr, pages={148–157}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Fear & Anxiety
+  - Amygdala
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - These studies demonstrate that fear learning is engaged through multiple, parallel
+    aversive signaling pathways to the amygdala.
+  - This suggests a revised view of how emotional learning systems represent aversive
+    associations and how changes in these representations are instructed during learning.
+  reasoning: No full text is available (only the abstract from Europe PMC), and the
+    abstract is a review of aversive fear-learning circuits and amygdala signaling
+    with no mention of miniscopes, UCLA Miniscope or any tool in the family. Cited
+    only for scientific context, which the curation rules treat as unrelated.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:19+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321542+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:19+00:00'
+abstract: For survival, organisms need the ability to flexibly modify their behavior.
+  To achieve this, the brain is equipped with instructive brain circuits which trigger
+  changes in neural connectivity and adaptive changes in behavior in response to environmental/internal
+  challenges. Recent studies using a form of aversive associative learning termed
+  fear conditioning have shed light on the neural mechanisms of instructive signaling.
+  These studies demonstrate that fear learning is engaged through multiple, parallel
+  aversive signaling pathways to the amygdala. Consistent with theoretical accounts
+  of learning, activity in these circuits and behavioral learning is tightly regulated
+  by the predictability of the aversive experience. However, in more complex learning
+  conditions, these emotion circuits use a form of inference to approximate the appropriate
+  reaction to danger. This suggests a revised view of how emotional learning systems
+  represent aversive associations and how changes in these representations are instructed
+  during learning.
+abstract_source: europepmc

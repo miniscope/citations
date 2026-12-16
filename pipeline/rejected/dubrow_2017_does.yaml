@@ -1,0 +1,75 @@
+doi: 10.1016/j.cobeha.2017.08.003
+openalex_id: W2750869205
+pmid: null
+pmcid: PMC5766042
+title: Does mental context drift or shift?
+authors:
+- first: Sarah
+  last: DuBrow
+- first: Nina
+  last: Rouhani
+- first: Yael
+  last: Niv
+- first: Kenneth A.
+  last: Norman
+journal: Current Opinion in Behavioral Sciences
+publication_year: 2017
+publication_date: '2017-09-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/5766042
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{DuBrow_2017, title={Does mental context drift or shift?}, volume={17},
+  ISSN={2352-1546}, url={http://dx.doi.org/10.1016/j.cobeha.2017.08.003}, DOI={10.1016/j.cobeha.2017.08.003},
+  journal={Current Opinion in Behavioral Sciences}, publisher={Elsevier BV}, author={DuBrow,
+  Sarah and Rouhani, Nina and Niv, Yael and Norman, Kenneth A}, year={2017}, month=Oct,
+  pages={141–146} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Theories of episodic memory have generally proposed that individual memory traces
+    are linked together by a representation of context that drifts slowly over time.
+  reasoning: Full text is a review of episodic memory and mental context drift/shift
+    theories. The full text has no mention of miniscope, miniature microscope, Inscopix,
+    UCLA, or any tool in the families; it cites neural activity only in the abstract-level
+    context of human and theoretical work.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:04:43+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318025+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:04:43+00:00'
+abstract: Theories of episodic memory have generally proposed that individual memory
+  traces are linked together by a representation of context that drifts slowly over
+  time. Recent data challenge the notion that contextual drift is always slow and
+  passive. In particular, changes in one's external environment or internal model
+  induce discontinuities in memory that are reflected in sudden changes in neural
+  activity, suggesting that context can shift abruptly. Furthermore, context change
+  effects are sensitive to top-down goals, suggesting that contextual drift may be
+  an active process. These findings call for revising models of the role of context
+  in memory, in order to account for abrupt contextual shifts and the controllable
+  nature of context change.
+abstract_source: europepmc

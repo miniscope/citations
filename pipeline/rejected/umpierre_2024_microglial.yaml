@@ -1,0 +1,112 @@
+doi: 10.1016/j.neuron.2024.03.017
+openalex_id: W4394748775
+pmid: null
+pmcid: PMC11189754
+title: Microglial P2Y6 calcium signaling promotes phagocytosis and shapes neuroimmune
+  responses in epileptogenesis
+authors:
+- first: Anthony D.
+  last: Umpierre
+- first: Bohan
+  last: Li
+- first: Katayoun
+  last: Ayasoufi
+- first: Whitney L.
+  last: Simon
+- first: Shunyi
+  last: Zhao
+- first: Manling
+  last: Xie
+- first: Grace
+  last: Thyen
+- first: Benjamin
+  last: Hur
+- first: Jiaying
+  last: Zheng
+- first: Yue
+  last: Liang
+- first: Dale B.
+  last: Bosco
+- first: Mark Andrew
+  last: Maynes
+- first: Zhaofa
+  last: Wu
+- first: Xinzhu
+  last: Yu
+- first: Jaeyun
+  last: Sung
+- first: Aaron J.
+  last: Johnson
+- first: Yulong
+  last: Li
+- first: Long‐Jun
+  last: Wu
+journal: Neuron
+publication_year: 2024
+publication_date: '2024-04-12'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11189754/pdf/nihms-1980182.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Umpierre_2024, title={Microglial P2Y6 calcium signaling promotes
+  phagocytosis and shapes neuroimmune responses in epileptogenesis}, volume={112},
+  ISSN={0896-6273}, url={http://dx.doi.org/10.1016/j.neuron.2024.03.017}, DOI={10.1016/j.neuron.2024.03.017},
+  number={12}, journal={Neuron}, publisher={Elsevier BV}, author={Umpierre, Anthony
+  D. and Li, Bohan and Ayasoufi, Katayoun and Simon, Whitney L. and Zhao, Shunyi and
+  Xie, Manling and Thyen, Grace and Hur, Benjamin and Zheng, Jiaying and Liang, Yue
+  and Bosco, Dale B. and Maynes, Mark A. and Wu, Zhaofa and Yu, Xinzhu and Sung, Jaeyun
+  and Johnson, Aaron J. and Li, Yulong and Wu, Long-Jun}, year={2024}, month=jun,
+  pages={1959–1977.e10} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using in vivo two-photon imaging ( Figure 4A ), we first discovered that P2Y 6
+    deficiency has little impact on spontaneous microglial calcium signaling
+  - All in vivo imaging was performed at least 4 weeks after cranial window surgery
+  reasoning: Uses in vivo two-photon imaging and ex vivo slice imaging of microglial
+    GCaMP and a GRAB UDP sensor on benchtop systems. No miniscope, miniature microscope,
+    Inscopix or UCLA tool appears anywhere in the full text, so the paper is unrelated
+    to the UCLA Miniscope lineage.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:24+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373500+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:24+00:00'
+abstract: Microglial calcium signaling is rare in a baseline state but strongly engaged
+  during early epilepsy development. The mechanism(s) governing microglial calcium
+  signaling are not known. By developing an in vivo uridine diphosphate (UDP) fluorescent
+  sensor, GRAB UDP1.0 , we discovered that UDP release is a conserved response to
+  seizures and excitotoxicity across brain regions. UDP can signal through the microglial-enriched
+  P2Y 6 receptor to increase calcium activity during epileptogenesis. P2Y 6 calcium
+  activity is associated with lysosome biogenesis and enhanced production of NF-κB-related
+  cytokines. In the hippocampus, knockout of the P2Y 6 receptor prevents microglia
+  from fully engulfing neurons. Attenuating microglial calcium signaling through calcium
+  extruder ("CalEx") expression recapitulates multiple features of P2Y 6 knockout,
+  including reduced lysosome biogenesis and phagocytic interactions. Ultimately, P2Y
+  6 knockout mice retain more CA3 neurons and better cognitive task performance during
+  epileptogenesis. Our results demonstrate that P2Y 6 signaling impacts multiple aspects
+  of myeloid cell immune function during epileptogenesis.
+abstract_source: europepmc

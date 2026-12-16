@@ -1,0 +1,95 @@
+doi: 10.1016/j.cub.2018.09.037
+openalex_id: W2898899965
+pmid: null
+pmcid: PMC6331214
+title: Hippocampal Place Fields Maintain a Coherent and Flexible Map across Long Timescales
+authors:
+- first: Nathaniel R.
+  last: Kinsky
+- first: David W.
+  last: Sullivan
+- first: William
+  last: Mau
+- first: Michael E.
+  last: Hasselmo
+- first: Howard
+  last: Eichenbaum
+journal: Current Biology
+publication_year: 2018
+publication_date: '2018-11-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S0960982218312624/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kinsky_2018, title={Hippocampal Place Fields Maintain a Coherent
+  and Flexible Map across Long Timescales}, volume={28}, ISSN={0960-9822}, url={http://dx.doi.org/10.1016/j.cub.2018.09.037},
+  DOI={10.1016/j.cub.2018.09.037}, number={22}, journal={Current Biology}, publisher={Elsevier
+  BV}, author={Kinsky, Nathaniel R. and Sullivan, David W. and Mau, William and Hasselmo,
+  Michael E. and Eichenbaum, Howard B.}, year={2018}, month=Nov, pages={3578–3588.e6}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Hippocampus
+  - Place Cells
+  - Chronic Imaging
+  proposed_keywords: []
+  tools_identified:
+  - Inscopix nVista HD (not UCLA Miniscope); Tenaspis (analysis
+  - not Minian)
+  evidence:
+  - All brain imaging data was acquired using nVista HD (Inscopix) v2 and v3.
+  - we would like to acknowledge Inscopix, Inc. for making single-photon calcium imaging
+    miniscopes widely available
+  - 'Tenaspis is open-source and available at: https://github.com/SharpWave/TENASPIS'
+  reasoning: Chronic CA1 calcium imaging in freely moving mice used an Inscopix nVista
+    HD miniscope, which is a commercial scope outside the UCLA Miniscope lineage,
+    and the paper's own acknowledgment credits Inscopix for the miniscopes. The only
+    software is Tenaspis, a MATLAB ROI extraction tool not built for or demonstrated
+    on UCLA Miniscope data, so the paper is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:46+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318085+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:46+00:00'
+abstract: To provide a substrate for remembering where in space events have occurred,
+  place cells must reliably encode the same positions across long timescales. However,
+  in many cases, place cells exhibit instability by randomly reorganizing their place
+  fields between experiences, challenging this premise. Recent evidence suggests that,
+  in some cases, instability could also arise from coherent rotations of place fields,
+  as well as from random reorganization. To investigate this possibility, we performed
+  in vivo calcium imaging in dorsal hippocampal region CA1 of freely moving mice while
+  they explored two arenas with different geometry and visual cues across 8 days.
+  The two arenas were rotated randomly between sessions and then connected, allowing
+  us to probe how cue rotations, the integration of new information about the environment,
+  and the passage of time concurrently influenced the spatial coherence of place fields.
+  We found that spatially coherent rotations of place-field maps in the same arena
+  predominated, persisting up to 6 days later, and that they frequently rotated in
+  a manner that did not match that of the arena rotation. Furthermore, place-field
+  maps were flexible, as mice frequently employed a similar, coherent configuration
+  of place fields to represent each arena despite their differing geometry and eventual
+  connection. These results highlight the ability of the hippocampus to retain consistent
+  relationships between cells across long timescales and suggest that, in many cases,
+  apparent instability might result from a coherent rotation of place fields.
+abstract_source: europepmc

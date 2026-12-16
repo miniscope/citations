@@ -1,0 +1,85 @@
+doi: 10.1093/med/9780190065324.003.0004
+openalex_id: W4406986505
+pmid: null
+pmcid: null
+title: Development of the Hippocampal Formation
+authors:
+- first: Pierre
+  last: Lavenex
+- first: David G.
+  last: Amaral
+- first: Pamela Banta
+  last: Lavenex
+- first: François
+  last: Guillemot
+- first: Ricardo
+  last: Insausti
+- first: Noelia
+  last: Urbán
+journal: null
+publication_year: 2025
+publication_date: '2025-01-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Lavenex_2025, title={Development of the Hippocampal Formation},
+  ISBN={9780197691212}, url={http://dx.doi.org/10.1093/med/9780190065324.003.0004},
+  DOI={10.1093/med/9780190065324.003.0004}, booktitle={The Hippocampus Book}, publisher={Oxford
+  University PressNew York}, author={Lavenex, Pierre and Amaral, David G. and Banta
+  Lavenex, Pamela and Guillemot, François and Insausti, Ricardo and Urban, Noelia},
+  year={2025}, month=Jan, pages={121–162} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This chapter describes the developmental periods and processes that contribute
+    to the structural maturation of hippocampal circuits.
+  - It establishes a comparative timeline describing specific developmental processes
+    occurring in mice, rats, monkeys, and humans
+  reasoning: Book chapter on developmental timelines of the hippocampal formation
+    across mice, rats, monkeys and humans. The abstract names no miniature microscope,
+    miniscope or UCLA tool, and there is no full-text companion file to check Methods,
+    so it is not a use or review of the tools; it only cites the seed-paper topic
+    in passing at most.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:56+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326288+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:56+00:00'
+abstract: This chapter describes the developmental periods and processes that contribute
+  to the structural maturation of hippocampal circuits. It establishes a comparative
+  timeline describing specific developmental processes occurring in mice, rats, monkeys,
+  and humans in order to summarize the general principles of the development of the
+  hippocampal formation that are valid across species, and to point out important
+  species differences. It considers specific genes and regulatory pathways controlling
+  the early patterning of the hippocampal primordium, the migration of progenitor
+  cells and neurons, and the establishment of connections of hippocampal neurons leading
+  to the formation of functioning circuits. Finally, it discusses recent studies on
+  the postnatal development of the hippocampal formation, ranging from structural
+  MRI studies in humans, to structural and molecular studies in nonhuman primates,
+  to functional studies in rodents, which collectively provide a coherent framework
+  to understand the emergence of hippocampus-dependent memory during early childhood.

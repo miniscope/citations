@@ -1,0 +1,80 @@
+doi: 10.1016/j.ymeth.2021.07.007
+openalex_id: W3184943318
+pmid: null
+pmcid: null
+title: All-optical approaches to studying psychiatric disease
+authors:
+- first: Christopher K.
+  last: Lafferty
+- first: Thomas D.
+  last: Christinck
+- first: Jonathan P.
+  last: Britt
+journal: Methods
+publication_year: 2021
+publication_date: '2021-07-24'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lafferty_2022, title={All-optical approaches to studying psychiatric
+  disease}, volume={203}, ISSN={1046-2023}, url={http://dx.doi.org/10.1016/j.ymeth.2021.07.007},
+  DOI={10.1016/j.ymeth.2021.07.007}, journal={Methods}, publisher={Elsevier BV}, author={Lafferty,
+  Christopher K. and Christinck, Thomas D. and Britt, Jonathan P.}, year={2022}, month=jul,
+  pages={46–55} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.35
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Optogenetics
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The combination of calcium imaging techniques with optogenetics to concurrently
+    record and manipulate neural activity has been used to create new disease models
+  - We then outline the principles underlying all-optical interrogations of neural
+    circuits and discuss practical considerations for experimental design.
+  reasoning: Review of all-optical (calcium imaging plus optogenetics) approaches
+    to psychiatric disease models. No full text companion exists, so this is judged
+    from the abstract alone, which names no miniscope, UCLA Miniscope or other tool
+    from the tracked family. Confidence is low because Methods-level tool use cannot
+    be checked.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:51+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325385+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:07:51+00:00'
+abstract: Improvements in all-optical means of monitoring and manipulating neural
+  activity have generated new ways of studying psychiatric disease. The combination
+  of calcium imaging techniques with optogenetics to concurrently record and manipulate
+  neural activity has been used to create new disease models that link distinct circuit
+  abnormalities to specific disease dimensions. These approaches represent a new path
+  towards the development of more effective treatments, as they allow researchers
+  to identify circuit manipulations that normalize pathological network activity.
+  In this review we highlight the utility of all-optical approaches to generate new
+  psychiatric disease models where the specific circuit abnormalities associated with
+  disease symptomology can be assessed in vivo and in response to manipulations designed
+  to normalize disease states. We then outline the principles underlying all-optical
+  interrogations of neural circuits and discuss practical considerations for experimental
+  design.
+abstract_source: europepmc

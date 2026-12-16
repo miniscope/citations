@@ -1,0 +1,123 @@
+doi: 10.1109/tbcas.2023.3268130
+openalex_id: W4366236145
+pmid: null
+pmcid: PMC10414190
+title: FPGA-Based In-Vivo Calcium Image Decoding for Closed-Loop Feedback Applications
+authors:
+- first: Zhe
+  last: Chen
+- first: Garrett J.
+  last: Blair
+- first: Chengdi
+  last: Cao
+- first: Jim
+  last: Zhou
+- first: Daniel
+  last: Aharoni
+- first: Peyman
+  last: Golshani
+- first: H. T.
+  last: Blair
+- first: Jason
+  last: Cong
+journal: IEEE Transactions on Biomedical Circuits and Systems
+publication_year: 2023
+publication_date: '2023-04-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10414190/pdf/nihms-1899705.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Chen_2023, title={FPGA-Based In-Vivo Calcium Image Decoding
+  for Closed-Loop Feedback Applications}, volume={17}, ISSN={1940-9990}, url={http://dx.doi.org/10.1109/tbcas.2023.3268130},
+  DOI={10.1109/tbcas.2023.3268130}, number={2}, journal={IEEE Transactions on Biomedical
+  Circuits and Systems}, publisher={Institute of Electrical and Electronics Engineers
+  (IEEE)}, author={Chen, Zhe and Blair, Garrett J. and Cao, Chengdi and Zhou, Jim
+  and Aharoni, Daniel and Golshani, Peyman and Blair, Hugh T. and Cong, Jason}, year={2023},
+  month=Apr, pages={169–179} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.85
+  paper_type: methods
+  suggested_project: Miniscope DAQ
+  suggested_keywords:
+  - Calcium Imaging
+  - Open-Source
+  proposed_keywords: []
+  tools_identified:
+  - Miniscope DAQ
+  - UCLA Miniscope
+  evidence:
+  - UCLA leads the efforts in developing a series of open-sourced miniaturized calcium
+    imaging microscopes
+  - We also connect the DAQ board to the host computer with a USB 3.0 cable to control
+    the miniscope sensor
+  reasoning: FPGA-based real-time calcium image processing and decoding for closed-loop
+    feedback, built around UCLA miniscopes with a custom interface board connecting
+    the miniscope sensor and DAQ board. Authors include Aharoni and Blair from the
+    UCLA Miniscope team; it extends the hardware ecosystem.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T16:57:37+00:00'
+  history:
+  - status: done
+    related_to_project: true
+    confidence: 0.85
+    paper_type: methods
+    suggested_project: Miniscope DAQ
+    suggested_keywords:
+    - Calcium Imaging
+    - Open-Source
+    - Freely-Behaving
+    proposed_keywords: []
+    tools_identified:
+    - UCLA Miniscope DAQ (miniscope sensor with coax cable and DAQ board; version
+      not named)
+    evidence:
+    - UCLA leads the efforts in developing a series of open-sourced miniaturized calcium
+      imaging microscopes
+    - connect the miniscope sensor to the DAQ board with a 1.5-m flexible coax cable
+    reasoning: The paper builds an FPGA real-time decoding pipeline for in-vivo calcium
+      imaging from UCLA open-source miniscopes. Its system description connects the
+      UCLA miniscope sensor to the DAQ board over a flexible coax cable and feeds
+      the data into the FPGA, so it uses and extends the Miniscope DAQ hardware. The
+      version (V3 or V4) is not named in the text, so no V4 tag is applied.
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T16:56:33+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019458+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T16:56:33+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T16:57:37+00:00'
+abstract: Miniaturized calcium imaging is an emerging neural recording technique that
+  has been widely used for monitoring neural activity on a large scale at a specific
+  brain region of rats or mice. Most existing calcium-image analysis pipelines operate
+  offline. This results in long processing latency, making it difficult to realize
+  closed-loop feedback stimulation for brain research. In recent work, we have proposed
+  an FPGA-based real-time calcium image processing pipeline for closed-loop feedback
+  applications. It can perform real-time calcium image motion correction, enhancement,
+  fast trace extraction, and real-time decoding from extracted traces. Here, we extend
+  this work by proposing a variety of neural network based methods for real-time decoding
+  and evaluate the tradeoff among these decoding methods and accelerator designs.
+  We introduce the implementation of the neural network based decoders on the FPGA,
+  and show their speedup against the implementation on the ARM processor. Our FPGA
+  implementation enables the real-time calcium image decoding with sub-ms processing
+  latency for closed-loop feedback applications.

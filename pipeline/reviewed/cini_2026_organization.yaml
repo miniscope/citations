@@ -1,0 +1,83 @@
+doi: 10.64898/2026.01.19.700427
+openalex_id: W7125408851
+pmid: null
+pmcid: PMC12871696
+title: Organization, Neuronal Composition, and Dynamics of Neuronal Ensembles in the
+  Songbird Auditory Forebrain
+authors:
+- first: Felipe A.
+  last: Cini
+- first: Luke
+  last: Remage-Healey
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2026
+publication_date: '2026-01-21'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2026/01/21/2026.01.19.700427.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Cini_2026, title={Organization, Neuronal Composition, and Dynamics
+  of Neuronal Ensembles in the Songbird Auditory Forebrain}, url={http://dx.doi.org/10.64898/2026.01.19.700427},
+  DOI={10.64898/2026.01.19.700427}, publisher={openRxiv}, author={Cini, Felipe A.
+  and Remage-Healey, Luke}, year={2026}, month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.5
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Electrophysiology
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using in-vivo single-unit electrophysiology, we systematically unveiled neuronal
+    ensembles
+  reasoning: The companion text file holds only the bioRxiv metadata and abstract,
+    not the Methods. The abstract describes in-vivo single-unit electrophysiology
+    in awake zebra finch NCM, with no miniature microscope, Miniscope or calcium imaging.
+    No UCLA Miniscope lineage tool is indicated, so the paper is unrelated; confidence
+    is capped because only the abstract was available.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:57:36+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326635+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T16:57:36+00:00'
+abstract: Auditory learning is a key component of vocal learning and communication.
+  Neurons involved in auditory learning are typically examined as single encoders,
+  but there is increasing evidence that the coincident activity of groups of neurons,
+  or ‘ensembles’, is important for the processing and transmission of sensory information.
+  In songbirds, a forebrain region analogous to mammalian secondary auditory cortex,
+  the caudomedial nidopallium (NCM), is crucial for representing and learning auditory
+  signals. In the awake state, NCM neurons exhibit stimulus-specific adaptation in
+  response to repeated presentation of song stimuli, considered a form of auditory
+  working memory. Yet, how complex stimuli like song are encoded by networks of excitatory
+  and inhibitory neurons is essentially unknown. Using in-vivo single-unit electrophysiology,
+  we systematically unveiled neuronal ensembles that operate at high temporal precision
+  (< 10 ms) across the NCM of awake zebra finches ( Taeniopygia guttata ). Our data
+  show that multiple ensembles are concurrently activated by song with high temporal
+  precision, and that their neuronal composition is heterogeneous, topographically
+  proximate, and biased towards excitatory members. NCM ensembles adapt to song playback
+  and, notably, become more stimulus selective over tens of minutes, accompanied by
+  fast remodeling (membership gain and/or loss) during adaptation. Altogether, our
+  results suggest that song representations in the forebrain can be conveyed by multiple,
+  dynamic network ensembles in parallel. These findings advance our knowledge of the
+  composition, dynamics, and neuronal network reorganization of ensembles as complex
+  sensory stimuli become increasingly familiar.
+abstract_source: europepmc

@@ -1,0 +1,65 @@
+doi: 10.1016/j.cub.2018.03.053
+openalex_id: W2803512128
+pmid: null
+pmcid: null
+title: 'Memory: Ironing Out a Wrinkle in Time'
+authors:
+- first: Adam M.
+  last: Miller
+- first: Paul W.
+  last: Frankland
+- first: Sheena A.
+  last: Josselyn
+journal: Current Biology
+publication_year: 2018
+publication_date: '2018-05-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Miller_2018, title={Memory: Ironing Out a Wrinkle in Time},
+  volume={28}, ISSN={0960-9822}, url={http://dx.doi.org/10.1016/j.cub.2018.03.053},
+  DOI={10.1016/j.cub.2018.03.053}, number={10}, journal={Current Biology}, publisher={Elsevier
+  BV}, author={Miller, Adam M.P. and Frankland, Paul W. and Josselyn, Sheena A.},
+  year={2018}, month=may, pages={R599–R601} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.4
+  paper_type: opinion
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - New research shows how the hippocampus represents these multiple timescales simultaneously.
+  reasoning: Current Biology Insight piece on hippocampal multi-timescale coding,
+    with no companion full text. The abstract and metadata name no miniscope, UCLA
+    Miniscope, Inscopix or other imaging tool, so there is no connection to the tools.
+    Judged from the abstract only, so confidence is low.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:32+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321127+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:09:32+00:00'
+abstract: Individual hippocampal neurons encode time over seconds, whereas large-scale
+  changes in population activity of hippocampal neurons encode time over minutes and
+  days. New research shows how the hippocampus represents these multiple timescales
+  simultaneously.
+abstract_source: europepmc

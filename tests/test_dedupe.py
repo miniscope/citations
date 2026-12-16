@@ -84,3 +84,19 @@ def test_matches_references_bib(pipeline, tmp_path):
     _write(pipeline, "candidates", "a", "10.1/other")
     actions = dedupe.plan(pipeline, bib_path=bib)
     assert [(a[0].name, a[1], a[2]) for a in actions] == [("a.yaml", "duplicate", "references.bib:smith2022")]
+
+
+def test_punctuation_spacing_and_near_titles_match(pipeline):
+    _write(pipeline, "approved", "pub", "10.1117/x", title="Toward a brighter constellation: multi-organ neuroimaging", year=2024)
+    _write(pipeline, "candidates", "pre", "10.1101/2023.1", title="Towards a Brighter Constellation: Multi-Organ Neuroimaging", year=2023)
+    _write(pipeline, "candidates", "lc", "10.1101/2021.2", title="A locus coeruleus- dorsal CA1 dopaminergic circuit modulates memory", year=2021)
+    _write(pipeline, "approved", "lc_pub", "10.1038/y", title="A locus coeruleus-dorsal CA1 dopaminergic circuit modulates memory", year=2022)
+    plan = _plan(pipeline)
+    assert plan[("pre.yaml", "duplicate")][2] == "approved/pub.yaml"
+    assert plan[("lc.yaml", "duplicate")][2] == "approved/lc_pub.yaml"
+
+
+def test_never_matches_a_record_dedupe_set_aside(pipeline):
+    _write(pipeline, "rejected", "x_a", "10.1/a", analysis={"analyzed_by": "dedupe", "skip_reason": "duplicate"})
+    _write(pipeline, "candidates", "x", "10.1/b")
+    assert _plan(pipeline) == {}

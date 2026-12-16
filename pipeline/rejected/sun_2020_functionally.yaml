@@ -1,0 +1,94 @@
+doi: 10.1016/j.cell.2020.02.055
+openalex_id: W3011353299
+pmid: null
+pmcid: PMC7166195
+title: Functionally Distinct Neuronal Ensembles within the Memory Engram
+authors:
+- first: Xiaochen
+  last: Sun
+- first: Max J.
+  last: Bernstein
+- first: Meizhen
+  last: Meng
+- first: Siyuan
+  last: Rao
+- first: Andreas T.
+  last: Sørensen
+- first: Li
+  last: Yao
+- first: Xiaohui
+  last: Zhang
+- first: Polina
+  last: Anikeeva
+- first: Yingxi
+  last: Lin
+journal: Cell
+publication_year: 2020
+publication_date: '2020-03-17'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/7166195
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Sun_2020, title={Functionally Distinct Neuronal Ensembles within
+  the Memory Engram}, volume={181}, ISSN={0092-8674}, url={http://dx.doi.org/10.1016/j.cell.2020.02.055},
+  DOI={10.1016/j.cell.2020.02.055}, number={2}, journal={Cell}, publisher={Elsevier
+  BV}, author={Sun, Xiaochen and Bernstein, Max J. and Meng, Meizhen and Rao, Siyuan
+  and Sørensen, Andreas T. and Yao, Li and Zhang, Xiaohui and Anikeeva, Polina O.
+  and Lin, Yingxi}, year={2020}, month=Apr, pages={410–423.e17} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Engrams
+  - Fear & Anxiety
+  - Hippocampus
+  - Calcium Imaging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - A customized fiber photometry system was used.
+  - we measured their calcium (Ca 2+ ) activity during memory recall using fiber photometry
+  reasoning: Fear-memory engram study in mouse dentate gyrus using RAM reporters,
+    patch-clamp and a customized fiber photometry system; no miniscope, UCLA Miniscope,
+    Minian or other tool in the family appears in the full text. The only 'mini' hits
+    are mEPSC/mIPSC and MiniAnalysis, which are unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:39+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317671+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:39+00:00'
+abstract: Memories are believed to be encoded by sparse ensembles of neurons in the
+  brain. However, it remains unclear whether there is functional heterogeneity within
+  individual memory engrams, i.e., if separate neuronal subpopulations encode distinct
+  aspects of the memory and drive memory expression differently. Here, we show that
+  contextual fear memory engrams in the mouse dentate gyrus contain functionally distinct
+  neuronal ensembles, genetically defined by the Fos- or Npas4-dependent transcriptional
+  pathways. The Fos-dependent ensemble promotes memory generalization and receives
+  enhanced excitatory synaptic inputs from the medial entorhinal cortex, which we
+  find itself also mediates generalization. The Npas4-dependent ensemble promotes
+  memory discrimination and receives enhanced inhibitory drive from local cholecystokinin-expressing
+  interneurons, the activity of which is required for discrimination. Our study provides
+  causal evidence for functional heterogeneity within the memory engram and reveals
+  synaptic and circuit mechanisms used by each ensemble to regulate the memory discrimination-generalization
+  balance.
+abstract_source: europepmc

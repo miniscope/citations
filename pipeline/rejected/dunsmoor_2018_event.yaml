@@ -1,0 +1,92 @@
+doi: 10.1038/s41562-018-0317-4
+openalex_id: W2792965306
+pmid: null
+pmcid: PMC6136428
+title: Event segmentation protects emotional memories from competing experiences encoded
+  close in time
+authors:
+- first: Joseph E.
+  last: Dunsmoor
+- first: Marijn C. W.
+  last: Kroes
+- first: Caroline M.
+  last: Moscatelli
+- first: Michael D.
+  last: Evans
+- first: Lila
+  last: Davachi
+- first: Elizabeth A.
+  last: Phelps
+journal: Nature Human Behaviour
+publication_year: 2018
+publication_date: '2018-03-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/6136428
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Dunsmoor_2018, title={Event segmentation protects emotional
+  memories from competing experiences encoded close in time}, volume={2}, ISSN={2397-3374},
+  url={http://dx.doi.org/10.1038/s41562-018-0317-4}, DOI={10.1038/s41562-018-0317-4},
+  number={4}, journal={Nature Human Behaviour}, publisher={Springer Science and Business
+  Media LLC}, author={Dunsmoor, Joseph E. and Kroes, Marijn C. W. and Moscatelli,
+  Caroline M. and Evans, Michael D. and Davachi, Lila and Phelps, Elizabeth A.}, year={2018},
+  month=Mar, pages={291–299} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we used an emotional learning task designed to measure recognition memory for
+    category exemplars encoded during competing experiences of fear-conditioning and
+    extinction
+  reasoning: Full text of this human fear-conditioning and recognition memory study
+    contains no mention of miniscope, miniature microscope, Inscopix or UCLA Miniscope
+    hardware or software. The paper is a behavioral study with no imaging tools, so
+    it does not use, extend, or build software for the tools; the seed-paper link
+    is scientific context only.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:04:47+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318700+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:04:47+00:00'
+abstract: Fear memories are characterized by their permanence and a fierce resistance
+  to unlearning by new experiences. We considered whether this durability involves
+  a process of memory segmentation that separates competing experiences. To address
+  this question, we used an emotional learning task designed to measure recognition
+  memory for category exemplars encoded during competing experiences of fear-conditioning
+  and extinction. Here we show that people recognized more fear-conditioned exemplars
+  encoded during conditioning than conceptually related exemplars encoded immediately
+  after a perceptual event boundary separating conditioning from extinction. Selective
+  episodic memory depended on a period of consolidation, an explicit break between
+  competing experiences, and was unrelated to within-session arousal or the explicit
+  realization of a transition from conditioning to extinction. Collectively, these
+  findings suggest that event boundaries guide selective consolidation to prioritize
+  emotional information in memory-at the expense of related but conflicting information
+  experienced shortly thereafter. We put forward a model whereby event boundaries
+  bifurcate related memory traces for incompatible experiences. This stands in contrast
+  to a mechanism that integrates related experiences for adaptive generalization 123
+  , and reveals a potentially distinct organization by which competing memories are
+  adaptively segmented to select and protect nascent fear memories from immediate
+  sources of interference.
+abstract_source: europepmc

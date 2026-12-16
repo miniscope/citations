@@ -1,0 +1,85 @@
+doi: 10.1016/j.nlm.2018.03.006
+openalex_id: W2793217470
+pmid: null
+pmcid: null
+title: Hippocampal representations as a function of time, subregion, and brain state
+authors:
+- first: Katherine
+  last: Duncan
+- first: Margaret L.
+  last: Schlichting
+journal: Neurobiology of Learning and Memory
+publication_year: 2018
+publication_date: '2018-03-10'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Duncan_2018, title={Hippocampal representations as a function
+  of time, subregion, and brain state}, volume={153}, ISSN={1074-7427}, url={http://dx.doi.org/10.1016/j.nlm.2018.03.006},
+  DOI={10.1016/j.nlm.2018.03.006}, journal={Neurobiology of Learning and Memory},
+  publisher={Elsevier BV}, author={Duncan, Katherine D. and Schlichting, Margaret
+  L.}, year={2018}, month=sep, pages={40–56} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We review prominent yet seemingly contradictory theoretical perspectives, which
+    propose that the hippocampus distorts experiential representations
+  - By presenting a broad overview of different hippocampal coding schemes across
+    species
+  reasoning: Review of hippocampal coding schemes (separated vs integrated representations)
+    with no mention of miniscopes, UCLA Miniscope, or any tool in the family; the
+    abstract is the only text available. Any link to the tools would be unsupported,
+    so it is unrelated.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:04:41+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318329+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:04:41+00:00'
+abstract: How does the hippocampus represent interrelated experiences in memory? We
+  review prominent yet seemingly contradictory theoretical perspectives, which propose
+  that the hippocampus distorts experiential representations to either emphasize their
+  distinctiveness or highlight common elements. These fundamentally different kinds
+  of memory representations may be instantiated in the brain via conjunctive separated
+  codes and adaptively differentiated codes on the one hand, or integrated relational
+  codes on the other. After reviewing empirical support for these different coding
+  schemes within the hippocampus, we outline two organizing principles which may explain
+  the conflicting findings in the literature. First focusing on where the memories
+  are formed and stored, we argue that distinct hippocampal regions represent experiences
+  at multiple levels of abstraction and may transmit them to distinct cortical networks.
+  Then focusing on when memories are formed, we identify several factors that can
+  open and maintain specialized time windows, during which the very same hippocampal
+  network is biased toward one coding scheme over the others. Specifically, we discuss
+  evidence for (1) excitability-mediated integration windows, maintained by persistently
+  elevated CREB levels following encoding of a specific memory, (2) fleeting cholinergically-mediated
+  windows favoring memory separation, and (3) sustained dopaminergically-mediated
+  windows favoring memory integration. By presenting a broad overview of different
+  hippocampal coding schemes across species, we hope to inspire future empirical and
+  modeling research to consider how factors surrounding memory formation shape the
+  representations in which they are stored.
+abstract_source: europepmc

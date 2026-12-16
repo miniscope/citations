@@ -1,0 +1,82 @@
+doi: 10.1080/02643294.2019.1667316
+openalex_id: W2979465968
+pmid: null
+pmcid: PMC7145737
+title: Developmental differences in temporal schema acquisition impact reasoning decisions
+authors:
+- first: Athula
+  last: Pudhiyidath
+- first: Hannah E.
+  last: Roome
+- first: Christine
+  last: Coughlin
+- first: Kim
+  last: Nguyen
+- first: Alison R.
+  last: Preston
+journal: Cognitive Neuropsychology
+publication_year: 2019
+publication_date: '2019-10-10'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/7145737
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Pudhiyidath_2019, title={Developmental differences in temporal
+  schema acquisition impact reasoning decisions}, volume={37}, ISSN={1464-0627}, url={http://dx.doi.org/10.1080/02643294.2019.1667316},
+  DOI={10.1080/02643294.2019.1667316}, number={1-2}, journal={Cognitive Neuropsychology},
+  publisher={Informa UK Limited}, author={Pudhiyidath, Athula and Roome, Hannah E.
+  and Coughlin, Christine and Nguyen, Kim V. and Preston, Alison R.}, year={2019},
+  month=Oct, pages={25–45} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, we show that the ability to acquire schematic knowledge based on the temporal
+    regularities of events increases during childhood and adolescence.
+  - Participants with greater temporal schematic knowledge were more likely to infer
+    that temporally related items shared other, non-temporal properties
+  reasoning: Human behavioral study of schema acquisition and reasoning in children,
+    adolescents and adults. The full text has no mention of miniscope, miniature microscope,
+    Inscopix, Minian or any imaging method, so there is no use of the UCLA Miniscope
+    tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:57+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319261+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:57+00:00'
+abstract: Schemas capture patterns across multiple experiences, accumulating information
+  about common event structures that guide decision making in new contexts. Schemas
+  are an important principle of leading theories of cognitive development; yet, we
+  know little about how children and adolescents form schemas and use schematic knowledge
+  to guide decisions. Here, we show that the ability to acquire schematic knowledge
+  based on the temporal regularities of events increases during childhood and adolescence.
+  Furthermore, we show that temporally mediated schematic knowledge biases reasoning
+  decisions in an age-dependent manner. Participants with greater temporal schematic
+  knowledge were more likely to infer that temporally related items shared other,
+  non-temporal properties, with adults showing the greatest relationship between schema
+  knowledge and reasoning choices. These data indicate that the mechanisms underlying
+  schema formation and expression are not fully developed until adulthood and may
+  reflect the ongoing maturation of hippocampus and prefrontal cortex through adolescence.

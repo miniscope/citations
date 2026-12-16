@@ -1,0 +1,168 @@
+doi: 10.1101/2025.04.29.651152
+openalex_id: W4410023611
+pmid: null
+pmcid: PMC13042145
+title: 'Chromatix: a differentiable, GPU-accelerated wave-optics library'
+authors:
+- first: Diptodip
+  last: Deb
+- first: Gert‐Jan
+  last: Both
+- first: Eric
+  last: Bezzam
+- first: Amit
+  last: Kohli
+- first: Siqi
+  last: Yang
+- first: Amey
+  last: Chaware
+- first: Cédric
+  last: Allier
+- first: Changjia
+  last: Cai
+- first: Geneva
+  last: Schlafly
+- first: M. Hossein
+  last: Eybposh
+- first: Magdalena C.
+  last: Schneider
+- first: Rainer
+  last: Heintzmann
+- first: Fabrizio A.
+  last: Rivera-Sanchez
+- first: Corey
+  last: Simmerer
+- first: Guanghan
+  last: Meng
+- first: Jovan
+  last: Tormes-Vaquerano
+- first: SeungYun
+  last: Han
+- first: Sibi Chakravarthy
+  last: Shanmugavel
+- first: Teja
+  last: Maruvada
+- first: Xi
+  last: Yang
+- first: Yewon
+  last: Kim
+- first: Benedict
+  last: Diederich
+- first: Chulmin
+  last: Joo
+- first: Laura
+  last: Waller
+- first: Nicholas J.
+  last: Durr
+- first: Nicolas C.
+  last: Pégard
+- first: Patrick J. La
+  last: Rivière
+- first: Roarke
+  last: Horstmeyer
+- first: Shwetadwip
+  last: Chowdhury
+- first: Srinivas C.
+  last: Turaga
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2025
+publication_date: '2025-05-02'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2025/05/02/2025.04.29.651152.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Deb_2025, title={Chromatix: a differentiable, GPU-accelerated
+  wave-optics library}, url={http://dx.doi.org/10.1101/2025.04.29.651152}, DOI={10.1101/2025.04.29.651152},
+  publisher={openRxiv}, author={Deb, Diptodip and Both, Gert-Jan and Bezzam, Eric
+  and Kohli, Amit and Yang, Siqi and Chaware, Amey and Allier, Cédric and Cai, Changjia
+  and Anderberg, Geneva and Eybposh, M. Hossein and Schneider, Magdalena C. and Heintzmann,
+  Rainer and Rivera-Sanchez, Fabrizio A. and Simmerer, Corey and Meng, Guanghan and
+  Tormes-Vaquerano, Jovan and Han, SeungYun and Shanmugavel, Sibi Chakravarthy and
+  Maruvada, Teja and Yang, Xi and Kim, Yewon and Diederich, Benedict and Joo, Chulmin
+  and Waller, Laura and Durr, Nicholas J. and Pégard, Nicolas C. and La Rivière, Patrick
+  J. and Horstmeyer, Roarke and Chowdhury, Shwetadwip and Turaga, Srinivas C.}, year={2025},
+  month=may }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified:
+  - UCLA Miniscope V3
+  evidence:
+  - We model a microscope with spatially varying aberrations, namely the UCLA Miniscope
+    v3 54 with Ximea MU9PM-MBRD 12 bit, 2.2 micron pixel sensor 52 .
+  reasoning: 'bioRxiv preprint of Chromatix, whose published version exists (Nature
+    Methods, doi 10.1038/s41592-026-03121-x). It also only uses UCLA Miniscope V3
+    as a simulated demonstration of a wave-optics library, so the preprint is unrelated
+    per the preprint rule. [Moved to review: the published version (10.1038/s41592-026-03121-x)
+    is not in references.bib or the pipeline, so the preprint rule does not apply.
+    Haiku judged it related as software; it demos on UCLA Miniscope V3 data. Consider
+    citing the published version.]'
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: true
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T17:00:58+00:00'
+  history:
+  - status: done
+    related_to_project: true
+    confidence: 0.75
+    paper_type: software
+    suggested_project: Miniscope V3
+    suggested_keywords:
+    - Open-Source
+    proposed_keywords: []
+    tools_identified:
+    - UCLA Miniscope v3
+    evidence:
+    - We model a microscope with spatially varying aberrations, namely the UCLA Miniscope
+      v3
+    - implemented this ring deconvolution method in Chromatix using the model shown
+      in Figure 2b for UCLA (University of California Los Angeles) Miniscope
+    reasoning: Chromatix is an open-source wave-optics library whose showcased snapshot-microscopy
+      application models the UCLA Miniscope v3 (with its Kohli et al. calibration)
+      and deconvolves Miniscope data. This is a demonstration on UCLA Miniscope data
+      as a main result, not a passing citation, but the paper is a general simulation
+      library rather than a Miniscope tool paper, so confidence is moderate.
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T17:00:21+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325124+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:00:21+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:58+00:00'
+published_doi: 10.1038/s41592-026-03121-x
+abstract: 'Modern microscopy methods incorporate computational modeling as an integral
+  part of the imaging process, either to solve inverse problems or optimize the optical
+  system design itself. These methods often depend on differentiable optics simulations,
+  yet no standardized framework exists—forcing computational optics researchers to
+  repeatedly and independently implement simulations with limited reusability and
+  performance. These common problems limit the potential impact of computational optics
+  as a field. Here we present Chromatix: an open-source, GPU-accelerated, differentiable
+  wave optics simulation library. Chromatix builds on JAX to democratize fast, parallelized
+  simulation of diverse optical systems and expand the design space in computational
+  optics. Chromatix standardizes a growing collection of optical elements and propagation
+  methods allowing a broad range of applications, which we demonstrate here for snapshot
+  microscopy, holography, and phase retrieval. We demonstrate speed improvements of
+  2-6× on a single GPU and up to 22× on 8 GPUs.'
+abstract_source: europepmc

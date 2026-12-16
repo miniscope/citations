@@ -1,0 +1,78 @@
+doi: 10.1109/tcyb.2021.3071110
+openalex_id: W3157474654
+pmid: null
+pmcid: null
+title: Neuroscience and Network Dynamics Toward Brain-Inspired Intelligence
+authors:
+- first: Bin
+  last: Hu
+- first: Zhi‐Hong
+  last: Guan
+- first: Guanrong
+  last: Chen
+- first: C. L. Philip
+  last: Chen
+journal: IEEE Transactions on Cybernetics
+publication_year: 2021
+publication_date: '2021-04-28'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Hu_2022, title={Neuroscience and Network Dynamics Toward Brain-Inspired
+  Intelligence}, volume={52}, ISSN={2168-2275}, url={http://dx.doi.org/10.1109/tcyb.2021.3071110},
+  DOI={10.1109/tcyb.2021.3071110}, number={10}, journal={IEEE Transactions on Cybernetics},
+  publisher={Institute of Electrical and Electronics Engineers (IEEE)}, author={Hu,
+  Bin and Guan, Zhi-Hong and Chen, Guanrong and Chen, C. L. Philip}, year={2022},
+  month=Oct, pages={10214–10227} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This article surveys the interdisciplinary research of neuroscience, network science,
+    and dynamic systems, with emphasis on the emergence of brain-inspired intelligence.
+  reasoning: Review of neuroscience, network dynamics and brain-inspired intelligence
+    (IEEE Trans. Cybernetics). The abstract names no miniature microscope, miniscope,
+    or UCLA tool and describes no experiments or software, so it does not use, extend,
+    build for, or review the tools. Only the abstract was available, so the verdict
+    rests on the abstract alone.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:46+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374054+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:46+00:00'
+abstract: This article surveys the interdisciplinary research of neuroscience, network
+  science, and dynamic systems, with emphasis on the emergence of brain-inspired intelligence.
+  To replicate brain intelligence, a practical way is to reconstruct cortical networks
+  with dynamic activities that nourish the brain functions, instead of using only
+  artificial computing networks. The survey provides a complex network and spatiotemporal
+  dynamics (abbr. network dynamics) perspective for understanding the brain and cortical
+  networks and, furthermore, develops integrated approaches of neuroscience and network
+  dynamics toward building brain-inspired intelligence with learning and resilience
+  functions. Presented are fundamental concepts and principles of complex networks,
+  neuroscience, and hybrid dynamic systems, as well as relevant studies about the
+  brain and intelligence. Other promising research directions, such as brain science,
+  data science, quantum information science, and machine behavior are also briefly
+  discussed toward future applications.

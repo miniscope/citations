@@ -1,0 +1,85 @@
+doi: 10.1016/j.neuron.2019.05.040
+openalex_id: W2955280141
+pmid: null
+pmcid: PMC7197404
+title: Strengthened Temporal Coordination within Pre-existing Sequential Cell Assemblies
+  Supports Trajectory Replay
+authors:
+- first: Usman
+  last: Farooq
+- first: Jérémie
+  last: Sibille
+- first: Kefei
+  last: Liu
+- first: George
+  last: Drăgoi
+journal: Neuron
+publication_year: 2019
+publication_date: '2019-06-25'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S0896627319304933/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Farooq_2019, title={Strengthened Temporal Coordination within
+  Pre-existing Sequential Cell Assemblies Supports Trajectory Replay}, volume={103},
+  ISSN={0896-6273}, url={http://dx.doi.org/10.1016/j.neuron.2019.05.040}, DOI={10.1016/j.neuron.2019.05.040},
+  number={4}, journal={Neuron}, publisher={Elsevier BV}, author={Farooq, Usman and
+  Sibille, Jeremie and Liu, Kefei and Dragoi, George}, year={2019}, month=Aug, pages={719–733.e7}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Electrophysiology
+  - Memory
+  - Hippocampus
+  - Place Cells
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 3 rats were implanted with 32-tetrode independently moveable microdrives
+  - Data acquisition software Neuralynx Cheetah
+  reasoning: Methods use 32-tetrode microdrives and Neuronexus silicon probes read
+    out with Neuralynx Cheetah hardware. No UCLA Miniscope, Miniscope-derived or other
+    miniature microscope is used, and the paper only cites the Cai et al. 2016 seed
+    for hippocampal memory context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:24+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318445+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:24+00:00'
+abstract: A central goal in learning and memory research is to reveal the neural substrates
+  underlying episodic memory formation. The hallmark of sequential spatial trajectory
+  learning, a model of episodic memory, has remained equivocal, with proposals ranging
+  from de novo creation of compressed sequential replay from blank slate networks
+  to selection of pre-existing compressed preplay sequences. Here, we show that increased
+  millisecond-timescale activation of cell assemblies expressed during de novo sequential
+  experience and increased neuronal firing rate correlations can explain the difference
+  between post-experience trajectory replay and robust preplay. This increased activation
+  results from an improved neuronal tuning to specific cell assemblies, higher recruitment
+  of experience-tuned neurons into pre-existing cell assemblies, and increased recruitment
+  of cell assemblies in replay. In contrast, changes in overall neuronal and cell
+  assembly temporal order within extended sequences do not account for sequential
+  trajectory learning. We propose the coordinated strengthening of cell assemblies
+  played sequentially on robust pre-existing temporal frameworks could support rapid
+  formation of episodic-like memory.
+abstract_source: europepmc

@@ -1,0 +1,82 @@
+doi: 10.1016/j.conb.2018.10.013
+openalex_id: W2900351855
+pmid: null
+pmcid: PMC9730430
+title: 'Neuronal competition: microcircuit mechanisms define the sparsity of the engram'
+authors:
+- first: Priyanka
+  last: Rao‐Ruiz
+- first: Julia
+  last: Yu
+- first: Steven A.
+  last: Kushner
+- first: Sheena A.
+  last: Josselyn
+journal: Current Opinion in Neurobiology
+publication_year: 2018
+publication_date: '2018-11-10'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.sciencedirect.com/science/article/pii/S0959438818301636
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Rao_Ruiz_2019, title={Neuronal competition: microcircuit mechanisms
+  define the sparsity of the engram}, volume={54}, ISSN={0959-4388}, url={http://dx.doi.org/10.1016/j.conb.2018.10.013},
+  DOI={10.1016/j.conb.2018.10.013}, journal={Current Opinion in Neurobiology}, publisher={Elsevier
+  BV}, author={Rao-Ruiz, Priyanka and Yu, Julia and Kushner, Steven A and Josselyn,
+  Sheena A}, year={2019}, month=Feb, pages={163–170} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This study used elegant real-time in vivo calcium imaging in the dorsal hippocampus
+    of freely-behaving mice to show that neuronal representations of two distinct
+    contexts overlap if mice are exposed to both
+  - Here we review recent studies examining the mechanisms that help shape engram
+    architecture and examine how these processes may regulate memory function.
+  reasoning: Review of engram sparsity and microcircuit mechanisms that uses no miniscope
+    or UCLA Miniscope hardware or software. The only imaging mention is a citation
+    of the seed paper Cai et al. 2016 for scientific context, with no connection to
+    the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:07+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318597+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:07+00:00'
+abstract: Extensive work in computational modeling has highlighted the advantages
+  for employing sparse yet distributed data representation and storage Kanerva (1998),
+  properties that extend to neuronal networks encoding mnemonic information (memory
+  traces or engrams). While neurons that participate in an engram are distributed
+  across multiple brain regions, within each region, the cellular sparsity of the
+  mnemonic representation appears to be quite fixed. Although technological advances
+  have enabled significant progress in identifying and manipulating engrams, relatively
+  little is known about the region-dependent microcircuit rules governing the cellular
+  sparsity of an engram. Here we review recent studies examining the mechanisms that
+  help shape engram architecture and examine how these processes may regulate memory
+  function. We speculate that countervailing forces in local microcircuits contribute
+  to the generation and maintenance of engrams and discuss emerging questions regarding
+  how engrams are formed, stored and used.
+abstract_source: europepmc

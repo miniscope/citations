@@ -1,0 +1,118 @@
+doi: 10.3390/ijms26157180
+openalex_id: W4412711638
+pmid: null
+pmcid: PMC12346443
+title: AI-Powered Mice Behavior Tracking and Its Application for Neuronal Manifold
+  Analysis Based on Hippocampal Ensemble Activity in an Alzheimer’s Disease Mice Model
+authors:
+- first: Evgenii
+  last: Gerasimov
+- first: V. S.
+  last: Karasev
+- first: Sergey
+  last: Umnov
+- first: Viacheslav S.
+  last: Chukanov
+- first: Ekaterina
+  last: Pchitskaya
+journal: International Journal of Molecular Sciences
+publication_year: 2025
+publication_date: '2025-07-25'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.mdpi.com/1422-0067/26/15/7180/pdf?version=1753435298
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Gerasimov_2025, title={AI-Powered Mice Behavior Tracking and
+  Its Application for Neuronal Manifold Analysis Based on Hippocampal Ensemble Activity
+  in an Alzheimer’s Disease Mice Model}, volume={26}, ISSN={1422-0067}, url={http://dx.doi.org/10.3390/ijms26157180},
+  DOI={10.3390/ijms26157180}, number={15}, journal={International Journal of Molecular
+  Sciences}, publisher={MDPI AG}, author={Gerasimov, Evgenii and Karasev, Viacheslav
+  and Umnov, Sergey and Chukanov, Viacheslav and Pchitskaya, Ekaterina}, year={2025},
+  month=jul, pages={7180} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.85
+  paper_type: science
+  suggested_project: Miniscope DAQ, Minian
+  suggested_keywords:
+  - Calcium Imaging
+  - Hippocampus
+  proposed_keywords:
+  - Alzheimer's disease
+  tools_identified:
+  - Pomidaq
+  - Minian
+  - miniscope
+  evidence:
+  - Miniscope data were obtained using Pomidaq (Portable Miniscope Data Acquisition)
+    (v. 0.4.5) at 15 frames per second.
+  - To process the miniscope data, we used Minian, an open-source tool for miniscope
+    data analysis
+  reasoning: Hippocampal GRIN-lens miniscope imaging in 5xFAD mice, acquired with
+    Pomidaq (Miniscope DAQ-compatible software) and processed with Minian. Scope version
+    is not stated; project limited to DAQ and Minian.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T17:15:13+00:00'
+  history:
+  - status: done
+    related_to_project: true
+    confidence: 0.75
+    paper_type: science
+    suggested_project: Minian
+    suggested_keywords:
+    - Calcium Imaging
+    - Freely-Behaving
+    - Hippocampus
+    proposed_keywords: []
+    tools_identified:
+    - Minian
+    evidence:
+    - To process the miniscope data, we used Minian, an open-source tool for miniscope
+      data analysis
+    - Preprocessing of the acquired data was performed using the publicly available
+      Minian pipeline, which facilitated background estimation, motion correction,
+      and neuronal calcium trace extraction
+    reasoning: The paper records hippocampal calcium activity in freely behaving 5xFAD
+      mice with a miniscope and processes the recordings with the Minian pipeline,
+      a UCLA miniscope analysis tool. The miniscope maker is not named and the DAQ
+      is Pomidaq, so the link rests on the Minian use, lowering confidence.
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T17:05:50+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374630+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:05:50+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:15:13+00:00'
+abstract: Investigating brain area functions requires advanced technologies, but meaningful
+  insights depend on correlating neural signals with behavior. Traditional mice behavior
+  annotation methods, including manual and semi-automated approaches, are limited
+  by subjectivity and time constraints. To overcome these limitations, our study employs
+  the YOLO neural network for precise mice tracking and composite RGB frames for behavioral
+  scoring. Our model, trained on over 10,000 frames, accurately classifies sitting,
+  running, and grooming behaviors. Additionally, we provide statistical metrics and
+  data visualization tools. We further combined AI-powered behavior labeling to examine
+  hippocampal neuronal activity using fluorescence microscopy. To analyze neuronal
+  circuit dynamics, we utilized a manifold analysis approach, revealing distinct functional
+  patterns corresponding to transgenic 5xFAD Alzheimer's model mice. This open-source
+  software enhances the accuracy and efficiency of behavioral and neural data interpretation,
+  advancing neuroscience research.

@@ -1,0 +1,104 @@
+doi: 10.1038/s41467-022-33947-w
+openalex_id: W4307771761
+pmid: null
+pmcid: PMC9606265
+title: ΔFosB accumulation in hippocampal granule cells drives cFos pattern separation
+  during spatial learning
+authors:
+- first: Paul J.
+  last: Lamothe‐Molina
+- first: Andreas
+  last: Franzelin
+- first: Lennart
+  last: Beck
+- first: Dong
+  last: Li
+- first: Lea
+  last: Auksutat
+- first: Tim
+  last: Fieblinger
+- first: Laura
+  last: Laprell
+- first: Joachim
+  last: Alhbeck
+- first: Christine E.
+  last: Gee
+- first: Matthias
+  last: Kneussel
+- first: Andreas K.
+  last: Engel
+- first: Claus C.
+  last: Hilgetag
+- first: Fabio
+  last: Morellini
+- first: Thomas G.
+  last: Oertner
+journal: Nature Communications
+publication_year: 2022
+publication_date: '2022-10-26'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-022-33947-w.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Lamothe_Molina_2022, title={ΔFosB accumulation in hippocampal
+  granule cells drives cFos pattern separation during spatial learning}, volume={13},
+  ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-022-33947-w}, DOI={10.1038/s41467-022-33947-w},
+  number={1}, journal={Nature Communications}, publisher={Springer Science and Business
+  Media LLC}, author={Lamothe-Molina, Paul J. and Franzelin, Andreas and Beck, Lennart
+  and Li, Dong and Auksutat, Lea and Fieblinger, Tim and Laprell, Laura and Alhbeck,
+  Joachim and Gee, Christine E. and Kneussel, Matthias and Engel, Andreas K. and Hilgetag,
+  Claus C. and Morellini, Fabio and Oertner, Thomas G.}, year={2022}, month=Oct }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - applied photoconversion light via implanted optical fibers either during all WM
+    training trials on day 2
+  - immunostained slices were imaged with a confocal microscope (Olympus Fluoview
+    FV 1000)
+  reasoning: Full text (PMC) has no miniscope, UCLA Miniscope, Inscopix or other head-mounted
+    imaging. The only imaging is confocal slice imaging, and in vivo manipulation
+    uses implanted optical fibers for CaMPARI2 photoconversion and optogenetics, so
+    the paper does not use any tracked tool. Cited only for dentate gyrus cFos and
+    memory context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:03+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319116+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:03+00:00'
+abstract: Mice display signs of fear when neurons that express cFos during fear conditioning
+  are artificially reactivated. This finding gave rise to the notion that cFos marks
+  neurons that encode specific memories. Here we show that cFos expression patterns
+  in the mouse dentate gyrus (DG) change dramatically from day to day in a water maze
+  spatial learning paradigm, regardless of training level. Optogenetic inhibition
+  of neurons that expressed cFos on the first training day affected performance days
+  later, suggesting that these neurons continue to be important for spatial memory
+  recall. The mechanism preventing repeated cFos expression in DG granule cells involves
+  accumulation of ΔFosB, a long-lived splice variant of FosB. CA1 neurons, in contrast,
+  repeatedly expressed cFos. Thus, cFos-expressing granule cells may encode new features
+  being added to the internal representation during the last training session. This
+  form of timestamping is thought to be required for the formation of episodic memories.

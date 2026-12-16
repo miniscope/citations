@@ -1,0 +1,95 @@
+doi: 10.1038/s41467-023-42721-5
+openalex_id: W4388231889
+pmid: null
+pmcid: PMC10622498
+title: Deep brain stimulation of thalamic nucleus reuniens promotes neuronal and cognitive
+  resilience in an Alzheimer’s disease mouse model
+authors:
+- first: Shiri
+  last: Shoob
+- first: Nadav
+  last: Buchbinder
+- first: Ortal
+  last: Shinikamin
+- first: Or
+  last: Gold
+- first: Halit
+  last: Baeloha
+- first: Tomer
+  last: Langberg
+- first: Daniel
+  last: Zarhin
+- first: Ilana
+  last: Shapira
+- first: Gabriella
+  last: Braun
+- first: Naomi
+  last: Habib
+- first: Inna
+  last: Slutsky
+journal: Nature Communications
+publication_year: 2023
+publication_date: '2023-11-02'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-023-42721-5.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Shoob_2023, title={Deep brain stimulation of thalamic nucleus
+  reuniens promotes neuronal and cognitive resilience in an Alzheimer’s disease mouse
+  model}, volume={14}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-023-42721-5},
+  DOI={10.1038/s41467-023-42721-5}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Shoob, Shiri and Buchbinder, Nadav and
+  Shinikamin, Ortal and Gold, Or and Baeloha, Halit and Langberg, Tomer and Zarhin,
+  Daniel and Shapira, Ilana and Braun, Gabriella and Habib, Naomi and Slutsky, Inna},
+  year={2023}, month=Nov }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: science
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified:
+  - Inscopix nVista 3.0
+  evidence:
+  - we used an integrated miniature fluorescence microscope (nVista 3.0, Inscopix)
+  - a single gradient refractive index (GRIN) lens (4.0 mm length, 1.0 mm diameter)
+  reasoning: Deep brain stimulation of nucleus reuniens in an AD mouse model. Calcium
+    imaging in behaving mice used a commercial Inscopix nVista 3.0 integrated miniature
+    microscope with GRIN lens, not a UCLA Miniscope; no UCLA or open-source miniscope
+    is mentioned. Unrelated to the tracked tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:15+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320409+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:12:15+00:00'
+abstract: The mechanisms that confer cognitive resilience to Alzheimer's Disease (AD)
+  are not fully understood. Here, we describe a neural circuit mechanism underlying
+  this resilience in a familial AD mouse model. In the prodromal disease stage, interictal
+  epileptiform spikes (IESs) emerge during anesthesia in the CA1 and mPFC regions,
+  leading to working memory disruptions. These IESs are driven by inputs from the
+  thalamic nucleus reuniens (nRE). Indeed, tonic deep brain stimulation of the nRE
+  (tDBS-nRE) effectively suppresses IESs and restores firing rate homeostasis under
+  anesthesia, preventing further impairments in nRE-CA1 synaptic facilitation and
+  working memory. Notably, applying tDBS-nRE during the prodromal phase in young APP/PS1
+  mice mitigates age-dependent memory decline. The IES rate during anesthesia in young
+  APP/PS1 mice correlates with later working memory impairments. These findings highlight
+  the nRE as a central hub of functional resilience and underscore the clinical promise
+  of DBS in conferring resilience to AD pathology by restoring circuit-level homeostasis.

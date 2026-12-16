@@ -1,0 +1,102 @@
+doi: 10.1101/2021.10.28.466343
+openalex_id: W3217476815
+pmid: null
+pmcid: null
+title: Compartmentalized dendritic plasticity in the retrosplenial cortex integrates
+  memories across time
+authors:
+- first: Megha
+  last: Sehgal
+- first: Daniel Almeida
+  last: Filho
+- first: George
+  last: Kastellakis
+- first: Sungsoo
+  last: Kim
+- first: Jinsu
+  last: Lee
+- first: Yang
+  last: Shen
+- first: Shan
+  last: Huang
+- first: Ayal
+  last: Lavi
+- first: Giselle
+  last: Fernandes
+- first: Sunaina S.
+  last: Martin
+- first: Irene Davila
+  last: Mejia
+- first: Aslı
+  last: Pekcan
+- first: Melody Shana
+  last: Wu
+- first: Won Do
+  last: Heo
+- first: Panayiota
+  last: Poirazi
+- first: Joshua T.
+  last: Trachtenberg
+- first: Alcino J.
+  last: Silva
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2021
+publication_date: '2021-11-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2021/12/07/2021.10.28.466343.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Sehgal_2021, title={Compartmentalized dendritic plasticity
+  in the retrosplenial cortex integrates memories across time}, url={http://dx.doi.org/10.1101/2021.10.28.466343},
+  DOI={10.1101/2021.10.28.466343}, publisher={openRxiv}, author={Sehgal, Megha and
+  Filho, Daniel Almeida and Kastellakis, George and Kim, Sungsoo and Lee, Jinsu and
+  Shen, Yang and Huang, Shan and Lavi, Ayal and Fernandes, Giselle and Martin, Sunaina
+  Soans and Mejia, Irene Davila and Pekcan, Asli and Wu, Melody Shana and Heo, Won
+  Do and Poirazi, Panayiota and Trachtenberg, Joshua T. and Silva, Alcino J.}, year={2021},
+  month=Nov }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: preprint
+  duplicate_of: sehgal_2025_compartmentalized
+  reasoning: Same paper as sehgal_2025_compartmentalized.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-16T17:16:13+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.323325+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:11:57+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:16:13+00:00'
+published_doi: null
+abstract: SUMMARY Events occurring close in time are often linked in memory, providing
+  an episodic timeline and a framework for those memories. Recent studies suggest
+  that memories acquired close in time are encoded by overlapping neuronal ensembles,
+  but the role of dendritic plasticity mechanisms in linking memories is unknown.
+  Using activity-dependent labeling and manipulation approaches, longitudinal one-
+  and two-photon imaging of somatic and dendritic compartments, and computational
+  modeling, we show that memory linking is not only dependent on ensemble overlap
+  in the retrosplenial cortex, but also on branch-specific dendritic allocation mechanisms.
+  The same dendritic segments are preferentially activated by two linked memories,
+  and spine clusters added after each of the two linked memories are allocated to
+  the same dendritic segments. Our results demonstrate a causal mechanistic role for
+  dendritic plasticity in memory integration and reveal a novel set of rules that
+  govern how linked and independent memories are allocated to dendritic compartments.
+abstract_source: crossref

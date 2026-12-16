@@ -1,0 +1,78 @@
+doi: 10.1093/med/9780190065324.003.0014
+openalex_id: W4406987745
+pmid: null
+pmcid: null
+title: Theories of Hippocampal Function
+authors:
+- first: Sam
+  last: McKenzie
+- first: Francesco
+  last: Gobbo
+- first: Richard
+  last: Morris
+journal: null
+publication_year: 2025
+publication_date: '2025-01-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{McKenzie_2025, title={Theories of Hippocampal Function}, ISBN={9780197691212},
+  url={http://dx.doi.org/10.1093/med/9780190065324.003.0014}, DOI={10.1093/med/9780190065324.003.0014},
+  booktitle={The Hippocampus Book}, publisher={Oxford University PressNew York}, author={McKenzie,
+  Sam and Gobbo, Francesco and Morris, Richard G. M.}, year={2025}, month=Jan, pages={649–722}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  - Engrams
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - It examines current interest in engrams using state of the art opto- and chemogenetic
+    technology
+  - This chapter outlines theories of hippocampal function from the perspective of
+    their computational role, algorithms and neurobiological implementation
+  reasoning: Book chapter giving a general overview of theories of hippocampal function
+    (spatial, declarative memory, engrams, systems consolidation). The abstract names
+    no miniscope, UCLA Miniscope or other tool; it cites the hippocampus only for
+    scientific context with no connection to the tools. No full text was available,
+    so this rests on the abstract.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:09:28+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326294+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:09:28+00:00'
+abstract: This chapter outlines theories of hippocampal function from the perspective
+  of their computational role, algorithms and neurobiological implementation. It begins
+  with two foundational theories focusing on spatial representations and navigation,
+  and on declarative memory, together with the varied lines of evidence held to support
+  these very distinct perspectives. It discusses other theories that sought to unify
+  these different approaches, culminating in the contemporary view that the hippocampal
+  formation plays a vital role in the encoding of new episodic memory traces and the
+  binding of events to spatial contexts. It examines current interest in engrams using
+  state of the art opto- and chemogenetic technology, and ends with a discussion of
+  the role of the hippocampus in systems consolidation and the creation of schemas
+  in cortex for the assimilation of new knowledge.

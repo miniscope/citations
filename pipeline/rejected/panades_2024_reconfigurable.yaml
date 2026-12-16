@@ -1,0 +1,89 @@
+doi: 10.1021/acsphotonics.4c01290
+openalex_id: W4403213345
+pmid: null
+pmcid: PMC11583300
+title: Reconfigurable Integrated Thermo-Optics for Aberration Correction
+authors:
+- first: Josep M.
+  last: Panadés
+- first: Nadja
+  last: Rutz
+- first: Hadrien M. L.
+  last: Robert
+- first: R.
+  last: Steffen
+- first: Jose
+  last: García-Guirado
+- first: Gilles
+  last: Tessier
+- first: Romain
+  last: Quidant
+- first: Pascal
+  last: Berto
+journal: ACS Photonics
+publication_year: 2024
+publication_date: '2024-10-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1021/acsphotonics.4c01290
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Panad_s_2024, title={Reconfigurable Integrated Thermo-Optics
+  for Aberration Correction}, volume={11}, ISSN={2330-4022}, url={http://dx.doi.org/10.1021/acsphotonics.4c01290},
+  DOI={10.1021/acsphotonics.4c01290}, number={11}, journal={ACS Photonics}, publisher={American
+  Chemical Society (ACS)}, author={Panadés, Josep M. and Rutz, Nadja and Robert, Hadrien
+  M. L. and Steffen, Raphael T. and García-Guirado, Jose and Tessier, Gilles and Quidant,
+  Romain and Berto, Pascal}, year={2024}, month=Oct, pages={4804–4811} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: science
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - As miniaturization becomes a growing trend in optical systems, the ability to
+    precisely manipulate wavefronts within micrometric pupils becomes crucial.
+  - with a broad range of potential applications, from endoscopy to information technology.
+  reasoning: Photonics paper on thermo-optic SmartLenses for wavefront and aberration
+    correction, with no neuroscience experiments or calcium imaging. The full text
+    mentions the Miniscope only once, as a reference-list entry for the seed paper
+    (Miniscope-LFOV), so there is no use, extension or software connection to the
+    UCLA Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:35+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019316+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:35+00:00'
+abstract: As miniaturization becomes a growing trend in optical systems, the ability
+  to precisely manipulate wavefronts within micrometric pupils becomes crucial. Extensive
+  efforts to develop integrated micro-optics primarily led to tunable microlenses.
+  Among these approaches, SmartLenses, which use predesigned microheaters to locally
+  change the refractive index in a transparent thermo-optical material, allow to produce
+  tunable micro-optics with free-form shape. However, the shape and sign of the generated
+  wavefront profile are fixed, predetermined by the geometry of the resistor, which
+  severely limits its use, e.g., for aberration correction. Here, we report a precise
+  reconfigurability of the generated wavefront through dynamic shaping of the temperature
+  distribution, enabled by an independent control of concentric resistors. As a proof
+  of principle, we demonstrate a bimodal SmartLens that simultaneously acts as a converging/diverging
+  lens and a positive/negative spherical aberration corrector. Through independent
+  control of Zernike modes, this approach paves the way for compact, broadband, transparent
+  and polarization-insensitive wavefront shapers, with a broad range of potential
+  applications, from endoscopy to information technology.

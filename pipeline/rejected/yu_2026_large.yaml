@@ -1,0 +1,98 @@
+doi: 10.1038/s41377-025-02155-8
+openalex_id: W7133311701
+pmid: null
+pmcid: PMC12953653
+title: Large zoom ratio and adaptive aberration correction microscope using 4DPSF-aware
+  Physical Degradation-guided Network
+authors:
+- first: Dong-Xu
+  last: Yu
+- first: Zhao
+  last: Jiang
+- first: Yi
+  last: Zheng
+- first: Hao-Ran
+  last: Zhang
+- first: Rong-Qiang
+  last: Li
+- first: You-ran
+  last: ZHAO
+- first: Xin
+  last: Lu
+- first: Yu-Cheng
+  last: Lin
+- first: Chao
+  last: Liu
+- first: Qiong-Hua
+  last: Wang
+journal: Light Science & Applications
+publication_year: 2026
+publication_date: '2026-03-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41377-025-02155-8.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Yu_2026, title={Large zoom ratio and adaptive aberration correction
+  microscope using 4DPSF-aware Physical Degradation-guided Network}, volume={15},
+  ISSN={2047-7538}, url={http://dx.doi.org/10.1038/s41377-025-02155-8}, DOI={10.1038/s41377-025-02155-8},
+  number={1}, journal={Light: Science &amp; Applications}, publisher={Springer Science
+  and Business Media LLC}, author={Yu, Dong-Xu and Jiang, Zhao and Zheng, Yi and Zhang,
+  Hao-Ran and Li, Rong-Qiang and Zhao, You-Ran and Lu, Xiao-Ke and Lin, Yu-Cheng and
+  Liu, Chao and Wang, Qiong-Hua}, year={2026}, month=Mar }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - a continuous optical zoom microscope with a large zoom ratio and adaptive aberration
+    correction is proposed, based on an end-to-end joint optimization framework
+  reasoning: Optical engineering paper on a liquid-lens zoom microscope with a neural-network
+    aberration correction; the full text has no mention of miniscope, Miniscope, Minian,
+    or any UCLA tool. It is not related to the UCLA Miniscope family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:29+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019939+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:29+00:00'
+abstract: In response to the emerging demand for dynamic and cross-scale microscopic
+  observation in fields such as biology, medicine, and materials science, the liquid
+  lens has been widely adopted in modern microscopy to enable real-time, continuous
+  optical zooming. However, the limited optical power of the liquid lens restricts
+  the zoom range, and the nonlinear dynamic aberrations introduced during zooming
+  can significantly degrade image quality. To address these challenges, a continuous
+  optical zoom microscope with a large zoom ratio and adaptive aberration correction
+  is proposed, based on an end-to-end joint optimization framework that integrates
+  optical design and neural network guided by physical degradation. By incorporating
+  spatially-variant, multi-wavelength, and continuous-magnification 4D PSF of the
+  system as physical priors, this work achieves fast and high-quality continuous zoom
+  imaging from 10.6× ~ 101.4×, while adaptively correcting complex aberrations that
+  vary with both magnification and spatial location. The core hardware component of
+  the system is a zoom objective lens with a movable relay image plane, which especially
+  integrates electrowetting liquid lenses. On the algorithmic side, 4DPSF-aware Physical
+  Degradation-guided Network (4DPSF-PDNet) is introduced for adaptive aberration correction
+  during the zooming process. By embedding the PSF into the network, the method effectively
+  suppresses distortions and artifacts and achieves precise correction of complex,
+  dynamically varying aberrations. Experimental results demonstrate that the proposed
+  adaptive continuous microscope holds significant promise for a wide range of applications
+  in biology, medical diagnostics, and materials science.

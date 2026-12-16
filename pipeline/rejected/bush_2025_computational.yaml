@@ -1,0 +1,78 @@
+doi: 10.1093/med/9780190065324.003.0016
+openalex_id: W4406988026
+pmid: null
+pmcid: null
+title: Computational Models of Hippocampal Cognitive Function
+authors:
+- first: Daniel
+  last: Bush
+- first: Neil
+  last: Burgess
+journal: null
+publication_year: 2025
+publication_date: '2025-01-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Bush_2025, title={Computational Models of Hippocampal Cognitive
+  Function}, ISBN={9780197691212}, url={http://dx.doi.org/10.1093/med/9780190065324.003.0016},
+  DOI={10.1093/med/9780190065324.003.0016}, booktitle={The Hippocampus Book}, publisher={Oxford
+  University PressNew York}, author={Bush, Daniel and Burgess, Neil}, year={2025},
+  month=Jan, pages={809–856} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This chapter reviews many of these, including models of spatial and mnemonic function,
+    models that stress feedforward processing through the hippocampal system, and
+    those stressing recurrent processing within it.
+  - Overall, these models instantiate cognitive maps of states or concepts and the
+    relationships between them.
+  reasoning: Book chapter reviewing computational models of hippocampal function (spatial,
+    mnemonic, and unified cognitive-map models). No miniscope, UCLA Miniscope, or
+    any tool from the family is mentioned in the abstract, and the paper is a theoretical
+    review rather than one using or engaging with the scopes. No companion full text
+    was available, so this is judged from the abstract.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:55:05+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326300+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:55:05+00:00'
+abstract: 'Computational models of the hippocampus are invaluable in exploring the
+  link between neurons and behavior, enabling hypothetical mechanisms to be defined
+  precisely and examined quantitatively. This chapter reviews many of these, including
+  models of spatial and mnemonic function, models that stress feedforward processing
+  through the hippocampal system, and those stressing recurrent processing within
+  it. It reviews the spatial models first, then those of associative or episodic memory
+  function. Finally, it reviews recent proposals to unify the spatial and mnemonic
+  functions of the hippocampus. These models are based on two related considerations:
+  the correspondence between place or index-like representations in spatial or mnemonic
+  models and low dimensional latent variables that efficiently describe the underlying
+  causes of sensory input; and the benefit of finding representations that capture
+  common relational structure across multiple contexts for prediction and generalization.
+  Overall, these models instantiate cognitive maps of states or concepts and the relationships
+  between them.'

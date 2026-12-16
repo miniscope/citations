@@ -1,0 +1,84 @@
+doi: 10.1016/j.neuron.2022.07.004
+openalex_id: W4296663362
+pmid: null
+pmcid: PMC10009874
+title: Control of fear by discrete prefrontal GABAergic populations encoding valence-specific
+  information
+authors:
+- first: Kirstie A.
+  last: Cummings
+- first: Sabina
+  last: Bayshtok
+- first: Tri
+  last: Dong
+- first: Paul J.
+  last: Kenny
+- first: Roger L.
+  last: Clem
+journal: Neuron
+publication_year: 2022
+publication_date: '2022-08-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10009874/pdf/nihms-1824409.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Cummings_2022, title={Control of fear by discrete prefrontal
+  GABAergic populations encoding valence-specific information}, volume={110}, ISSN={0896-6273},
+  url={http://dx.doi.org/10.1016/j.neuron.2022.07.004}, DOI={10.1016/j.neuron.2022.07.004},
+  number={18}, journal={Neuron}, publisher={Elsevier BV}, author={Cummings, Kirstie
+  A. and Bayshtok, Sabina and Dong, Tri N. and Kenny, Paul J. and Clem, Roger L.},
+  year={2022}, month=sep, pages={3036–3052.e5} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - in vivo optogenetics experiments, optic fibers were fabricated as previously described
+    (Cummings and Clem)
+  - Following E-SARE-dependent tagging with ChR2 and prelimbic fiber implantation,
+    we applied photoexcitation
+  reasoning: Full text (PMC) describes optogenetics and behavior with optic fibers
+    and confocal imaging of fixed tissue; no miniscope, UCLA Miniscope, or miniature
+    microscope imaging appears in Methods. The paper cites the seed Cai et al. 2016
+    only for context, so it is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:19+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318746+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:19+00:00'
+abstract: Neurons activated by learning have been ascribed the unique potential to
+  encode memory, but the functional contribution of discrete cell types remains poorly
+  understood. In particular, it is unclear whether learning engages specific GABAergic
+  interneurons and, if so, whether they differ functionally from interneurons recruited
+  by other experiences. Here, we show that fear conditioning activates a heterogeneous
+  neuronal population in the medial prefrontal cortex (mPFC) that is largely comprised
+  of somatostatin-expressing interneurons (SST-INs). Using intersectional genetic
+  approaches, we demonstrate that fear-learning-activated SST-INs exhibit distinct
+  circuit properties and are selectively reactivated to mediate cue-evoked memory
+  expression. In contrast, an orthogonal population of SST-INs activated by morphine
+  experience exerts opposing control over fear and supports reward-like motivational
+  effects. These results outline an important role for discrete subsets of GABAergic
+  cells in emotional learning and point to an unappreciated capacity for functional
+  specialization among SST-INs.
+abstract_source: europepmc

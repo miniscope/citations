@@ -1,0 +1,79 @@
+doi: 10.3390/ijms25020711
+openalex_id: W4390608129
+pmid: null
+pmcid: PMC10815421
+title: Neuroligin-3-Mediated Synapse Formation Strengthens Interactions between Hippocampus
+  and Barrel Cortex in Associative Memory
+authors:
+- first: Huajuan
+  last: Xiao
+- first: Yang
+  last: Xu
+- first: Shan
+  last: Cui
+- first: Jin-Hui
+  last: Wang
+journal: International Journal of Molecular Sciences
+publication_year: 2024
+publication_date: '2024-01-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.mdpi.com/1422-0067/25/2/711/pdf?version=1704450388
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Xiao_2024, title={Neuroligin-3-Mediated Synapse Formation Strengthens
+  Interactions between Hippocampus and Barrel Cortex in Associative Memory}, volume={25},
+  ISSN={1422-0067}, url={http://dx.doi.org/10.3390/ijms25020711}, DOI={10.3390/ijms25020711},
+  number={2}, journal={International Journal of Molecular Sciences}, publisher={MDPI
+  AG}, author={Xiao, Huajuan and Xu, Yang and Cui, Shan and Wang, Jin-Hui}, year={2024},
+  month=Jan, pages={711} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - examined by scanning the hippocampal CA3 and CA1 areas under a confocal microscope
+  - which were detected by two-photon cell imaging
+  reasoning: Full text describes confocal microscopy of fixed brain slices, two-photon
+    imaging of olfactory bulb neurons, and retrograde AAV tracing, with no miniature
+    microscope or miniscope use. The paper cites the seed Cai et al. 2016 only as
+    scientific context on memory.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:07+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322613+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:07+00:00'
+abstract: Memory traces are believed to be broadly allocated in cerebral cortices
+  and the hippocampus. Mutual synapse innervations among these brain areas are presumably
+  formed in associative memory. In the present study, we have used neuronal tracing
+  by pAAV-carried fluorescent proteins and neuroligin-3 mRNA knockdown by shRNAs to
+  examine the role of neuroligin-3-mediated synapse formation in the interconnection
+  between primary associative memory cells in the sensory cortices and secondary associative
+  memory cells in the hippocampus during the acquisition and memory of associated
+  signals. Our studies show that mutual synapse innervations between the barrel cortex
+  and the hippocampal CA3 region emerge and are upregulated after the memories of
+  associated whisker and odor signals come into view. These synapse interconnections
+  are downregulated by a knockdown of neuroligin-3-mediated synapse linkages. New
+  synapse interconnections and the strengthening of these interconnections appear
+  to endorse the belief in an interaction between the hippocampus and sensory cortices
+  for memory consolidation.

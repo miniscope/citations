@@ -1,0 +1,78 @@
+doi: 10.3389/fnmol.2018.00369
+openalex_id: W2895701510
+pmid: null
+pmcid: PMC6182070
+title: Bridging Synaptic and Epigenetic Maintenance Mechanisms of the Engram
+authors:
+- first: Madeleine
+  last: Kyrke‐Smith
+- first: Joanna M.
+  last: Williams
+journal: Frontiers in Molecular Neuroscience
+publication_year: 2018
+publication_date: '2018-10-05'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fnmol.2018.00369/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kyrke_Smith_2018, title={Bridging Synaptic and Epigenetic Maintenance
+  Mechanisms of the Engram}, volume={11}, ISSN={1662-5099}, url={http://dx.doi.org/10.3389/fnmol.2018.00369},
+  DOI={10.3389/fnmol.2018.00369}, journal={Frontiers in Molecular Neuroscience}, publisher={Frontiers
+  Media SA}, author={Kyrke-Smith, Madeleine and Williams, Joanna M.}, year={2018},
+  month=Oct }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, we propose a novel theory as to how engrams are sustained.
+  - The maintenance transcriptome negatively regulates the plasticity transcriptome,
+    and thus the plastic capability of a neuron, after learning.
+  reasoning: Hypothesis and theory review on synaptic and epigenetic maintenance of
+    engrams (Frontiers in Molecular Neuroscience 2018). Full text has no mention of
+    miniscope, UCLA Miniscope, Inscopix or any imaging tool; it cites engram work
+    only for scientific context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:50+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319964+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:50+00:00'
+abstract: How memories are maintained, and how memories are lost during aging or disease,
+  are intensely investigated issues. Arguably, the reigning theory is that synaptic
+  modifications allow for the formation of engrams during learning, and sustaining
+  engrams sustains memory. Activity-regulated gene expression profiles have been shown
+  to be critical to these processes, and their control by the epigenome has begun
+  to be investigated in earnest. Here, we propose a novel theory as to how engrams
+  are sustained. We propose that many of the genes that are currently believed to
+  underlie long-term memory are actually part of a "plasticity transcriptome" that
+  underpins structural and functional modifications to neuronal connectivity during
+  the hours to days following learning. Further, we hypothesize that a "maintenance
+  transcriptome" is subsequently induced that includes epigenetic negative regulators
+  of gene expression, particularly histone deacetylases. The maintenance transcriptome
+  negatively regulates the plasticity transcriptome, and thus the plastic capability
+  of a neuron, after learning. In this way, the maintenance transcriptome would act
+  as a metaplasticity mechanism that raises the threshold for change in neurons within
+  an engram, helping to ensure the connectivity is stabilized and memory is maintained.

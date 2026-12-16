@@ -1,0 +1,77 @@
+doi: 10.1002/hipo.23186
+openalex_id: W2998221438
+pmid: null
+pmcid: null
+title: Improving sensory representations using episodic memory
+authors:
+- first: Richard
+  last: Görler
+- first: Laurenz
+  last: Wiskott
+- first: Sen
+  last: Cheng
+journal: Hippocampus
+publication_year: 2019
+publication_date: '2019-12-30'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1002/hipo.23186
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{G_rler_2019, title={Improving sensory representations using
+  episodic memory}, volume={30}, ISSN={1098-1063}, url={http://dx.doi.org/10.1002/hipo.23186},
+  DOI={10.1002/hipo.23186}, number={6}, journal={Hippocampus}, publisher={Wiley},
+  author={Görler, Richard and Wiskott, Laurenz and Cheng, Sen}, year={2019}, month=Dec,
+  pages={638–656} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We model the effect of episodic memory as (a) repeatedly replaying episodes from
+    memory and (b) recombining episode fragments to form novel sequences
+  - We demonstrate that the performance in visual discrimination tasks is superior
+    when episodic memory is present
+  reasoning: Full text is a computational modeling study of episodic memory and visual
+    discrimination with no experiments, animals or imaging hardware. No miniscope,
+    Inscopix, or UCLA Miniscope mention appears anywhere in the text, so the paper
+    does not use, extend, or build software for the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:55+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320999+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:55+00:00'
+abstract: The medial temporal lobe (MTL) is well known to be essential for declarative
+  memory. However, a growing body of research suggests that MTL structures might be
+  involved in perceptual processes as well. Our previous modeling work suggests that
+  sensory representations in cortex influence the accuracy of episodic memory retrieved
+  from the MTL. We adopt that model here to show that, conversely, episodic memory
+  can also influence the quality of sensory representations. We model the effect of
+  episodic memory as (a) repeatedly replaying episodes from memory and (b) recombining
+  episode fragments to form novel sequences that are more informative for learning
+  sensory representations than the original episodes. We demonstrate that the performance
+  in visual discrimination tasks is superior when episodic memory is present and that
+  this difference is due to episodic memory driving the learning of a more optimized
+  sensory representation. We conclude that the MTL can, even if it has only a purely
+  mnemonic function, influence perceptual discrimination indirectly.

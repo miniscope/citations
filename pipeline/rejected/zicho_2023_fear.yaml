@@ -1,0 +1,95 @@
+doi: 10.1371/journal.pbio.3002154
+openalex_id: W4379927916
+pmid: null
+pmcid: PMC10284381
+title: Fear memory recall involves hippocampal somatostatin interneurons
+authors:
+- first: Krisztián
+  last: Zichó
+- first: Katalin E.
+  last: Sos
+- first: Péter
+  last: Papp
+- first: Albert M
+  last: Barth
+- first: Erik
+  last: Misák
+- first: A
+  last: Orosz
+- first: Márton I.
+  last: Mayer
+- first: Réka Z.
+  last: Sebestény
+- first: Gábor
+  last: Nyíri
+journal: PLoS Biology
+publication_year: 2023
+publication_date: '2023-06-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1371/journal.pbio.3002154
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zich__2023, title={Fear memory recall involves hippocampal
+  somatostatin interneurons}, volume={21}, ISSN={1545-7885}, url={http://dx.doi.org/10.1371/journal.pbio.3002154},
+  DOI={10.1371/journal.pbio.3002154}, number={6}, journal={PLOS Biology}, publisher={Public
+  Library of Science (PLoS)}, author={Zichó, Krisztián and Sos, Katalin E. and Papp,
+  Péter and Barth, Albert M. and Misák, Erik and Orosz, Áron and Mayer, Márton I.
+  and Sebestény, Réka Z. and Nyiri, Gábor}, editor={Csicsvari, Jozsef}, year={2023},
+  month=jun, pages={e3002154} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  - Memory
+  - Fear & Anxiety
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - An optical fiber (200 μm core diameter, 0.22 NA, Thorlabs) was inserted
+  - sections were evaluated using a Nikon A1R confocal laser-scanning microscope system
+  reasoning: Full text uses optic fibers for optogenetic inhibition and a Nikon confocal
+    for histology. It names no miniscope, Miniscope V3/V4, Inscopix or Minian, so
+    there is no link to the UCLA Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:15:20+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320693+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:15:20+00:00'
+abstract: Fear-related memory traces are encoded by sparse populations of hippocampal
+  principal neurons that are recruited based on their inhibitory-excitatory balance
+  during memory formation. Later, the reactivation of the same principal neurons can
+  recall the memory. The details of this mechanism are still unclear. Here, we investigated
+  whether disinhibition could play a major role in this process. Using optogenetic
+  behavioral experiments, we found that when fear was associated with the inhibition
+  of mouse hippocampal somatostatin positive interneurons, the re-inhibition of the
+  same interneurons could recall fear memory. Pontine nucleus incertus neurons selectively
+  inhibit hippocampal somatostatin cells. We also found that when fear was associated
+  with the activity of these incertus neurons or fibers, the reactivation of the same
+  incertus neurons or fibers could also recall fear memory. These incertus neurons
+  showed correlated activity with hippocampal principal neurons during memory recall
+  and were strongly innervated by memory-related neocortical centers, from which the
+  inputs could also control hippocampal disinhibition in vivo. Nonselective inhibition
+  of these mouse hippocampal somatostatin or incertus neurons impaired memory recall.
+  Our data suggest a novel disinhibition-based memory mechanism in the hippocampus
+  that is supported by local somatostatin interneurons and their pontine brainstem
+  inputs.

@@ -1,0 +1,76 @@
+doi: 10.1016/j.pneurobio.2018.10.002
+openalex_id: W2896841823
+pmid: null
+pmcid: null
+title: 'Memory integration: An alternative to the consolidation/reconsolidation hypothesis'
+authors:
+- first: Pascale
+  last: Gisquet-Verrier
+- first: David C.
+  last: Riccio
+journal: Progress in Neurobiology
+publication_year: 2018
+publication_date: '2018-10-18'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Gisquet_Verrier_2018, title={Memory integration: An alternative
+  to the consolidation/reconsolidation hypothesis}, volume={171}, ISSN={0301-0082},
+  url={http://dx.doi.org/10.1016/j.pneurobio.2018.10.002}, DOI={10.1016/j.pneurobio.2018.10.002},
+  journal={Progress in Neurobiology}, publisher={Elsevier BV}, author={Gisquet-Verrier,
+  Pascale and Riccio, David C.}, year={2018}, month=Dec, pages={15–31} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we propose the concept of memory integration which involves the linkage or embedding
+    of new material into an already existing representation
+  reasoning: Review of the consolidation/reconsolidation hypothesis and the proposed
+    concept of memory integration. The abstract describes no experiments, tools or
+    devices, and there is no full text on file to check Methods. It cites the seed
+    papers at most for scientific context, so it is unrelated to the UCLA Miniscope.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:36+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319709+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:36+00:00'
+abstract: The original concept of consolidation considers that memory requires time
+  to be fixed. Since 2000, a comparable protein-dependent re-stabilization phase,
+  called reconsolidation, has been assumed to take place after memory retrieval. This
+  consolidation/reconsolidation hypothesis, has dominated the literature for more
+  than 50 years, despite compelling evidence that is inconsistent with it. In this
+  review, we present an historical overview and explain how, despite serious criticisms,
+  this hypothesis has persisted for decades and become accepted as a dogma. Based
+  on both older and more recent evidence, we next propose the concept of memory integration
+  which involves the linkage or embedding of new material into an already existing
+  representation. We believe integration provides a viable explanation for retrograde
+  amnesia in place of the consolidation/reconsolidation hypothesis. Integration can
+  further be the basis for several major cases of memory alteration such as time dependent
+  memory enhancement, interference, counter-conditioning, updating and other instances
+  of memory malleability. In a final section we consider the implications this new
+  concept may have for memory processes and its translational applications.
+abstract_source: europepmc

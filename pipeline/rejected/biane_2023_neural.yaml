@@ -1,0 +1,95 @@
+doi: 10.1038/s41593-023-01296-6
+openalex_id: W4362522158
+pmid: null
+pmcid: PMC10448873
+title: Neural dynamics underlying associative learning in the dorsal and ventral hippocampus
+authors:
+- first: Jeremy S.
+  last: Biane
+- first: Max
+  last: Ladow
+- first: Fabio
+  last: Stefanini
+- first: Sayi P.
+  last: Boddu
+- first: Austin
+  last: Fan
+- first: Shazreh
+  last: Hassan
+- first: Naz
+  last: Dundar
+- first: Daniel L.
+  last: Apodaca-Montano
+- first: Lexi Zichen
+  last: Zhou
+- first: Varya
+  last: Fayner
+- first: Nicholas I.
+  last: Woods
+- first: Mazen A.
+  last: Kheirbek
+journal: Nature Neuroscience
+publication_year: 2023
+publication_date: '2023-04-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://escholarship.org/content/qt0z69340m/qt0z69340m.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Biane_2023, title={Neural dynamics underlying associative learning
+  in the dorsal and ventral hippocampus}, volume={26}, ISSN={1546-1726}, url={http://dx.doi.org/10.1038/s41593-023-01296-6},
+  DOI={10.1038/s41593-023-01296-6}, number={5}, journal={Nature Neuroscience}, publisher={Springer
+  Science and Business Media LLC}, author={Biane, Jeremy S. and Ladow, Max A. and
+  Stefanini, Fabio and Boddu, Sayi P. and Fan, Austin and Hassan, Shazreh and Dundar,
+  Naz and Apodaca-Montano, Daniel L. and Zhou, Lexi Zichen and Fayner, Varya and Woods,
+  Nicholas I. and Kheirbek, Mazen A.}, year={2023}, month=Apr, pages={798–809} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Images were captured using an Ultima IV laser scanning microscope (Bruker Nano,
+    acquired with Prairie View 5.4)
+  - a 0.6-mm (vCA1) or 1.0-mm (dCA1) diameter GRIN lens (Inscopix) was slowly lowered
+  reasoning: Two-photon calcium imaging of dCA1 and vCA1 with a Bruker Ultima IV microscope.
+    The only miniature-imaging hardware named is an Inscopix GRIN lens and baseplate,
+    a commercial system, so the UCLA Miniscope lineage is not used. Seed papers appear
+    only for context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:53:57+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318380+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:53:57+00:00'
+abstract: Animals associate cues with outcomes and continually update these associations
+  as new information is presented. The hippocampus is crucial for this, yet how neurons
+  track changes in cue-outcome associations remains unclear. Using 2-photon calcium
+  imaging, we tracked the same dCA1 and vCA1 neurons across days to determine how
+  responses evolve across phases of odor-outcome learning. We find that, initially,
+  odors elicited robust responses in dCA1, whereas in vCA1 responses emerged after
+  learning, including broad representations that stretched across cue, trace, and
+  outcome periods. Population dynamics in both regions rapidly reorganized with learning,
+  then stabilized into ensembles that stored odor representations for days, even after
+  extinction or pairing with a different outcome. Finally, we found stable, robust
+  signals across CA1 when anticipating reward, but not when anticipating inescapable
+  shock. These results identify how the hippocampus encodes, stores, and updates learned
+  associations, and illuminates the unique contributions of dorsal and ventral hippocampus.

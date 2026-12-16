@@ -1,0 +1,86 @@
+doi: 10.1523/jneurosci.0193-25.2025
+openalex_id: W4414154033
+pmid: null
+pmcid: PMC12509503
+title: Behavioral Timing of Interictal Spikes, But Not Rate, Correlates with Impaired
+  Working Memory Performance
+authors:
+- first: Justin D.
+  last: Yi
+- first: Maryam
+  last: Pasdarnavab
+- first: Laura
+  last: Kueck
+- first: Gergely
+  last: Tarcsay
+- first: Laura A.
+  last: Ewell
+journal: Journal of Neuroscience
+publication_year: 2025
+publication_date: '2025-09-11'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.jneurosci.org/content/jneuro/early/2025/09/09/JNEUROSCI.0193-25.2025.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Yi_2025, title={Behavioral Timing of Interictal Spikes, But
+  Not Rate, Correlates with Impaired Working Memory Performance}, volume={45}, ISSN={1529-2401},
+  url={http://dx.doi.org/10.1523/jneurosci.0193-25.2025}, DOI={10.1523/jneurosci.0193-25.2025},
+  number={41}, journal={The Journal of Neuroscience}, publisher={Society for Neuroscience},
+  author={Yi, Justin D. and Pasdarnavab, Maryam and Kueck, Laura and Tarcsay, Gergely
+  and Ewell, Laura A.}, year={2025}, month=sep, pages={e0193252025} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Electrophysiology
+  - Memory
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - via a 64-channel Intan Omnetics headstage
+  - One week after implantation, LFP recordings were acquired using a Neuralynx system
+  - Shuman T , et al. ( 2020 ) Breakdown of spatial coding and interneuron synchronization
+    in epileptic mice
+  reasoning: Uses hippocampal LFP recorded with tetrodes and silicon probes on Neuralynx
+    and Intan systems, with no miniature microscope or calcium imaging. Cites Shuman
+    et al. 2020 only for context on interneurons and theta, with no connection to
+    the tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:32+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.375278+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:14:32+00:00'
+abstract: In temporal lobe epilepsy, interictal spikes (IS)-hyper-synchronous bursts
+  of network activity-occur at high rates in between seizures. We sought to understand
+  the influence of IS on working memory by recording hippocampal local field potentials
+  from male epileptic mice while they performed a delayed alternation task. Interestingly,
+  the rate of IS during behavior did not correlate with performance. Instead, we found
+  that IS were correlated with worse performance when they were spatially non-restricted
+  and occurred during running. In contrast, when IS were clustered at reward locations,
+  animals tended to perform well. A machine learning decoding approach revealed that
+  IS at reward sites were larger than IS elsewhere on the maze, and could be classified
+  as occurring at specific reward locations. Finally, a spiking neural network model
+  revealed that spatially clustered IS preserved hippocampal replay, while spatially
+  dispersed IS disrupted replay by causing over-generalization. Together, these results
+  show that the spatial specificity of IS on the maze, but not rate, correlates with
+  working memory deficits.

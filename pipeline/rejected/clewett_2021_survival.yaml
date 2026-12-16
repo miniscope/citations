@@ -1,0 +1,96 @@
+doi: 10.1016/j.nlm.2021.107572
+openalex_id: W4200307376
+pmid: null
+pmcid: PMC8755594
+title: 'Survival of the salient: Aversive learning rescues otherwise forgettable memories
+  via neural reactivation and post-encoding hippocampal connectivity'
+authors:
+- first: David
+  last: Clewett
+- first: Joseph E.
+  last: Dunsmoor
+- first: Shelby L.
+  last: Bachman
+- first: Elizabeth A.
+  last: Phelps
+- first: Lila
+  last: Davachi
+journal: Neurobiology of Learning and Memory
+publication_year: 2021
+publication_date: '2021-12-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/8755594
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Clewett_2022, title={Survival of the salient: Aversive learning
+  rescues otherwise forgettable memories via neural reactivation and post-encoding
+  hippocampal connectivity}, volume={187}, ISSN={1074-7427}, url={http://dx.doi.org/10.1016/j.nlm.2021.107572},
+  DOI={10.1016/j.nlm.2021.107572}, journal={Neurobiology of Learning and Memory},
+  publisher={Elsevier BV}, author={Clewett, David and Dunsmoor, Joseph and Bachman,
+  Shelby L. and Phelps, Elizabeth A. and Davachi, Lila}, year={2022}, month=Jan, pages={107572}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  - Fear & Anxiety
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In a two-phase incidental encoding paradigm, participants viewed different pictures
+    of tools and animals before and during Pavlovian fear conditioning.
+  - we used functional magnetic resonance imaging (fMRI) in healthy young adults to
+    examine the brain mechanisms that support this retrograde memory effect
+  reasoning: Human fMRI study of aversive learning and retroactive memory in healthy
+    adults. The full text has no mention of miniscope, miniature microscope, Inscopix
+    or any UCLA Miniscope tool, and it does not use calcium imaging in freely moving
+    animals. It is unrelated to the UCLA Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:13+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318995+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:13+00:00'
+abstract: 'The effects of aversive events on memory are complex and go beyond the
+  simple enhancement of threatening information. Negative experiences can also rescue
+  related but otherwise forgettable details encoded close in time. Here, we used functional
+  magnetic resonance imaging (fMRI) in healthy young adults to examine the brain mechanisms
+  that support this retrograde memory effect. In a two-phase incidental encoding paradigm,
+  participants viewed different pictures of tools and animals before and during Pavlovian
+  fear conditioning. During Phase 1, these images were intermixed with neutral scenes,
+  which provided a unique ''context tag'' for this specific phase of encoding. A few
+  minutes later, during Phase 2, new pictures from one category were paired with a
+  mild shock (threat-conditioned stimulus; CS+), while pictures from the other category
+  were not shocked. FMRI analyses revealed that, across-participants, individuals
+  who showed aversive learning-related retroactive memory benefits for Phase 1 CS+
+  items were also more likely to exhibit three brain effects: first, greater spontaneous
+  reinstatement of the Phase 1 context when participants viewed conceptually-related
+  CS+ items in Phase 2; second, greater successful encoding-related VTA/SN and LC
+  activation for Phase 2 CS+ items; and third, learning-dependent increases in post-encoding
+  hippocampal functional coupling with CS+ category-selective cortex. These biases
+  in hippocampal-cortical connectivity also mediated the relationship between VTA/SN
+  aversive encoding effects and across-participant variability in the retroactive
+  memory benefit. Collectively, our findings suggest that both online and offline
+  brain mechanisms may enable threatening events to preserve memories that acquire
+  new significance in the future.'
+abstract_source: europepmc

@@ -1,0 +1,83 @@
+doi: 10.1016/j.neuron.2021.08.013
+openalex_id: W3197886185
+pmid: null
+pmcid: PMC8602755
+title: Orientation selectivity enhances context generalization and generative predictive
+  coding in the hippocampus
+authors:
+- first: Kefei
+  last: Liu
+- first: Jérémie
+  last: Sibille
+- first: George
+  last: Drăgoi
+journal: Neuron
+publication_year: 2021
+publication_date: '2021-09-09'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/8602755
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Liu_2021, title={Orientation selectivity enhances context generalization
+  and generative predictive coding in the hippocampus}, volume={109}, ISSN={0896-6273},
+  url={http://dx.doi.org/10.1016/j.neuron.2021.08.013}, DOI={10.1016/j.neuron.2021.08.013},
+  number={22}, journal={Neuron}, publisher={Elsevier BV}, author={Liu, Kefei and Sibille,
+  Jeremie and Dragoi, George}, year={2021}, month=Nov, pages={3688–3698.e6} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Place Cells
+  - Hippocampus
+  - Electrophysiology
+  - Spatial Navigation
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Animals were implanted bilaterally with 32 independently movable tetrodes (Rats
+    3-5) or two independently movable 64-channel 8-shank silicon octatrodes
+  - Electrophysiological data acquisition was performed using a 128-channel digital
+    Neuralynx data acquisition system (DigiLynx) with Cheetah software.
+  reasoning: Rat place-cell electrophysiology using tetrodes and silicon probes read
+    out on a Neuralynx DigiLynx system; no miniature microscope or UCLA Miniscope
+    appears anywhere in the full text. The paper is unrelated to the Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:36+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320812+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:36+00:00'
+abstract: We learn and remember multiple new experiences throughout the day. The neural
+  principles enabling continuous rapid learning and formation of distinct representations
+  of numerous sequential experiences without major interference are not understood.
+  To understand this process, here we interrogated ensembles of hippocampal place
+  cells as rats explored 15 novel linear environments interleaved with sleep sessions
+  over continuous 16 h periods. Remarkably, we found that a population of place cells
+  were selective to environment orientation and topology. This orientation selectivity
+  property biased the network-level discrimination and re/mapping between multiple
+  environments. Novel environmental representations emerged rapidly as more generic,
+  but repeated experience within the environments subsequently enhanced their discriminability.
+  Generalization of prior experience with different environments consequently improved
+  network predictability of future novel environmental representations via strengthened
+  generative predictive codes. These coding schemes reveal a high-capacity, high-efficiency
+  neuronal framework for rapid representation of numerous sequential experiences with
+  optimal discrimination-generalization balance and reduced interference.
+abstract_source: europepmc

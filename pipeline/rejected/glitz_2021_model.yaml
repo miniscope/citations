@@ -1,0 +1,81 @@
+doi: 10.1101/2021.06.23.449588
+openalex_id: W3176456606
+pmid: null
+pmcid: null
+title: Model sharing in the human medial temporal lobe
+authors:
+- first: Leonie
+  last: Glitz
+- first: Keno
+  last: Juechems
+- first: Christopher
+  last: Summerfield
+- first: Neil
+  last: Garrett
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2021
+publication_date: '2021-06-23'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2021/08/23/2021.06.23.449588.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Glitz_2021, title={Model sharing in the human medial temporal
+  lobe}, url={http://dx.doi.org/10.1101/2021.06.23.449588}, DOI={10.1101/2021.06.23.449588},
+  publisher={openRxiv}, author={Glitz, Leonie and Juechems, Keno and Summerfield,
+  Christopher and Garrett, Neil}, year={2021}, month=jun }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, we asked human participants to perform a sequential decision making task
+    designed so that knowledge could be shared between some contexts but not others.
+  - fMRI data identified the medial temporal lobe as a locus for learning of state
+    transitions
+  reasoning: Only the abstract is available (no full text on disk). The study is a
+    human fMRI and computational-modelling study of model sharing in medial temporal
+    lobe during a sequential decision task, with no miniscope, miniature microscope,
+    or UCLA tool mentioned. It is not related to the UCLA Miniscope family.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:44+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325345+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:05:44+00:00'
+abstract: Effective planning involves knowing where different actions will take us.
+  However natural environments are rich and complex, leading to an exponential increase
+  in memory demand as a plan grows in depth. One potential solution to this problem
+  is to share the neural state transition functions used for planning between similar
+  contexts. Here, we asked human participants to perform a sequential decision making
+  task designed so that knowledge could be shared between some contexts but not others.
+  Computational modelling showed that participants shared a model of state transitions
+  between contexts where appropriate. fMRI data identified the medial temporal lobe
+  as a locus for learning of state transitions, and within the same region, correlated
+  BOLD patterns were observed in contexts where state transition information were
+  shared. Finally, we show that the transition model is updated more strongly following
+  the receipt of positive compared to negative outcomes, a finding that challenges
+  conventional theories of planning which assume knowledge about our environment is
+  updated independently of outcomes received. Together, these findings propose a computational
+  and neural account of how information relevant for planning can be shared between
+  contexts.
+published_doi: null

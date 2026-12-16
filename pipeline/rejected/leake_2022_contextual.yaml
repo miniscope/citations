@@ -1,0 +1,100 @@
+doi: 10.1101/2022.12.03.518947
+openalex_id: W4311305829
+pmid: null
+pmcid: null
+title: Contextual and temporal regulation of fear memory consolidation in the basolateral
+  amygdala complex
+authors:
+- first: Jessica
+  last: Leake
+- first: Luisa Saavedra
+  last: Cardona
+- first: R. Frederick
+  last: Westbrook
+- first: Nathan M.
+  last: Holmes
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2022
+publication_date: '2022-12-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2022/12/03/2022.12.03.518947.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Leake_2022, title={Contextual and temporal regulation of fear
+  memory consolidation in the basolateral amygdala complex}, url={http://dx.doi.org/10.1101/2022.12.03.518947},
+  DOI={10.1101/2022.12.03.518947}, publisher={openRxiv}, author={Leake, Jessica and
+  Cardona, Luisa Saavedra and Westbrook, R. Frederick and Holmes, Nathan M.}, year={2022},
+  month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Fear & Anxiety
+  - Amygdala
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - rats were conditioned to fear a stimulus (S1, e.g., light) across its pairings
+    with shock in stage 1
+  - The latter stage was followed by a BLA infusion of a protein synthesis inhibitor,
+    cycloheximide or vehicle
+  reasoning: Abstract-only assessment; no full text is available. The study is a pharmacology
+    experiment in rats (cycloheximide infusion into the BLA after fear conditioning)
+    with no mention of miniscopes, UCLA Miniscope, or any imaging tool. It cites the
+    Cai et al. 2016 seed paper only for fear-memory consolidation context, which is
+    unrelated to the tools.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:59+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325734+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:59+00:00'
+published_doi: null
+abstract: 'It is widely accepted that fear memories are consolidated through protein
+  synthesis-dependent changes in the basolateral amygdala complex (BLA). However,
+  recent studies show that protein synthesis is not required to consolidate the memory
+  of a new dangerous experience when it is similar to a prior experience. Here, we
+  examined whether the protein synthesis requirement for consolidation of the new
+  experience varies with its spatial and temporal distance from the prior experience.
+  In each experiment, rats were conditioned to fear a stimulus (S1, e.g., light) across
+  its pairings with shock in stage 1; and a second stimulus (S2, e.g., tone) that
+  preceded additional S1-shock pairings (S2-S1-shock) in stage 2. The latter stage
+  was followed by a BLA infusion of a protein synthesis inhibitor, cycloheximide or
+  vehicle. Finally, rats were tested for fear to S2. Critically, protein synthesis
+  in the BLA was not required to consolidate fear to S2 when the two training stages
+  occurred 48 hours apart and in the same context; was required when the two training
+  stages were separated by a 14-day delay or occurred in different contexts; but was
+  again not required when rats were re-exposed to S1 or shock after the delay or in
+  the different context. Thus, protein synthesis in the BLA is not always required
+  to consolidate a new fear memory. Instead, this requirement is determined by the
+  degree of similarity between present and past experiences, the time and place in
+  which those experiences occur, as well as reminders of the past experience. Significance
+  Statement Protein synthesis in the basolateral amygdala complex (BLA) is not required
+  to consolidate the memory of a new dangerous experience when it is similar to a
+  prior experience. This study is significant in showing that: 1) when the new, similar
+  experience occurs after a delay or in a different context, the protein synthesis
+  requirement for its consolidation is reinstated; and 2) the effects of the delay
+  and context shift are reversed by reminding animals of their prior experience. Thus,
+  the neural mechanisms underlying memory consolidation are dynamically regulated
+  by similarity/dissimilarity between present and past experiences, the time and place
+  in which those experiences occur, as well as reminders of the past experience.'
+abstract_source: europepmc

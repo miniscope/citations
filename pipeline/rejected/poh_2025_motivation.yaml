@@ -1,0 +1,78 @@
+doi: 10.1146/annurev-psych-032525-031744
+openalex_id: W4414899402
+pmid: null
+pmcid: null
+title: Motivation as Neural Context for Adaptive Learning and Memory Formation
+authors:
+- first: Jia-Hou
+  last: Poh
+- first: R. Alison
+  last: Adcock
+journal: Annual Review of Psychology
+publication_year: 2025
+publication_date: '2025-10-07'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1146/annurev-psych-032525-031744
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Poh_2026, title={Motivation as Neural Context for Adaptive
+  Learning and Memory Formation}, volume={77}, ISSN={1545-2085}, url={http://dx.doi.org/10.1146/annurev-psych-032525-031744},
+  DOI={10.1146/annurev-psych-032525-031744}, number={1}, journal={Annual Review of
+  Psychology}, publisher={Annual Reviews}, author={Poh, Jia-Hou and Adcock, R. Alison},
+  year={2026}, month=Jan, pages={49–80} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - In this review, we propose that motivational states supported by the dopaminergic
+    ventral tegmental area would facilitate the formation of flexible associative
+    memory, while the noradrenergic locus coeruleus would facilitate unitized goal-relevant
+    memory.
+  - By considering how neuromodulatory systems can support different neural contexts,
+    we aim to explain how motivation enables an adaptive memory system
+  reasoning: Abstract-only review of motivation, dopamine (VTA) and noradrenergic
+    (locus coeruleus) effects on memory formation. No full text is available and the
+    abstract names no miniscope, UCLA Miniscope or any other tool; the work is a conceptual
+    review cited for scientific context, not an engagement with the tools.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:46+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326470+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:46+00:00'
+abstract: Our memories shape our perception of the world and guide adaptive behavior.
+  Rather than being a veridical record of experiences, memory is selective. An accumulating
+  body of work suggests that motivational states, emerging from the interplay between
+  internal and external demands, play a critical role in determining what information
+  is encoded in memory and how. Central to the regulation of motivational states are
+  dopaminergic and noradrenergic neuromodulatory systems that can coordinate brain
+  activity to determine how information is propagated, shaping memory outcomes. In
+  this review, we propose that motivational states supported by the dopaminergic ventral
+  tegmental area would facilitate the formation of flexible associative memory, while
+  the noradrenergic locus coeruleus would facilitate unitized goal-relevant memory.
+  By considering how neuromodulatory systems can support different neural contexts,
+  we aim to explain how motivation enables an adaptive memory system, and in bridging
+  motivation and memory, we aim to offer a framework for insights applicable to education
+  and clinical practice.

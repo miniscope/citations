@@ -1,0 +1,92 @@
+doi: 10.64898/2025.12.17.694941
+openalex_id: W7116394308
+pmid: null
+pmcid: PMC12746068
+title: Unique deficits in place coding across subfields of the hippocampus in a mouse
+  model of temporal lobe epilepsy
+authors:
+- first: Brittney L.
+  last: Boublil
+- first: Margaret M.
+  last: Donahue
+- first: Cathy
+  last: Dang
+- first: Gergely
+  last: Tarcsay
+- first: Laura A.
+  last: Ewell
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2025
+publication_date: '2025-12-19'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.64898/2025.12.17.694941
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Boublil_2025, title={Unique deficits in place coding across
+  subfields of the hippocampus in a mouse model of temporal lobe epilepsy}, url={http://dx.doi.org/10.64898/2025.12.17.694941},
+  DOI={10.64898/2025.12.17.694941}, publisher={openRxiv}, author={Boublil, Brittney
+  L. and Donahue, Margaret M. and Dang, Cathy B. and Tarcsay, Gergely and Ewell, Laura
+  A.}, year={2025}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - mice were implanted with an Open Ephys ShuttleDrive
+  - composed of 16 individually moving tetrodes
+  reasoning: Single-unit place cell recordings used Open Ephys ShuttleDrive tetrode
+    arrays, not any UCLA Miniscope or other miniature microscope. Shuman et al. 2019
+    (the seed) appears only as a background citation in the introduction on hippocampal
+    place coding in epilepsy, which is scientific context with no tool connection.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:54:17+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.376450+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:54:17+00:00'
+abstract: Structured Abstract Objective Memory problems are comorbid with Temporal
+  Lobe Epilepsy (TLE). Animal models of TLE reveal impairments in spatial firing fields
+  of hippocampal place cells, providing a potential neural substrate for memory problems.
+  Each subfield of the hippocampus carries out unique aspects of spatial memory, yet
+  little is known about how individual subfields are perturbed. Here, we investigated
+  the spatial coding properties of the three major subfields of the hippocampus. Methods
+  Single unit recordings were made from CA1, CA3 and the dentate gyrus (DG) of mice
+  (N = 10, 6M/4F) induced with epilepsy using the supra-hippocampal kainate model
+  and in control mice injected with saline (N = 6, 3M/3F). Place cell activity was
+  measured while mice foraged in highly familiar environments to assess basic place
+  cell properties and in novel environments to assess remapping. Results A lower percentage
+  of cells were classified as place cells in CA1 of epileptic mice, whereas percentages
+  were similar in CA3 and DG compared to control. Place fields of CA1 were less coherent,
+  place fields of CA3 were less stable, and place fields in DG has smaller differences
+  between in-field and out of field firing. All regions constructed new distinct maps
+  within the first session of exposure to a novel environment, however new maps in
+  CA3 trended toward instability. Significance These results point to specific deficits
+  within subfields of the hippocampus, which may indicate that there are different
+  cellular and network mechanisms at play. Such heterogeneity would be predicted to
+  contribute differently to memory deficits. Key Points CA1 exhibits place map quality
+  problems; CA1 has fewer place cells and those remaining have reduced spatial coherence
+  CA3 exhibits place map stability problems; CA3 has lower spatial correlation within
+  sessions and trends toward not forming stable new maps in a novel environment. DG
+  exhibits reduced signal to noise; DG has smaller differences between in-field and
+  out of field firing rates.
+abstract_source: europepmc

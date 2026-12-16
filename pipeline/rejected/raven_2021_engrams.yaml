@@ -1,0 +1,77 @@
+doi: 10.3389/fncir.2021.750541
+openalex_id: W3199872792
+pmid: null
+pmcid: PMC8473837
+title: 'The Engram’s Dark Horse: How Interneurons Regulate State-Dependent Memory
+  Processing and Plasticity'
+authors:
+- first: Frank
+  last: Raven
+- first: Sara J.
+  last: Aton
+journal: Frontiers in Neural Circuits
+publication_year: 2021
+publication_date: '2021-09-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.frontiersin.org/articles/10.3389/fncir.2021.750541/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Raven_2021, title={The Engram’s Dark Horse: How Interneurons
+  Regulate State-Dependent Memory Processing and Plasticity}, volume={15}, ISSN={1662-5110},
+  url={http://dx.doi.org/10.3389/fncir.2021.750541}, DOI={10.3389/fncir.2021.750541},
+  journal={Frontiers in Neural Circuits}, publisher={Frontiers Media SA}, author={Raven,
+  Frank and Aton, Sara J.}, year={2021}, month=sep }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'The Engram''s Dark Horse: How Interneurons Regulate State-Dependent Memory Processing
+    and Plasticity'
+  - Here, we will discuss recent findings related to the roles of interneurons in
+    state-regulated memory processes and synaptic plasticity, and the potential therapeutic
+    implications of understanding these mechanisms.
+  reasoning: Review of interneuron regulation of engram and state-dependent memory.
+    Full text contains no mention of miniscope, miniature microscope, Inscopix or
+    any UCLA tool; the only imaging term is calcium imaging in passing, so the paper
+    does not use, extend, or review the UCLA Miniscope family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:06+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320385+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:06+00:00'
+abstract: Brain states such as arousal and sleep play critical roles in memory encoding,
+  storage, and recall. Recent studies have highlighted the role of engram neurons-populations
+  of neurons activated during learning-in subsequent memory consolidation and recall.
+  These engram populations are generally assumed to be glutamatergic, and the vast
+  majority of data regarding the function of engram neurons have focused on glutamatergic
+  pyramidal or granule cell populations in either the hippocampus, amygdala, or neocortex.
+  Recent data suggest that sleep and wake states differentially regulate the activity
+  and temporal dynamics of engram neurons. Two potential mechanisms for this regulation
+  are either via direct regulation of glutamatergic engram neuron excitability and
+  firing, or via state-dependent effects on interneuron populations-which in turn
+  modulate the activity of glutamatergic engram neurons. Here, we will discuss recent
+  findings related to the roles of interneurons in state-regulated memory processes
+  and synaptic plasticity, and the potential therapeutic implications of understanding
+  these mechanisms.

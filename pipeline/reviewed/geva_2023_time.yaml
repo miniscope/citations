@@ -1,0 +1,83 @@
+doi: 10.1016/j.neuron.2023.05.005
+openalex_id: W4380489569
+pmid: null
+pmcid: null
+title: Time and experience differentially affect distinct aspects of hippocampal representational
+  drift
+authors:
+- first: Nitzan
+  last: Geva
+- first: Daniel
+  last: Deitch
+- first: Alon
+  last: Rubin
+- first: Yaniv
+  last: Ziv
+journal: Neuron
+publication_year: 2023
+publication_date: '2023-06-13'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Geva_2023, title={Time and experience differentially affect
+  distinct aspects of hippocampal representational drift}, volume={111}, ISSN={0896-6273},
+  url={http://dx.doi.org/10.1016/j.neuron.2023.05.005}, DOI={10.1016/j.neuron.2023.05.005},
+  number={15}, journal={Neuron}, publisher={Elsevier BV}, author={Geva, Nitzan and
+  Deitch, Daniel and Rubin, Alon and Ziv, Yaniv}, year={2023}, month=Aug, pages={2357–2366.e5}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.3
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  - Place Cells
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here, we longitudinally recorded large populations of hippocampal neurons in mice
+    while they repeatedly explored two different familiar environments
+  reasoning: Only the abstract is available (no full text on disk). The abstract reports
+    longitudinal hippocampal recordings in mice over weeks but names no miniscope,
+    scope maker or UCLA Miniscope, and there is no Methods text to check the imaging
+    hardware. Ziv lab work is often done with other vendors' scopes, so this stays
+    unsure and goes to the curator for a Methods check.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:05:35+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318122+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:05:35+00:00'
+abstract: 'Hippocampal activity is critical for spatial memory. Within a fixed, familiar
+  environment, hippocampal codes gradually change over timescales of days to weeks-a
+  phenomenon known as representational drift. The passage of time and the amount of
+  experience are two factors that profoundly affect memory. However, thus far, it
+  has remained unclear to what extent these factors drive hippocampal representational
+  drift. Here, we longitudinally recorded large populations of hippocampal neurons
+  in mice while they repeatedly explored two different familiar environments that
+  they visited at different time intervals over weeks. We found that time and experience
+  differentially affected distinct aspects of representational drift: the passage
+  of time drove changes in neuronal activity rates, whereas experience drove changes
+  in the cells'' spatial tuning. Changes in spatial tuning were context specific and
+  largely independent of changes in activity rates. Thus, our results suggest that
+  representational drift is a multi-faceted process governed by distinct neuronal
+  mechanisms.'
+abstract_source: europepmc

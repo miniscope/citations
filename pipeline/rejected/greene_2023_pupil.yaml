@@ -1,0 +1,92 @@
+doi: 10.1117/1.nph.10.4.044302
+openalex_id: W4377565095
+pmid: null
+pmcid: PMC10197144
+title: Pupil engineering for extended depth-of-field imaging in a fluorescence miniscope
+authors:
+- first: J. E.
+  last: Greene
+- first: Yujia
+  last: Xue
+- first: Jeffrey
+  last: Alido
+- first: Alex
+  last: Matlock
+- first: Guorong
+  last: Hu
+- first: Kıvılcım
+  last: Kılıç
+- first: Ian G.
+  last: Davison
+- first: Lei
+  last: Tian
+journal: Neurophotonics
+publication_year: 2023
+publication_date: '2023-05-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.spiedigitallibrary.org/journals/neurophotonics/volume-10/issue-4/044302/Pupil-engineering-for-extended-depth-of-field-imaging-in-a/10.1117/1.NPh.10.4.044302.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Greene_2023, title={Pupil engineering for extended depth-of-field
+  imaging in a fluorescence miniscope}, volume={10}, ISSN={2329-4248}, url={http://dx.doi.org/10.1117/1.nph.10.4.044302},
+  DOI={10.1117/1.nph.10.4.044302}, number={04}, journal={Neurophotonics}, publisher={SPIE-Intl
+  Soc Optical Eng}, author={Greene, Joseph and Xue, Yujia and Alido, Jeffrey and Matlock,
+  Alex and Hu, Guorong and Kiliç, Kivilcim and Davison, Ian and Tian, Lei}, year={2023},
+  month=may, pages={1–18} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.45
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - EDoF-Miniscope is a standalone miniature fluorescence microscope built from off-the-shelf
+    optical components, a custom DOE and 3D-printed housing
+  - it augments the open source miniscope and encourages customizability
+  reasoning: The paper presents EDoF-Miniscope, a standalone Boston University design
+    built from off-the-shelf optics, a custom DOE, a 3D-printed housing and an external
+    CMOS camera. No UCLA Miniscope hardware, DAQ or UCLA citation for the device base
+    appears in Methods; the only link is a generic phrase that the DOE augments 'the
+    open source miniscope', so the UCLA lineage is ambiguous and confidence is low.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:19+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019232+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:19+00:00'
+abstract: 'Significance: Fluorescence head-mounted microscopes, i.e., miniscopes,
+  have emerged as powerful tools to analyze in-vivo neural populations but exhibit
+  a limited depth-of-field (DoF) due to the use of high numerical aperture (NA) gradient
+  refractive index (GRIN) objective lenses. Aim: We present extended depth-of-field
+  (EDoF) miniscope, which integrates an optimized thin and lightweight binary diffractive
+  optical element (DOE) onto the GRIN lens of a miniscope to extend the DoF by 2.8×
+  between twin foci in fixed scattering samples. Approach: We use a genetic algorithm
+  that considers the GRIN lens'' aberration and intensity loss from scattering in
+  a Fourier optics-forward model to optimize a DOE and manufacture the DOE through
+  single-step photolithography. We integrate the DOE into EDoF-Miniscope with a lateral
+  accuracy of 70 μm to produce high-contrast signals without compromising the speed,
+  spatial resolution, size, or weight. Results: We characterize the performance of
+  EDoF-Miniscope across 5- and 10-μm fluorescent beads embedded in scattering phantoms
+  and demonstrate that EDoF-Miniscope facilitates deeper interrogations of neuronal
+  populations in a 100-μm -thick mouse brain sample and vessels in a whole mouse brain
+  sample. Conclusions: Built from off-the-shelf components and augmented by a customizable
+  DOE, we expect that this low-cost EDoF-Miniscope may find utility in a wide range
+  of neural recording applications.'

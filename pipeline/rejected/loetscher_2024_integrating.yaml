@@ -1,0 +1,83 @@
+doi: 10.1016/j.ynstr.2024.100615
+openalex_id: W4391647601
+pmid: null
+pmcid: PMC10874731
+title: Integrating and fragmenting memories under stress and alcohol
+authors:
+- first: Krystian
+  last: Loetscher
+- first: Elizabeth V.
+  last: Goldfarb
+journal: Neurobiology of Stress
+publication_year: 2024
+publication_date: '2024-02-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.ynstr.2024.100615
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Loetscher_2024, title={Integrating and fragmenting memories
+  under stress and alcohol}, volume={30}, ISSN={2352-2895}, url={http://dx.doi.org/10.1016/j.ynstr.2024.100615},
+  DOI={10.1016/j.ynstr.2024.100615}, journal={Neurobiology of Stress}, publisher={Elsevier
+  BV}, author={Loetscher, Krystian B. and Goldfarb, Elizabeth V.}, year={2024}, month=may,
+  pages={100615} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - 'Here, we examine memory integration at multiple levels: linking together the
+    content of an individual experience'
+  - functional neuroimaging studies in humans indicate that threat learning promotes
+    stronger memory
+  reasoning: Narrative review of stress, memory integration and fragmentation, with
+    alcohol as a topic. The full text has no mention of miniscopes, miniature microscopes,
+    Inscopix, Minian or any calcium imaging tool, and the only imaging term is human
+    neuroimaging. It does not engage with the UCLA Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:08:50+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321928+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:08:50+00:00'
+abstract: 'Stress can powerfully influence the way we form memories, particularly
+  the extent to which they are integrated or situated within an underlying spatiotemporal
+  and broader knowledge architecture. These different representations in turn have
+  significant consequences for the way we use these memories to guide later behavior.
+  Puzzlingly, although stress has historically been argued to promote fragmentation,
+  leading to disjoint memory representations, more recent work suggests that stress
+  can also facilitate memory binding and integration. Understanding the circumstances
+  under which stress fosters integration will be key to resolving this discrepancy
+  and unpacking the mechanisms by which stress can shape later behavior. Here, we
+  examine memory integration at multiple levels: linking together the content of an
+  individual experience, threading associations between related but distinct events,
+  and binding an experience into a pre-existing schema or sense of causal structure.
+  We discuss neural and cognitive mechanisms underlying each form of integration as
+  well as findings regarding how stress, aversive learning, and negative affect can
+  modulate each. In this analysis, we uncover that stress can indeed promote each
+  level of integration. We also show how memory integration may apply to understanding
+  effects of alcohol, highlighting extant clinical and preclinical findings and opportunities
+  for further investigation. Finally, we consider the implications of integration
+  and fragmentation for later memory-guided behavior, and the importance of understanding
+  which type of memory representation is potentiated in order to design appropriate
+  interventions.'

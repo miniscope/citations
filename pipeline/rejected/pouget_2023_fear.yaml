@@ -1,0 +1,71 @@
+doi: 10.1038/s41593-023-01292-w
+openalex_id: W4362663615
+pmid: null
+pmcid: null
+title: Fear memory engram is the mind-killer
+authors:
+- first: Clément
+  last: Pouget
+- first: Gisella
+  last: Vetere
+journal: Nature Neuroscience
+publication_year: 2023
+publication_date: '2023-04-06'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://hal.science/hal-04065161/document
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Pouget_2023, title={Fear memory engram is the mind-killer},
+  volume={26}, ISSN={1546-1726}, url={http://dx.doi.org/10.1038/s41593-023-01292-w},
+  DOI={10.1038/s41593-023-01292-w}, number={5}, journal={Nature Neuroscience}, publisher={Springer
+  Science and Business Media LLC}, author={Pouget, Clément and Vetere, Gisella}, year={2023},
+  month=Apr, pages={729–731} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: opinion
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Fear & Anxiety
+  - Prefrontal Cortex
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Stegemann et al have unraveled a long-lasting role for fear engrams in future
+    pain perception.
+  - two different events have a higher chance of recruiting overlapping ensemble activity
+    if they happen closer in time13,14.
+  reasoning: Nature Neuroscience News & Views on Stegemann et al. about fear engrams
+    and chronic pain. The full text contains no miniscope, UCLA, Inscopix or other
+    imaging-tool mention. The only link to the seed paper Cai et al. 2016 is a reference
+    cited for the general idea that temporally close memories share ensembles, which
+    is scientific context only.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:49+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325770+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:10:49+00:00'
+abstract: Stegemann et al. have unraveled a long-lasting role for fear engrams in
+  future pain perception. Prefrontal pain and fear representations become entangled
+  following a fearful event. As subsequent painful experiences also reactivate the
+  fear network, silencing the fear engram alone can alleviate both tonic pain and
+  hypersensitivity in chronic pain.
+abstract_source: semanticscholar

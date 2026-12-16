@@ -1,0 +1,89 @@
+doi: 10.1038/s41380-021-01181-3
+openalex_id: W3169207578
+pmid: null
+pmcid: PMC9190069
+title: Application of optogenetics and in vivo imaging approaches for elucidating
+  the neurobiology of addiction
+authors:
+- first: Casey R.
+  last: Vickstrom
+- first: Shana Terai
+  last: Snarrenberg
+- first: Vladislav
+  last: Friedman
+- first: Qing-song
+  last: Liu
+journal: Molecular Psychiatry
+publication_year: 2021
+publication_date: '2021-06-18'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.ncbi.nlm.nih.gov/pmc/articles/9190069
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Vickstrom_2021, title={Application of optogenetics and in vivo
+  imaging approaches for elucidating the neurobiology of addiction}, volume={27},
+  ISSN={1476-5578}, url={http://dx.doi.org/10.1038/s41380-021-01181-3}, DOI={10.1038/s41380-021-01181-3},
+  number={1}, journal={Molecular Psychiatry}, publisher={Springer Science and Business
+  Media LLC}, author={Vickstrom, Casey R. and Snarrenberg, Shana Terai and Friedman,
+  Vladislav and Liu, Qing-song}, year={2021}, month=jun, pages={640–651} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: review
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Optogenetics
+  proposed_keywords: []
+  tools_identified:
+  - miniscope (maker unnamed)
+  - Inscopix nVoke
+  evidence:
+  - Commercial products and open-source designs have been developed with various specifications
+    customized to different applications, including wired and wireless models (for
+    a comparison, see ref. [ 98 ]).
+  - Finally, the Inscopix nVoke miniscope (Palo Alto, CA, USA) offers integrated optogenetic
+    manipulation capability to confirm causal links in neural circuits [ 104 ].
+  - Miniscopes use gradient-index (GRIN) lenses to image hundreds of cells at single-cell
+    resolution in behaving animals [ 78 ].
+  reasoning: 'Narrative review of optogenetics, miniscope and fiber photometry in
+    addiction research. The miniscope material is generic: it does not name the UCLA
+    Miniscope or any UCLA-lineage scope, and the only named device is the commercial
+    Inscopix nVoke. Open-source designs appear only in passing, with Aharoni and Hoogland
+    2019 cited as a comparison, so the review does not engage the project.'
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:35+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374177+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:13:35+00:00'
+abstract: The neurobiology of addiction has been an intense topic of investigation
+  for more than 50 years. Over this time, technological innovation in methods for
+  studying brain function rapidly progressed, leading to increasingly sophisticated
+  experimental approaches. To understand how specific brain regions, cell types, and
+  circuits are affected by drugs of abuse and drive behaviors characteristic of addiction,
+  it is necessary both to observe and manipulate neural activity in addiction-related
+  behavioral paradigms. In pursuit of this goal, there have been several key technological
+  advancements in in vivo imaging and neural circuit modulation in recent years, which
+  have shed light on the cellular and circuit mechanisms of addiction. Here we discuss
+  some of these key technologies, including circuit modulation with optogenetics,
+  in vivo imaging with miniaturized single-photon microscopy (miniscope) and fiber
+  photometry, and how the application of these technologies has garnered novel insights
+  into the neurobiology of addiction.
+abstract_source: europepmc

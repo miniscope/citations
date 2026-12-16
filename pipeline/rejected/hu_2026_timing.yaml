@@ -1,0 +1,79 @@
+doi: 10.1523/jneurosci.0273-25.2025
+openalex_id: W7125941419
+pmid: null
+pmcid: PMC12940454
+title: Timing and Convergence of Ensemble Activity Govern Auditory Thalamocortical
+  Transmission
+authors:
+- first: Congcong
+  last: Hu
+- first: Andrea R.
+  last: Hasenstaub
+- first: Christoph E.
+  last: Schreiner
+journal: Journal of Neuroscience
+publication_year: 2026
+publication_date: '2026-01-28'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC12940454/
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Hu_2026, title={Timing and Convergence of Ensemble Activity
+  Govern Auditory Thalamocortical Transmission}, volume={46}, ISSN={1529-2401}, url={http://dx.doi.org/10.1523/jneurosci.0273-25.2025},
+  DOI={10.1523/jneurosci.0273-25.2025}, number={8}, journal={The Journal of Neuroscience},
+  publisher={Society for Neuroscience}, author={Hu, Congcong and Hasenstaub, Andrea
+  R. and Schreiner, Christoph E.}, year={2026}, month=Jan, pages={e0273252025} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Electrophysiology
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We investigated the effects of ensemble activity in the medial geniculate body
+    (MGB) on the activation of neurons in the primary auditory cortex (A1) in female
+    rats.
+  - MGB ensembles synchronized within narrow time windows more effectively induced
+    A1 responses than single neurons or ensembles defined in broader time windows.
+  reasoning: The full-text file holds only the PMC front matter and abstract, with
+    no Methods. The abstract describes extracellular recordings of thalamocortical
+    ensemble activity in female rats (MGB to A1), with no miniscope, UCLA or other
+    miniature microscope mentioned. The paper does not use or extend the tools.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:06:50+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326642+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:06:50+00:00'
+abstract: Coordinated neuronal activity plays an important role in information processing
+  and transmission in the brain. While ensembles' activity provides a more specific
+  and less noisy version of sensory stimulus information than single neurons, their
+  role in information transmission in the auditory pathway remains unclear. We investigated
+  the effects of ensemble activity in the medial geniculate body (MGB) on the activation
+  of neurons in the primary auditory cortex (A1) in female rats. MGB ensembles synchronized
+  within narrow time windows more effectively induced A1 responses than single neurons
+  or ensembles defined in broader time windows. This was facilitated by the convergence
+  of ensemble inputs onto target neurons. Transmission efficacy was higher for narrow-spiking
+  (NS) A1 neurons compared with broad-spiking (BS) neurons. Cortical UP states in
+  isolation had no discernable effect on the transmission efficacy of thalamic cNEs.
+  These findings highlight neuronal ensembles as focal functional units that enhance
+  information transmission in the brain.

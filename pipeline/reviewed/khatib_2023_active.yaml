@@ -1,0 +1,85 @@
+doi: 10.1016/j.neuron.2023.05.014
+openalex_id: W4380489692
+pmid: null
+pmcid: null
+title: Active experience, not time, determines within-day representational drift in
+  dorsal CA1
+authors:
+- first: Dorgham
+  last: Khatib
+- first: Aviv
+  last: Ratzon
+- first: Mariell
+  last: Sellevoll
+- first: Omri
+  last: Barak
+- first: Genela
+  last: Morris
+- first: Dori
+  last: Derdikman
+journal: Neuron
+publication_year: 2023
+publication_date: '2023-06-13'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Khatib_2023, title={Active experience, not time, determines
+  within-day representational drift in dorsal CA1}, volume={111}, ISSN={0896-6273},
+  url={http://dx.doi.org/10.1016/j.neuron.2023.05.014}, DOI={10.1016/j.neuron.2023.05.014},
+  number={15}, journal={Neuron}, publisher={Elsevier BV}, author={Khatib, Dorgham
+  and Ratzon, Aviv and Sellevoll, Mariell and Barak, Omri and Morris, Genela and Derdikman,
+  Dori}, year={2023}, month=Aug, pages={2348–2356.e4} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.3
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Place Cells
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We compared the within-day stability of place cells' representations in dorsal
+    CA1 of the hippocampus of mice traversing two similar, familiar tracks for different
+    durations.
+  reasoning: Only the title and abstract are available; no full text is on disk. The
+    abstract compares place-cell representational drift in dorsal CA1 across two tracks
+    and names no miniscope, UCLA tool or other imaging method, so there is no evidence
+    of tool use.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:22+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.318517+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:07:22+00:00'
+abstract: Memories of past events can be recalled long after the event, indicating
+  stability. But new experiences are also integrated into existing memories, indicating
+  plasticity. In the hippocampus, spatial representations are known to remain stable
+  but have also been shown to drift over long periods of time. We hypothesized that
+  experience, more than the passage of time, is the driving force behind representational
+  drift. We compared the within-day stability of place cells' representations in dorsal
+  CA1 of the hippocampus of mice traversing two similar, familiar tracks for different
+  durations. We found that the more time the animals spent actively traversing the
+  environment, the greater the representational drift, regardless of the total elapsed
+  time between visits. Our results suggest that spatial representation is a dynamic
+  process, related to the ongoing experiences within a specific context, and is related
+  to memory update rather than to passive forgetting.
+abstract_source: europepmc

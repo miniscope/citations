@@ -1,0 +1,59 @@
+doi: 10.1038/s41583-020-0301-7
+openalex_id: W3022915132
+pmid: null
+pmcid: null
+title: Illuminating dendritic function with computational models
+authors:
+- first: Panayiota
+  last: Poirazi
+- first: Athanasia
+  last: Papoutsi
+journal: Nature reviews. Neuroscience
+publication_year: 2020
+publication_date: '2020-05-11'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Poirazi_2020, title={Illuminating dendritic function with computational
+  models}, volume={21}, ISSN={1471-0048}, url={http://dx.doi.org/10.1038/s41583-020-0301-7},
+  DOI={10.1038/s41583-020-0301-7}, number={6}, journal={Nature Reviews Neuroscience},
+  publisher={Springer Science and Business Media LLC}, author={Poirazi, Panayiota
+  and Papoutsi, Athanasia}, year={2020}, month=may, pages={303–321} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Illuminating dendritic function with computational models
+  reasoning: Review of computational models of dendritic function (Nature Reviews
+    Neuroscience). No full text or abstract is available locally, only the title,
+    and nothing in the title links it to UCLA Miniscope tools, so it appears to cite
+    the seed work for scientific context only. Confidence is capped because the verdict
+    rests on the title alone.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:10:47+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373221+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:10:47+00:00'

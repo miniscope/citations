@@ -1,0 +1,75 @@
+doi: 10.1016/j.pnpbp.2022.110601
+openalex_id: W4285097874
+pmid: null
+pmcid: null
+title: 'The hippocampus in stress susceptibility and resilience: Reviewing molecular
+  and functional markers'
+authors:
+- first: Amanda
+  last: Larosa
+- first: Tak Pan
+  last: Wong
+journal: Progress in Neuro-Psychopharmacology and Biological Psychiatry
+publication_year: 2022
+publication_date: '2022-07-13'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://escholarship.mcgill.ca/concern/articles/6d5702725
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Larosa_2022, title={The hippocampus in stress susceptibility
+  and resilience: Reviewing molecular and functional markers}, volume={119}, ISSN={0278-5846},
+  url={http://dx.doi.org/10.1016/j.pnpbp.2022.110601}, DOI={10.1016/j.pnpbp.2022.110601},
+  journal={Progress in Neuro-Psychopharmacology and Biological Psychiatry}, publisher={Elsevier
+  BV}, author={Larosa, Amanda and Wong, Tak Pan}, year={2022}, month=Dec, pages={110601}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Longitudinal designs are needed to examine the impact of chronic stress on hippocampal
+    activity, for example using calcium imaging or functional magnetic resonance imaging.
+  reasoning: Review of hippocampal molecular and functional markers of stress susceptibility
+    and resilience. The full text contains no mention of miniscopes, UCLA Miniscope,
+    Inscopix, or any tool alias; the only imaging references concern other groups'
+    work or generic future use of calcium imaging.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:58+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319074+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:07:58+00:00'
+abstract: Understanding the individual variability that comes with the likelihood
+  of developing stress-related psychopathologies is of paramount importance when addressing
+  mechanisms of their neurobiology. This article focuses on the hippocampus as a region
+  that is highly influenced by chronic stress exposure and that has strong ties to
+  the development of related disorders, such as depression and post-traumatic stress
+  disorder. We first outline three commonly used animal models that have been used
+  to separate animals into susceptible and resilient cohorts. Next, we review molecular
+  and functional hippocampal markers of susceptibility and resilience. We propose
+  that the hippocampus plays a crucial role in the differences in the processing and
+  storage of stress-related information in animals with different stress susceptibilities.
+  These hippocampal markers not only help us attain a more comprehensive understanding
+  of the various facets of stress-related pathophysiology, but also could be targeted
+  for the development of new treatments.
+abstract_source: europepmc

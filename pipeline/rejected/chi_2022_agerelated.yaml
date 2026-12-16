@@ -1,0 +1,84 @@
+doi: 10.1016/j.bandc.2022.105877
+openalex_id: W4229030177
+pmid: null
+pmcid: null
+title: Age-related volumetric alterations in hippocampal subiculum region are associated
+  with reduced retention of the “when” memory component
+authors:
+- first: Chia-Hsing
+  last: Chi
+- first: Fu‐Chi
+  last: Yang
+- first: Yu‐Ling
+  last: Chang
+journal: Brain and Cognition
+publication_year: 2022
+publication_date: '2022-05-05'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Chi_2022, title={Age-related volumetric alterations in hippocampal
+  subiculum region are associated with reduced retention of the “when” memory component},
+  volume={160}, ISSN={0278-2626}, url={http://dx.doi.org/10.1016/j.bandc.2022.105877},
+  DOI={10.1016/j.bandc.2022.105877}, journal={Brain and Cognition}, publisher={Elsevier
+  BV}, author={Chi, Chia-Hsing and Yang, Fu-Chi and Chang, Yu-Ling}, year={2022},
+  month=jul, pages={105877} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  - Aging
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - A total of 60 older and younger adults completed the Logical Memory test.
+  - The measurements of the volumes of the hippocampal subfields were obtained.
+  reasoning: Human study of age-related hippocampal subfield volumes and verbal episodic
+    memory (Logical Memory test) in 60 older and younger adults. No miniscope, UCLA
+    Miniscope or other tool is mentioned in the abstract, and no full text was available.
+    Cites no tool-related work, so it is unrelated.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:57:34+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320910+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:57:34+00:00'
+abstract: Although age-related differences in episodic memory function are well established,
+  the differential reduction in fine-grain memory components and its underlying hippocampal
+  mechanism remains unclear. Hence, the current study investigated, first, age-related
+  differences in the recollection of the four components (who, when, where, and what)
+  of verbal episodic memory and, second, these components' associations with volumetric
+  alterations in the hippocampal subfields. A total of 60 older and younger adults
+  completed the Logical Memory test. The measurements of the volumes of the hippocampal
+  subfields were obtained. The results revealed that older age was associated with
+  poorer learning performance for when, where, and what components but not for who
+  component; the reduced learning scores were differentially correlated with the age-related
+  regional vulnerability of the dentate gyrus, CA1 subfield, and subiculum. The age-related
+  vulnerability in the retention of the when component was associated with smaller
+  subiculum, CA1, CA4, and dentate gyrus, but a reduction in the subiculum alone mediated
+  the inverse relationship between age and the retention score for the when component.
+  Our findings underscore the value of differentiating between memory components in
+  evaluations of verbal contextual episodic memory which allows the analyst to examine
+  aging-related associations between subtle cognitive changes and hippocampal substructures.
+abstract_source: europepmc

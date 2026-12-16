@@ -1,0 +1,89 @@
+doi: 10.1016/j.cub.2023.07.042
+openalex_id: W4385841209
+pmid: null
+pmcid: PMC10524918
+title: Engram stability and maturation during systems consolidation
+authors:
+- first: Ron
+  last: Refaeli
+- first: Tirzah
+  last: Kreisel
+- first: Maya
+  last: Groysman
+- first: Adar
+  last: Adamsky
+- first: Inbal
+  last: Goshen
+journal: Current Biology
+publication_year: 2023
+publication_date: '2023-08-15'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S0960982223009818/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Refaeli_2023, title={Engram stability and maturation during
+  systems consolidation}, volume={33}, ISSN={0960-9822}, url={http://dx.doi.org/10.1016/j.cub.2023.07.042},
+  DOI={10.1016/j.cub.2023.07.042}, number={18}, journal={Current Biology}, publisher={Elsevier
+  BV}, author={Refaeli, Ron and Kreisel, Tirzah and Groysman, Maya and Adamsky, Adar
+  and Goshen, Inbal}, year={2023}, month=sep, pages={3942–3950.e3} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Engrams
+  - Memory
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - By applying transgenic approaches for ensemble identification, CLARITY, retro-AAV,
+    and pseudo-rabies virus for circuit mapping, and chemogenetics for functional
+    interrogation, we addressed the dynamics of recent and remote CA1 ensembles.
+  - Engram stability and maturation during systems consolidation
+  reasoning: Full text was grepped for Miniscope, miniature microscope, Inscopix,
+    UCLA, open-source and calcium imaging terms with no hits. The Methods use transgenic
+    ensemble tagging, CLARITY, retro-AAV, pseudorabies circuit mapping and chemogenetics,
+    not the UCLA Miniscope, so the paper only cites the seed paper for engram context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:14+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319206+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:11:14+00:00'
+abstract: 'Remote memories play an important role in how we perceive the world, and
+  they are rooted throughout the brain in "engrams": ensembles of cells that are formed
+  during acquisition. Upon their reactivation, a specific memory can be recalled.1,2,3,4,5,6,7,8,9,10,11,12
+  Many studies have focused on the ensembles in CA1 of the hippocampus and the anterior
+  cingulate cortex (ACC). However, the evolution of these components during systems''
+  consolidation has not yet been comprehensively addressed.13,14,15,16 By applying
+  transgenic approaches for ensemble identification, CLARITY, retro-AAV, and pseudo-rabies
+  virus for circuit mapping, and chemogenetics for functional interrogation, we addressed
+  the dynamics of recent and remote CA1 ensembles. We expected both stability (as
+  they represent the same memory) and maturation (over time). Indeed, we found that
+  CA1 engrams remain stable between recent and remote recalls, and the inhibition
+  of engrams for recent recall during remote recall functionally impairs memory. We
+  also found that new cells in the remote recall engram in the CA1 are not added randomly
+  during maturation but differ according to their connections. First, we show in two
+  ways that the anterograde CA1 → ACC engram cell projection grows larger. Finally,
+  in the retrograde projections, the ACC reduces input to CA1 engram cells, whereas
+  input from the entorhinal cortex and paraventricular nucleus of the thalamus increases.
+  Our results shine fresh light on systems'' consolidation by providing a deeper understanding
+  of engram stability and maturation in the transition from recent to remote memory.'

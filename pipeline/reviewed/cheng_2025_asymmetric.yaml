@@ -1,0 +1,117 @@
+doi: 10.1101/2025.08.27.672249
+openalex_id: W4413875355
+pmid: null
+pmcid: PMC12407837
+title: Asymmetric Social Representations in the Prefrontal Cortex for Cooperative
+  Behavior
+authors:
+- first: Yuan‐Tso
+  last: Cheng
+- first: Yusi
+  last: Chen
+- first: M. K.
+  last: Kwak
+- first: Ross P.
+  last: Kempner
+- first: Rudramani
+  last: Singha
+- first: James L.
+  last: Winslow
+- first: Runqi
+  last: Liu
+- first: Umais
+  last: Khan
+- first: Tessa
+  last: Spangler
+- first: Abdul Wali
+  last: Khan
+- first: Talmo
+  last: Pereira
+- first: Matthew R
+  last: Whiteway
+- first: Evan
+  last: Schaffer
+- first: Nuttida
+  last: Rungratsameetaweemana
+- first: Nan
+  last: Yang
+- first: H.
+  last: Wu
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2025
+publication_date: '2025-08-31'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2025/08/31/2025.08.27.672249.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Cheng_2025, title={Asymmetric Social Representations in the
+  Prefrontal Cortex for Cooperative Behavior}, url={http://dx.doi.org/10.1101/2025.08.27.672249},
+  DOI={10.1101/2025.08.27.672249}, publisher={openRxiv}, author={Cheng, Yuan and Chen,
+  Yusi and Kwak, Myungji and Kempner, Ross P. and Singha, Rudramani and Winslow, Jared
+  and Liu, Runqi and Khan, Umais and Spangler, Tessa and Khan, Alvi and Pereira, Talmo
+  and Whiteway, Matthew and Schaffer, Evan S. and Rungratsameetaweemana, Nuttida and
+  Yang, Nan and Wu, Herbert Zheng}, year={2025}, month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.85
+  paper_type: science
+  suggested_project: Miniscope DAQ
+  suggested_keywords:
+  - Calcium Imaging
+  - Social Behavior
+  - Prefrontal Cortex
+  - Freely-Behaving
+  proposed_keywords: []
+  tools_identified:
+  - Miniscope DAQ
+  - Miniscope (version not stated)
+  evidence:
+  - Calcium imaging data were acquired using the Miniscope DAQ system and synchronized
+    with behavioral video recordings.
+  - A Miniscope 67 pre-mounted on a fixed baseplate, was positioned above the lens
+  reasoning: Full text (PMC) Methods record mPFC calcium imaging in freely moving
+    mice with a GRIN lens and a Miniscope cited to Cai et al. 2016 (the seed paper),
+    and data acquired with the Miniscope DAQ system. The version is not named, so
+    no V3 or V4 tag is applied. The Miniscope DAQ is the UCLA open-source acquisition
+    system, so the paper uses the tool for its experiments.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:57:55+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.325145+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T16:57:55+00:00'
+published_doi: null
+abstract: Cooperation is a hallmark of social species, enabling individuals to achieve
+  goals that are unattainable alone. Across species, cooperative behaviors are often
+  organized by distinct social roles such as leaders and followers, yet the neural
+  mechanisms supporting such role-based coordination remain elusive. Here we introduce
+  a new paradigm for studying cooperation in mice, where pairs of animals engage in
+  a joint spatial foraging task that naturally gives rise to stable leader-follower
+  roles predictive of learning speed. Disruption of medial prefrontal cortex (mPFC)
+  activity, particularly in followers, impairs cooperation and induces reciprocal
+  shifts in how animals weigh self- and partner-related cues for decision-making.
+  Calcium imaging reveals that mPFC encodes both leadership dynamics and an egocentric
+  social value map of the partner’s position, each in an asymmetric, role-specific
+  manner. Combining this behavior with a novel multi-agent inverse reinforcement learning
+  framework, we identify latent value functions that guide cooperative decisions and
+  are decodable from mPFC activity. These findings uncover fundamental neural computations
+  that support cooperation, revealing how social roles shape decision-making in real
+  time. Our work opens new avenues for investigating the cellular and circuit basis
+  of social cognition and collective behavior.
+abstract_source: europepmc

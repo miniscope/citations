@@ -1,0 +1,78 @@
+doi: 10.1016/j.neures.2022.07.010
+openalex_id: W4289527127
+pmid: null
+pmcid: null
+title: Memory-related neurophysiological mechanisms in the hippocampus underlying
+  stress susceptibility
+authors:
+- first: Nahoko
+  last: Kuga
+- first: Takuya
+  last: Sasaki
+journal: Neuroscience Research
+publication_year: 2022
+publication_date: '2022-08-02'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.neures.2022.07.010
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Kuga_2025, title={Memory-related neurophysiological mechanisms
+  in the hippocampus underlying stress susceptibility}, volume={211}, ISSN={0168-0102},
+  url={http://dx.doi.org/10.1016/j.neures.2022.07.010}, DOI={10.1016/j.neures.2022.07.010},
+  journal={Neuroscience Research}, publisher={Elsevier BV}, author={Kuga, Nahoko and
+  Sasaki, Takuya}, year={2025}, month=Feb, pages={3–9} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: review
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This review mainly describes how memory-related neurophysiological mechanisms
+    in the hippocampus and their interactions with other related brain regions are
+    involved in the regulation of stress susceptibility
+  - Accumulating evidence from both clinical and animal studies has demonstrated that
+    such biased memory processing could be triggered by the hippocampus
+  reasoning: Abstract-only review (no full text fetched) on hippocampal memory-related
+    neurophysiology and stress susceptibility. Neither the abstract nor the metadata
+    names a Miniscope, UCLA lineage, Minian or any other tracked tool, so there is
+    no visible connection to the tools. Confidence is moderate because the Methods
+    and review body were not available to check for a miniscope discussion.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:07:44+00:00'
+stage: reviewed
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321804+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:07:44+00:00'
+abstract: Stress-induced psychiatric symptoms, such as increased anxiety, decreased
+  sociality, and depression, differ considerably across individuals. The cognitive
+  model of depression proposes that biased negative memory is a crucial determinant
+  in the development of mental stress-induced disorders. Accumulating evidence from
+  both clinical and animal studies has demonstrated that such biased memory processing
+  could be triggered by the hippocampus, a region well known to be involved in declarative
+  memories. This review mainly describes how memory-related neurophysiological mechanisms
+  in the hippocampus and their interactions with other related brain regions are involved
+  in the regulation of stress susceptibility and discusses potential interventions
+  to prevent and treat stress-related psychiatric symptoms. Further neurophysiological
+  insights based on memory mechanisms are expected to devise personalized prevention
+  and therapy to confer stress resilience.
