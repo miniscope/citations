@@ -1,0 +1,127 @@
+doi: 10.1038/s41467-024-50306-z
+openalex_id: W4401011765
+pmid: null
+pmcid: PMC11282286
+title: Demixing fluorescence time traces transmitted by multimode fibers
+authors:
+- first: Caio Vaz
+  last: Rimoli
+- first: Claudio
+  last: Moretti
+- first: Fernando
+  last: Soldevila
+- first: Enora
+  last: Brémont
+- first: Cathie
+  last: Ventalon
+- first: Sylvain
+  last: Gigan
+journal: Nature Communications
+publication_year: 2024
+publication_date: '2024-07-26'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-024-50306-z.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Rimoli_2024, title={Demixing fluorescence time traces transmitted
+  by multimode fibers}, volume={15}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-024-50306-z},
+  DOI={10.1038/s41467-024-50306-z}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Rimoli, Caio Vaz and Moretti, Claudio and
+  Soldevila, Fernando and Brémont, Enora and Ventalon, Cathie and Gigan, Sylvain},
+  year={2024}, month=jul }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.8
+  paper_type: methods
+  suggested_project: Miniscope V4
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified:
+  - Miniscope V4
+  evidence:
+  - we demonstrate that the inexpensive and commercially available open-source miniscope
+    (Open Ephys Miniscope-v4.4) has already enough sensitivity and illumination power
+    to detect the typical intricated patterns of short MMFs
+  - we investigated if an inexpensive miniscope (Open Ephys Miniscope-v.4.4) coupled
+    with a MMF would have enough sensitivity
+  reasoning: Proposes MiniDART, coupling a short multimode fiber to an Open Ephys
+    Miniscope-v4.4 and testing its sensitivity in vitro, so it uses and extends a
+    Miniscope V4. Experiments are bench-based (no animals), and the UCLA lineage is
+    inferred from the V4 naming and the Aharoni and Hoogland citation.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T17:15:18+00:00'
+  history:
+  - status: done
+    related_to_project: true
+    confidence: 0.7
+    paper_type: methods
+    suggested_project: Miniscope V4
+    suggested_keywords:
+    - Open-Source
+    proposed_keywords: []
+    tools_identified:
+    - Miniscope V4 (Open Ephys Miniscope-v4.4)
+    evidence:
+    - the inexpensive and commercially available open-source miniscope (Open Ephys
+      Miniscope-v4.4) has already enough sensitivity and illumination power to detect
+      the typical intricated patterns of short MMFs
+    - Both the multimode fiber and the miniscope (Open Ephys Miniscope-v4.4) are affordable
+      and available in the market to carry out experiments in living mice.
+    reasoning: The paper couples a low-cost open-source miniscope (Open Ephys Miniscope-v4.4)
+      to a short multimode fiber (the MiniDART concept) and tests whether it has enough
+      sensitivity to image fluorescence patterns, so it uses and extends a UCLA-lineage
+      Miniscope V4 design. The UCLA lineage is inferred from the Open Ephys V4 naming
+      and the Aharoni and Hoogland open-source miniscope citation, not stated outright,
+      so confidence is moderate.
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T17:11:34+00:00'
+stage: approved
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321248+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:11:34+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:15:18+00:00'
+- stage: approved
+  timestamp: '2026-12-16T17:32:37+00:00'
+  by: curator
+abstract: 'Optical methods based on thin multimode fibers (MMFs) are promising tools
+  for measuring neuronal activity in deep brain regions of freely moving mice thanks
+  to their small diameter. However, current methods are limited: while fiber photometry
+  provides only ensemble activity, imaging techniques using of long multimode fibers
+  are very sensitive to bending and have not been applied to unrestrained rodents
+  yet. Here, we demonstrate the fundamentals of a new approach using a short MMF coupled
+  to a miniscope. In proof-of-principle in vitro experiments, we disentangled spatio-temporal
+  fluorescence signals from multiple fluorescent sources transmitted by a thin (200
+  µm) and short (8 mm) MMF, using a general unconstrained non-negative matrix factorization
+  algorithm directly on the raw video data. Furthermore, we show that low-cost open-source
+  miniscopes have sufficient sensitivity to image the same fluorescence patterns seen
+  in our proof-of-principle experiment, suggesting a new avenue for novel minimally
+  invasive deep brain studies using multimode fibers in freely behaving mice.'
+curation:
+  decision: approve
+  by: daharoni
+  at: '2026-12-16T17:32:37+00:00'
+  project: Miniscope V4
+  paper_type: Methods
+  keywords: []
+  note: null
+  was_stage: reviewed

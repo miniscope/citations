@@ -1,0 +1,108 @@
+doi: 10.1101/474510
+openalex_id: W2900597814
+pmid: null
+pmcid: null
+title: Emergence of stable sensory and dynamic temporal representations in the hippocampus
+  during working memory
+authors:
+- first: Jiannis
+  last: Taxidis
+- first: Eftychios A.
+  last: Pnevmatikakis
+- first: Apoorva L.
+  last: Mylavarapu
+- first: Jagmeet
+  last: Arora
+- first: Kian D.
+  last: Samadian
+- first: Emily A.
+  last: Hoffberg
+- first: Peyman
+  last: Golshani
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2018
+publication_date: '2018-11-20'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2018/11/20/474510.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Taxidis_2018, title={Emergence of stable sensory and dynamic
+  temporal representations in the hippocampus during working memory}, url={http://dx.doi.org/10.1101/474510},
+  DOI={10.1101/474510}, publisher={openRxiv}, author={Taxidis, Jiannis and Pnevmatikakis,
+  Eftychios and Mylavarapu, Apoorva L. and Arora, Jagmeet S. and Samadian, Kian D.
+  and Hoffberg, Emily A. and Golshani, Peyman}, year={2018}, month=Nov }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Two-Photon
+  - Hippocampus
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using two-photon calcium imaging, we recorded CA1 pyramidal populations across
+    multiple days, while mice learned and performed an olfactory, delayed, working-memory
+    task.
+  reasoning: Abstract-only review (no full text fetched). The study uses two-photon
+    calcium imaging of CA1 in head-fixed mice performing an olfactory working-memory
+    task, with no mention of a UCLA Miniscope, miniscope or any tool in the family.
+    It cites the seed paper (Cai et al. 2016) only for hippocampal sequence context,
+    so it is unrelated; confidence is moderate because Methods were not checked.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:12:46+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.323528+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:12:46+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:42:12+00:00'
+  by: curator
+published_doi: null
+abstract: Hippocampal networks form maps of experience through spiking sequences that
+  encode sensory cues, space or time. But whether distinct rules govern the emergence,
+  stability and plasticity of externally driven and internally-generated representations
+  remains unclear. Using two-photon calcium imaging, we recorded CA1 pyramidal populations
+  across multiple days, while mice learned and performed an olfactory, delayed, working-memory
+  task. We observed anatomically intermixed spiking sequences, comprised of ‘odor-cells’
+  encoding olfactory cues, followed by ‘time-cells’ encoding odor-specific delay time-points.
+  Odor-cells were reliably activated across trials and retained stable fields over
+  days and different delays. In contrast, time-cells exhibited sparse, unreliable
+  activation and labile fields that remapped over days and extended delays. Moreover,
+  the number of odor-cells remained stable, whereas time-cells increased over days
+  during learning of the task, but not during passive exposure. Therefore, multi-modal
+  representations with distinct learning-related dynamics and stability can co-exist
+  in CA1, likely driven by different neurophysiological and plasticity mechanisms.
+abstract_source: europepmc
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:42:12+00:00'
+  project: ''
+  paper_type: null
+  keywords:
+  - Calcium Imaging
+  - Two-Photon
+  - Memory
+  - Hippocampus
+  note: null
+  was_stage: reviewed

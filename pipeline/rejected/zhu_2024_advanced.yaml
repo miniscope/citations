@@ -1,0 +1,95 @@
+doi: 10.1002/brx2.70009
+openalex_id: W4405383711
+pmid: null
+pmcid: null
+title: Advanced flexible brain‐computer interfaces and devices for the exploration
+  of neural dynamics
+authors:
+- first: Pancheng
+  last: Zhu
+- first: Mengxia
+  last: Yu
+- first: Mingzheng
+  last: Wu
+- first: Yiyuan
+  last: Yang
+journal: Brain‐X
+publication_year: 2024
+publication_date: '2024-12-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/brx2.70009
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zhu_2024, title={Advanced flexible brain‐computer interfaces
+  and devices for the exploration of neural dynamics}, volume={2}, ISSN={2835-3153},
+  url={http://dx.doi.org/10.1002/brx2.70009}, DOI={10.1002/brx2.70009}, number={4},
+  journal={Brain‐X}, publisher={Wiley}, author={Zhu, Pancheng and Yu, Mengxia and
+  Wu, Mingzheng and Yang, Yiyuan}, year={2024}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This perspective paper examines how flexible neural interfaces overcome the limitations
+    of traditional neurotechnology
+  - These technologies enable unprecedented investigations into the causal relationships
+    between neural dynamics and behaviors in freely moving subjects
+  reasoning: Perspective on flexible brain-computer interfaces and neural devices
+    in general, with no mention of miniscopes or any UCLA Miniscope tool in the abstract.
+    Only the abstract was available (no full text), and it names no miniature microscope,
+    so this is judged unrelated from the abstract alone.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:14:58+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.321264+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:14:58+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:42:14+00:00'
+  by: curator
+abstract: The rapid advancement of flexible neural interfaces and devices is revolutionizing
+  our ability to explore the neural foundations of consciousness, intelligence, and
+  behavior. Cutting‐edge developments in materials science and system‐level integration
+  are significantly enhancing the spatiotemporal resolution of neural signal acquisition
+  and modulation, paving the way for next‐generation brain‐computer interfaces. These
+  technologies enable unprecedented investigations into the causal relationships between
+  neural dynamics and behaviors in freely moving subjects, offering new insights into
+  various neurocognitive domains. The integration of artificial intelligence and brain
+  organoids with neuroscience research promises to further decode complex neural signals,
+  deepening our understanding of multilevel neural dynamics. Beyond their scientific
+  implications, these innovations also offer transformative possibilities for the
+  diagnosis, treatment, and management of neurological and psychiatric disorders.
+  This perspective paper examines how flexible neural interfaces overcome the limitations
+  of traditional neurotechnology, their potential impact on neural research, and their
+  promising applications in treating neurological and psychiatric disorders, while
+  also considering the ethical implications and future challenges in this rapidly
+  evolving field.
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:42:14+00:00'
+  project: ''
+  paper_type: null
+  keywords: []
+  note: null
+  was_stage: reviewed

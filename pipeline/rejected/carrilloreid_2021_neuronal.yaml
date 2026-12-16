@@ -1,0 +1,88 @@
+doi: 10.1016/j.semcdb.2021.04.004
+openalex_id: W3155255999
+pmid: null
+pmcid: null
+title: Neuronal ensembles in memory processes
+authors:
+- first: Luis
+  last: Carrillo‐Reid
+journal: Seminars in Cell and Developmental Biology
+publication_year: 2021
+publication_date: '2021-04-13'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Carrillo_Reid_2022, title={Neuronal ensembles in memory processes},
+  volume={125}, ISSN={1084-9521}, url={http://dx.doi.org/10.1016/j.semcdb.2021.04.004},
+  DOI={10.1016/j.semcdb.2021.04.004}, journal={Seminars in Cell &amp; Developmental
+  Biology}, publisher={Elsevier BV}, author={Carrillo-Reid, Luis}, year={2022}, month=may,
+  pages={136–143} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Engrams
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The goal of this review is to propose how the neuronal ensemble framework could
+    be translated and useful to understand memory processes.
+  reasoning: Review of neuronal ensemble and engram theory for memory. Only the abstract
+    is available (no full text), and it names no miniscope, UCLA tool, or imaging
+    method. Carrillo-Reid's work is cited as scientific context, not as tool use;
+    confidence is capped because the Methods-level check was not possible.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:55:06+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320450+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T16:55:06+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:41:12+00:00'
+  by: curator
+abstract: A neuronal ensemble represents the concomitant activity of a specific group
+  of neurons that could encompass a broad repertoire of brain functions such as motor,
+  perceptual, memory or cognitive states. On the other hand, a memory engram portrays
+  the physical manifestation of memory or the changes that enable learning and retrieval.
+  Engram studies focused for many years on finding where memories are stored as in,
+  which cells or brain regions represent a memory trace, and disregarded the investigation
+  of how neuronal activity patterns give rise to such memories. Recent experiments
+  suggest that the association and reactivation of specific neuronal groups could
+  be the main mechanism underlying the brain's ability to remember past experiences
+  and envision future actions. Thus, the growing consensus is that the interaction
+  between neuronal ensembles could allow sequential activity patterns to become memories
+  and recurrent memories to compose complex behaviors. The goal of this review is
+  to propose how the neuronal ensemble framework could be translated and useful to
+  understand memory processes.
+abstract_source: europepmc
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:41:12+00:00'
+  project: ''
+  paper_type: null
+  keywords:
+  - Memory
+  - Engrams
+  note: null
+  was_stage: reviewed

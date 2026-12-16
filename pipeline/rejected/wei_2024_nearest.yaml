@@ -1,0 +1,68 @@
+doi: 10.1007/s11071-024-10166-0
+openalex_id: W4401899987
+pmid: null
+pmcid: null
+title: Nearest neighbour coupling for synchronization of coupled nonlinear systems
+authors:
+- first: Bin
+  last: Wei
+journal: Nonlinear Dynamics
+publication_year: 2024
+publication_date: '2024-08-27'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Wei_2024, title={Nearest neighbour coupling for synchronization
+  of coupled nonlinear systems}, volume={112}, ISSN={1573-269X}, url={http://dx.doi.org/10.1007/s11071-024-10166-0},
+  DOI={10.1007/s11071-024-10166-0}, number={24}, journal={Nonlinear Dynamics}, publisher={Springer
+  Science and Business Media LLC}, author={Wei, Bin}, year={2024}, month=Aug, pages={21923–21944}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Nearest neighbour coupling for synchronization of coupled nonlinear systems
+  reasoning: Title-only record with no full text or abstract on file. The title describes
+    a nonlinear dynamics study of nearest-neighbour coupling for synchronizing coupled
+    nonlinear systems, with no neuroscience, imaging or miniscope content, so it does
+    not use, extend, build software for or review the UCLA Miniscope.
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:13:43+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.376278+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:13:43+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:39:25+00:00'
+  by: curator
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:39:25+00:00'
+  project: ''
+  paper_type: null
+  keywords: []
+  note: null
+  was_stage: reviewed

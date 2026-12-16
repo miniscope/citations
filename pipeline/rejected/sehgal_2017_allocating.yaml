@@ -1,0 +1,82 @@
+doi: 10.1016/b978-0-12-809324-5.21123-1
+openalex_id: W2593148337
+pmid: null
+pmcid: null
+title: Allocating, Tagging, and Linking Memories
+authors:
+- first: Megha
+  last: Sehgal
+- first: Miou
+  last: Zhou
+- first: Denise J.
+  last: Cai
+- first: Ayal
+  last: Lavi
+- first: Shan
+  last: Huang
+- first: Alcino J.
+  last: Silva
+journal: Elsevier eBooks
+publication_year: 2017
+publication_date: '2017-01-01'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inbook{Sehgal_2017, title={Allocating, Tagging, and Linking Memories},
+  ISBN={9780128052914}, url={http://dx.doi.org/10.1016/b978-0-12-809324-5.21123-1},
+  DOI={10.1016/b978-0-12-809324-5.21123-1}, booktitle={Learning and Memory: A Comprehensive
+  Reference}, publisher={Elsevier}, author={Sehgal, Megha and Zhou, Miou and Cai,
+  Denise J. and Lavi, Ayal and Huang, Shan and Silva, Alcino J.}, year={2017}, pages={621–636}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.5
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Allocating, Tagging, and Linking Memories
+  reasoning: 'Title-only record: no abstract and no full text (fulltext source null,
+    no companion .txt). The title ''Allocating, Tagging, and Linking Memories'' is
+    a Silva-lab book chapter on memory allocation and linking, cited for scientific
+    context; no UCLA Miniscope or other tool is evidenced. Confidence is capped at
+    0.5 so a curator checks the chapter text before finalizing.'
+  fulltext_used: false
+  evidence_basis: title
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:45+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.322990+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:11:45+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:44:06+00:00'
+  by: curator
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:44:06+00:00'
+  project: ''
+  paper_type: null
+  keywords:
+  - Memory
+  note: null
+  was_stage: reviewed

@@ -1,0 +1,92 @@
+doi: 10.1523/jneurosci.1430-23.2023
+openalex_id: W4388486695
+pmid: null
+pmcid: PMC10634580
+title: Time for Memories
+authors:
+- first: Dean V.
+  last: Buonomano
+- first: György
+  last: Buzsáki
+- first: Lila
+  last: Davachi
+- first: Anna C.
+  last: Nobre
+journal: Journal of Neuroscience
+publication_year: 2023
+publication_date: '2023-11-08'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10634580/pdf/zns7565.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Buonomano_2023, title={Time for Memories}, volume={43}, ISSN={1529-2401},
+  url={http://dx.doi.org/10.1523/jneurosci.1430-23.2023}, DOI={10.1523/jneurosci.1430-23.2023},
+  number={45}, journal={The Journal of Neuroscience}, publisher={Society for Neuroscience},
+  author={Buonomano, Dean V. and Buzsáki, György and Davachi, Lila and Nobre, Anna
+  C.}, year={2023}, month=Nov, pages={7565–7574} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.6
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - This Symposium explores the inherent link between memory and temporal cognition,
+    as well as the potential shared neural mechanisms between them.
+  - We suggest that neural sequences provide a general computational motif that contributes
+    to timing and working memory, as well as the spatiotemporal coding and recall
+    of episodes.
+  reasoning: Symposium overview on memory and temporal cognition (Buonomano, Buzsaki,
+    Davachi, Nobre). The full text file holds only front matter with no body text,
+    so the judgment rests on the abstract, which names no miniscope, UCLA Miniscope
+    or other imaging tool. No tool use or review of the Miniscope is indicated, so
+    it is unrelated.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:55:07+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319415+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T16:55:07+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:42:14+00:00'
+  by: curator
+abstract: The ability to store information about the past to dynamically predict and
+  prepare for the future is among the most fundamental tasks the brain performs. To
+  date, the problems of understanding how the brain stores and organizes information
+  about the past (memory) and how the brain represents and processes temporal information
+  for adaptive behavior have generally been studied as distinct cognitive functions.
+  This Symposium explores the inherent link between memory and temporal cognition,
+  as well as the potential shared neural mechanisms between them. We suggest that
+  working memory and implicit timing are interconnected and may share overlapping
+  neural mechanisms. Additionally, we explore how temporal structure is encoded in
+  associative and episodic memory and, conversely, the influences of episodic memory
+  on subsequent temporal anticipation and the perception of time. We suggest that
+  neural sequences provide a general computational motif that contributes to timing
+  and working memory, as well as the spatiotemporal coding and recall of episodes.
+curation:
+  decision: reject
+  by: daharoni
+  at: '2026-12-16T17:42:14+00:00'
+  project: ''
+  paper_type: null
+  keywords: []
+  note: null
+  was_stage: reviewed

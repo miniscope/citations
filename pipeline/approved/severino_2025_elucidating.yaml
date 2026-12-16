@@ -1,0 +1,109 @@
+doi: 10.64898/2025.12.01.691607
+openalex_id: W4417116496
+pmid: null
+pmcid: PMC12822696
+title: Elucidating an anterior cingulate circuit for self-initiated actions and rescue
+  of Parkinsonian akinesia
+authors:
+- first: Francesco Paolo Ulloa
+  last: Severino
+- first: Bin
+  last: Lü
+- first: Jiwon
+  last: Kim
+- first: Alexander
+  last: Friedman
+- first: M. A.
+  last: Roshchina
+- first: Sarah A.
+  last: Johnson
+- first: Konstantin I.
+  last: Bakhurin
+- first: Çağla
+  last: Eroğlu
+- first: Henry H.
+  last: Yin
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2025
+publication_date: '2025-12-03'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.64898/2025.12.01.691607
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Ulloa_Severino_2025, title={Elucidating an anterior cingulate
+  circuit for self-initiated actions and rescue of Parkinsonian akinesia}, url={http://dx.doi.org/10.64898/2025.12.01.691607},
+  DOI={10.64898/2025.12.01.691607}, publisher={openRxiv}, author={Ulloa Severino,
+  Francesco P. and Lu, Bryan and Kim, Jiwon and Friedman, Alexander and Roshchina,
+  Marina and Johnson, Sarah A. and Bakhurin, Konstantin I. and Eroglu, Cagla and Yin,
+  Henry H.}, year={2025}, month=Dec }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.9
+  paper_type: science
+  suggested_project: Miniscope V4, Minian
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  - Dopamine
+  - Neural Circuits
+  proposed_keywords: []
+  tools_identified:
+  - UCLA Miniscope
+  - Minian
+  evidence:
+  - fluorescence was checked using a UCLA miniscope designed to hold a relay lens
+  - The analysis was performed using Minian v1.2.1
+  reasoning: Methods state that GRIN-lens calcium imaging in freely moving mice was
+    done with a UCLA miniscope and processed with Minian v1.2.1, so the paper uses
+    UCLA Miniscope tools for its experiments. The miniscope version is not named;
+    V4 is tagged because the 2025 timing makes it clear. The Inscopix part number
+    refers only to the GRIN lens.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:11:59+00:00'
+stage: approved
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326556+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:11:59+00:00'
+- stage: approved
+  timestamp: '2026-12-16T17:31:09+00:00'
+  by: curator
+abstract: Dopamine (DA) depletion is known to result in Parkinsonian symptoms such
+  as the inability to initiate movements (akinesia). While Parkinsonian akinesia is
+  traditionally associated with reduced DA signaling in the striatum, the contribution
+  of cortical regions that also receive DA projections and project to the striatum
+  remains unclear. Here, we identify a previously unexplored cortical circuit involving
+  D1-like dopamine receptor-expressing neurons in the anterior cingulate cortex (ACC)
+  that is critical for initiating goal-directed movements. We find that a selective
+  activation of ACC-D1+ neurons can flexibly drive targeted movement and locomotion
+  even in akinetic mice after dopamine depletion or receptor antagonism. These findings
+  uncover a cortical mechanism for movement initiation and offer promising new therapeutic
+  targets for treating Parkinsonian akinesia.
+curation:
+  decision: approve
+  by: daharoni
+  at: '2026-12-16T17:31:09+00:00'
+  project: Miniscope V4, Minian
+  paper_type: Science
+  keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  - Neural Circuits
+  - Dopamine
+  note: null
+  was_stage: reviewed

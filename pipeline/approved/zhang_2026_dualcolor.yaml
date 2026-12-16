@@ -1,0 +1,130 @@
+doi: 10.64898/2026.02.19.706914
+openalex_id: W7130680431
+pmid: null
+pmcid: PMC12934655
+title: A dual-color miniature endoscope for calcium imaging in behaving mice
+authors:
+- first: Jinyong
+  last: Zhang
+- first: Feiyang
+  last: Hong
+- first: J.
+  last: Kim
+- first: Konstantin I.
+  last: Bakhurin
+- first: Nam-Soo
+  last: Kim
+- first: H. H.
+  last: Yin
+journal: bioRxiv (Cold Spring Harbor Laboratory)
+publication_year: 2026
+publication_date: '2026-02-20'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.biorxiv.org/content/biorxiv/early/2026/02/20/2026.02.19.706914.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Zhang_2026, title={A dual-color miniature endoscope for calcium
+  imaging in behaving mice}, url={http://dx.doi.org/10.64898/2026.02.19.706914}, DOI={10.64898/2026.02.19.706914},
+  publisher={openRxiv}, author={Zhang, Jinyong and Hong, Feiyang and Kim, Jiwon and
+  Bakhurin, Konstantin and Kim, Namsoo and Yin, Henry H.}, year={2026}, month=Feb
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: true
+  confidence: 0.93
+  paper_type: tool_paper
+  suggested_project: Miniscope V3, Miniscope DAQ
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  proposed_keywords: []
+  tools_identified:
+  - Miniscope V3
+  - Miniscope DAQ
+  evidence:
+  - A dual-color miniscope was developed based on the UCLA V3 Miniscope platform (including
+    the CMOS sensor, DAQ, and software).
+  reasoning: Dual-color miniscope built on the UCLA V3 Miniscope platform (CMOS sensor,
+    DAQ, software), a hardware extension. This is a bioRxiv preprint; the published
+    version (iScience, DOI 10.1016/j.isci.2026.115514) is not tracked elsewhere, so
+    the preprint is judged on merits and the curator may cite the published version.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: sonnet
+  analyzed_at: '2026-12-16T17:15:21+00:00'
+  history:
+  - status: done
+    related_to_project: true
+    confidence: 0.9
+    paper_type: tool_paper
+    suggested_project: Miniscope V3, Miniscope DAQ
+    suggested_keywords:
+    - Calcium Imaging
+    - Freely-Behaving
+    proposed_keywords: []
+    tools_identified:
+    - Miniscope V3
+    - Miniscope DAQ
+    evidence:
+    - A dual-color miniscope was developed based on the UCLA V3 Miniscope platform
+      (including the CMOS sensor, DAQ, and software).
+    - Each of the two CMOS sensors was connected to a dedicated UCLA DAQ system, so
+      that the imaging data was recorded along with the frame timestamps
+    reasoning: The dual-color miniscope is explicitly built on the UCLA V3 Miniscope
+      platform (CMOS sensor, DAQ and software) with a redesigned housing, and each
+      sensor is read by a UCLA DAQ system, so it extends and uses the UCLA lineage.
+      The bioRxiv preprint's published version appears to be iScience 10.1016/j.isci.2026.115514
+      (PMC13099493), which the curator may prefer to cite if it is not tracked.
+    fulltext_used: true
+    evidence_basis: fulltext
+    needs_human: false
+    analyzed_by: haiku
+    analyzed_at: '2026-12-16T17:14:48+00:00'
+stage: approved
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326671+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:14:48+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:15:21+00:00'
+- stage: approved
+  timestamp: '2026-12-16T17:30:54+00:00'
+  by: curator
+abstract: Calcium imaging with miniature endoscopes has become an essential tool in
+  neuroscience, but conventional miniscopes typically record signals from only a single
+  calcium indicator. Here, we present a dual-color miniature endoscope (miniscope)
+  that enables simultaneous calcium imaging from two neuronal populations using spectrally
+  distinct genetically encoded indicators. In freely moving mice, we used this system
+  to record activity from striatal neurons of the direct (dSPN) and indirect (iSPN)
+  pathways. We showed that dSPNs were activated earlier than iSPNs during contraversive
+  movements, with dSPNs preferentially active during acceleration and iSPNs during
+  deceleration. During ipsiversive turns, however, this temporal relationship was
+  reversed. These findings indicate that dSPNs and iSPNs are not concurrently active,
+  but instead exhibit complementary, direction-dependent dynamics that govern movement
+  velocity. Our dual-color miniscope provides a compact, cost-effective platform for
+  simultaneous two-population imaging, offering new opportunities to dissect coordinated
+  activity across neural circuits in freely behaving animals.
+abstract_source: europepmc
+curation:
+  decision: approve
+  by: daharoni
+  at: '2026-12-16T17:30:54+00:00'
+  project: Miniscope V3, Miniscope DAQ
+  paper_type: Tool Paper
+  keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  note: null
+  was_stage: reviewed
