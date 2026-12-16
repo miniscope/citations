@@ -1,0 +1,110 @@
+doi: 10.1093/cercor/bhae038
+openalex_id: W4391905121
+pmid: null
+pmcid: PMC11486687
+title: Traumatic brain injury disrupts state-dependent functional cortical connectivity
+  in a mouse model
+authors:
+- first: Samantha
+  last: Bottom-Tanzer
+- first: Sofia
+  last: Corella
+- first: J.
+  last: Meyer
+- first: Mary
+  last: Sommer
+- first: Luis
+  last: Bolaños
+- first: Timothy H.
+  last: Murphy
+- first: Sadi
+  last: Quiñones
+- first: Shane A.
+  last: Heiney
+- first: Matthew
+  last: Shtrahman
+- first: Michael J.
+  last: Whalen
+- first: Rachel
+  last: Oren
+- first: Michael J.
+  last: Higley
+- first: Jessica A.
+  last: Cardin
+- first: Farzad
+  last: Noubary
+- first: Moritz
+  last: Armbruster
+- first: Chris G.
+  last: Dulla
+journal: Cerebral Cortex
+publication_year: 2024
+publication_date: '2024-01-22'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://academic.oup.com/cercor/article-pdf/34/2/bhae038/56670981/bhae038.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Bottom_Tanzer_2024, title={Traumatic brain injury disrupts
+  state-dependent functional cortical connectivity in a mouse model}, volume={34},
+  ISSN={1460-2199}, url={http://dx.doi.org/10.1093/cercor/bhae038}, DOI={10.1093/cercor/bhae038},
+  number={2}, journal={Cerebral Cortex}, publisher={Oxford University Press (OUP)},
+  author={Bottom-Tanzer, Samantha and Corella, Sofia and Meyer, Jochen and Sommer,
+  Mary and Bolaños, Luis and Murphy, Timothy and Quiñones, Sadi and Heiney, Shane
+  and Shtrahman, Matthew and Whalen, Michael and Oren, Rachel and Higley, Michael
+  J and Cardin, Jessica A and Noubary, Farzad and Armbruster, Moritz and Dulla, Chris},
+  year={2024}, month=Jan }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - simultaneous widefield mesoscale GCaMP7c calcium imaging and electrocorticography
+    (ECoG) in mice injured using the controlled cortical impact (CCI) model of TBI
+  reasoning: The study uses widefield mesoscale GCaMP7c imaging and ECoG in CCI-injured
+    mice, with no miniscope or other tool from the UCLA Miniscope family named in
+    the abstract or the available full text. The full-text file holds only the PMC
+    front matter and abstract, so Methods were not checked; the abstract describes
+    a non-miniscope setup.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:53:54+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.374360+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:53:54+00:00'
+abstract: Traumatic brain injury (TBI) is the leading cause of death in young people
+  and can cause cognitive and motor dysfunction and disruptions in functional connectivity
+  between brain regions. In human TBI patients and rodent models of TBI, functional
+  connectivity is decreased after injury. Recovery of connectivity after TBI is associated
+  with improved cognition and memory, suggesting an important link between connectivity
+  and functional outcome. We examined widespread alterations in functional connectivity
+  following TBI using simultaneous widefield mesoscale GCaMP7c calcium imaging and
+  electrocorticography (ECoG) in mice injured using the controlled cortical impact
+  (CCI) model of TBI. Combining CCI with widefield cortical imaging provides us with
+  unprecedented access to characterize network connectivity changes throughout the
+  entire injured cortex over time. Our data demonstrate that CCI profoundly disrupts
+  functional connectivity immediately after injury, followed by partial recovery over
+  3 weeks. Examining discrete periods of locomotion and stillness reveals that CCI
+  alters functional connectivity and reduces theta power only during periods of behavioral
+  stillness. Together, these findings demonstrate that TBI causes dynamic, behavioral
+  state-dependent changes in functional connectivity and ECoG activity across the
+  cortex.

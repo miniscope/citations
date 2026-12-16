@@ -1,0 +1,75 @@
+doi: 10.1101/lm.046573.117
+openalex_id: W2808223951
+pmid: null
+pmcid: PMC6004066
+title: Differential development of retroactive and proactive interference during post-learning
+  wakefulness
+authors:
+- first: Timothy P.
+  last: Brawn
+- first: Howard C.
+  last: Nusbaum
+- first: Daniel
+  last: Margoliash
+journal: Learning & Memory
+publication_year: 2018
+publication_date: '2018-06-15'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://learnmem.cshlp.org/content/25/7/325.full.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Brawn_2018, title={Differential development of retroactive
+  and proactive interference during post-learning wakefulness}, volume={25}, ISSN={1549-5485},
+  url={http://dx.doi.org/10.1101/lm.046573.117}, DOI={10.1101/lm.046573.117}, number={7},
+  journal={Learning &amp; Memory}, publisher={Cold Spring Harbor Laboratory}, author={Brawn,
+  Timothy P. and Nusbaum, Howard C. and Margoliash, Daniel}, year={2018}, month=jun,
+  pages={325–329} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Here we examine the contributions of retroactive and proactive interference to
+    daytime forgetting on an auditory classification task in a songbird.
+  - The two stimuli within a pair were recorded from a single bout of starling song
+  reasoning: Behavioral study of retroactive and proactive interference in songbirds
+    using auditory classification, with no imaging or recording hardware. The full
+    text has no mention of miniscope, Miniscope, Inscopix or any UCLA tool, and the
+    seed paper (Cai et al. 2016) is at most cited for memory context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:55:09+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.324189+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:55:09+00:00'
+abstract: Newly encoded, labile memories are prone to disruption during post-learning
+  wakefulness. Here we examine the contributions of retroactive and proactive interference
+  to daytime forgetting on an auditory classification task in a songbird. While both
+  types of interference impair performance, they do not develop concurrently. The
+  retroactive interference of task-B on task-A developed during the learning of task-B,
+  whereas the proactive interference of task-A on task-B emerged during subsequent
+  waking retention. These different time courses indicate an asymmetry in the emergence
+  of retroactive and proactive interference and suggest a mechanistic framework for
+  how different types of interference between new memories develop.
+published_doi: null

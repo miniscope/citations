@@ -1,0 +1,79 @@
+doi: 10.1109/biocas58349.2023.10388820
+openalex_id: W4390993468
+pmid: null
+pmcid: null
+title: 'TinyIOMS: A Wireless Miniaturised System for Monitoring Hemodynamics from
+  Surface Brain Regions'
+authors:
+- first: Anupam
+  last: Bisht
+- first: Linhui
+  last: Yu
+- first: Ning
+  last: Cheng
+- first: Kartikeya
+  last: Murari
+journal: null
+publication_year: 2023
+publication_date: '2023-10-19'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @inproceedings{Bisht_2023, title={TinyIOMS: A Wireless Miniaturised
+  System for Monitoring Hemodynamics from Surface Brain Regions}, url={http://dx.doi.org/10.1109/biocas58349.2023.10388820},
+  DOI={10.1109/biocas58349.2023.10388820}, booktitle={2023 IEEE Biomedical Circuits
+  and Systems Conference (BioCAS)}, publisher={IEEE}, author={Bisht, Anupam and Yu,
+  Linhui and Cheng, Ning and Murari, Kartikeya}, year={2023}, month=Oct, pages={1–5}
+  }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - lightweight, standalone and tether-free devices for performing such studies in
+    freely moving animals are limited
+  - TinyIOMS is a standalone, miniaturized (1.2 g), low power and cost-effective,
+    head-mountable point detector system to monitor hemodynamics
+  reasoning: No full text is available (no .txt companion), so this judgment rests
+    on the title and abstract. The abstract describes TinyIOMS, a new standalone,
+    head-mountable intrinsic optical point detector from a different group, with no
+    mention of the UCLA Miniscope, any Miniscope variant, or Minian; it is a different
+    device family, not a UCLA lineage tool.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:53:54+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019533+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:53:54+00:00'
+abstract: Studies to understand blood flow-related changes in the brain are important
+  to the neuroscience community. However, lightweight, standalone and tether-free
+  devices for performing such studies in freely moving animals are limited. In this
+  work, we present a novel miniaturised intrinsic optical measurement system, called
+  TinyIOMS (i.e., Tiny intrinsic optical measurement system). TinyIOMS is a standalone,
+  miniaturized (1.2 g), low power and cost-effective, head-mountable point detector
+  system to monitor hemodynamics. Here, we present the electronic characterization
+  of the device and show a proof-of-concept study for detecting hemodynamics changes
+  through an optical liquid phantom-based study. Results are promising and motivate
+  us to perform preclinical studies linking surface cortical hemodynamics with behaviour
+  in freely moving rodents.

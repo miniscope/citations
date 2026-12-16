@@ -1,0 +1,85 @@
+doi: 10.1126/sciadv.ado1148
+openalex_id: W4402039864
+pmid: null
+pmcid: PMC11364093
+title: Synaptic rearrangement of NMDA receptors controls memory engram formation and
+  malleability in the cortex
+authors:
+- first: Benjamin
+  last: Bessières
+- first: Julien P.
+  last: Dupuis
+- first: Laurent
+  last: Groc
+- first: Bruno
+  last: Bontempi
+- first: Olivier
+  last: Nicole
+journal: Science Advances
+publication_year: 2024
+publication_date: '2024-08-30'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1126/sciadv.ado1148
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Bessi_res_2024, title={Synaptic rearrangement of NMDA receptors
+  controls memory engram formation and malleability in the cortex}, volume={10}, ISSN={2375-2548},
+  url={http://dx.doi.org/10.1126/sciadv.ado1148}, DOI={10.1126/sciadv.ado1148}, number={35},
+  journal={Science Advances}, publisher={American Association for the Advancement
+  of Science (AAAS)}, author={Bessières, Benjamin and Dupuis, Julien and Groc, Laurent
+  and Bontempi, Bruno and Nicole, Olivier}, year={2024}, month=Aug }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Synaptic rearrangement of NMDA receptors controls memory engram formation and
+    malleability in the cortex
+  - We identified a highly responsive "consolidation switch" in the synaptic composition
+    of N-methyl-d-aspartate receptors (NMDARs)
+  reasoning: Rat cortical NMDA receptor study using pharmacology, viral manipulation,
+    electrophysiology and behavior. No miniscope, miniature microscope or in vivo
+    imaging appears anywhere in the full text, so there is no use of any tool in the
+    family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:53:56+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319493+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:53:56+00:00'
+abstract: Initially hippocampal dependent, memory representations rely on a broadly
+  distributed cortical network as they mature over time. How these cortical engrams
+  acquire stability during systems-level memory consolidation without compromising
+  their dynamic nature remains unclear. We identified a highly responsive "consolidation
+  switch" in the synaptic composition of N-methyl-d-aspartate receptors (NMDARs),
+  which dictates the progressive embedding and persistence of enduring memories in
+  the rat cortex. Cortical GluN2B subunit-containing NMDARs were preferentially recruited
+  upon encoding of associative olfactory memory to support neuronal allocation of
+  memory engrams. As consolidation proceeds, a learning-induced redistribution of
+  GluN2B subunit-containing NMDARs outward synapses increased synaptic GluN2A subunit
+  contribution and enabled stabilization of remote memories. In contrast, synaptic
+  reincorporation of GluN2B subunits occurred during subsequent forgetting. By manipulating
+  the surface distribution of GluN2A and GluN2B subunit-containing NMDARs at cortical
+  synapses, we uncovered that the rearrangement of GluN2B-containing NMDARs constitutes
+  an essential tuning mechanism that determines the fate of cortical memory engrams
+  and controls their malleability.

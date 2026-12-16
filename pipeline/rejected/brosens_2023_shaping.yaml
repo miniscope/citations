@@ -1,0 +1,85 @@
+doi: 10.1016/j.biopsych.2023.11.008
+openalex_id: W4388686868
+pmid: null
+pmcid: null
+title: 'Shaping Memories via Stress: A Synaptic Engram Perspective'
+authors:
+- first: Niek
+  last: Brosens
+- first: Sylvie L.
+  last: Lesuis
+- first: Priyanka
+  last: Rao‐Ruiz
+- first: Michel C. van den
+  last: Oever
+- first: Harm J.
+  last: Krugers
+journal: Biological Psychiatry
+publication_year: 2023
+publication_date: '2023-11-15'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.biologicalpsychiatryjournal.com/article/S0006322323017201/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Brosens_2024, title={Shaping Memories via Stress: A Synaptic
+  Engram Perspective}, volume={95}, ISSN={0006-3223}, url={http://dx.doi.org/10.1016/j.biopsych.2023.11.008},
+  DOI={10.1016/j.biopsych.2023.11.008}, number={8}, journal={Biological Psychiatry},
+  publisher={Elsevier BV}, author={Brosens, Niek and Lesuis, Sylvie L. and Rao-Ruiz,
+  Priyanka and van den Oever, Michel C. and Krugers, Harm J.}, year={2024}, month=Apr,
+  pages={721–731} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Engrams
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - we discuss and integrate recent information on how acute stress affects synapse
+    function and how this may alter engram cell ensembles and their synaptic connectivity
+  - Recent evidence suggests that memories are supported in the brain by sparsely
+    distributed neurons within networks, termed engram cell ensembles
+  reasoning: Review of acute stress effects on synapses and engram cell ensembles.
+    The abstract and title name no miniscope, UCLA Miniscope, Inscopix or other miniature
+    microscope, and no full text is available, so the paper does not use, modify or
+    review the tools. Judged from the abstract only, so confidence is limited.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:55:05+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320935+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:55:05+00:00'
+abstract: Stress modulates the activity of various memory systems and can thereby
+  guide behavioral interaction with the environment in an adaptive or maladaptive
+  manner. At the cellular level, a large body of evidence indicates that (nor)adrenaline
+  and glucocorticoid release induced by acute stress exposure affects synapse function
+  and synaptic plasticity, which are critical substrates for learning and memory.
+  Recent evidence suggests that memories are supported in the brain by sparsely distributed
+  neurons within networks, termed engram cell ensembles. While the physiological and
+  molecular effects of stress on the synapse are increasingly well characterized,
+  how these synaptic modifications shape the multiscale dynamics of engram cell ensembles
+  is still poorly understood. In this review, we discuss and integrate recent information
+  on how acute stress affects synapse function and how this may alter engram cell
+  ensembles and their synaptic connectivity to shape memory strength and memory precision.
+  We provide a mechanistic framework of a synaptic engram under stress and put forward
+  outstanding questions that address knowledge gaps in our understanding of the mechanisms
+  that underlie stress-induced memory modulation.

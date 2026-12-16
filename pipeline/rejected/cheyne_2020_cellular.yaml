@@ -1,0 +1,76 @@
+doi: 10.1152/ajpcell.00416.2019
+openalex_id: W3016625655
+pmid: null
+pmcid: null
+title: The cellular and molecular basis of in vivo synaptic plasticity in rodents
+authors:
+- first: Juliette E.
+  last: Cheyne
+- first: Johanna M.
+  last: Montgomery
+journal: American Journal of Physiology-Cell Physiology
+publication_year: 2020
+publication_date: '2020-04-22'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Cheyne_2020, title={The cellular and molecular basis of in
+  vivo synaptic plasticity in rodents}, volume={318}, ISSN={1522-1563}, url={http://dx.doi.org/10.1152/ajpcell.00416.2019},
+  DOI={10.1152/ajpcell.00416.2019}, number={6}, journal={American Journal of Physiology-Cell
+  Physiology}, publisher={American Physiological Society}, author={Cheyne, Juliette
+  E. and Montgomery, Johanna M.}, year={2020}, month=jun, pages={C1264–C1283} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: null
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - technological advances in recording and imaging in live animals have seen many
+    of these molecular mechanisms confirmed in vivo
+  reasoning: Review of in vivo synaptic plasticity mechanisms in rodents. The abstract
+    covers LTP, deprivation and memory engrams and mentions imaging in live animals
+    only in general terms, with no miniscope, UCLA tool or open-source scope named.
+    No full text is available, so this is judged from the abstract alone.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:57:35+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.320601+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:57:35+00:00'
+abstract: Plasticity within the neuronal networks of the brain underlies the ability
+  to learn and retain new information. The initial discovery of synaptic plasticity
+  occurred by measuring synaptic strength in vivo, applying external stimulation and
+  observing an increase in synaptic strength termed long-term potentiation (LTP).
+  Many of the molecular pathways involved in LTP and other forms of synaptic plasticity
+  were subsequently uncovered in vitro. Over the last few decades, technological advances
+  in recording and imaging in live animals have seen many of these molecular mechanisms
+  confirmed in vivo, including structural changes both pre- and postsynaptically,
+  changes in synaptic strength, and changes in neuronal excitability. A well-studied
+  aspect of neuronal plasticity is the capacity of the brain to adapt to its environment,
+  gained by comparing the brains of deprived and experienced animals in vivo, and
+  in direct response to sensory stimuli. Multiple in vivo studies have also strongly
+  linked plastic changes to memory by interfering with the expression of plasticity
+  and by manipulating memory engrams. Plasticity in vivo also occurs in the absence
+  of any form of external stimulation, i.e., during spontaneous network activity occurring
+  with brain development. However, there is still much to learn about how plasticity
+  is induced during natural learning and how this is altered in neurological disorders.

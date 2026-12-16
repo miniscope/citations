@@ -1,0 +1,87 @@
+doi: 10.7554/elife.75353
+openalex_id: W4306406729
+pmid: null
+pmcid: PMC9651951
+title: Internally generated time in the rodent hippocampus is logarithmically compressed
+authors:
+- first: Rui
+  last: Cao
+- first: John
+  last: Bladon
+- first: Stephen J.
+  last: Charczynski
+- first: Michael E.
+  last: Hasselmo
+- first: Marc W.
+  last: Howard
+journal: eLife
+publication_year: 2022
+publication_date: '2022-10-17'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.7554/elife.75353
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Cao_2022, title={Internally generated time in the rodent hippocampus
+  is logarithmically compressed}, volume={11}, ISSN={2050-084X}, url={http://dx.doi.org/10.7554/elife.75353},
+  DOI={10.7554/elife.75353}, journal={eLife}, publisher={eLife Sciences Publications,
+  Ltd}, author={Cao, Rui and Bladon, John H and Charczynski, Stephen J and Hasselmo,
+  Michael E and Howard, Marc W}, year={2022}, month=Oct }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  - Electrophysiology
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Subjects were four male Long-Evans rats (Charles River) weighing between 350 and
+    450 g
+  - Ziv et al., 2013 ; Rubin et al., 2015 ; Cai et al., 2016 ; Mau et al., 2018 ;
+    Mau et al., 2020
+  - Among the total of 625 pyramidal CA1 units we recorded from the four animals
+  reasoning: Rat tetrode electrophysiology study of hippocampal time cells using a
+    Bayesian model; no miniature microscope, Miniscope, Inscopix or other imaging
+    tool appears in the Methods. Cai et al. 2016 is cited only for scientific context
+    on autobiographical time scales.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:55:16+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319315+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:55:16+00:00'
+abstract: The Weber-Fechner law proposes that our perceived sensory input increases
+  with physical input on a logarithmic scale. Hippocampal 'time cells' carry a record
+  of recent experience by firing sequentially during a circumscribed period of time
+  after a triggering stimulus. Different cells have 'time fields' at different delays
+  up to at least tens of seconds. Past studies suggest that time cells represent a
+  compressed timeline by demonstrating that fewer time cells fire late in the delay
+  and their time fields are wider. This paper asks whether the compression of time
+  cells obeys the Weber-Fechner Law. Time cells were studied with a hierarchical Bayesian
+  model that simultaneously accounts for the firing pattern at the trial level, cell
+  level, and population level. This procedure allows separate estimates of the within-trial
+  receptive field width and the across-trial variability. After isolating across-trial
+  variability, time field width increased linearly with delay. Further, the time cell
+  population was distributed evenly along a logarithmic time axis. These findings
+  provide strong quantitative evidence that the neural temporal representation in
+  rodent hippocampus is logarithmically compressed and obeys a neural Weber-Fechner
+  Law.

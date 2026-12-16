@@ -1,0 +1,110 @@
+doi: 10.1016/j.biopsych.2021.05.027
+openalex_id: W3172682706
+pmid: null
+pmcid: PMC8571043
+title: Developmental and Behavioral Phenotypes in a Mouse Model of DDX3X Syndrome
+authors:
+- first: Andrea
+  last: Boitnott
+- first: Marta
+  last: García-Forn
+- first: Dévina C.
+  last: Ung
+- first: Kristi
+  last: Niblo
+- first: Danielle
+  last: Mendonca
+- first: Yeaji
+  last: Park
+- first: Michael
+  last: Flores
+- first: Sylvia
+  last: Maxwell
+- first: Jacob
+  last: Ellegood
+- first: Lily R.
+  last: Qiu
+- first: Dorothy E.
+  last: Grice
+- first: Jason P.
+  last: Lerch
+- first: Mladen‐Roko
+  last: Rašin
+- first: Joseph D.
+  last: Buxbaum
+- first: Elodie
+  last: Drapeau
+- first: Silvia De
+  last: Rubeis
+journal: Biological Psychiatry
+publication_year: 2021
+publication_date: '2021-06-07'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1016/j.biopsych.2021.05.027
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Boitnott_2021, title={Developmental and Behavioral Phenotypes
+  in a Mouse Model of DDX3X Syndrome}, volume={90}, ISSN={0006-3223}, url={http://dx.doi.org/10.1016/j.biopsych.2021.05.027},
+  DOI={10.1016/j.biopsych.2021.05.027}, number={11}, journal={Biological Psychiatry},
+  publisher={Elsevier BV}, author={Boitnott, Andrea and Garcia-Forn, Marta and Ung,
+  Dévina C. and Niblo, Kristi and Mendonca, Danielle and Park, Yeaji and Flores, Michael
+  and Maxwell, Sylvia and Ellegood, Jacob and Qiu, Lily R. and Grice, Dorothy E. and
+  Lerch, Jason P. and Rasin, Mladen-Roko and Buxbaum, Joseph D. and Drapeau, Elodie
+  and De Rubeis, Silvia}, year={2021}, month=Dec, pages={742–755} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - We used standardized batteries to assess developmental milestones and adult behaviors,
+    as well as magnetic resonance imaging and immunostaining of cortical projection
+    neurons
+  reasoning: Full text (PMC8571043) describes a Ddx3x haploinsufficient mouse phenotyped
+    with behavioral batteries, MRI and immunostaining. It contains no mention of miniscope,
+    miniature microscope, Inscopix or calcium imaging, so it has no connection to
+    the UCLA Miniscope tools; the seed Cai et al. 2016 link is only topical context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:53:59+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319990+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:53:59+00:00'
+abstract: 'BACKGROUND: Mutations in the X-linked gene DDX3X account for approximately
+  2% of intellectual disability in females, often comorbid with behavioral problems,
+  motor deficits, and brain malformations. DDX3X encodes an RNA helicase with emerging
+  functions in corticogenesis and synaptogenesis. METHODS: We generated a Ddx3x haploinsufficient
+  mouse (Ddx3x+/- females) with construct validity for DDX3X loss-of-function mutations.
+  We used standardized batteries to assess developmental milestones and adult behaviors,
+  as well as magnetic resonance imaging and immunostaining of cortical projection
+  neurons to capture early postnatal changes in brain development. RESULTS: Ddx3x+/-
+  females showed physical, sensory, and motor delays that evolved into behavioral
+  anomalies in adulthood, including hyperactivity, anxiety-like behaviors, cognitive
+  impairments in specific tasks (e.g., contextual fear memory but not novel object
+  recognition memory), and motor deficits. Motor function declined with age but not
+  if mice were previously exposed to behavioral training. Developmental and behavioral
+  changes were associated with a reduction in brain volume, with some regions (e.g.,
+  cortex and amygdala) disproportionally affected. Cortical thinning was accompanied
+  by defective cortical lamination, indicating that Ddx3x regulates the balance of
+  glutamatergic neurons in the developing cortex. CONCLUSIONS: These data shed new
+  light on the developmental mechanisms driving DDX3X syndrome and support construct
+  and face validity of this novel preclinical mouse model.'

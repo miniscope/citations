@@ -1,0 +1,80 @@
+doi: 10.1038/s41467-025-64529-1
+openalex_id: W4415588082
+pmid: null
+pmcid: PMC12559422
+title: Large field-of-view volumetric deep brain imaging through gradient-index lenses
+authors:
+- first: Zongyue
+  last: Cheng
+- first: Yuting
+  last: Li
+- first: Jianian
+  last: Lin
+- first: Meng
+  last: Cui
+journal: Nature Communications
+publication_year: 2025
+publication_date: '2025-10-27'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41467-025-64529-1.pdf
+source: openalex_cites
+seed_paper_doi: 10.1126/sciadv.adg3918
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Cheng_2025, title={Large field-of-view volumetric deep brain
+  imaging through gradient-index lenses}, volume={16}, ISSN={2041-1723}, url={http://dx.doi.org/10.1038/s41467-025-64529-1},
+  DOI={10.1038/s41467-025-64529-1}, number={1}, journal={Nature Communications}, publisher={Springer
+  Science and Business Media LLC}, author={Cheng, Zongyue and Li, Yuting and Lin,
+  Jianian and Cui, Meng}, year={2025}, month=Oct }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Y.L. implemented the two-photon imaging system, developed the alignment protocol,
+    and carried out the imaging experiments.
+  - The current method of choice to optically access the deep brain is to implant
+    miniature optical components.
+  reasoning: The paper builds a custom objective lens for a benchtop two-photon imaging
+    system (Purdue) to correct GRIN lens aberration; no miniscope is used. Miniscope
+    and MiniLFOV appear only in the introduction and reference list as background
+    on miniature optics, which is citation context only.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:57:45+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:47.019351+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:57:45+00:00'
+abstract: The rapid advance of genetically encoded fluorescent functional indicators
+  has transformed neuroscience research. Fluorescence-based optical neural recording
+  offers excellent sensitivity and spatiotemporal resolutions. A major limitation
+  of optical measurement is the superficial access depth due to the random light scattering
+  in the mammalian brain. Currently, implanting miniature gradient-index (GRIN) lenses
+  has become the preferred method for deep brain optical imaging. However, the image
+  quality and throughput are majorly impacted by the severe optical aberration of
+  GRIN lenses. In this work, we present an easy-to-adopt solution to overcome these
+  challenges and improve the image quality, volume, and throughput. Specifically,
+  we develop a correction objective lens that corrects the aberration of a GRIN lens
+  to enable high-throughput volumetric functional imaging with a ~ 400% larger field-of-view
+  (FOV). We demonstrate the capabilities of in vivo large-FOV 3D volumetric calcium
+  imaging by recording over 1000 neurons in deep brain regions through a 0.5 mm diameter
+  GRIN lens. The simplicity and robust performance of the method promise broad applications
+  in neuroscience research.

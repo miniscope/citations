@@ -27,6 +27,7 @@ spot-check queue leaves them out.
 """
 
 import argparse
+import difflib
 import re
 import shutil
 import sys
@@ -68,9 +69,24 @@ def _year(data):
         return None
 
 
+FUZZY_MIN_RATIO = 0.95
+
+
 def _key(title):
-    key = normalize_title(title or "")
+    """Title reduced to letters and digits, so spacing and punctuation never matter."""
+    key = re.sub(r"[^a-z0-9]", "", normalize_title(title or ""))
     return key if len(key) >= MIN_TITLE_CHARS else None
+
+
+def _similar(a, b):
+    """Same key, or nearly the same title (Toward/Towards, a dropped word)."""
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    m = difflib.SequenceMatcher(None, a, b)
+    return m.real_quick_ratio() >= FUZZY_MIN_RATIO and m.quick_ratio() >= FUZZY_MIN_RATIO \
+        and m.ratio() >= FUZZY_MIN_RATIO
 
 
 def _close_years(a, b):
@@ -111,7 +127,9 @@ def plan(pipeline=PIPELINE, bib_path=REPO_ROOT / "references.bib"):
     """
     candidates = sorted((pipeline / "candidates").glob("*.yaml"))
     cand = {p: load_citation(p) for p in candidates}
-    others = {p: load_citation(p) for s in STAGES for p in sorted((pipeline / s).glob("*.yaml"))}
+    # Records dedupe itself set aside are not decisions: never match against them.
+    others = {p: d for s in STAGES for p in sorted((pipeline / s).glob("*.yaml"))
+              if (d := load_citation(p)).get("analysis", {}).get("analyzed_by") != "dedupe"}
 
     bib_titles, bib_dois = {}, {}
     if bib_path and Path(bib_path).exists():
@@ -147,11 +165,13 @@ def plan(pipeline=PIPELINE, bib_path=REPO_ROOT / "references.bib"):
         if published and published in doi_to_record and doi_to_record[published] in others:
             aside(p, "duplicate", str(doi_to_record[published].relative_to(pipeline)))
             continue
-        if k and k in bib_titles and _close_years(y, bib_titles[k][1]):
-            aside(p, "duplicate", f"references.bib:{bib_titles[k][0]}")
+        bib_hit = next((v for bk, v in bib_titles.items()
+                        if _similar(k, bk) and _close_years(y, v[1])), None)
+        if bib_hit:
+            aside(p, "duplicate", f"references.bib:{bib_hit[0]}")
             continue
         for q, od in others.items():
-            if k and _key(od.get("title")) == k and _close_years(y, _year(od)):
+            if _similar(k, _key(od.get("title"))) and _close_years(y, _year(od)):
                 if is_preprint(od.get("doi")) and not is_preprint(d.get("doi")):
                     continue  # the candidate is the published version: keep it
                 aside(p, "duplicate", str(q.relative_to(pipeline)))

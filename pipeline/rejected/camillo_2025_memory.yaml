@@ -1,0 +1,69 @@
+doi: 10.1080/09515089.2025.2571449
+openalex_id: W4414919503
+pmid: null
+pmcid: null
+title: Memory traces and the (anti)causalism debate
+authors:
+- first: José Carlos
+  last: Camillo
+journal: Philosophical Psychology
+publication_year: 2025
+publication_date: '2025-10-06'
+is_retracted: false
+open_access:
+  is_oa: false
+  oa_url: null
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Camillo_2025, title={Memory traces and the (anti)causalism
+  debate}, volume={39}, ISSN={1465-394X}, url={http://dx.doi.org/10.1080/09515089.2025.2571449},
+  DOI={10.1080/09515089.2025.2571449}, number={5}, journal={Philosophical Psychology},
+  publisher={Informa UK Limited}, author={Camillo, José Carlos}, year={2025}, month=Oct,
+  pages={2035–2067} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: unpaywall
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - The second type of studies are neuroimaging approaches to memory traces (e.g.,
+    fMRI, EEG, MEG).
+  - Using techniques such as transgenics, optogenetics, and chemogenetics
+  reasoning: Philosophy of memory paper (Philosophical Psychology) on causalism versus
+    anti-causalism debate. The full text has no mention of miniscopes, UCLA Miniscope,
+    Minian, or any miniature microscope; empirical work is cited only in passing via
+    fMRI/EEG/MEG and optogenetics literature. Unrelated to the UCLA Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:55:18+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.326484+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:55:18+00:00'
+abstract: One of the most important debates in the philosophy of memory is the causalism
+  versus post-causalism debate. On the one hand, causalists defend the thesis that
+  remembering requires a causal link via memory traces to a past experience. On the
+  other hand, post-causalists deny that such causal link is necessary for remembering.
+  Recently, some philosophers have suggested that Simulationism, particularly its
+  anti-causalist thesis, is inconsistent with empirical findings about memory traces.
+  In this paper, I analyze these findings and argue that although many of them favor
+  Causalism and seem inconsistent with Simulationism, memory traces also provide data
+  that are inconsistent with Causalism. For this reason, I defend that it is premature
+  to dismiss any of these theories in light of the current evidence on memory traces.

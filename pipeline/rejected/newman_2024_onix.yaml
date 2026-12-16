@@ -1,0 +1,94 @@
+doi: 10.1038/s41592-024-02521-1
+openalex_id: W4404224750
+pmid: null
+pmcid: PMC11725498
+title: 'ONIX: a unified open-source platform for multimodal neural recording and perturbation
+  during naturalistic behavior'
+authors:
+- first: Jonathan P.
+  last: Newman
+- first: Jie
+  last: Zhang
+- first: Aarón
+  last: Cuevas-López
+- first: Nicholas J.
+  last: Miller
+- first: Takato
+  last: Honda
+- first: Marie-Sophie H. van der
+  last: Goes
+- first: Alexandra H.
+  last: Leighton
+- first: Filipe
+  last: Carvalho
+- first: Gonçalo
+  last: Lopes
+- first: Anna
+  last: Lakunina
+- first: Joshua H.
+  last: Siegle
+- first: Mark T.
+  last: Harnett
+- first: Matthew
+  last: Wilson
+- first: Jakob
+  last: Voigts
+journal: Nature Methods
+publication_year: 2024
+publication_date: '2024-11-11'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://www.nature.com/articles/s41592-024-02521-1.pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Newman_2024, title={ONIX: a unified open-source platform for
+  multimodal neural recording and perturbation during naturalistic behavior}, volume={22},
+  ISSN={1548-7105}, url={http://dx.doi.org/10.1038/s41592-024-02521-1}, DOI={10.1038/s41592-024-02521-1},
+  number={1}, journal={Nature Methods}, publisher={Springer Science and Business Media
+  LLC}, author={Newman, Jonathan P. and Zhang, Jie and Cuevas-López, Aarón and Miller,
+  Nicholas J. and Honda, Takato and van der Goes, Marie-Sophie H. and Leighton, Alexandra
+  H. and Carvalho, Filipe and Lopes, Gonçalo and Lakunina, Anna and Siegle, Joshua
+  H. and Harnett, Mark T. and Wilson, Matthew A. and Voigts, Jakob}, year={2024},
+  month=Nov, pages={187–192} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 1.0
+  paper_type: null
+  skip_reason: duplicate
+  duplicate_of: references.bib:newman_2023_unified
+  reasoning: Same paper as references.bib:newman_2023_unified.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-16T16:59:06+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.319384+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:59:06+00:00'
+abstract: 'Behavioral neuroscience faces two conflicting demands: long-duration recordings
+  from large neural populations and unimpeded animal behavior. To meet this challenge
+  we developed ONIX, an open-source data acquisition system with high data throughput
+  (2 GB s-1) and low closed-loop latencies (<1 ms) that uses a 0.3-mm thin tether
+  to minimize behavioral impact. Head position and rotation are tracked in three dimensions
+  and used to drive active commutation without torque measurements. ONIX can acquire
+  data from combinations of passive electrodes, Neuropixels probes, head-mounted microscopes,
+  cameras, three-dimensional trackers and other data sources. We performed uninterrupted,
+  long (~7 h) neural recordings in mice as they traversed complex three-dimensional
+  terrain, and multiday sleep-tracking recordings (~55 h). ONIX enabled exploration
+  with similar mobility as nonimplanted animals, in contrast to conventional tethered
+  systems, which have restricted movement. By combining long recordings with full
+  mobility, our technology will enable progress on questions that require high-quality
+  neural recordings during ethologically grounded behaviors.'

@@ -1,0 +1,92 @@
+doi: 10.1371/journal.pbio.3002837
+openalex_id: W4403390012
+pmid: null
+pmcid: PMC11501041
+title: Functional networks of inhibitory neurons orchestrate synchrony in the hippocampus
+authors:
+- first: Marco
+  last: Bocchio
+- first: Artem
+  last: Vorobyev
+- first: Sadra
+  last: Sadeh
+- first: Sophie
+  last: Brustlein
+- first: Robin F.
+  last: Dard
+- first: Susanne
+  last: Reichinnek
+- first: Valentina
+  last: Emiliani
+- first: Agnès
+  last: Baude
+- first: Claudia
+  last: Clopath
+- first: Rosa
+  last: Cossart
+journal: PLoS Biology
+publication_year: 2024
+publication_date: '2024-10-14'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.1371/journal.pbio.3002837
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Bocchio_2024, title={Functional networks of inhibitory neurons
+  orchestrate synchrony in the hippocampus}, volume={22}, ISSN={1545-7885}, url={http://dx.doi.org/10.1371/journal.pbio.3002837},
+  DOI={10.1371/journal.pbio.3002837}, number={10}, journal={PLOS Biology}, publisher={Public
+  Library of Science (PLoS)}, author={Bocchio, Marco and Vorobyev, Artem and Sadeh,
+  Sadra and Brustlein, Sophie and Dard, Robin and Reichinnek, Susanne and Emiliani,
+  Valentina and Baude, Agnes and Clopath, Claudia and Cossart, Rosa}, editor={Csicsvari,
+  Jozsef}, year={2024}, month=Oct, pages={e3002837} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - A chronic glass window was implanted just above the dorsal hippocampus to image
+    the calcium dynamics of CA1 pyramidal cells and interneurons using two-photon
+    microscopy.
+  - The optical system was a custom-built microscope combining galvo-based two-photon
+    scanning with Computer Generated Holography
+  reasoning: Full text (PMC) uses two-photon imaging with a custom-built microscope
+    (TriM Scope II, Lavision) and a glass window, with no mention of any miniscope
+    or UCLA Miniscope. The paper cites the seed Shuman et al. 2019 only for context,
+    so it is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:53:58+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.373905+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:53:58+00:00'
+abstract: Inhibitory interneurons are pivotal components of cortical circuits. Beyond
+  providing inhibition, they have been proposed to coordinate the firing of excitatory
+  neurons within cell assemblies. While the roles of specific interneuron subtypes
+  have been extensively studied, their influence on pyramidal cell synchrony in vivo
+  remains elusive. Employing an all-optical approach in mice, we simultaneously recorded
+  hippocampal interneurons and pyramidal cells and probed the network influence of
+  individual interneurons using optogenetics. We demonstrate that CA1 interneurons
+  form a functionally interconnected network that promotes synchrony through disinhibition
+  during awake immobility, while preserving endogenous cell assemblies. Our network
+  model underscores the importance of both cell assemblies and dense, unspecific interneuron
+  connectivity in explaining our experimental findings, suggesting that interneurons
+  may operate not only via division of labor but also through concerted activity.

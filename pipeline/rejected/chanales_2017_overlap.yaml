@@ -1,0 +1,90 @@
+doi: 10.1016/j.cub.2017.06.057
+openalex_id: W2739310034
+pmid: null
+pmcid: PMC5576038
+title: Overlap among Spatial Memories Triggers Repulsion of Hippocampal Representations
+authors:
+- first: Avi J. H.
+  last: Chanales
+- first: Ashima
+  last: Oza
+- first: Serra E.
+  last: Favila
+- first: Brice A.
+  last: Kuhl
+journal: Current Biology
+publication_year: 2017
+publication_date: '2017-07-20'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: http://www.cell.com/article/S0960982217307947/pdf
+source: openalex_cites
+seed_paper_doi: 10.1038/nature17955
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Chanales_2017, title={Overlap among Spatial Memories Triggers
+  Repulsion of Hippocampal Representations}, volume={27}, ISSN={0960-9822}, url={http://dx.doi.org/10.1016/j.cub.2017.06.057},
+  DOI={10.1016/j.cub.2017.06.057}, number={15}, journal={Current Biology}, publisher={Elsevier
+  BV}, author={Chanales, Avi J.H. and Oza, Ashima and Favila, Serra E. and Kuhl, Brice
+  A.}, year={2017}, month=Aug, pages={2307–2317.e5} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  - Memory
+  - Spatial Navigation
+  proposed_keywords: []
+  tools_identified: []
+  evidence:
+  - Using a naturalistic route-learning paradigm and spatiotemporal pattern analysis
+    of human fMRI data
+  - in human fMRI data [ 6 , 13 , 25 , 26 ]
+  reasoning: Human fMRI study of hippocampal pattern repulsion during route learning.
+    The full text names no miniscope, Inscopix, or UCLA Miniscope tool; the only imaging
+    is human fMRI, so the seed papers are cited only for scientific context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:56:20+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:43.317800+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:56:20+00:00'
+abstract: Across the domains of spatial navigation and episodic memory, the hippocampus
+  is thought to play a critical role in disambiguating (pattern separating) representations
+  of overlapping events. However, it is not fully understood how and why hippocampal
+  patterns become separated. Here, we test the idea that event overlap triggers a
+  "repulsion" among hippocampal representations that develops over the course of learning.
+  Using a naturalistic route-learning paradigm and spatiotemporal pattern analysis
+  of human fMRI data, we found that hippocampal representations of overlapping routes
+  gradually diverged with learning to the point that they became less similar than
+  representations of non-overlapping events. In other words, the hippocampus not only
+  disambiguated overlapping events but formed representations that "reversed" the
+  objective similarity among routes. This finding, which was selective to the hippocampus,
+  is not predicted by standard theoretical accounts of pattern separation. Critically,
+  because the overlapping route stimuli that we used ultimately diverged (so that
+  each route contained overlapping and non-overlapping segments), we were able to
+  test whether the reversal effect was selective to the overlapping segments. Indeed,
+  once overlapping routes diverged (eliminating spatial and visual similarity), hippocampal
+  representations paradoxically became relatively more similar. Finally, using a novel
+  analysis approach, we show that the degree to which individual hippocampal voxels
+  were initially shared across route representations was predictive of the magnitude
+  of learning-related separation. Collectively, these findings indicate that event
+  overlap triggers a repulsion of hippocampal representations-a finding that provides
+  critical mechanistic insight into how and why hippocampal representations become
+  separated.
+abstract_source: europepmc

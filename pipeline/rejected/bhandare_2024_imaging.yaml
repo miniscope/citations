@@ -1,0 +1,94 @@
+doi: 10.21769/bioprotoc.4973
+openalex_id: W4393205977
+pmid: null
+pmcid: PMC11082788
+title: Imaging Single-Cell Ca&lt;sup&gt;2+&lt;/sup&gt; Dynamics of Brainstem Neurons
+  and Glia in Freely Behaving Mice
+authors:
+- first: Amol
+  last: Bhandare
+- first: Nicholas
+  last: Dale
+- first: Robert
+  last: Huckstepp
+journal: BIO-PROTOCOL
+publication_year: 2024
+publication_date: '2024-01-01'
+is_retracted: false
+open_access:
+  is_oa: true
+  oa_url: https://doi.org/10.21769/bioprotoc.4973
+source: openalex_cites
+seed_paper_doi: 10.1038/s41593-019-0559-0
+discovered_date: '2026-04-10'
+batch_id: backlog_2026-04-10
+bibtex_raw: ' @article{Bhandare_2024, title={Imaging Single-Cell Ca&lt;sup&gt;2+&lt;/sup&gt;
+  Dynamics of Brainstem Neurons and Glia in Freely Behaving Mice}, volume={14}, ISSN={2331-8325},
+  url={http://dx.doi.org/10.21769/bioprotoc.4973}, DOI={10.21769/bioprotoc.4973},
+  number={1343}, journal={BIO-PROTOCOL}, publisher={Bio-Protocol, LLC}, author={Bhandare,
+  Amol and Dale, Nicholas and Huckstepp, Robert}, year={2024} }
+
+  '
+bibtex_source: crossref
+fulltext:
+  source: pmc
+  pdf_local_path: null
+analysis:
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Freely-Behaving
+  proposed_keywords: []
+  tools_identified:
+  - Inscopix nVista (not UCLA Miniscope)
+  evidence:
+  - 'nVista epifluorescent imaging system/camera (Inscopix, model: nVista) Baseplate
+    holder (Inscopix) Miniscope system with DAC box (Inscopix)'
+  - Inscopix Data Processing Software (IDPS) (Version 1.6.0.3225)
+  reasoning: Protocol for GRIN lens imaging of brainstem neurons and glia in freely
+    behaving mice. The Methods list the Inscopix nVista camera and the Inscopix Miniscope
+    system with DAC box, which is a commercial system, not the UCLA Miniscope lineage.
+    No UCLA Miniscope, Minian, or DAQ use was found in the full text.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T16:53:56+00:00'
+stage: rejected
+stage_history:
+- stage: candidate
+  timestamp: '2026-04-11T03:20:26.376161+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:53:56+00:00'
+abstract: In vivo brain imaging, using a combination of genetically encoded Ca2+ indicators
+  and gradient refractive index (GRIN) lens, is a transformative technology that has
+  become an increasingly potent research tool over the last decade. It allows direct
+  visualisation of the dynamic cellular activity of deep brain neurons and glia in
+  conscious animals and avoids the effect of anaesthesia on the network. This technique
+  provides a step change in brain imaging where fibre photometry combines the whole
+  ensemble of cellular activity, and multiphoton microscopy is limited to imaging
+  superficial brain structures either under anaesthesia or in head-restrained conditions.
+  We have refined the intravital imaging technique to image deep brain nuclei in the
+  ventral medulla oblongata, one of the most difficult brain structures to image due
+  to the movement of brainstem structures outside the cranial cavity during free behaviour
+  (head and neck movement), whose targeting requires GRIN lens insertion through the
+  cerebellum-a key structure for balance and movement. Our protocol refines the implantation
+  method of GRIN lenses, giving the best possible approach to image deep extracranial
+  brainstem structures in awake rodents with improved cell rejection/acceptance criteria
+  during analysis. We have recently reported this method for imaging the activity
+  of retrotrapezoid nucleus and raphe neurons to outline their chemosensitive characteristics.
+  This revised method paves the way to image challenging brainstem structures to investigate
+  their role in complex behaviours such as breathing, circulation, sleep, digestion,
+  and swallowing, and could be extended to image and study the role of cerebellum
+  in balance, movement, motor learning, and beyond. Key features • We developed a
+  protocol that allows imaging from brainstem neurons and glia in freely behaving
+  rodents. • Our refined method of GRIN lenses implantation and cell sorting approach
+  gives the highest number of cells with the least postoperative complications. •
+  The revised deep brainstem imaging method paves way to understand complex behaviours
+  such as cardiorespiratory regulation, sleep, swallowing, and digestion. • Our protocol
+  can be implemented to image cerebellar structures to understand their role in key
+  functions such as balance, movement, motor learning, and more.
