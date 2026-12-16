@@ -39,19 +39,33 @@ fulltext:
   source: unpaywall
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - We used an aversive sensory preconditioning paradigm in fMRI (N=35) to investigate
+    whether threat memories integrate with a pre-established category
+  reasoning: Human fMRI study (N=35) of aversive sensory preconditioning and semantic
+    memory integration. The full text names no miniscope, UCLA Miniscope, Inscopix
+    or other miniature microscope, and no calcium imaging in freely moving animals,
+    so none of the tools is used, extended, or built upon.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:17+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321943+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:17+00:00'
 abstract: Emotional experiences can profoundly impact our conceptual model of the
   world, modifying how we represent and remember a host of information even indirectly
   associated with that experience in the past. Yet, how a new emotional experience

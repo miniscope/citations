@@ -45,19 +45,36 @@ fulltext:
   source: pmc
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.5
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - This increase was selective and only observed in neurons that were activated by
+    the learning event.
+  - memory formation required the activation of mGluRs instead of NMDARs
+  reasoning: 'Abstract-only evidence: the companion text is just PMC front matter
+    and abstract, with no Methods. The paper studies intrinsic excitability and mGluR-dependent
+    memory formation in hippocampal neurons after fear conditioning, with no mention
+    of any miniscope, UCLA Miniscope, or other imaging tool. Unrelated; the Cai et
+    al. 2016 link looks like scientific context only.'
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:14+00:00'
+stage: reviewed
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320014+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:00:14+00:00'
 abstract: Prior learning can modify the plasticity mechanisms that are used to encode
   new information. For example, NMDA receptor (NMDAR) activation is typically required
   for new spatial and contextual learning in the hippocampus. However, once animals

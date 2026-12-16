@@ -46,19 +46,34 @@ fulltext:
   source: null
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.8
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - Here, we review the anatomical and physiological function of the septohippocampal
+    network
+  - Multiple studies have investigated the medial septal nucleus (i.e., medial septum)
+    as such a target
+  reasoning: Abstract-only review of deep brain stimulation of the medial septum for
+    epilepsy. No miniscope, UCLA Miniscope, or other tool is mentioned, and the seed-paper
+    link (Shuman 2019 on septohippocampal theta) is scientific context only. No full
+    text was available.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:11+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374115+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:11+00:00'
 abstract: Electrical brain stimulation has become an essential treatment option for
   more than one third of epilepsy patients who are resistant to pharmacological therapy
   and are not candidates for surgical resection. However, currently approved stimulation

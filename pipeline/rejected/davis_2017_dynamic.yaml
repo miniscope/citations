@@ -31,19 +31,40 @@ fulltext:
   source: pmc
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Amygdala
+  - Engrams
+  - Memory
+  - Fear & Anxiety
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - These miniscopes have recently been used for the longitudinal imaging of neural
+    activity patterns in the BLA during cued fear memory encoding, extinction, and
+    retrieval
+  - This limitation has now been resolved with the development of miniaturized microscopes
+    that can be implanted in deeper brain structures
+  reasoning: Narrative review of fear engrams in the basolateral amygdala. The only
+    mention of miniaturized microscopes is one sentence summarizing Grewe et al. 2017,
+    with no UCLA Miniscope, Inscopix or other named scope, and the review does not
+    discuss any tool project in depth. It cites the miniscope work for scientific
+    context only, so it is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:19+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319060+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:19+00:00'
 abstract: Great progress has been made in our understanding of how so-called memory
   engrams in the brain enable the storage and retrieval of memories. This has led
   to the realization that across the lifetime of an animal, the spatial and temporal

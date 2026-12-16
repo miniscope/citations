@@ -35,19 +35,32 @@ fulltext:
   source: null
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.7
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - We then summarize combinations of optogenetics with behavioral read out and neuronal
+    imaging.
+  reasoning: Review of optogenetic tools (opsin expression, targeting, optogenetics
+    with behavior and imaging) with no mention of the Miniscope, UCLA Miniscope, or
+    any miniature microscope in the abstract. No full text was available, so this
+    is judged from the abstract alone and the confidence is lowered accordingly.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:10+00:00'
+stage: reviewed
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322106+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:00:10+00:00'
 abstract: 'The vertebrate brain comprises a plethora of cell types connected by intertwined
   pathways. Optogenetics enriches the neuroscientific tool set for disentangling these
   neuronal circuits in a manner which exceeds the spatio-temporal precision of previously

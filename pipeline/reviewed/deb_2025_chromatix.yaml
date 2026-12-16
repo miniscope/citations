@@ -93,19 +93,37 @@ fulltext:
   source: pmc
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
-  tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  status: done
+  related_to_project: true
+  confidence: 0.75
+  paper_type: software
+  suggested_project: Miniscope V3
+  suggested_keywords:
+  - Open-Source
+  proposed_keywords: []
+  tools_identified:
+  - UCLA Miniscope v3
+  evidence:
+  - We model a microscope with spatially varying aberrations, namely the UCLA Miniscope
+    v3
+  - implemented this ring deconvolution method in Chromatix using the model shown
+    in Figure 2b for UCLA (University of California Los Angeles) Miniscope
+  reasoning: Chromatix is an open-source wave-optics library whose showcased snapshot-microscopy
+    application models the UCLA Miniscope v3 (with its Kohli et al. calibration) and
+    deconvolves Miniscope data. This is a demonstration on UCLA Miniscope data as
+    a main result, not a passing citation, but the paper is a general simulation library
+    rather than a Miniscope tool paper, so confidence is moderate.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:21+00:00'
+stage: reviewed
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.325124+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:00:21+00:00'
 published_doi: 10.1038/s41592-026-03121-x
 abstract: 'Modern microscopy methods incorporate computational modeling as an integral
   part of the imaging process, either to solve inverse problems or optimize the optical

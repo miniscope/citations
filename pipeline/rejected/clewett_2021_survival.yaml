@@ -40,19 +40,37 @@ fulltext:
   source: pmc
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Hippocampus
+  - Fear & Anxiety
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - In a two-phase incidental encoding paradigm, participants viewed different pictures
+    of tools and animals before and during Pavlovian fear conditioning.
+  - we used functional magnetic resonance imaging (fMRI) in healthy young adults to
+    examine the brain mechanisms that support this retrograde memory effect
+  reasoning: Human fMRI study of aversive learning and retroactive memory in healthy
+    adults. The full text has no mention of miniscope, miniature microscope, Inscopix
+    or any UCLA Miniscope tool, and it does not use calcium imaging in freely moving
+    animals. It is unrelated to the UCLA Miniscope tools.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:13+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318995+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:13+00:00'
 abstract: 'The effects of aversive events on memory are complex and go beyond the
   simple enhancement of threatening information. Negative experiences can also rescue
   related but otherwise forgettable details encoded close in time. Here, we used functional

@@ -34,19 +34,39 @@ fulltext:
   source: pmc
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Hippocampus
+  - Place Cells
+  - Spatial Navigation
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - Whole-cell current-clamp recordings of dorsal hippocampal CA1 pyramidal neurons
+    were obtained in adult head-fixed mice as they navigated around novel (NOV) and
+    familiar (FAM) 1-dimensional (1-D) virtual maze environments linked to a spherical
+    treadmill
+  - Our experiments employed virtual reality-based methods in which animals moved
+    through visually defined virtual environments by running in place
+  reasoning: Full text (PMC) describes whole-cell intracellular recording in head-fixed
+    mice on a spherical treadmill in virtual mazes. No miniature microscope, miniscope,
+    Inscopix or UCLA Miniscope term appears anywhere in the text, so the paper does
+    not use or build any tool in the family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:27+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317865+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:27+00:00'
 abstract: The hippocampus is critical for producing stable representations of familiar
   spaces. How these representations arise is poorly understood, largely because changes
   to hippocampal inputs have not been measured during spatial learning. Here, using

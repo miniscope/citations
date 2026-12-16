@@ -39,19 +39,34 @@ fulltext:
   source: pmc
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - in vivo optogenetics experiments, optic fibers were fabricated as previously described
+    (Cummings and Clem)
+  - Following E-SARE-dependent tagging with ChR2 and prelimbic fiber implantation,
+    we applied photoexcitation
+  reasoning: Full text (PMC) describes optogenetics and behavior with optic fibers
+    and confocal imaging of fixed tissue; no miniscope, UCLA Miniscope, or miniature
+    microscope imaging appears in Methods. The paper cites the seed Cai et al. 2016
+    only for context, so it is unrelated.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:19+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.318746+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:19+00:00'
 abstract: Neurons activated by learning have been ascribed the unique potential to
   encode memory, but the functional contribution of discrete cell types remains poorly
   understood. In particular, it is unclear whether learning engages specific GABAergic

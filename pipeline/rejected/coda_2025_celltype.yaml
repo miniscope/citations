@@ -44,19 +44,35 @@ fulltext:
   source: pmc
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Engrams
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - Here we combined CRISPR-based epigenetic editing tools4,5 with c-Fos-driven engram
+    technologies6,7 to address this question in memory-bearing neuronal ensembles.
+  - Methods All animals and procedures used in this study were approved by the Veterinary
+    Office of the Federal Council of Switzerland
+  reasoning: Full text has no mention of miniscopes, Inscopix, or any UCLA Miniscope
+    tool. The paper uses CRISPR epigenetic editing with c-Fos engram labeling in mice
+    and only cites the Cai et al. 2016 engram work as scientific context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:23+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321421+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:23+00:00'
 abstract: Epigenetic mechanisms have long been proposed to act as molecular mnemonics1-3,
   but whether the epigenetic makeup of a single genomic site can guide learnt behaviors
   remains unknown. Here we combined CRISPR-based epigenetic editing tools4,5 with

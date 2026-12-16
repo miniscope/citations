@@ -33,19 +33,34 @@ fulltext:
   source: pmc
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - Here we review the contributions of genetically-defined INs to processing of threat-related
+    stimuli in fear conditioning
+  - Furthermore, we discuss accumulating evidence that GABAergic microcircuits are
+    an important locus for synaptic plasticity during fear learning
+  reasoning: Narrative review of genetically defined GABAergic interneurons in fear
+    conditioning. Full text has no mention of miniscope, Miniscope, Inscopix, Minian
+    or any UCLA tool, so it does not use, extend, build software for, or review the
+    UCLA Miniscope lineage; it only cites the seed papers for scientific context.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:12+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.320575+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:12+00:00'
 abstract: The paradigm of fear conditioning is largely responsible for our current
   understanding of how memories are encoded at the cellular level. Its most fundamental
   underlying mechanism is considered to be plasticity of synaptic connections between

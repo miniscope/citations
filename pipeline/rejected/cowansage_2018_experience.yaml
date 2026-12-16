@@ -29,19 +29,34 @@ fulltext:
   source: null
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.85
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - This review will focus particularly on insights from studies of the retrosplenial
+    cortex, a large and heavily interconnected region of neocortex
+  - new techniques for function- and activity-based circuit mapping, developed and
+    refined over several decades
+  reasoning: Only the abstract is available (no full text in the folder). It is a
+    review of retrosplenial cortex and memory circuits that never mentions miniscopes,
+    UCLA Miniscope, or any imaging tool, so it does not use, extend, or review the
+    tools. Judged from abstract alone, hence confidence 0.85 rather than higher.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:11+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.322213+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:11+00:00'
 abstract: Studies of learning and memory have made significant advances in characterizing
   the mechanisms of single memories, formed when surprising and unpredictable events
   trigger synaptic modifications in response to tightly timed coincidental cues. Yet

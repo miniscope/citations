@@ -35,19 +35,39 @@ fulltext:
   source: unpaywall
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.6
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Fear & Anxiety
+  - Prefrontal Cortex
+  - Engrams
+  - Neural Circuits
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - Using an intersectional genetic approach, we demonstrate that fear learning-activated
+    SST-INs exhibit distinct circuit properties, are preferentially reactivated during
+    memory retrieval, and mediate the expression of defensive freezing.
+  reasoning: No full-text file was available, so this is judged from the abstract
+    only. The abstract describes intersectional genetic manipulation of somatostatin
+    interneurons, circuit recordings and behavior, with no mention of a miniscope,
+    calcium imaging in freely moving mice or any UCLA tool. The seed paper (Cai 2016)
+    appears only as scientific context, so the paper is unrelated, though Methods
+    could not be checked.
+  fulltext_used: false
+  evidence_basis: abstract
+  needs_human: true
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:11+00:00'
+stage: reviewed
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.324300+00:00'
+- stage: reviewed
+  timestamp: '2026-12-16T17:00:11+00:00'
 published_doi: null
 abstract: Neurons preferentially activated by learning have been ascribed the unique
   potential to encode memory. However, it remains unclear which genetically-defined

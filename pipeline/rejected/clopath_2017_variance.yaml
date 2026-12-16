@@ -36,19 +36,39 @@ fulltext:
   source: pmc
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Calcium Imaging
+  - Two-Photon
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - two-photon imaging of freely moving animals, a standard electrophysiological approach,
+    has not been widely adopted owing to the technically challenging miniaturization
+    necessary to achieve head-mounting
+  - First and foremost, two-photon microscopy [ 30 ] of genetically encoded Ca 2+
+    indicators (GeCIs) now permits the recording of activity-evoked neuronal Ca 2+
+    influx
+  reasoning: Review of long-term neuronal representation stability (electrophysiology
+    and two-photon imaging). No UCLA Miniscope, miniscope or other open-source miniature
+    scope is used, extended or discussed; Cai et al. 2016 appears only as one entry
+    in a reference list of chronic imaging studies, which is scientific context only.
+    Full text was checked, so no abstract cap applies.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:16+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.317903+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:16+00:00'
 abstract: The brain extracts behaviourally relevant sensory input to produce appropriate
   motor output. On the one hand, our constantly changing environment requires this
   transformation to be plastic. On the other hand, plasticity is thought to be balanced

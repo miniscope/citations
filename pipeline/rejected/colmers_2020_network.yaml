@@ -31,19 +31,33 @@ fulltext:
   source: pmc
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.9
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords: []
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - This review will highlight evidence supporting aberrant network activity associated
+    with epilepsy and the contribution to cognitive impairments and comorbid psychiatric
+    illnesses.
+  reasoning: Epilepsy Currents review of network dysfunction in epilepsy and psychiatric
+    comorbidities. The full text has no mention of miniscope, Inscopix, UCLA Miniscope,
+    Minian or any other tool alias, so it has no connection to the UCLA Miniscope
+    family. Judged from the full text.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:12+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:26.374065+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:12+00:00'
 abstract: The episodic nature of both epilepsy and psychiatric illnesses suggests
   that the brain switches between healthy and pathological states. The most obvious
   example of transitions between network states related to epilepsy is the manifestation

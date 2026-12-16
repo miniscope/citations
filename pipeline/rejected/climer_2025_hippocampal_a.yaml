@@ -36,19 +36,24 @@ fulltext:
   source: unpaywall
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
-  tools_identified: []
-  evidence: []
+  status: done
+  related_to_project: false
+  confidence: 1.0
   paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  skip_reason: duplicate
+  duplicate_of: in-progress/climer_2025_hippocampal.yaml
+  reasoning: Same paper as in-progress/climer_2025_hippocampal.yaml.
+  evidence: []
+  evidence_basis: metadata
+  needs_human: false
+  analyzed_by: dedupe
+  analyzed_at: '2026-12-16T16:59:36+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.325117+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T16:59:36+00:00'
 published_doi: null
 abstract: Experiments tracking hippocampal place cells in mice navigating the same
   real environment have found significant changes in neural representations over days.

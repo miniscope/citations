@@ -35,19 +35,38 @@ fulltext:
   source: pmc
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Two-Photon
+  - Calcium Imaging
+  - Place Cells
+  - Hippocampus
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - A custom movable-objective microscope from Sutter Instruments was utilized for
+    imaging the hippocampal CA1 through a 40x/0.6 NA air objective
+  - we used two-photon (2P) microscopy to image calcium transients in populations
+    of dorsal CA1 neurons using GCaMP8m
+  reasoning: Full text shows the place-cell imaging was done with a custom movable-objective
+    two-photon microscope from Sutter Instruments, not a UCLA Miniscope; no miniscope,
+    Inscopix or Minian use appears in Methods. The paper only cites Dombeck-lab-style
+    two-photon methods, so it is unrelated to the tool family.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:14+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.319517+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:14+00:00'
 abstract: Experiments that track hippocampal place cells in mice navigating the same
   real environment have found significant changes in neural representations over a
   period of days 1,2 . However, whether such 'representational drift' serves an intrinsic

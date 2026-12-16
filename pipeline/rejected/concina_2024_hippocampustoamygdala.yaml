@@ -41,19 +41,39 @@ fulltext:
   source: unpaywall
   pdf_local_path: null
 analysis:
-  status: pending
-  uses_tool: null
-  confidence: null
+  status: done
+  related_to_project: false
+  confidence: 0.95
+  paper_type: unrelated
+  suggested_project: null
+  suggested_keywords:
+  - Memory
+  - Fear & Anxiety
+  - Amygdala
+  - Hippocampus
+  - Engrams
+  proposed_keywords: []
   tools_identified: []
-  evidence: []
-  paper_type: null
-  suggested_component: null
-  suggested_technique: null
-  reasoning: null
-stage: candidate
+  evidence:
+  - Fos-lacZ transgenic rats carry a transgene in which the c-Fos promoter drives
+    lacZ
+  - Chemogenetic blockade of PV preserves individual remote memories but prevents
+    their segregation
+  reasoning: Rat fear-memory study using Fos-lacZ transgenic rats, chemogenetic (DREADD)
+    blockade of PV interneurons and Daun02 ablation. The full text has no miniscope,
+    miniature microscope, Inscopix or UCLA Miniscope mention and no in vivo imaging,
+    so the UCLA tools are not used and the paper is not a tool or review paper.
+  fulltext_used: true
+  evidence_basis: fulltext
+  needs_human: false
+  analyzed_by: haiku
+  analyzed_at: '2026-12-16T17:00:28+00:00'
+stage: rejected
 stage_history:
 - stage: candidate
   timestamp: '2026-04-11T03:20:43.321201+00:00'
+- stage: rejected
+  timestamp: '2026-12-16T17:00:28+00:00'
 abstract: The mammalian brain can store and retrieve memories of related events as
   distinct memories and remember common features of those experiences. How it computes
   this function remains elusive. Here, we show in rats that recent memories of two
